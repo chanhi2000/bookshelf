@@ -286,7 +286,7 @@ What’s less clear to me about this runtime version of randomness is how often 
   "title": "CSS Values and Units Module Level 5",
   "desc": "This CSS module describes the common values and units that CSS properties accept and the syntax used for describing them in CSS property definitions.",
   "link": "https://drafts.csswg.org/css-values-5/#randomness/",
-  "logo": "",
+  "logo": "https://drafts.csswg.org/csslogo.ico",
   "background": "rgba(47,93,149,0.2)"
 }
 ```

@@ -2,14 +2,14 @@
 lang: en-US
 title: "Create a responsive grid layout"
 description: "Article(s) > Create a responsive grid layout"
-icon: 
+icon: fa-brands fa-css3-alt
 category:
-  - 
+  - CSS
   - Article(s)
 tag:
   - blog
   - piccalil.li
-  - 
+  - css
 head:
   - - meta:
     - property: og:title
@@ -18,7 +18,7 @@ head:
       content: "Create a responsive grid layout"
     - property: og:url
       content: https://chanhi2000.github.io/bookshelf/piccalil.li/create-a-responsive-grid-layout-with-no-media-queries-using-css-grid.html
-prev: /articles/README.md
+prev: /programming/css/articles/README.md
 date: 2020-03-10
 isOriginal: false
 author:
@@ -31,9 +31,9 @@ cover: https://piccalil.b-cdn.net/api/og-image?slug=create-a-responsive-grid-lay
 
 ```component VPCard
 {
-  "title": " > Article(s)",
+  "title": "CSS > Article(s)",
   "desc": "Article(s)",
-  "link": "/articles/README.md",
+  "link": "/programming/css/articles/README.md",
   "logo": "/images/ico-wind.svg",
   "background": "rgba(10,10,10,0.2)"
 }

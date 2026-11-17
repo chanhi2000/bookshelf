@@ -5,6 +5,26 @@ const Y2026: SidebarYeargroupTemplate = {
   collapsible: true,
   children: [
     // END: 2026
+    "key-value-storage-in-cloudflare-workers", // 2026-12-14
+    "swipeable-cards-step-by-step", // 2026-12-11
+    "5-cool-css-features-that-turned-baseline-in-2026", // 2026-12-09
+    "an-angled-tag-five-ways", // 2026-12-05
+    "elastic-stretching-ui-with-css-anchors", // 2026-12-02
+    "is-declaring-types-for-css-custom-properties-with-property-a-best-practice", // 2026-11-30
+    "confetti-shapes-random-a-fun-combination", // 2026-11-27
+    "motion-design-with-css-anchors", // 2026-11-25
+    "the-compacting-sidebar-blues", // 2026-11-23
+    "apps-ive-vibe-coded-lately-that-are-pretty-damn-useful-to-me-actually", // 2026-11-20
+    "5-css-values-for-easier-text-styling", // 2026-11-18
+    "browsers-to-try-if-youre-being-forced-off-arc", // 2026-11-16
+    "creating-diagrams-and-graphs-using-modern-css", // 2026-11-11
+    "my-interop-2027-picks", // 2026-11-10
+    "tanstack-ai-sandbox-api", // 2026-11-09
+    "true-or-false-in-css", // 2026-11-06
+    "multi-column-different-speed-scrolling", // 2026-11-03
+    "overriding-heading-levels-with-the-headingoffset-html-attribute", // 2026-11-02
+    "two-circles-one-connection-and-border-shape", // 2026-10-30
+    "useful-custom-media-presets", // 2026-10-28
     "what-should-you-put-on-a-dynamic-custom-social-media-card-image", // 2026-10-26
     "building-an-isolated-preview-for-ai-generated-html", // 2026-10-22
     "structured-output-with-tanstack-ai", // 2026-10-19
@@ -22,6 +42,7 @@ const Y2026: SidebarYeargroupTemplate = {
     "introducing-solo", // 2026-09-23
     "dark-mode-very-much-matters-to-me", // 2026-09-21
     "custom-glow-rings-inside-of-elements", // 2026-09-18
+    "better-centering-with-css-text-box", // 2026-09-17
     "extracting-grid-information-using-css", // 2026-09-16
     "comparing-values-with-css-progress", // 2026-09-14
     "its-all-about-the-permissions-recovery", // 2026-09-11
@@ -32,6 +53,7 @@ const Y2026: SidebarYeargroupTemplate = {
     "having-fun-with-vercels-ai-sdk-and-ai-gateway", // 2026-08-31
     "background-image-refraction-in-css", // 2026-08-28
     "hover-proximity-using-modern-css", // 2026-08-26
+    "microlighter", // 2026-08-25
     "introducing-sandcastle", // 2026-08-24
     "keyboard-shortcuts-that-display-the-correct-modifier-key-per-os", // 2026-08-21
     "introducing-ai-skills-for-real-engineers", // 2026-08-18
@@ -49,6 +71,7 @@ const Y2026: SidebarYeargroupTemplate = {
     "using-animation-composition-in-css-to-avoid-redeclaring-other-values", // 2026-07-23
     "durable-objects-on-cloudflare", // 2026-07-20
     "masonry-with-animation-in-css", // 2026-07-17
+    "lumis-syntax-highlighter-powered-by-tree-sitter", // 2026-07-16
     "lessons-learned-rewriting-a-sticky-detector", // 2026-07-15
     "in-n-out-animation-using-sibling-index", // 2026-07-13
     "thinking-horizontally-in-css-layer", // 2026-07-09
@@ -71,7 +94,7 @@ const Y2026: SidebarYeargroupTemplate = {
     "the-fundamentals-and-dev-experience-of-css-function", // 2026-05-29
     "managing-anchor-associations-with-data-attributes-and-advanced-attr", // 2026-05-27
     "the-production-playbook-for-node-js-stream-leaks", // 2026-05-26
-    "your-node-js-streams-arent-backpressuring-theyre-silently-eating-your-memory", // 2206-05-25
+    "your-node-js-streams-arent-backpressuring-theyre-silently-eating-your-memory", // 2026-05-25
     "testing-safari-on-a-budget", // 2026-05-20
     "react-server-components-in-tanstack", // 2026-05-18
     "how-to-control-infinite-css-animations-part-2-of-2", // 2026-05-15
@@ -124,6 +147,7 @@ const Y2026: SidebarYeargroupTemplate = {
     "single-flight-mutations-in-tanstack-start-part-1", // 2026-01-23
     "view-transitions-playing-video", // 2026-01-20
     "firefox-goes-css-modules", // 2026-01-21
+    "zod-typescript-schema-validation-made-easy", // 2026-01-16
     "the-missing-link-for-web-components", // 2026-01-15
     "simulating-crop-marks", // 2026-01-13
     "beyond-the-mouse-animating-with-mobile-accelerometers", // 2026-01-09
@@ -143,6 +167,7 @@ const Y2025: SidebarYeargroupTemplate = {
     "exploring-multi-brand-systems-with-tokens-and-composability", // 2025-12-19
     "different-page-transitions-for-different-circumstances", // 2025-12-16
     "thoughts-on-native-css-mixins", // 2025-12-11
+    "everyone-is-getting-syntax-highlighting-wrong", // 2025-12-08
     "the-deep-card-conundrum", // 2025-12-04
     "the-downsides-of-scrollbar-gutter-stable-and-one-weird-trick", // 2025-12-03
     "non-square-image-blur-extensions", // 2025-12-01
@@ -160,6 +185,7 @@ const Y2025: SidebarYeargroupTemplate = {
     "devchrome-devtools-mcp", // 2025-10-27
     "introducing-tanstack-start-middleware", // 2025-10-24
     "the-two-button-problem", // 2025-10-21
+    "a11y-linting-html-with-css", // 2025-10-14
     "modern-css-round-out-tabs", // 2025-10-13
     "css-counters-in-action", // 2025-10-09
     "numbers-that-fall-scroll-driven-animations-sibling-index", // 2025-10-07
@@ -196,15 +222,19 @@ const Y2025: SidebarYeargroupTemplate = {
     "step-gradients-with-a-given-number-of-steps", // 2025-06-30
     "quantity-query-carousel", // 2025-06-25
     "understanding-css-corner-shape-and-the-power-of-the-superellipse", // 2025-06-23
+    "import-assertions-use-with-not-assert-anymore", // 2025-06-19
     "drawing-css-shapes-using-corner-shape", // 2025-06-18
     "scope-in-css", // 2025-06-17
     "grainy-gradients", // 2025-06-13
     "1fr-1fr-vs-auto-auto-vs-50-50", // 2025-06-11
     "scroll-driven-letter-grid", // 2025-06-09
     "firstchild-can-be-white-space", // 2025-06-05
+    "svg-to-shape", // 2025-06-04
+    "out-of-your-face-ai", // 2025-06-01
     "the-simplest-way-to-deploy", // 2025-05-29
     "css-spotlight-effect", // 2025-05-26
     "move-modal-in-on-a-shape", // 2025-05-22
+    "cloudflare-autorag", // 2025-05-21
     "chatgpt-and-old-and-broken-code", // 2025-05-20
     "creating-blob-shapes-using-clip-path-shape", // 2025-05-19
     "to-flip-or-not-to-flip", // 2025-05-16
@@ -256,6 +286,7 @@ const Y2024: SidebarYeargroupTemplate = {
   children: [
     // END: 2024
     "typescript-without-build-tools", // 2024-12-30
+    "css-text-box", // 2024-12-27
     "baseline-data-choices", // 2024-12-26
     "scroll-driven-fixed", // 2024-12-20
     "introducing-tanstack-start", // 2024-12-18
@@ -303,6 +334,7 @@ const Y2024: SidebarYeargroupTemplate = {
     "what-skills-should-you-focus-on-as-junior-web-developer-in-2024", // 2024-08-26
     "writing-to-the-clipboard-in-javascript", // 2024-08-23
     "custom-range-slider-using-anchor-positioning-scroll-driven-animations", // 2024-08-21
+    "font-with-built-in-syntax-highlighting", // 2024-08-20
     "the-css-contain-property", // 2024-08-19
     "letting-ios-text-size-setting-affect-font-size-on-the-web", // 2024-08-16
     "fine-grained-reactivity-in-svelte-5", // 2024-08-14
@@ -361,19 +393,27 @@ const Y2024: SidebarYeargroupTemplate = {
     "a-css-powered-add-remove-tags-ui", // 2024-04-11
     "drawing-a-line-to-connect-elements-with-css-anchor-positioning", // 2024-04-02
     "flashy-landing-pages", // 2024-03-27
+    "chill-scroll-snapping-article-headers", // 2024-03-19
     "dom-to-png-directly-in-the-browser", // 2024-03-13
     "menus-toasts-and-more", // 2024-03-04
     "creating-flower-shapes-using-css-mask-trigonometric-functions", // 2024-02-29
     "building-a-todo-app-from-scratch-step-4-styling-interactive-choices", // 2024-02-28
+    "syntax-highlighting-with-no-spans", // 2024-02-21
     "scroll-locked-dialogs", // 2024-02-19
+    "a-practical-introduction-to-scroll-driven-animations-with-css-scroll-and-view", // 2024-02-08
     "basic-dialog-usage-and-gotchas-to-watch-for", // 2024-02-05
+    "the-new-code-editor-zed-has-a-strong-start-and-is-now-open-source", // 2024-02-03
     "mask-your-icons", // 2024-02-02
 
     "heads-up-on-custom-scrollbars-chrome-is-supporting-the-standard-now-which-overrides-the-old-pseudo-elements", // 2024-01-31
+    "a-scroll-driven-animation-with-a-duration", // 2024-01-30
+    "highlight-text-when-a-user-scrolls-down-to-that-piece-of-text", // 2024-01-23
     "the-color-input-the-color-picker", // 2024-01-18
+    "building-a-generic-rss-parser-service-with-cloudflare-workers", // 2024-01-17
     "million-js-3-0", // 2024-01-15
     "console-delight", // 2024-01-11
     "we-can-has-it-all", // 2024-01-10
+    "background-size-zooming-with-scroll-driven-animations", // 2024-01-04
   ]
 }
 
@@ -385,10 +425,20 @@ const Y2023: SidebarYeargroupTemplate = {
     "container-queries-and-units", // 2023-12-21
     "media-scripting-enabled", // 2023-12-14
     "light-dom-only", // 2023-12-08
+    "fine-ill-use-a-super-basic-css-processing-setup", // 2023-12-06
     "vanilla-javascript-reactivity", // 2023-08-21
     "dark-patterns", // 2023-04-24
     "what-is-sql-database-definition-for-beginners", // 2023-01-13
   ]
+}
+
+const Y2022: SidebarYeargroupTemplate = {
+  text: '2022',
+  collapsible: true,
+  children: [
+    // END: 2022
+    "css-specificity", // 2022-09-15
+  ] 
 }
 
 export const template: SidebarInfoTemplate = {
@@ -420,6 +470,7 @@ export const template: SidebarInfoTemplate = {
       "reading-from-the-clipboard-in-javascript", // 2024-07-31
       "exploring-the-possibilities-of-native-javascript-decorators", // 2024-08-09
       "writing-to-the-clipboard-in-javascript", // 2024-08-23
+      "microlighter", // 2026-08-25
       "a-complete-guide-to-beginning-with-javascript", // 2024-09-04
       "you-might-not-need-that-framework", // 2024-09-27
       "whats-the-difference-between-htmls-dialog-element-and-popovers", // 2024-09-30
@@ -454,6 +505,7 @@ export const template: SidebarInfoTemplate = {
       "custom-scrollbar-component-in-2026", // 2026-09-07
       "5-good-choices-for-html-containers", // 2026-10-09
       "building-an-isolated-preview-for-ai-generated-html", // 2026-10-22
+      "swipeable-cards-step-by-step", // 2026-12-11
       // END: 2026js
       // END: js
     ]],[
@@ -465,6 +517,7 @@ export const template: SidebarInfoTemplate = {
       "satisfies-in-typescript", // 2025-07-03
       "custom-elements-with-lit-html", // 2025-12-29
       // END: 2025ts
+      "zod-typescript-schema-validation-made-easy", // 2026-01-16
       "fun-with-typescript-generics", // 2026-02-13
       "building-a-reliable-postgresql-queue-concurrency-crashes-retries-and-scale", // 2026-09-09
       // END: 2026ts
@@ -477,14 +530,16 @@ export const template: SidebarInfoTemplate = {
       "drizzle-database-migrations", // 2024-12-09
       "baseline-data-choices", // 2024-12-26
       // END: 2024js-node
+      "import-assertions-use-with-not-assert-anymore", // 2025-06-19
       "architecture-through-component-colocation", // 2025-08-11
       // END: 2025js-node
       "when-deno-or-bun-is-a-better-solution-than-node-js", // 2026-03-16
       "what-to-know-in-javascript-2026-edition", // 2026-04-02
-      "your-node-js-streams-arent-backpressuring-theyre-silently-eating-your-memory", // 2206-05-25
+      "your-node-js-streams-arent-backpressuring-theyre-silently-eating-your-memory", // 2026-05-25
       "introduction-to-cloudflare-workers-for-web-apps", // 2026-06-26
       "introducing-sandcastle", // 2026-08-24
       "having-fun-with-vercels-ai-sdk-and-ai-gateway", // 2026-08-31
+      "key-value-storage-in-cloudflare-workers", // 2026-12-14
       // END: 2026js-node
       // END: js-node
     ]],[
@@ -534,6 +589,7 @@ export const template: SidebarInfoTemplate = {
       "tips-and-tricks-for-using-tanstack-start-with-cloudflare-durable-objects", // 2026-10-12
       "unlocking-ai-in-your-apps-with-tanstack-ai", // 2026-10-16
       "structured-output-with-tanstack-ai", // 2026-10-19
+      "tanstack-ai-sandbox-api", // 2026-11-09
       // END: 2026js-tanstack
       // END: js-tanstack
     ]],[
@@ -558,6 +614,16 @@ export const template: SidebarInfoTemplate = {
       // END: 2026js-storybook
       // END: js-storybook
     ]],[
+    "js-zed", [
+      "the-new-code-editor-zed-has-a-strong-start-and-is-now-open-source", // 2024-02-03
+      // END: 2024js-zed
+      // END: js-zed
+    ]],[
+    "js-zod", [
+      "zod-typescript-schema-validation-made-easy", // 2026-01-16
+      // END: 2024js-zod
+      // END: js-zod
+    ]],[
     "js-lit", [
       "the-missing-link-for-web-components", // 2026-01-15
       "post-mortem-rewriting-agnosticui-with-lit-web-components", // 2026-03-03
@@ -577,19 +643,27 @@ export const template: SidebarInfoTemplate = {
       // END: js-bun
     ]],[
     "css", [
+      // END: 2021css
+      "css-specificity", // 2022-09-15
       // END: 2022css
       "light-dom-only", // 2023-12-08
       "media-scripting-enabled", // 2023-12-14
       // END: 2023css
+      "background-size-zooming-with-scroll-driven-animations", // 2024-01-04
       "we-can-has-it-all", // 2024-01-10
+      "highlight-text-when-a-user-scrolls-down-to-that-piece-of-text", // 2024-01-23
+      "a-scroll-driven-animation-with-a-duration", // 2024-01-30
       "heads-up-on-custom-scrollbars-chrome-is-supporting-the-standard-now-which-overrides-the-old-pseudo-elements", // 2024-01-31
       "mask-your-icons", // 2024-02-02
       "basic-dialog-usage-and-gotchas-to-watch-for", // 2024-02-05
+      "a-practical-introduction-to-scroll-driven-animations-with-css-scroll-and-view", // 2024-02-08
       "the-case-for-design-engineers", // 2024-02-14
       "scroll-locked-dialogs", // 2024-02-19
+      "syntax-highlighting-with-no-spans", // 2024-02-21
       "building-a-todo-app-from-scratch-step-4-styling-interactive-choices", // 2024-02-28
       "creating-flower-shapes-using-css-mask-trigonometric-functions", // 2024-02-29
       "dom-to-png-directly-in-the-browser", // 2024-03-13
+      "chill-scroll-snapping-article-headers", // 2024-03-19
       "flashy-landing-pages", // 2024-03-27
       "drawing-a-line-to-connect-elements-with-css-anchor-positioning", // 2024-04-02
       "a-css-powered-add-remove-tags-ui", // 2024-04-11 
@@ -625,6 +699,7 @@ export const template: SidebarInfoTemplate = {
       "relative-color-syntax-basic-use-cases", // 2024-08-12
       "letting-ios-text-size-setting-affect-font-size-on-the-web", // 2024-08-16
       "the-css-contain-property", // 2024-08-19
+      "font-with-built-in-syntax-highlighting", // 2024-08-20
       "custom-range-slider-using-anchor-positioning-scroll-driven-animations", // 2024-08-21
       "the-dialog-element-with-entry-and-exit-animations", // 2024-08-28
       "backgrounds-for-the-box-model-and-why-it-can-be-useful", // 2024-09-02
@@ -651,6 +726,7 @@ export const template: SidebarInfoTemplate = {
       "cant-seem-to-remove-the-formatting-from-a-string-of-text", // 2024-12-06
       "responsive-tables-readable-paragraphs", // 2024-12-11
       "scroll-driven-fixed", // 2024-12-20
+      "css-text-box", // 2024-12-27
       // END: 2024css
       "containers-context", // 2025-01-03
       "bone-up-html-2025", // 2025-01-06
@@ -688,6 +764,7 @@ export const template: SidebarInfoTemplate = {
       "chatgpt-and-old-and-broken-code", // 2025-05-20
       "move-modal-in-on-a-shape", // 2025-05-22
       "css-spotlight-effect", // 2025-05-26
+      "svg-to-shape", // 2025-06-04
       "firstchild-can-be-white-space", // 2025-06-05
       "grainy-gradients", // 2025-06-13
       "scope-in-css", // 2025-06-17
@@ -716,6 +793,7 @@ export const template: SidebarInfoTemplate = {
       "numbers-that-fall-scroll-driven-animations-sibling-index", // 2025-10-07
       "css-counters-in-action", // 2025-10-09
       "modern-css-round-out-tabs", // 2025-10-13
+      "a11y-linting-html-with-css", // 2025-10-14
       "the-two-button-problem", // 2025-10-21
       "super-simple-full-bleed-breakout-styles", // 2025-10-31
       "perfectly-pointed-tooltips-all-four-sides", // 2025-11-03
@@ -728,6 +806,7 @@ export const template: SidebarInfoTemplate = {
       "non-square-image-blur-extensions", // 2025-12-01
       "the-downsides-of-scrollbar-gutter-stable-and-one-weird-trick", // 2025-12-03
       "the-deep-card-conundrum", // 2025-12-04
+      "everyone-is-getting-syntax-highlighting-wrong", // 2025-12-08
       "thoughts-on-native-css-mixins", // 2025-12-11
       "different-page-transitions-for-different-circumstances", // 2025-12-16
       "toggle-position-sticky-to-position-fixed-on-scroll", // 2025-12-24
@@ -797,6 +876,7 @@ export const template: SidebarInfoTemplate = {
       "new-things-you-should-know-about-html-here-in-mid-2026", // 2026-09-02
       "custom-scrollbar-component-in-2026", // 2026-09-07
       "extracting-grid-information-using-css", // 2026-09-16
+      "better-centering-with-css-text-box", // 2026-09-17
       "custom-glow-rings-inside-of-elements", // 2026-09-18
       "dark-mode-very-much-matters-to-me", // 2026-09-21
       "randomly-place-an-element-along-edge-of-another-element", // 2026-09-25
@@ -807,11 +887,27 @@ export const template: SidebarInfoTemplate = {
       "5-good-choices-for-html-containers", // 2026-10-09
       "building-a-fancy-scrollspy-using-modern-css", // 2026-10-14
       "svg-linked-parameters-will-change-how-we-do-icon-systems", // 2026-10-15
+      "useful-custom-media-presets", // 2026-10-28
+      "two-circles-one-connection-and-border-shape", // 2026-10-30
+      "overriding-heading-levels-with-the-headingoffset-html-attribute", // 2026-11-02
+      "multi-column-different-speed-scrolling", // 2026-11-03
+      "true-or-false-in-css", // 2026-11-06
+      "my-interop-2027-picks", // 2026-11-10
+      "creating-diagrams-and-graphs-using-modern-css", // 2026-11-11
+      "browsers-to-try-if-youre-being-forced-off-arc", // 2026-11-16
+      "5-css-values-for-easier-text-styling", // 2026-11-18
+      "motion-design-with-css-anchors", // 2026-11-25
+      "confetti-shapes-random-a-fun-combination", // 2026-11-27
+      "elastic-stretching-ui-with-css-anchors", // 2026-12-02
+      "an-angled-tag-five-ways", // 2026-12-05
+      "5-cool-css-features-that-turned-baseline-in-2026", // 2026-12-09
+      "swipeable-cards-step-by-step", // 2026-12-11
       // END: 2026css
       // END: css
     ]],[
     "rust", [
       "react-now-rusted-all-the-way-out", // 2026-09-04
+      "lumis-syntax-highlighter-powered-by-tree-sitter", // 2026-07-16
       // END: 2026rust
       // END: rust
     ]], [
@@ -840,6 +936,7 @@ export const template: SidebarInfoTemplate = {
     "github", [
       "the-simplest-way-to-deploy", // 2025-05-29
       // END: 2025github
+      "tanstack-ai-sandbox-api", // 2026-11-09
       // END: 2026github
       // END: github
     ]],[
@@ -849,6 +946,9 @@ export const template: SidebarInfoTemplate = {
       // END: netlify
     ]],[
     "cloudflare", [
+      "building-a-generic-rss-parser-service-with-cloudflare-workers", // 2024-01-17
+      // END: 2024cloudflare
+      "cloudflare-autorag", // 2025-05-21
       "deploy-a-site-with-a-build-process-a-custom-domain-name", // 2025-07-12
       // END: 2025cloudflare
       "introduction-to-cloudflare-workers-for-web-apps", // 2026-06-26
@@ -857,6 +957,7 @@ export const template: SidebarInfoTemplate = {
       "cloudflare-workers-and-hyperdrive-with-sveltekit", // 2026-07-27
       "making-the-most-of-vercels-ai-sdk-with-cloudflare-durable-objects", // 2026-09-28
       "tips-and-tricks-for-using-tanstack-start-with-cloudflare-durable-objects", // 2026-10-12
+      "key-value-storage-in-cloudflare-workers", // 2026-12-14
       // END: 2026cloudflare
       // END: cloudflare
     ]],[
@@ -945,13 +1046,18 @@ export const template: SidebarInfoTemplate = {
       // END: sqlite
     ]],[
     "ai", [
+      "out-of-your-face-ai", // 2025-06-01
+      // END: 2025ai
       "what-senior-engineers-need-to-know-about-ai-coding-tools", // 2026-01-29
       "ai-engineer-is-a-new-role", // 2026-05-14
       "building-an-isolated-preview-for-ai-generated-html", // 2026-10-22
+      "apps-ive-vibe-coded-lately-that-are-pretty-damn-useful-to-me-actually", // 2026-11-20
       // END: 2026ai
       // END: ai
     ]],[
     "llm", [
+      "cloudflare-autorag", // 2025-05-21
+      // END: 2025llm
       "ai-generated-ui-is-inaccessible-by-default", // 2026-04-13
       "ai-assisted-coding-a-practical-guide-for-software-engineers", // 2026-04-28
       "ai-amplifies-everything-a-team-leads-guide-to-ai-assisted-development", // 2026-04-29
@@ -962,6 +1068,7 @@ export const template: SidebarInfoTemplate = {
       "you-dont-know-bidi-and-neither-does-chatgpt", // 2026-09-30
       "unlocking-ai-in-your-apps-with-tanstack-ai", // 2026-10-16
       "structured-output-with-tanstack-ai", // 2026-10-19
+      "tanstack-ai-sandbox-api", // 2026-11-09
       // END: 2026llm
       // END: llm
     ]],[
@@ -1014,6 +1121,7 @@ export const template: SidebarInfoTemplate = {
       Y2025,
       Y2024,
       Y2023,
+      Y2022,
     ]]
   ])
 }

@@ -1,0 +1,830 @@
+---
+lang: en-US
+title: "How to Build a Container Runtime in Go"
+description: "Article(s) > How to Build a Container Runtime in Go"
+icon: fa-brands fa-golang
+category:
+  - Go
+  - DevOps
+  - Docker
+  - Article(s)
+tag:
+  - blog
+  - freecodecamp.org
+  - go
+  - golang
+  - devops
+  - docker
+head:
+  - - meta:
+    - property: og:title
+      content: "Article(s) > How to Build a Container Runtime in Go"
+    - property: og:description
+      content: "How to Build a Container Runtime in Go"
+    - property: og:url
+      content: https://chanhi2000.github.io/bookshelf/freecodecamp.org/how-to-build-a-container-runtime-in-go.html
+prev: /programming/go/articles/README.md
+date: 2026-12-08
+isOriginal: false
+author:
+  - name: Karan Pratap Singh
+    url: https://freecodecamp.org/news/author/karanpratapsingh/
+cover: https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/e31e4b50-e559-432a-bd28-bfe03199c745.png
+---
+
+# {{ $frontmatter.title }} 관련
+
+```component VPCard
+{
+  "title": "Go > Article(s)",
+  "desc": "Article(s)",
+  "link": "/programming/go/articles/README.md",
+  "logo": "/images/ico-wind.svg",
+  "background": "rgba(10,10,10,0.2)"
+}
+```
+
+```component VPCard
+{
+  "title": "Docker > Article(s)",
+  "desc": "Article(s)",
+  "link": "/devops/docker/articles/README.md",
+  "logo": "/images/ico-wind.svg",
+  "background": "rgba(10,10,10,0.2)"
+}
+```
+
+[[toc]]
+
+---
+
+<SiteInfo
+  name="How to Build a Container Runtime in Go"
+  desc="When you run docker run alpine sh, it feels like you just booted into a tiny virtual machine. You get a new hostname, a new filesystem, the shell is PID 1, and the rest of your system seems to have di"
+  url="https://freecodecamp.org/news/how-to-build-a-container-runtime-in-go"
+  logo="https://cdn.freecodecamp.org/universal/favicons/favicon.ico"
+  preview="https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/e31e4b50-e559-432a-bd28-bfe03199c745.png"/>
+
+When you run `docker run alpine sh`, it feels like you just booted into a tiny virtual machine. You get a new hostname, a new filesystem, the shell is PID 1, and the rest of your system seems to have disappeared.
+
+But there's actually no virtual machine. The shell is just a regular process on the host, started with a few Linux kernel features that limit what it can see and how much it can use. Container runtimes like Docker, containerd, and runc are all tooling built around those features, and underneath it all is just a handful of system calls.
+
+In this tutorial, you'll learn how containers work on a high level by building your own container runtime in about 250 lines of Go. You'll learn how to implement key Linux features like namespaces, `pivot_root`, overlay filesystems, and cgroups, along with other things that Docker adds.
+
+The goal isn't to replace Docker as a runtime, but to understand how it works under the hood. Once you've implemented Docker's main features for yourself, a lot of everyday container behaviors start to make sense: why a container that runs out of memory exits with code 137, why PID 1 inside a container has to handle signals, why `--privileged` is dangerous, and why files written inside a container disappear when it's removed. That makes containers a lot easier to debug, and easier to reason about when security matters.
+
+Go is a good fit for this, too. Docker, containerd, runc, and Kubernetes are all written in Go, so the code you'll write looks a lot like theirs. Go's standard library also exposes the Linux system calls we need through the `syscall` package, so the runtime won't need a single third-party dependency, and it compiles to one static binary that's easy to copy onto any Linux machine.
+
+::: note Prerequisites
+
+To follow along, you'll need:
+
+- Go 1.22 or later. No third-party packages are needed.
+- Linux with kernel 5.7+, cgroup v2, and root access. Recent versions of Ubuntu, Debian, and Fedora all work. Running `stat -fc %T /sys/fs/cgroup` should print `cgroup2fs`.
+- Docker, to get the Alpine image. On macOS or Windows, Docker Desktop also gives us the Linux environment (see [Running It](#running-it)).
+- Basic Go and Linux command-line experience.
+
+:::
+
+---
+
+## A Container Is a Process
+
+From the host's point of view, a container is a process like any other. If you start one with our runtime and look at it from the outside, you'll see the following:
+
+```sh
+ps -o pid,args
+#
+#   26 /box run /var/lib/box/images/alpine /bin/sleep 3
+#   40 /bin/sleep 3
+```
+
+Process 40 is the "container". The host sees it, can signal it, and can read everything about it in `/proc/40`.
+
+What makes it a container is what the process itself sees, and three kernel features control that:
+
+- **Namespaces** give the process its own view of a global resource: its own process IDs, hostname, mounts, and network interfaces.
+- **A different root filesystem** makes `/` inside the process point at a directory of files we chose, usually an image.
+- **Control groups** (cgroups) cap how much memory, CPU, and how many processes it can use.
+
+Everything else in a container runtime is just plumbing around these three features.
+
+---
+
+## Project Structure
+
+Let's call the runtime `box`. It's a single Go program split into four files, one for each part of the runtime:
+
+```sh title="file structure"
+box/
+├── go.mod
+├── main.go      # entry point, the parent ("run") and the child
+├── rootfs.go    # switch the root filesystem and set up /dev
+├── overlay.go   # the writable overlay filesystem
+└── cgroup.go    # resource limits with cgroups
+```
+
+Every file starts with `package main`. Go compiles all the files in a directory that declare the same package together as one program, so a function defined in <VPIcon icon="fa-brands fa-golang"/>`cgroup.go` can be called from <VPIcon icon="fa-brands fa-golang"/>`main.go` without importing anything. The split is only for readability, and each file lines up with a section of this tutorial.
+
+To set up the project, create the directory and initialize a Go module:
+
+```sh
+mkdir box && cd box
+go mod init box
+```
+
+`go mod init` creates `go.mod`, which names the module and records the Go version. You'll write the four `.go` files over the course of this tutorial.
+
+The program won't compile until all four files exist, since <VPIcon icon="fa-brands fa-golang"/>`main.go` calls functions from the other three. The terminal output shown in the earlier sections comes from the finished runtime, and you'll build and run it yourself in the later section [Running It](#running-it).
+
+---
+
+## The Plan
+
+`box` takes a directory to use as the root filesystem and a command to run:
+
+```sh
+box run /var/lib/box/images/alpine /bin/sh
+```
+
+It works in two stages:
+
+1. The **parent** process, `box run`, prepares everything that has to happen outside the container: a writable filesystem layer and a cgroup with limits. It then starts a copy of itself, `box child`, inside new namespaces.
+2. The **child** finishes the setup that has to happen inside the container, switches to the new root filesystem, and replaces itself with the user's command.
+
+Create <VPIcon icon="fa-brands fa-golang"/>`main.go` with its imports and the entry point, which dispatches between the two stages:
+
+```go title="main.go"
+package main
+
+import (
+  "errors"
+  "log"
+  "os"
+  "os/exec"
+  "path/filepath"
+  "strconv"
+  "syscall"
+)
+
+func main() {
+  log.SetFlags(0)
+  log.SetPrefix("box: ")
+
+  if len(os.Args) < 4 {
+    log.Fatal("usage: box run <rootfs> <command> [args...]")
+  }
+
+  switch os.Args[1] {
+  case "run":
+    os.Exit(run(os.Args[2], os.Args[3:]))
+  case "child":
+    child(os.Args[2], os.Args[3:])
+  default:
+    log.Fatalf("unknown command %q", os.Args[1])
+  }
+}
+```
+
+`os.Args` holds the command-line arguments. For `box run /var/lib/box/images/alpine /bin/sh`, `os.Args[1]` is the subcommand `run`, `os.Args[2]` is the root filesystem, and `os.Args[3:]` is the command to run in the container along with its arguments. Both stages take the same shape of arguments, so one length check covers them.
+
+The two `log` calls are to make the error messages more human readable and strip out the timestamp, for example, `box: something failed`. You'll only ever type `box run`. The `child` subcommand is for `box` to call itself, which we'll get to next.
+
+Note: Everything here needs Linux, root, and cgroup v2. On macOS or Windows, we can run it inside a privileged Linux container, which is how I tested it. We'll cover that in [Running It](#running-it).
+
+---
+
+## Namespaces
+
+A namespace wraps a global system resource so that processes inside it see their own isolated copy. Linux has eight kinds:
+
+| Namespace | Flag | Isolates |
+| --- | --- | --- |
+| UTS | `CLONE_NEWUTS` | Hostname and domain name |
+| PID | `CLONE_NEWPID` | Process IDs |
+| Mount | `CLONE_NEWNS` | The list of mounted filesystems |
+| IPC | `CLONE_NEWIPC` | Shared memory and message queues |
+| Network | `CLONE_NEWNET` | Network interfaces, routes, ports, and firewall rules |
+| User | `CLONE_NEWUSER` | User and group IDs |
+| Cgroup | `CLONE_NEWCGROUP` | The view of the cgroup hierarchy |
+| Time | `CLONE_NEWTIME` | The system's monotonic and boot clocks |
+
+A process gets new namespaces when it's created by passing these flags to the `clone` system call. In Go, we can set them on `exec.Cmd`, the standard library's type for starting a process.
+
+### Starting the Child
+
+The `run` function is the parent stage. It's the longest function in the runtime, so let's go through it in two parts.
+
+Add the first part to <VPIcon icon="fa-brands fa-golang"/>`main.go`:
+
+```go title="main.go"
+func run(image string, args []string) int {
+  id := strconv.Itoa(os.Getpid())
+
+  rootfs, cleanupFS, err := mountOverlay(id, image)
+  if err != nil {
+    log.Printf("filesystem: %v", err)
+    return 1
+  }
+  defer cleanupFS()
+
+  cgroup, cleanupCgroup, err := createCgroup(id, defaultLimits)
+  if err != nil {
+    log.Printf("cgroup: %v", err)
+    return 1
+  }
+  defer cleanupCgroup()
+
+  // Re-run this same binary as "child" inside the new namespaces.
+  cmd := exec.Command("/proc/self/exe", append([]string{"child", rootfs}, args...)...)
+  cmd.Stdin, cmd.Stdout, cmd.Stderr = os.Stdin, os.Stdout, os.Stderr
+  cmd.SysProcAttr = &syscall.SysProcAttr{
+    Cloneflags: syscall.CLONE_NEWUTS | // hostname
+      syscall.CLONE_NEWPID | // process IDs
+      syscall.CLONE_NEWNS | // mounts
+      syscall.CLONE_NEWIPC | // shared memory, semaphores
+      syscall.CLONE_NEWNET, // network interfaces
+    UseCgroupFD: true, // start the child directly inside the cgroup
+    CgroupFD:    int(cgroup.Fd()),
+  }
+```
+
+The parent's own process ID makes for a simple container ID, since no other process can have it while the `run` function is running. We use it to name the container's directory and cgroup.
+
+`mountOverlay` and `createCgroup` live in <VPIcon icon="fa-brands fa-golang"/>`overlay.go` and <VPIcon icon="fa-brands fa-golang"/>`cgroup.go`, which you'll write later. Each one returns what it created along with a cleanup function that undoes it. That way the code that sets up a resource sits right next to the title="overlay.go" code that tears it down, and `run` doesn't need to know how to unmount a filesystem or delete a cgroup.
+
+`defer` tells Go to call a function when `run` returns, whichever `return` it leaves through. Deferred calls run in reverse order, so the cgroup is removed first and the filesystem is unmounted after it. If `createCgroup` fails, the filesystem still gets cleaned up.
+
+Next is the child. `/proc/self/exe` is a link the kernel provides to the binary of the current process, so this starts a second copy of `box`. The `append` call puts `child` and the root filesystem path in front of the user's command, which makes the full command `box child <rootfs> /bin/sh`. Passing along our standard input, output, and error means you can type into a shell inside the container and see what it prints.
+
+`SysProcAttr` holds Linux-specific options for starting a process. Each `CLONE_NEW*` flag is a single bit, and `|` (bitwise OR) combines them into one value that tells `clone` which namespaces to create. Note that the user, cgroup, and time namespaces are left out to keep things simple. User namespaces in particular change how root and file ownership work, and we'll come back to them in [What Docker Adds](#what-docker-adds).
+
+The last two options, `UseCgroupFD` and `CgroupFD`, put the child in the cgroup as soon as it's created. We'll see why that matters in [Resource Limits with cgroups](#resource-limits-with-cgroups).
+
+The second part of `run` starts the child, waits for it, and turns the result into an exit code. Add it right after the first part:
+
+```go title="main.go"
+  err = cmd.Run()
+
+  if events, _ := os.ReadFile(filepath.Join(cgroup.Name(), "memory.events")); oomKilled(events) {
+    log.Printf("container was killed: out of memory")
+  }
+
+  var exitErr *exec.ExitError
+  switch {
+  case err == nil:
+    return 0
+  case errors.As(err, &exitErr):
+    if status, ok := exitErr.Sys().(syscall.WaitStatus); ok && status.Signaled() {
+      return 128 + int(status.Signal())
+    }
+    return exitErr.ExitCode()
+  default:
+    log.Printf("run: %v", err)
+    return 1
+  }
+}
+```
+
+`cmd.Run` starts the child and waits for it to exit. Everything that happens in the container happens during this one call.
+
+Once the child is gone, it checks whether the kernel killed it for using too much memory. `cgroup.Name()` returns the path the cgroup directory was opened with, and `oomKilled`, which you'll write in <VPIcon icon="fa-brands fa-golang"/>`cgroup.go`, reads the answer from a file in it. The read error is deliberately ignored with `_`: if the file can't be read, and the message is skipped rather than failing.
+
+Finally, the `switch` statement turns the result into an exit code:
+
+- If `err` is `nil`, the command exited successfully, so you return 0.
+- If `err` is an `*exec.ExitError`, the command ran but failed. `errors.As` checks for that type and stores it in `exitErr`. If the process was killed by a signal, you return 128 plus the signal number. Otherwise you return its own exit code.
+- Any other error means the child never started at all, so you report it and return 1. The 128-plus-signal rule copies a shell convention. That's why a container killed by the out-of-memory killer exits with 137, which is 128 + 9 for `SIGKILL`, in Docker and in `box` alike.
+
+Notice that `run` returns an exit code instead of calling `os.Exit` itself. That's because `os.Exit` ends the program immediately and skips deferred functions, so the cleanups would never run. Returning the code to `main` and exiting there makes sure they do. A runtime that leaks a mount or a cgroup every time something fails gets messy quickly.
+
+### Setting Up Inside the Container
+
+The `child` function is the second stage, and it runs inside the new namespaces. It sets the hostname, makes its mounts private, switches root, and then replaces itself with the user's command. Add it to <VPIcon icon="fa-brands fa-golang"/>`main.go`, along with a small helper called `must`:
+
+```go title="main.go"
+func child(rootfs string, args []string) {
+  must(syscall.Sethostname([]byte("box")))
+
+  // Stop mount events from propagating back to the host.
+  must(syscall.Mount("", "/", "", syscall.MS_REC|syscall.MS_PRIVATE, ""))
+
+  must(pivotRoot(rootfs))
+  must(syscall.Mount("proc", "/proc", "proc", 0, ""))
+  must(setupDev())
+
+  env := []string{"PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin", "HOME=/root"}
+  path, err := exec.LookPath(args[0])
+  if err != nil {
+    log.Fatalf("%s: command not found", args[0])
+  }
+
+  // Replace this process with the user's command, which becomes PID 1. must(syscall.Exec(path, args, env))
+}
+
+func must(err error) {
+  if err != nil {
+    log.Fatal(err)
+  }
+}
+```
+
+Every step in the child depends on the one before it, so if any of them fails there's no point continuing. `must` prints the error and exits with status 1, which the parent then reports as the container's exit code. It saves us from writing an `if err != nil` block after every line.
+
+Going through `child` from the top:
+
+1. `Sethostname` only affects the new UTS namespace, so the host keeps its own name.
+2. The `MS_PRIVATE` remount keeps the container's mounts to itself. A new mount namespace starts as a copy of the parent's, and on most systems those mounts are *shared*, meaning mount events propagate between namespaces. Without this (and `MS_REC`, which applies it to every mount below `/`), the container's `/proc` mount could show up on the host.
+3. `pivotRoot` and `setupDev` switch the root filesystem and set up `/dev`. They live in <VPIcon icon="fa-brands fa-golang"/>`rootfs.go`, and we'll write them in the next section.
+4. `env` is a fresh, minimal environment for the command, so the host's environment variables don't leak into the container.
+5. `exec.LookPath` turns a name like `sh` into a full path like `/bin/sh`. The root has already been switched at this point, so it searches the container's files, not the host's.
+6. `syscall.Exec` doesn't start a new process. It replaces the current one, so the user's command inherits the child's PID, which is 1 in the new PID namespace. There's no `box` process left inside the container.
+
+Here's what that looks like from the inside once the runtime is finished:
+
+```sh
+box run /var/lib/box/images/alpine /bin/sh -c 'hostname; echo $$; ps'
+#
+# box
+# 1
+# PID   USER     TIME  COMMAND
+#     1 root      0:00 /bin/sh -c hostname; echo $$; ps
+#     6 root      0:00 ps
+```
+
+The shell is PID 1 and sees only its own processes. On the host, the same shell has an ordinary PID like 40. A process in a PID namespace has one ID per namespace it's visible in.
+
+The network namespace starts with a loopback interface that's down and nothing else, so the container has no network at all. Docker's default bridge network is built on top of this, and we'll touch on it in [What Docker Adds](#what-docker-adds).
+
+### Why Re-execute Ourselves?
+
+The child is started as `/proc/self/exe child ...`, which is a fresh copy of the same binary. It would be simpler to call the namespace system calls directly in the parent, but Go makes that hard.
+
+The Go runtime starts several OS threads before `main` runs, and some namespace changes only apply to the calling thread. Others, like a new PID namespace, only apply to processes created afterward. Doing it in a running Go program means fighting the scheduler for control of which thread does what.
+
+Passing the flags to `clone` sidesteps that: the kernel creates the child already inside the new namespaces, and the child is a brand new Go program that starts up there. runc solves the same problem a different way, with a small piece of C that runs before the Go runtime starts.
+
+---
+
+## A Root Filesystem
+
+New namespaces alone don't change the filesystem. The child can still see the host's entire `/`. To look like an Alpine container, it needs Alpine's files as its root.
+
+### Getting an Image
+
+A container image is a directory tree of files plus some metadata. The easiest way to get one is to ask Docker to export a container's filesystem as a tar archive. On a Linux host, run:
+
+```sh
+sudo mkdir -p /var/lib/box/images/alpine
+docker export $(docker create alpine:3.22) | sudo tar -x -C /var/lib/box/images/alpine
+```
+
+`docker create` makes a stopped container from the image without running it, and `docker export` streams that container's files out as a tar archive, which we unpack into our image directory. If you're on macOS or Windows, skip this for now: we'll do the same thing inside a Linux container in [Running It](#running-it).
+
+That directory now holds `/bin`, `/etc`, `/lib`, and everything else in Alpine, which comes out to about 9 MB. `box` treats it as a read-only image. In the examples below, `$IMG` refers to this directory.
+
+### pivot_root
+
+The classic way to change a process's root is `chroot`, but it's not a security boundary. A process with root privileges inside a `chroot` can escape it with a few well-known tricks, because the old root is still mounted and reachable.
+
+Container runtimes use `pivot_root` instead. It moves the old root filesystem to a directory under the new one, after which the runtime unmounts it entirely.
+
+Create <VPIcon icon="fa-brands fa-golang"/>`rootfs.go` with its imports and the `pivotRoot` function:
+
+```go title="rootfs.go"
+package main
+
+import (
+  "fmt"
+  "os"
+  "path/filepath"
+  "syscall"
+)
+
+func pivotRoot(newRoot string) error {
+  // pivot_root requires the new root to be a mount point.
+  if err := syscall.Mount(newRoot, newRoot, "", syscall.MS_BIND|syscall.MS_REC, ""); err != nil {
+    return fmt.Errorf("bind mount: %w", err)
+  }
+
+  oldRoot := filepath.Join(newRoot, ".oldroot")
+  if err := os.MkdirAll(oldRoot, 0o700); err != nil {
+    return err
+  }
+  if err := syscall.PivotRoot(newRoot, oldRoot); err != nil {
+    return fmt.Errorf("pivot_root: %w", err)
+  }
+  if err := os.Chdir("/"); err != nil {
+    return err
+  }
+
+  // Detach the host's filesystem so nothing inside can reach it.
+  if err := syscall.Unmount("/.oldroot", syscall.MNT_DETACH); err != nil {
+    return fmt.Errorf("unmount old root: %w", err)
+  }
+  return os.Remove("/.oldroot")
+}
+```
+
+In order, the function:
+
+1. Bind mounts the new root onto itself. This looks redundant, but `pivot_root` refuses to pivot to a directory that isn't a mount point, and mounting a directory onto itself turns it into one.
+2. Creates `.oldroot`, an empty directory inside the new root, to hold the old one. `0o700` is how Go writes an octal number, the same permissions you'd pass to `chmod 700`.
+3. Calls `PivotRoot`, which makes the new root `/` and moves the host's root filesystem to `/.oldroot`.
+4. Changes directory to the new `/`, since the process's working directory still points into the old root.
+5. Unmounts the old root. `MNT_DETACH` detaches it right away, even if something is still using it. After this, the host's filesystem is gone from this mount namespace, and there's no path left to reach it.
+6. Removes the now-empty `.oldroot` directory.
+
+Each error is wrapped with `fmt.Errorf` and `%w`, which adds context while keeping the original error. If a step fails, the message says which one failed, for example, `box: pivot_root: invalid argument`, instead of just `invalid argument`.
+
+This all happens in the child's private mount namespace. The host's mounts are untouched.
+
+### `/proc` and `/dev`
+
+Two directories need special handling after the switch.
+
+`/proc` is how tools like `ps` find processes. Mounting a fresh `proc` filesystem inside the new PID namespace makes it list only the container's processes. That's the `syscall.Mount("proc", "/proc", "proc", 0, "")` line in `child`, which runs after `pivotRoot` so it mounts onto the container's `/proc`. Without it, `ps` would either fail or show the host's processes.
+
+`/dev` is where device files live, and an exported image has an empty one. If we run the container without fixing it, things break immediately:
+
+```plaintext
+/bin/sh: can't open '/dev/null': No such file or directory
+head: /dev/zero: No such file or directory
+```
+
+You could just mount the host's `/dev`, but that would also give the container access to every disk and device on the machine. Instead, Docker mounts a small in-memory filesystem and only creates the basic devices. Let's do the same. Add `setupDev` to <VPIcon icon="fa-brands fa-golang"/>`rootfs.go`:
+
+```go title="rootfs.go"
+// setupDev gives the container its own /dev with only the basic devices,
+// instead of every device on the host.
+func setupDev() error {
+  if err := syscall.Mount("tmpfs", "/dev", "tmpfs", syscall.MS_NOSUID, "mode=755"); err != nil {
+    return fmt.Errorf("mount /dev: %w", err)
+  }
+
+  devices := []struct {
+    name         string
+    major, minor int
+  }{
+    {"null", 1, 3},
+    {"zero", 1, 5},
+    {"random", 1, 8},
+    {"urandom", 1, 9},
+    {"tty", 5, 0},
+  }
+  for _, d := range devices {
+    path := filepath.Join("/dev", d.name)
+    if err := syscall.Mknod(path, syscall.S_IFCHR|0o666, d.major<<8|d.minor); err != nil {
+      return fmt.Errorf("mknod %s: %w", path, err)
+    }
+    if err := os.Chmod(path, 0o666); err != nil { // undo the umask
+      return err
+    }
+  }
+  return nil
+}
+```
+
+A device file is just a name pointing at a driver, identified by a major and minor number. `/dev/null` is character device 1:3 on every Linux system, so creating a file with that number gives the container a working `/dev/null` without exposing anything else.
+
+`setupDev` first mounts a `tmpfs`, an empty filesystem that lives in memory, over `/dev`. `MS_NOSUID` tells the kernel to ignore setuid bits on anything in it, which is a cheap extra safety measure.
+
+`devices` is a slice of anonymous structs, which is a handy way to write a small table in Go without declaring a named type. For each entry, `syscall.Mknod` creates the device file. `S_IFCHR` marks it as a character device, and `0o666` makes it readable and writable by everyone. The kernel expects the major and minor numbers packed into one integer, so `d.major<<8|d.minor` shifts the major number up 8 bits and puts the minor number in the bits below it.
+
+The `os.Chmod` call sets the permissions a second time because the process's umask strips write permission from new files, and these devices have to be writable by everyone.
+
+---
+
+## Layers with Overlay Filesystems
+
+If the container used the image directory directly, anything it wrote would change the image for every container after it. Running `rm -rf /` inside would destroy the image.
+
+Docker avoids this with an overlay filesystem, which stacks directories on top of each other and presents them as one:
+
+- The **lower** directory is the image, and it's never written to.
+- The **upper** directory starts empty and receives every write.
+- The **merged** directory is the combined view, and it's what the container uses as its root.
+
+Reading a file returns the upper copy if one exists, otherwise the lower one. Writing a file from the lower layer copies it up first. Deleting one creates a marker in the upper layer that hides it. A real Docker image has many lower layers, one per build step, stacked the same way.
+
+Create <VPIcon icon="fa-brands fa-golang"/>`overlay.go`:
+
+```go title="overlay.go"
+package main
+
+import (
+  "fmt"
+  "os"
+  "path/filepath"
+  "syscall"
+)
+
+// stateDir holds a directory for each running container.
+const stateDir = "/var/lib/box/containers"
+
+func mountOverlay(id, image string) (string, func(), error) {
+  dir := filepath.Join(stateDir, id)
+  upper := filepath.Join(dir, "upper")
+  work := filepath.Join(dir, "work")
+  merged := filepath.Join(dir, "merged")
+
+  for _, d := range []string{upper, work, merged} {
+    if err := os.MkdirAll(d, 0o700); err != nil {
+      return "", nil, err
+    }
+  }
+
+  opts := fmt.Sprintf("lowerdir=%s,upperdir=%s,workdir=%s", image, upper, work)
+  if err := syscall.Mount("overlay", merged, "overlay", 0, opts); err != nil {
+    os.RemoveAll(dir)
+    return "", nil, fmt.Errorf("mount overlay: %w", err)
+  }
+
+  cleanup := func() {
+    syscall.Unmount(merged, syscall.MNT_DETACH)
+    os.RemoveAll(dir)
+  }
+  return merged, cleanup, nil
+}
+```
+
+Each container gets its own directory under `stateDir`, named after its ID, like `/var/lib/box/containers/26`. `MkdirAll` creates the `upper`, `work`, and `merged` directories inside it, along with any missing parents.
+
+An overlay filesystem is configured entirely through mount options, a comma-separated string that tells the kernel which directory plays which role, with the image as the lower layer. If the mount fails, we delete the directories we just made so a failed start doesn't leave anything behind.
+
+On success, we return `merged`, which is the path the child will pivot into, and a cleanup function. The cleanup function is a closure: it remembers `merged` and `dir` from when it was created, so `run` can call it later without knowing any of these paths.
+
+The work directory is scratch space the kernel needs to make copy-up operations atomic. The cleanup deletes the upper layer, which makes every container start from the clean image, the same as `docker run --rm`.
+
+Create a file and delete another one inside a container to see the layers in action:
+
+```sh
+box run $IMG /bin/sh -c 'echo hi > /hello.txt; rm /etc/motd; ls /hello.txt; ls /etc/motd'
+#
+# /hello.txt
+# ls: /etc/motd: No such file or directory
+
+ls $IMG/hello.txt $IMG/etc/motd
+#
+# ls: /var/lib/box/images/alpine/hello.txt: No such file or directory
+# /var/lib/box/images/alpine/etc/motd
+
+box run $IMG /bin/sh -c 'ls /hello.txt'
+#
+# ls: /hello.txt: No such file or directory
+```
+
+Inside the container, the new file exists and the deleted one is gone. In the image on the host, nothing changed, and the next container starts from the original files.
+
+---
+
+## Resource Limits with cgroups
+
+Namespaces control what a container can see. Control groups control how much it can use. On cgroup v2, every cgroup is a directory under `/sys/fs/cgroup`, and you set its limits by writing to files in it.
+
+### Creating a cgroup
+
+Create <VPIcon icon="fa-brands fa-golang"/>`cgroup.go`, starting with the limits you want to apply:
+
+```go title="cgroup.go"
+package main
+
+import (
+  "fmt"
+  "os"
+  "path/filepath"
+  "strconv"
+  "strings"
+)
+
+// cgroupRoot is where the kernel mounts the cgroup v2 hierarchy.
+const cgroupRoot = "/sys/fs/cgroup"
+
+type Limits struct {
+  MemoryBytes int64
+  MaxPids     int
+  CPUPercent  int
+}
+
+var defaultLimits = Limits{
+  MemoryBytes: 64 << 20, // 64 MiB
+  MaxPids:     20,
+  CPUPercent:  50,
+}
+```
+
+Grouping the limits in a `Limits` struct keeps them in one place and makes it easy to read them from command-line flags later, like Docker's `--memory` and `--cpus`. For now, every container gets the same defaults: 64 MiB of memory, at most 20 processes, and half of one CPU. `64 << 20` is 64 shifted left by 20 bits, which is 64 MiB.
+
+Next, add `createCgroup` to <VPIcon icon="fa-brands fa-golang"/>`cgroup.go`:
+
+```go title="cgroup.go"
+func createCgroup(id string, limits Limits) (*os.File, func(), error) {
+  dir := filepath.Join(cgroupRoot, "box-"+id)
+  if err := os.Mkdir(dir, 0o755); err != nil {
+    return nil, nil, err
+  }
+
+  settings := map[string]string{
+    "memory.max":      strconv.FormatInt(limits.MemoryBytes, 10),
+    "memory.swap.max": "0",
+    "pids.max":        strconv.Itoa(limits.MaxPids),
+    // cpu.max is "<quota> <period>" in microseconds.
+    "cpu.max": fmt.Sprintf("%d 100000", limits.CPUPercent*1000),
+  }
+  for file, value := range settings {
+    if err := os.WriteFile(filepath.Join(dir, file), []byte(value), 0o644); err != nil {
+      os.Remove(dir)
+      return nil, nil, fmt.Errorf("set %s: %w", file, err)
+    }
+  }
+
+  f, err := os.Open(dir)
+  if err != nil {
+    os.Remove(dir)
+    return nil, nil, err
+  }
+
+  cleanup := func() {
+    f.Close()
+    os.Remove(dir) // only succeeds once every process in it has exited
+  }
+  return f, cleanup, nil
+}
+```
+
+This follows the same pattern as `mountOverlay`, and returns the resource along with a cleanup function.
+
+`mkdir` creates the cgroup, and the kernel fills the new directory with control files right away. I used `os.Mkdir` rather than `MkdirAll` so it fails if a cgroup with this name already exists. The `settings` map pairs each control file with the value to write into it, and if any write fails, we remove the cgroup before returning the error.
+
+Then you open the cgroup directory itself. `run` passes its file descriptor, from `cgroup.Fd()`, to the kernel through `CgroupFD`. The cleanup function closes the directory and removes the cgroup, which the kernel only allows once there are no processes left in it. By the time `run` returns, there aren't any.
+
+`cpu.max` of `50000 100000` lets the cgroup's processes run for 50 ms in every 100 ms period, which is half a CPU. `memory.swap.max` of `0` stops the container from escaping its memory limit by swapping.
+
+The usual way to put a process in a cgroup is to write its PID to the cgroup's `cgroup.procs` file after it starts. That leaves a window where the process is running without limits. `run` avoids it with `UseCgroupFD`, which passes the open cgroup directory to `clone`, so the kernel creates the child already inside the cgroup. Note that this requires Linux kernel 5.7 or later.
+
+### Detecting Out-of-Memory Kills
+
+When the container exits, `run` reads `memory.events`, where the kernel keeps counters for memory events in this cgroup. After an out-of-memory kill, it looks something like this:
+
+```plaintext
+low 0
+high 0
+max 12
+oom 1
+oom_kill 1
+```
+
+The `oom_kill` line counts processes the kernel killed for running out of memory. Add `oomKilled` to <VPIcon icon="fa-brands fa-golang"/>`cgroup.go` to find that line and check whether it's above zero:
+
+```go title="cgroup.go"
+func oomKilled(memoryEvents []byte) bool {
+  for _, line := range strings.Split(string(memoryEvents), "\n") {
+    fields := strings.Fields(line)
+    if len(fields) == 2 && fields[0] == "oom_kill" {
+      return fields[1] != "0"
+    }
+  }
+  return false
+}
+```
+
+It splits the file into lines, splits each line on whitespace with `strings.Fields`, and returns `true` if the `oom_kill` count is anything other than `0`. If the file is empty or missing the line, it returns `false`.
+
+That's the last of the four files, so the runtime is now complete.
+
+### Hitting the Limits
+
+Let's see what happens when you hit each limit. First, a loop that starts 30 background processes runs into the limit of 20:
+
+```sh
+box run $IMG /bin/sh -c 'for i in $(seq 1 30); do sleep 2 & done; wait'
+#
+# /bin/sh: can't fork: Resource temporarily unavailable
+```
+
+The process limit is the one that stops fork bombs. Without it, a container can exhaust the host's process table, which takes down everything on the machine.
+
+Next, buffering 200 MB through `tail` runs into the 64 MiB memory limit, and the kernel kills it:
+
+```sh
+box run $IMG /bin/sh -c 'head -c 200m /dev/zero | tail > /dev/null'
+#
+# Killed
+# box: container was killed: out of memory
+echo $?
+#
+# 137
+```
+
+Finally, CPU limits don't kill anything, they just slow the container down. Here's the same busy loop of two million iterations, run on the host and then inside `box`:
+
+| Where | Wall time | CPU time |
+| --- | --- | --- |
+| Host, no limit | 1.64 s | 1.64 s |
+| `box`, 50% of one CPU | 3.53 s | 1.78 s |
+
+The work costs the same CPU time in both, but inside the container it's spread over twice the wall-clock time, because the kernel pauses the container's processes for the second half of every 100 ms period.
+
+---
+
+## Running It
+
+With all four files in place, your project should match the structure from [Project Structure](#project-structure). How you run it depends on your operating system.
+
+### On Linux
+
+On a Linux machine with cgroup v2, build `box` and run it as root, using the image from [Getting an Image](#getting-an-image):
+
+```sh
+go build -o box .
+sudo ./box run /var/lib/box/images/alpine /bin/sh
+```
+
+You should land in an Alpine shell with the hostname `box`. Type `exit` to leave, and the container's directory and cgroup are removed.
+
+### On macOS or Windows
+
+On macOS or Windows, Docker Desktop runs a Linux VM, and a privileged container in it can act as the "host". This is how I tested `box`. First, on your own machine, cross-compile `box` for Linux and export the Alpine image as a tar file:
+
+```sh
+GOOS=linux CGO_ENABLED=0 go build -o box .
+docker export $(docker create alpine:3.22) > alpine.tar
+```
+
+Setting `GOOS=linux` tells Go to build a Linux binary even though you're on another operating system, and `CGO_ENABLED=0` makes it fully static, so it runs in any Linux environment.
+
+Then start a privileged Alpine container with the project directory mounted at `/work`:
+
+```sh
+docker run --rm -it --privileged -v "$PWD:/work" alpine:3.22 sh
+```
+
+`--privileged` gives the container the permissions it needs to create namespaces, mounts, and cgroups. Never use it for anything you don't trust, since a privileged container can do almost anything to the host it runs on.
+
+Inside that container, there are two extra steps before `box` will work:
+
+```sh
+# 1. Move the existing processes into a leaf cgroup, then enable the controllers.
+mkdir -p /sys/fs/cgroup/init
+for p in $(cat /sys/fs/cgroup/cgroup.procs); do
+  echo $p > /sys/fs/cgroup/init/cgroup.procs 2>/dev/null || true
+done
+echo "+memory +pids +cpu" > /sys/fs/cgroup/cgroup.subtree_control
+
+# 2. Keep box's files on a tmpfs, then unpack the image there.
+mkdir -p /var/lib/box
+mount -t tmpfs tmpfs /var/lib/box
+mkdir -p /var/lib/box/images/alpine
+tar -xf /work/alpine.tar -C /var/lib/box/images/alpine
+
+/work/box run /var/lib/box/images/alpine /bin/sh
+```
+
+The first step is needed because cgroup v2 doesn't allow a cgroup to have both its own processes and child cgroups with resource controllers, and the privileged container's processes already live in the cgroup `box` wants to create children under. Moving them into a leaf cgroup first and then enabling the controllers fixes it, the same trick Docker-in-Docker uses.
+
+The second step is needed because the container can't host an overlay filesystem's upper layer on its own overlay root, so `/var/lib/box` has to be a `tmpfs` mount. On a regular Linux host, neither step is necessary.
+
+---
+
+## What Docker Adds
+
+`box` has the core features for a container runtime, but it's missing almost everything that makes Docker safe and convenient to use:
+
+- **Networking:** Docker creates a virtual Ethernet pair for each container, puts one end in the container's network namespace and the other on a bridge on the host, and uses NAT so containers can reach the outside world. `box` containers have no network at all.
+- **Dropping privileges:** the shell in `box` runs as full root. Docker drops most of root's capabilities, applies a seccomp profile that blocks more than 40 of the 300-plus system calls, and can map container root to an unprivileged host user with a user namespace.
+- **Images:** `box` uses a directory someone else unpacked. Docker pulls layered images from registries, verifies them by content hash, and stacks the layers with overlayfs.
+- **Lifecycle:** Docker runs containers in the background, keeps their logs, restarts them, and lets us `exec` into a running one, which joins its existing namespaces with the `setns` system call.
+
+Docker's own architecture splits this work into layers. The `docker` CLI talks to `dockerd`, which hands containers to containerd, which manages their lifecycle and images. To actually start a container, containerd calls runc, which reads a JSON description of the container defined by the [OCI runtime spec (<VPIcon icon="iconfont icon-github"/>`opencontainers/runtime-spec`)](https://github.com/opencontainers/runtime-spec) and does what `box` does: `clone` with namespace flags, `pivot_root`, mounts, cgroups, and finally `exec`.
+
+runc is written in Go too, and now that you know these system calls, its source code is a great next read.
+
+---
+
+## Next Steps
+
+In this article, you learned that a container is just a Linux process, and built a small container runtime in Go using namespaces, `pivot_root`, overlay filesystems, and cgroups.
+
+This explains a lot of everyday container behavior that can be difficult to grasp at first: why a container's PID 1 needs to handle signals, why exit code 137 means out of memory, why a container can't see host devices, and why changes inside a container disappear when it's removed.
+
+If you want to keep building, each item in [What Docker Adds](#what-docker-adds) makes a good exercise. Reading the limits from command-line flags is a small first step, and giving containers a network with a virtual Ethernet pair is a bigger one.
+
+You can also review the resources below to keep learning:
+
+- [namespaces(7) man page](https://man7.org/linux/man-pages/man7/namespaces.7.html)
+- [cgroups v2 kernel documentation](https://docs.kernel.org/admin-guide/cgroup-v2.html)
+- [pivot_root(2) man page](https://man7.org/linux/man-pages/man2/pivot_root.2.html)
+- [Overlay filesystem kernel documentation](https://docs.kernel.org/filesystems/overlayfs.html)
+- [OCI runtime specification (<VPIcon icon="iconfont icon-github"/>`opencontainers/runtime-spec`)](https://github.com/opencontainers/runtime-spec)
+- [runc source code (<VPIcon icon="iconfont icon-github"/>`opencontainers/runc`)](https://github.com/opencontainers/runc)
+
+<!-- TODO: add ARTICLE CARD -->
+```component VPCard
+{
+  "title": "How to Build a Container Runtime in Go",
+  "desc": "When you run docker run alpine sh, it feels like you just booted into a tiny virtual machine. You get a new hostname, a new filesystem, the shell is PID 1, and the rest of your system seems to have di",
+  "link": "https://chanhi2000.github.io/bookshelf/freecodecamp.org/how-to-build-a-container-runtime-in-go.html",
+  "logo": "https://cdn.freecodecamp.org/universal/favicons/favicon.ico",
+  "background": "rgba(10,10,35,0.2)"
+}
+```

@@ -34,7 +34,7 @@ head:
     - property: og:description
       content: "Build Your Own VPN With Tailscale"
     - property: og:url
-      content: https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/https:milanjovanovic.techblogbuild-your-own-vpn-with-tailscale.html
+      content: https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/build-your-own-vpn-with-tailscale.html
 prev: /devops/docker/articles/README.md
 date: 2026-07-04
 isOriginal: false
@@ -91,7 +91,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_201.png
 <SiteInfo
   name="Build Your Own VPN With Tailscale"
   desc="Most of what runs on your servers was never meant to be public: databases, dashboards, admin panels, internal APIs. Tailscale connects your machines into one private, encrypted network so they can talk to each other (and to you) while the public internet sees nothing. Here's what it is and how to wire up applications across multiple VPSs with zero open ports."
-  url="https://milanjovanovic.tech/blog/https:milanjovanovic.techblogbuild-your-own-vpn-with-tailscale"
+  url="https://milanjovanovic.tech/blog/build-your-own-vpn-with-tailscale"
   logo="https://milanjovanovic.tech/profile_favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_201.png"/>
 
@@ -219,7 +219,7 @@ Fifteen minutes of setup, zero open ports, and your infrastructure disappears fr
 {
   "title": "Build Your Own VPN With Tailscale",
   "desc": "Most of what runs on your servers was never meant to be public: databases, dashboards, admin panels, internal APIs. Tailscale connects your machines into one private, encrypted network so they can talk to each other (and to you) while the public internet sees nothing. Here's what it is and how to wire up applications across multiple VPSs with zero open ports.",
-  "link": "https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/https:milanjovanovic.techblogbuild-your-own-vpn-with-tailscale.html",
+  "link": "https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/build-your-own-vpn-with-tailscale.html",
   "logo": "https://milanjovanovic.tech/profile_favicon.png",
   "background": "rgba(79,70,229,0.2)"
 }

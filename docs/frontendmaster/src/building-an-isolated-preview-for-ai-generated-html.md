@@ -61,7 +61,7 @@ cover: https://blog.master.dev/wp-json/social-image-generator/v1/image/11466
   name="Building an Isolated Preview for AI-Generated HTML"
   desc="An iframe with srcdoc feels like a safe place to render HTML a model wrote. It isn't. Three tests show how the preview can read your page, escape the frame, and phone home, and four layers of protection close each hole."
   url="https://blog.master.dev/building-an-isolated-preview-for-ai-generated-html/"
-  logo="https://master.dev/favicon.ico"
+  logo="https://blog.master.dev/favicon.ico"
   preview="https://blog.master.dev/wp-json/social-image-generator/v1/image/11466"/>
 
 I owe this article to an uncomfortable moment while writing the last one. I built the demos in [**Testing an iframe’s `postMessage` Handler**](/blog.master.dev/testing-an-iframes-postmessage-handler.md) with AI assistance. I designed the handlers and the test cases, and a model wrote much of the page scaffolding around them.

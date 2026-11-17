@@ -17,6 +17,12 @@ tag:
   - node
   - nodejs
   - node-js
+  - ai
+  - artificial-intelligence
+  - llm
+  - large-language-models
+  - gemini
+  - google-gemini
   - youtube
   - crashcourse
 head:

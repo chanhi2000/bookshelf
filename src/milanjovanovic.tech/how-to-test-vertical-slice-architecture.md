@@ -21,7 +21,7 @@ head:
     - property: og:description
       content: "How to Test Vertical Slice Architecture"
     - property: og:url
-      content: https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/https:milanjovanovic.techbloghow-to-test-vertical-slice-architecture.html
+      content: https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/how-to-test-vertical-slice-architecture.html
 prev: /programming/cs/articles/README.md
 date: 2026-07-11
 isOriginal: false
@@ -48,7 +48,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_202.png
 <SiteInfo
   name="How to Test Vertical Slice Architecture"
   desc="The most common question I get about vertical slice architecture isn't about structure. It's ”where do my tests go?” The layered-architecture testing habits (mock the repository, test the service) don't map onto slices, and that's a feature. Here's the testing approach that fits VSA naturally."
-  url="https://milanjovanovic.tech/blog/https:milanjovanovic.techbloghow-to-test-vertical-slice-architecture"
+  url="https://milanjovanovic.tech/blog/how-to-test-vertical-slice-architecture"
   logo="https://milanjovanovic.tech/profile_favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_202.png"/>
 
@@ -249,7 +249,7 @@ The result is a suite that describes features instead of layers, survives refact
 {
   "title": "How to Test Vertical Slice Architecture",
   "desc": "The most common question I get about vertical slice architecture isn't about structure. It's ”where do my tests go?” The layered-architecture testing habits (mock the repository, test the service) don't map onto slices, and that's a feature. Here's the testing approach that fits VSA naturally.",
-  "link": "https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/https:milanjovanovic.techbloghow-to-test-vertical-slice-architecture.html",
+  "link": "https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/how-to-test-vertical-slice-architecture.html",
   "logo": "https://milanjovanovic.tech/profile_favicon.png",
   "background": "rgba(79,70,229,0.2)"
 }

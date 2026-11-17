@@ -21,7 +21,7 @@ head:
     - property: og:description
       content: "From 17ms to 0.04ms: How to Design the Right SQL Index"
     - property: og:url
-      content: https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/https:milanjovanovic.techbloghow-to-design-the-right-sql-index.html
+      content: https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/how-to-design-the-right-sql-index.html
 prev: /data-science/postgresql/articles/README.md
 date: 2026-08-22
 isOriginal: false
@@ -48,7 +48,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_208.png
 <SiteInfo
   name="From 17ms to 0.04ms: How to Design the Right SQL Index"
   desc="What does a good SQL index look like? I seeded Postgres with 1 million comments and measured every indexing decision with EXPLAIN ANALYZE: a 17ms sequential…"
-  url="https://milanjovanovic.tech/blog/https:milanjovanovic.techbloghow-to-design-the-right-sql-index"
+  url="https://milanjovanovic.tech/blog/how-to-design-the-right-sql-index"
   logo="https://milanjovanovic.tech/profile_favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_208.png"/>
 
@@ -285,7 +285,7 @@ Yes. Every insert, update, and delete maintains every index on the table, so eac
 {
   "title": "From 17ms to 0.04ms: How to Design the Right SQL Index",
   "desc": "What does a good SQL index look like? I seeded Postgres with 1 million comments and measured every indexing decision with EXPLAIN ANALYZE: a 17ms sequential…",
-  "link": "https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/https:milanjovanovic.techbloghow-to-design-the-right-sql-index.html",
+  "link": "https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/how-to-design-the-right-sql-index.html",
   "logo": "https://milanjovanovic.tech/profile_favicon.png",
   "background": "rgba(79,70,229,0.2)"
 }

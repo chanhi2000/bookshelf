@@ -54,7 +54,7 @@ The whole idea of progressive enhancement is using the power that the web platfo
 
 These capabilities can and do vary hugely. A very large cohort of people that use the internet, do so on [<VPIcon icon="fas fa-globe"/>Android devices (72% + market global share)](https://gs.statcounter.com/os-market-share/mobile/worldwide), often on [<VPIcon icon="fa-brands fa-wikipedia-w"/>slow connections](https://en.wikipedia.org/wiki/List_of_countries_by_Internet_connection_speeds). This makes the probability of the browser environment being **hostile** to websites and apps that are distributed with a single point of failure, very high. This is often the case with client-side JavaScript-heavy single page applications, known as SPAs.
 
-We can mediate this weakness with progressive enhancement, though, and a **minimum viable experience** approach helps us to use a [<VPIcon icon="fas fa-glboe"/>principle of least power](https://adactio.com/journal/14327) to make sure that **everyone** gets a great experience.
+We can mediate this weakness with progressive enhancement, though, and a **minimum viable experience** approach helps us to use a [<VPIcon icon="fas fa-globe"/>principle of least power](https://adactio.com/journal/14327) to make sure that **everyone** gets a great experience.
 
 ---
 

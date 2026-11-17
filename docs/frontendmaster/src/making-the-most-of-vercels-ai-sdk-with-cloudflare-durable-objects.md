@@ -400,11 +400,15 @@ Vercel’s AI SDK is a great tool for making model-agnostic requests. I’ve fou
 }
 ```
 
-[![](https://i0.wp.com/blog.master.dev/wp-content/uploads/2025/05/rag.png?fit=1200%2C706&quality=80&ssl=1&resize=350%2C200)](/blog.master.dev/cloudflare-autorag/ "Cloudflare AutoRAG")
-
-#### [Cloudflare AutoRAG](/blog.master.dev/cloudflare-autorag/ "Cloudflare AutoRAG")
-
-I enjoyed this video from Kristian Freeman from Cloudflare on building something quickly with their AutoRAG feature. RAG (Retrieval-Augmented Generation), as I understand it, means that you're going to ask an AI model a question, but you want that answer informed by a whole corpus of documents. As in, ask…
+```component VPCard
+{
+  "title": "Cloudflare AutoRAG",
+  "desc": "I enjoyed this video from Kristian Freeman from Cloudflare on building something quickly with their AutoRAG feature. RAG (Retrieval-Augmented Generation),",
+  "link": "/blog.master.dev/cloudflare-autorag.md",
+  "logo": "https://blog.master.dev/favicon.ico",
+  "background": "rgba(188,75,52,0.2)"
+}
+```
 
 ```component VPCard
 {

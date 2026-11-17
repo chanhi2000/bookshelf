@@ -25,7 +25,7 @@ head:
     - property: og:description
       content: "Getting Started With NATS JetStream in .NET"
     - property: og:url
-      content: https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/https:milanjovanovic.techbloggetting-started-with-nats-jetstream-in-dotnet.html
+      content: https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/getting-started-with-nats-jetstream-in-dotnet.html
 prev: /programming/cs/articles/README.md
 date: 2026-06-27
 isOriginal: false
@@ -62,7 +62,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_200.png
 <SiteInfo
   name="Getting Started With NATS JetStream in .NET"
   desc="NATS almost never comes up when .NET developers talk about message queues, and that's a shame. It's a tiny, fast, single-binary broker, and JetStream adds durable, at-least-once delivery on top. Here's why it's worth a look and how to wire it into an ASP.NET Core app."
-  url="https://milanjovanovic.tech/blog/https:milanjovanovic.techbloggetting-started-with-nats-jetstream-in-dotnet"
+  url="https://milanjovanovic.tech/blog/getting-started-with-nats-jetstream-in-dotnet"
   logo="https://milanjovanovic.tech/profile_favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_200.png"/>
 
@@ -231,7 +231,7 @@ If you haven't tried it, spin up the container and publish a message. That's all
 {
   "title": "Getting Started With NATS JetStream in .NET",
   "desc": "NATS almost never comes up when .NET developers talk about message queues, and that's a shame. It's a tiny, fast, single-binary broker, and JetStream adds durable, at-least-once delivery on top. Here's why it's worth a look and how to wire it into an ASP.NET Core app.",
-  "link": "https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/https:milanjovanovic.techbloggetting-started-with-nats-jetstream-in-dotnet.html",
+  "link": "https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/getting-started-with-nats-jetstream-in-dotnet.html",
   "logo": "https://milanjovanovic.tech/profile_favicon.png",
   "background": "rgba(79,70,229,0.2)"
 }

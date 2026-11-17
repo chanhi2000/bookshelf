@@ -15,6 +15,15 @@ const Y2026: SidebarYeargroupTemplate = {
   collapsible: true,
   children: [
     // END: 2026
+    "vertical-slices-vs-layered-architecture-ai-agents", // 2026-12-12
+    "where-to-draw-module-boundaries", // 2026-12-05
+    "claude-code-sandbox-vps", // 2026-11-28
+    "csharp-union-types-vs-result-pattern", // 2026-11-21
+    "ef-core-11-split-query-redundant-join", // 2026-11-14
+    "outbox-pattern-postgres-workers-vs-wal", // 2026-11-07
+    "i-turned-off-ci-for-pull-requests", // 2026-10-31
+    "revoke-jwt-before-it-expires-token-version", // 2026-10-24
+    "cloudflare-tunnel-hide-backend-ip", // 2026-10-17
     "test-time-dependent-code-without-waiting", // 2026-10-10
     "github-copilot-rust-migration-hype-vs-reality", // 2026-10-03
     "speech-to-text-in-dotnet-with-assemblyai", // 2026-09-26
@@ -446,6 +455,9 @@ export const template: SidebarInfoTemplate = {
       "postgres-row-level-security-with-ef-core", // 2026-09-12
       "speech-to-text-in-dotnet-with-assemblyai", // 2026-09-26
       "test-time-dependent-code-without-waiting", // 2026-10-10
+      "ef-core-11-split-query-redundant-join", // 2026-11-14
+      "csharp-union-types-vs-result-pattern", // 2026-11-21
+      "where-to-draw-module-boundaries", // 2026-12-05
       // END: 2026cs
       // END: cs
     ]],[
@@ -460,6 +472,8 @@ export const template: SidebarInfoTemplate = {
       // END: 2024js-node
       "yarp-vs-nginx-a-quick-performance-comparison", // 2025-05-31
       // END: 2025js-node
+      "claude-code-sandbox-vps", // 2026-11-28
+      // END: 2026js-node
       // END: js-node
     ]],[
     "go-grafana", [
@@ -485,6 +499,8 @@ export const template: SidebarInfoTemplate = {
       // END: 2024erl-rabbitmq
       "event-driven-architecture-in-dotnet-with-rabbitmq", // 2025-05-03
       // END: 2025erl-rabbitmq
+      "outbox-pattern-postgres-workers-vs-wal", // 2026-11-07
+      // END: 2026erl-rabbitmq
       // END: erl-rabbitmq
     ]],[
     "devops", [
@@ -510,8 +526,13 @@ export const template: SidebarInfoTemplate = {
       "build-your-own-vpn-with-tailscale", // 2026-07-04
       "how-i-migrated-my-website-to-cloudflare-and-saved-228-dollars", // 2026-07-18
       "postgres-row-level-security-with-ef-core", // 2026-09-12
+      "claude-code-sandbox-vps", // 2026-11-28
       // END: 2026docker
       // END: docker
+    ]],[
+    "k8s", [
+      // END: 2026k8s
+      // END: k8s
     ]],[
     "github", [
       "how-to-build-ci-cd-pipeline-with-github-actions-and-dotnet", // 2023-05-27
@@ -522,6 +543,7 @@ export const template: SidebarInfoTemplate = {
       // END: 2025github
       "containerize-your-dotnet-applications-without-a-dockerfile", // 2026-01-31
       "how-i-migrated-my-website-to-cloudflare-and-saved-228-dollars", // 2026-07-18
+      "i-turned-off-ci-for-pull-requests", // 2026-10-31
       // END: 2026github
       // END: github
     ]],[
@@ -548,12 +570,14 @@ export const template: SidebarInfoTemplate = {
     ]],[
     "cloudflare", [
       "how-i-migrated-my-website-to-cloudflare-and-saved-228-dollars", // 2026-07-18
+      "cloudflare-tunnel-hide-backend-ip", // 2026-10-17
       // END: 2026cloudflare
       // END: cloudflare
     ]],[
     "security-jwt", [
       // END: 2025security-jwt
       "integrate-keycloak-with-aspnetcore-using-oauth-2", // 2026-02-06
+      "revoke-jwt-before-it-expires-token-version", // 2026-10-24
       // END: 2026security-jwt
       // END: security-jwt
     ]],[
@@ -571,6 +595,9 @@ export const template: SidebarInfoTemplate = {
     "data-science", [
       "debunking-the-filter-early-join-later-sql-performance-myth", // 2025-06-07
       // END: 2025data-science
+      "ef-core-11-split-query-redundant-join", // 2026-11-14
+      "where-to-draw-module-boundaries", // 2026-12-05
+      // END: 2026data-science
       // END: data-science
     ]],[
     "postgres", [
@@ -588,6 +615,7 @@ export const template: SidebarInfoTemplate = {
       "how-to-design-the-right-sql-index", // 2026-08-22
       "postgres-row-level-security-with-ef-core", // 2026-09-12
       "when-postgres-picks-the-wrong-index", // 2026-09-19
+      "outbox-pattern-postgres-workers-vs-wal", // 2026-11-07
       // END: 2026postgres
       // END: postgres
     ]],[
@@ -630,6 +658,7 @@ export const template: SidebarInfoTemplate = {
       "should-you-split-that-into-microservices-ask-these-5-questions-first", // 2026-08-01
       "how-do-you-build-a-social-media-feed-system-design", // 2026-08-15
       "four-years-of-writing-every-week", // 20265-09-05
+      "where-to-draw-module-boundaries", // 2026-12-05
       // END: 2026system-design
       // END: system-design
     ]],[
@@ -640,12 +669,14 @@ export const template: SidebarInfoTemplate = {
     "llm", [
       "what-is-vector-search-a-concise-guide", // 2025-04-12
       // END: 2025llm
+      "vertical-slices-vs-layered-architecture-ai-agents", // 2026-12-12
       // END: 2026llm
       // END: llm
     ]],[
     "claude", [
       // END: 2025claude
       "speech-to-text-in-dotnet-with-assemblyai", // 2026-09-26
+      "claude-code-sandbox-vps", // 2026-11-28
       // END: 2026claude
       // END: claude
     ]],[

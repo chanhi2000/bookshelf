@@ -82,7 +82,7 @@ One quick and easy thing we can do is add a `max-width`, so if the card finds it
   :default-tab="['css','result']"
   :theme="dark"/>
 
-Still, this is not ideal, but it’s certainly acceptable. It’s a [**minimum viable experience**](/piccalil.li/a-minimum-viable-experience-makes-for-a-resilient-inclusive-website-or-app.md) and will work absolutely fine.
+Still, this is not ideal, but it’s certainly acceptable. It’s a [**minimum viable experience**](/piccalil.li/how-a-minimum-viable-experience-produces-a-resilient-inclusive-end-product) and will work absolutely fine.
 
 Let’s push the boat out and use a container query, progressively. Firstly, let’s set the `<main>` element to be our container.
 

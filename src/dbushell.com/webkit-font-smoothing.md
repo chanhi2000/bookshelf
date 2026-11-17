@@ -84,9 +84,9 @@ I’ve always tried to avoid this CSS because a long time ago **Dmitry Fadeyev**
 
 ```component VPCard
 {
-  "title": "Please Stop "Fixing" Font Smoothing",
+  "title": "Please Stop “Fixing” Font Smoothing",
   "desc": "I wrote two posts on the topic of WebKit font smoothing before, but unfortunately the situation has grown worse since then. In allowing the designer to pick their own font smoothing mo...",
-  "link": "https://usabilitypost.com/2012/11/05/stop-fixing-font-smoothing//",
+  "link": "https://usabilitypost.com/2012/11/05/stop-fixing-font-smoothing/",
   "logo": "https://usabilitypost.com/images/favicon.png",
   "background": "rgba(224,134,138,0.2)"
 }

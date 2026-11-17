@@ -76,9 +76,9 @@ Dedicated vector databases like [<VPIcon icon="fas fa-globe"/>Pinecone](https://
 
 In this week's issue, I'll walk you through:
 
-- What [**vector search**](/milanjovanovic.tech/hat-is-vector-search-a-concise-guide.md) is and when you need it
+- What [**vector search**](/milanjovanovic.tech/what-is-vector-search-a-concise-guide.md) is and when you need it
 - Provisioning pgvector with .NET Aspire and Ollama
-- Generating embeddings with [**MEAI**](/milanjovanovic.tech/orking-with-llms-in-dotnet-using-microsoft-extensions-ai.md) and storing with Dapper
+- Generating embeddings with [**MEAI**](/milanjovanovic.tech/working-with-llms-in-dotnet-using-microsoft-extensions-ai.md) and storing with Dapper
 - Querying by semantic similarity using cosine distance
 
 Let's dive in.
@@ -89,7 +89,7 @@ Let's dive in.
 
 Traditional database queries work with exact matches. You search for `"authentication"` and get rows containing that exact word. But what about rows that mention `"login"`, `"sign-in"`, or `"identity verification"`? Those are semantically similar, but a `LIKE` query won't find them.
 
-[**Vector search**](/milanjovanovic.tech/hat-is-vector-search-a-concise-guide.md) solves this by comparing **meaning** instead of text.
+[**Vector search**](/milanjovanovic.tech/what-is-vector-search-a-concise-guide.md) solves this by comparing **meaning** instead of text.
 
 You convert text into an array of numbers (called an **embedding**) using a machine learning model. Semantically similar text produces similar arrays. Then, instead of matching keywords, you find the vectors that are **closest** to your query vector.
 
@@ -106,7 +106,7 @@ The key insight is that you don't need a specialized database for this. If you'r
 
 ## Provisioning Infrastructure With .NET Aspire
 
-We'll use [**.NET Aspire**](/milanjovanovic.tech/otnet-aspire-a-game-changer-for-cloud-native-development.md) to provision a pgvector-enabled PostgreSQL container and an [**Ollama**](/milanjovanovic.tech/ow-to-extract-structured-data-from-images-using-ollama-in-dotnet.md) instance with the [<VPIcon icon="iconfont icon-ollama"/>qwen3-embedding](https://ollama.com/library/qwen3-embedding) embedding model.
+We'll use [**.NET Aspire**](/milanjovanovic.tech/dotnet-aspire-a-game-changer-for-cloud-native-development.md) to provision a pgvector-enabled PostgreSQL container and an [**Ollama**](/milanjovanovic.tech/how-to-extract-structured-data-from-images-using-ollama-in-dotnet.md) instance with the [<VPIcon icon="iconfont icon-ollama"/>qwen3-embedding](https://ollama.com/library/qwen3-embedding) embedding model.
 
 ```cs{8,13}
 var builder = DistributedApplication.CreateBuilder(args);

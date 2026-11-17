@@ -19,7 +19,7 @@ head:
     - property: og:description
       content: "How Do You Build a Social Media Feed? (System Design)"
     - property: og:url
-      content: https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/https:milanjovanovic.techbloghow-do-you-build-a-social-media-feed-system-design.html
+      content: https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/how-do-you-build-a-social-media-feed-system-design.html
 prev: /academics/system-design/articles/README.md
 date: 2026-08-15
 isOriginal: false
@@ -46,7 +46,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_207.png
 <SiteInfo
   name="How Do You Build a Social Media Feed? (System Design)"
   desc="The home feed looks like the easiest feature in a social app: fetch posts from the accounts you follow, sort, return a page."
-  url="https://milanjovanovic.tech/blog/https:milanjovanovic.techbloghow-do-you-build-a-social-media-feed-system-design"
+  url="https://milanjovanovic.tech/blog/how-do-you-build-a-social-media-feed-system-design"
   logo="https://milanjovanovic.tech/profile_favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_207.png"/>
 
@@ -212,7 +212,7 @@ The three challenges behind this article (the write path, timeline fan-out, cele
 {
   "title": "How Do You Build a Social Media Feed? (System Design)",
   "desc": "The home feed looks like the easiest feature in a social app: fetch posts from the accounts you follow, sort, return a page.",
-  "link": "https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/https:milanjovanovic.techbloghow-do-you-build-a-social-media-feed-system-design.html",
+  "link": "https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/how-do-you-build-a-social-media-feed-system-design.html",
   "logo": "https://milanjovanovic.tech/profile_favicon.png",
   "background": "rgba(79,70,229,0.2)"
 }

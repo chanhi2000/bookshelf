@@ -111,7 +111,7 @@ Setting the `className` argument will define the class attribute for the `<h1>` 
 }
 ```
 
-You use a [<VPIcon icon="fas fa-glboe"/>class selector](https://w3schools.com/cssref/sel_class.asp) to format the heading in your CSS file. This selector will adjust the heading format. You could also use it with another element that needs to share the format by setting `className="header-title"`.
+You use a [<VPIcon icon="fas fa-globe"/>class selector](https://w3schools.com/cssref/sel_class.asp) to format the heading in your CSS file. This selector will adjust the heading format. You could also use it with another element that needs to share the format by setting `className="header-title"`.
 
 Next, you’ll style your dashboard.
 

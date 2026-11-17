@@ -512,7 +512,6 @@ You can watch the entire [<VPIcon icon="fa-brands fa-youtube"/>course on the fre
 }
 ```
 
-
 :::
 
 <!-- TODO: add ARTICLE CARD -->

@@ -19,7 +19,7 @@ head:
     - property: og:description
       content: "Four Years of Writing Every Week"
     - property: og:url
-      content: https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/https:milanjovanovic.techblogfour-years-of-writing-every-week.html
+      content: https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/four-years-of-writing-every-week.html
 prev: /academics/system-design/articles/README.md
 date: 2026-09-05
 isOriginal: false
@@ -46,7 +46,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_210.png
 <SiteInfo
   name="Four Years of Writing Every Week"
   desc="Four years ago this week, the first issue of this newsletter landed in a few hundred inboxes."
-  url="https://milanjovanovic.tech/blog/https:milanjovanovic.techblogfour-years-of-writing-every-week"
+  url="https://milanjovanovic.tech/blog/four-years-of-writing-every-week"
   logo="https://milanjovanovic.tech/profile_favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_210.png"/>
 
@@ -206,7 +206,7 @@ More than before. When an agent writes the code, your job shifts toward judging 
 {
   "title": "Four Years of Writing Every Week",
   "desc": "Four years ago this week, the first issue of this newsletter landed in a few hundred inboxes.",
-  "link": "https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/https:milanjovanovic.techblogfour-years-of-writing-every-week.html",
+  "link": "https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/four-years-of-writing-every-week.html",
   "logo": "https://milanjovanovic.tech/profile_favicon.png",
   "background": "rgba(79,70,229,0.2)"
 }

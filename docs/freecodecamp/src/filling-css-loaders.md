@@ -48,7 +48,7 @@ cover: https://cdn.hashnode.com/res/hashnode/image/upload/v1729637821745/50ff046
   logo="https://cdn.freecodecamp.org/universal/favicons/favicon.ico"
   preview="https://cdn.hashnode.com/res/hashnode/image/upload/v1729637821745/50ff0461-350c-441c-9726-b838d3ef0a5c.jpeg"/>
 
-In [a previous article](/freecodecamp.org/how-to-create-a-css-only-loader.md), I showed you how to create two types of CSS loaders: a spinner and a progress bar. In this article, you’ll learn about another variation called a filling CSS loader.
+In [**a previous article**](https://chanhi2000.github.io/bookshelf/freecodecamp.org/how-to-create-a-css-only-loader.html), I showed you how to create two types of CSS loaders: a spinner and a progress bar. In this article, you’ll learn about another variation called a filling CSS loader.
 
 I think a demo is worth thousands of words, so check out this Codepen:
 

@@ -2,7 +2,7 @@
 lang: en-US
 title: "How to Optimize PySpark Jobs: Real-World Scenarios for Understanding Logical Plans"
 description: "Article(s) > How to Optimize PySpark Jobs: Real-World Scenarios for Understanding Logical Plans"
-icon: 
+icon: iconfont icon-pyspark
 category:
   - Python
   - PySpark

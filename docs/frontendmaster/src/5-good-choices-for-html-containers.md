@@ -60,7 +60,7 @@ cover: https://blog.master.dev/wp-json/social-image-generator/v1/image/11290
   name="5 Good Choices for HTML Containers"
   desc="Divs and spans are fine, but purposefully meaningless. Often the meaning actually matters, so let's look at some of those situations."
   url="https://blog.master.dev/5-good-choices-for-html-containers/"
-  logo="https://master.dev/favicon.ico"
+  logo="https://blog.master.dev/favicon.ico"
   preview="https://blog.master.dev/wp-json/social-image-generator/v1/image/11290"/>
 
 During the [<VPIcon icon="fa-brands fa-wikipedia-w"/>HTML5 revolution](https://en.wikipedia.org/wiki/HTML5), besides sending the Adobe Flash media player [<VPIcon icon="fa-brands fa-apple"/>into retirement](https://web.archive.org/web/20170615060422/https://apple.com/hotnews/thoughts-on-flash/), truly semantic markup made headlines. But even today, it’s not that easy to shake off the habit of reaching for `<div>` and `<span>` when we quickly need a tag to wrap the content.
@@ -68,6 +68,40 @@ During the [<VPIcon icon="fa-brands fa-wikipedia-w"/>HTML5 revolution](https://e
 Sometimes, `<div>` and `<span>` are exactly what we need. They are generic containers with no semantic meaning. They exist as styling targets alone.
 
 But sometimes, generic containers like these make us miss out on the benefits we might get from other tags. In this article, we’ll look into a few elements that can host their content with aspirations beyond meeting the requirement of a tag enclosure.
+
+::: info Article Series
+
+```component VPCard
+{
+  "title": "5 CSS Properties You Should Know for Better Text Designs",
+  "desc": "Includes background-clip for masking backgrounds, vertical-align for aligning elements, box-decoration-mode for consistent edge styling, letter-spacing for spacing control, and text-combine-upright for vertical text layouts.",
+  "link": "/blog.master.dev/typographic-css-tricks.md",
+  "logo": "https://blog.master.dev/favicon.ico",
+  "background": "rgba(188,75,52,0.2)"
+}
+```
+
+```component VPCard
+{
+  "title": "5 Good Choices for HTML Containers",
+  "desc": "Divs and spans are fine, but purposefully meaningless. Often the meaning actually matters, so let's look at some of those situations.",
+  "link": "/blog.master.dev/5-good-choices-for-html-containers.md",
+  "logo": "https://master.dev/favicon.ico",
+  "background": "rgba(188,75,52,0.2)"
+}
+```
+
+```component VPCard
+{
+  "title": "5 CSS Values for Easier Text Styling",
+  "desc": "Sometimes picking the right value matters more than picking the right property. Here are five CSS values (unset, AccentColor, ch, from, and revert-layer) that take a lot of the work out of styling text.",
+  "link": "/blog.master.dev/5-css-values-for-easier-text-styling.md",
+  "logo": "https://blog.master.dev/favicon.ico",
+  "background": "rgba(188,75,52,0.2)"
+}
+```
+
+:::
 
 ---
 
@@ -298,6 +332,40 @@ What makes this element great for such content lies not only in its own capabili
 :::
 
 Wrapping up, I hope that through this article, we were able to see that, from age-old HTML elements to more recent additions, not only for functionality but also for their service as a parent container, we can pick a good one if we take a moment to look through our options.
+
+::: info Article Series
+
+```component VPCard
+{
+  "title": "5 CSS Properties You Should Know for Better Text Designs",
+  "desc": "Includes background-clip for masking backgrounds, vertical-align for aligning elements, box-decoration-mode for consistent edge styling, letter-spacing for spacing control, and text-combine-upright for vertical text layouts.",
+  "link": "/blog.master.dev/typographic-css-tricks.md",
+  "logo": "https://blog.master.dev/favicon.ico",
+  "background": "rgba(188,75,52,0.2)"
+}
+```
+
+```component VPCard
+{
+  "title": "5 Good Choices for HTML Containers",
+  "desc": "Divs and spans are fine, but purposefully meaningless. Often the meaning actually matters, so let's look at some of those situations.",
+  "link": "/blog.master.dev/5-good-choices-for-html-containers.md",
+  "logo": "https://master.dev/favicon.ico",
+  "background": "rgba(188,75,52,0.2)"
+}
+```
+
+```component VPCard
+{
+  "title": "5 CSS Values for Easier Text Styling",
+  "desc": "Sometimes picking the right value matters more than picking the right property. Here are five CSS values (unset, AccentColor, ch, from, and revert-layer) that take a lot of the work out of styling text.",
+  "link": "/blog.master.dev/5-css-values-for-easier-text-styling.md",
+  "logo": "https://blog.master.dev/favicon.ico",
+  "background": "rgba(188,75,52,0.2)"
+}
+```
+
+:::
 
 ```component VPCard
 {

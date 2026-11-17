@@ -572,7 +572,11 @@ Have you tried using BaaS for your applications? Share your experiences!
 
 If you found this article helpful, share it with others who may find it interesting.
 
+::: info About Author
+
 Stay updated with my projects by following me on [Twitter (<VPIcon icon="fa-brands fa-x-twitter"/>`ijaydimples`)](https://twitter.com/ijaydimples), [LinkedIn (<VPIcon icon="fa-brands fa-linkedin"/>`ijaydimples`)](https://linkedin.com/in/ijaydimples) and [GitHub (<VPIcon icon="iconfont icon-github"/>`ijayhub`)](https://github.com/ijayhub).
+
+:::
 
 Thank you for reading.
 

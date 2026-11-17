@@ -37,6 +37,14 @@ const Y2026: SidebarYeargroupTemplate = {
   collapsible: true,
   children: [
     // END: 2026
+    "random-css-shapes", // 2026-12-07
+    "css-text-overflow-strings", // 2026-12-04
+    "expanded-font-fallbacks", // 2026-12-02
+    "css-timeline-scope-multiple-carousels", // 2026-11-30
+    "css-style-queries-as-conditional-modifiers", // 2026-11-25
+    "using-frontend-fallbacks", // 2026-11-23
+    "andy-clarke-standout-designs-for-the-web-interview", // 2026-11-20
+
     "css-random-function-polyfill", // 2026-08-31
     "whats-important-18", // 2026-08-31
     "creating-web-widgets-using-the-document-picture-in-picture-api", // 2026-08-27
@@ -649,6 +657,12 @@ export const template: SidebarInfoTemplate = {
       "microlighter-syntax-highlighter", // 2026-08-25
       "whats-important-18", // 2026-08-31
       "css-random-function-polyfill", // 2026-08-31
+
+      "using-frontend-fallbacks", // 2026-11-23
+      "css-timeline-scope-multiple-carousels", // 2026-11-30
+      "expanded-font-fallbacks", // 2026-12-02
+      "css-text-overflow-strings", // 2026-12-04
+      "random-css-shapes", // 2026-12-07
       // END: 2026css
       // END: css
     ]],[
@@ -712,6 +726,8 @@ export const template: SidebarInfoTemplate = {
       "css-states-and-javascript-events", // 2026-06-29
       "using-and-styling-the-dialog-element", // 2026-08-07
       "creating-web-widgets-using-the-document-picture-in-picture-api", // 2026-08-27
+
+      "using-frontend-fallbacks", // 2026-11-23
       // END: 2026js
       // END: js
     ]],[
@@ -809,6 +825,7 @@ export const template: SidebarInfoTemplate = {
       "generative-ui-notes", // 2026-03-26
       "front-end-april-fools-top-10", // 2026-04-01
       "the-javascript-module-system-architecture", // 2026-04-16
+      "andy-clarke-standout-designs-for-the-web-interview", // 2026-11-20
       // END: 2026system-design
       // END: system-design
     ]],[

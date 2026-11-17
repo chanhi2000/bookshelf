@@ -21,7 +21,7 @@ head:
     - property: og:description
       content: "The System Design Behind My New SaaS"
     - property: og:url
-      content: https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/https:milanjovanovic.techblogthe-system-design-behind-my-new-saas.html
+      content: https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/the-system-design-behind-my-new-saas.html
 prev: /devops/articles/README.md
 date: 2026-07-25
 isOriginal: false
@@ -58,7 +58,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_204.png
 <SiteInfo
   name="The System Design Behind My New SaaS"
   desc="I just shipped Katabench, and it's the most fun system I've ever built: it takes C# from strangers and runs it safely on servers I own."
-  url="https://milanjovanovic.tech/blog/https:milanjovanovic.techblogthe-system-design-behind-my-new-saas"
+  url="https://milanjovanovic.tech/blog/the-system-design-behind-my-new-saas"
   logo="https://milanjovanovic.tech/profile_favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_204.png"/>
 
@@ -220,7 +220,7 @@ And if you're curious how all of this feels from the other side of the sandbox, 
 {
   "title": "The System Design Behind My New SaaS",
   "desc": "I just shipped Katabench, and it's the most fun system I've ever built: it takes C# from strangers and runs it safely on servers I own.",
-  "link": "https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/https:milanjovanovic.techblogthe-system-design-behind-my-new-saas.html",
+  "link": "https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/the-system-design-behind-my-new-saas.html",
   "logo": "https://milanjovanovic.tech/profile_favicon.png",
   "background": "rgba(79,70,229,0.2)"
 }

@@ -47,7 +47,7 @@ cover: https://blog.master.dev/wp-json/social-image-generator/v1/image/11420
   name="Unlocking SVG Styling Control with CSS Linked Parameters"
   desc="Discover how CSS Linked Parameters transform SVG usage for icons, enhancing styling control while maintaining efficient caching and accessibility."
   url="https://blog.master.dev/svg-linked-parameters-will-change-how-we-do-icon-systems/"
-  logo="https://master.dev/favicon.ico"
+  logo="https://blog.master.dev/favicon.ico"
   preview="https://blog.master.dev/wp-json/social-image-generator/v1/image/11420"/>
 
 [<VPIcon icon="fas fa-globe"/>Vadim Makeev has a great blog post](https://pepelsbey.dev/articles/svg-link-params/) detailing an SVG styling situation as old as time. Basically:

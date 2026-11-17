@@ -237,7 +237,7 @@ Your choice of external dependencies or third-party libraries can affect how muc
 
 You can use tools like Bundlephobia to check for JavaScript size, overall versioning, and even how much time it takes for a particular library to download on a slow connection. You might find a better library out there that does a better job and is more lightweight compared to what you are using.
 
-For example, if you [<VPIcon icon="fas fa-glboe"/>check React using Bundlephobia](https://bundlephobia.com/package/react@18.2.0), you will find out it is pretty fast — just 3ms on a 4G connection and 50ms on a slow 3g connection:
+For example, if you [<VPIcon icon="fas fa-globe"/>check React using Bundlephobia](https://bundlephobia.com/package/react@18.2.0), you will find out it is pretty fast — just 3ms on a 4G connection and 50ms on a slow 3g connection:
 
 ![React Library Stats On `Bundlephobia` Showing Bundle Size And Download Time](/assets/image/blog.logrocket.com/8-tips-reduce-unused-javascript/img5-React-library-Bundlephobia-stats.png)
 

@@ -37,9 +37,9 @@ cover: https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/0220c2ae
 
 ```component VPCard
 {
-  "title": "Mathematics > Article(s)",
+  "title": "AI > Article(s)",
   "desc": "Article(s)",
-  "link": "/academcis/math/articles/README.md",
+  "link": "/ai/articles/README.md",
   "logo": "/images/ico-wind.svg",
   "background": "rgba(10,10,10,0.2)"
 }
@@ -47,9 +47,9 @@ cover: https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/0220c2ae
 
 ```component VPCard
 {
-  "title": "AI > Article(s)",
+  "title": "Mathematics > Article(s)",
   "desc": "Article(s)",
-  "link": "/ai/articles/README.md",
+  "link": "/academcis/math/articles/README.md",
   "logo": "/images/ico-wind.svg",
   "background": "rgba(10,10,10,0.2)"
 }

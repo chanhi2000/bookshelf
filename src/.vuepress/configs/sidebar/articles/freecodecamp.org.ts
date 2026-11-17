@@ -2316,11 +2316,155 @@ const BUILD_EPHEMERAL_PR_PREVIEW_ENVIRONMENTS_ON_GKE_WITH_GITHUB_ACTIONS_INGRESS
   ]
 }
 
+const AGENTIC_AI_RELIABILITY_BOOK_BUILD_A_TESTING_HARNESS: SidebarInfoSubgroupTemplate = { // 2026-10-17
+  text: "Agentic AI Reliability: Build a Testing Harness for Tool Use, Guardrails, Loops, & Workflow Outcomes [Full Book]",
+  collapsible: true,
+  icon: 'fas fa-language',
+  subPath: 'agentic-ai-reliability-book-build-a-testing-harness',
+  children: [
+    'README',
+    // TODO: 페이지 생성
+  ]
+}
+
+const HOW_TO_MIGRATE_AN_APPLICATION_FROM_AWS_TO_GKE_FULL_BOOK: SidebarInfoSubgroupTemplate = { // 2026-10-17
+  text: "How to Migrate an Application from AWS to GKE [Full Book]",
+  collapsible: true,
+  icon: 'iconfont icon-gcp',
+  subPath: 'how-to-migrate-an-application-from-aws-to-gke-full-book',
+  children: [
+    'README',
+    // TODO: 페이지 생성
+  ]
+}
+
+const BUILD_PUBLISH_NATIVE_ANDROID_APP_FROM_JETPACK_COMPOSE_TO_GOOGLE_PLAY_STORE_HANDBOOK: SidebarInfoSubgroupTemplate = { // 2026-10-19
+  text: "How to Build and Publish a Native Android App in 2026: From Jetpack Compose to the Google Play Store",
+  collapsible: true,
+  icon: 'fa-brands fa-android',
+  subPath: 'build-publish-native-android-app-from-jetpack-compose-to-google-play-store-handbook',
+  children: [
+    'README',
+    // TODO: 페이지 생성
+  ]
+}
+
+const PYTHON_IN_MARKETING_A_PRACTICAL_BOOK: SidebarInfoSubgroupTemplate = { // 2026-10-30
+  text: "Python in Marketing: A Practical Guide to Marketing Analytics, Automation, and Data-Driven Growth [Full Book]",
+  collapsible: true,
+  icon: 'iconfont icon-pandas',
+  subPath: 'python-in-marketing-a-practical-book',
+  children: [
+    'README',
+    // TODO: 페이지 생성
+  ]
+}
+
+const BUILD_PDF_STORYBOARD_GENERATOR_JAVASCRIPT: SidebarInfoSubgroupTemplate = { // 2026-11-07
+  text: "How to Build a PDF Storyboard Generator Using JavaScript",
+  collapsible: true,
+  icon: 'fa-brands fa-js',
+  subPath: 'build-pdf-storyboard-generator-javascript',
+  children: [
+    'README',
+    // TODO: 페이지 생성
+  ]
+}
+
+const HOW_TO_BUILD_A_PRODUCTION_READY_AUTHENTICATION_AUTHORIZATION_SYSTEM_WITH_ANGULAR_AND_NESTJS: SidebarInfoSubgroupTemplate = { // 2026-11-30
+  text: "How to Build a Production-Ready Authentication & Authorization System with Angular and NestJS",
+  collapsible: true,
+  icon: 'iconfont icon-nestjs',
+  subPath: 'how-to-build-a-production-ready-authentication-authorization-system-with-angular-and-nestjs',
+  children: [
+    'README',
+    // TODO: 페이지 생성
+  ]
+}
+
 const Y2026: SidebarYeargroupTemplate = {
   text: '2026',
   collapsible: true,
   children: [
     // END: 2026
+    "weight-space-programming-explained", // 2026-12-12
+    "build-ai-agents-from-scratch-with-javascript", // 2026-12-10
+    "how-to-manage-context-for-long-running-ai-agents", // 2026-12-09
+    "material-and-cupertino-decoupling-in-flutter-migrate-without-breaking-dependencies", // 2026-12-09
+    "how-to-debug-scroll-driven-animations-with-chrome-devtools-ai-assistance", // 2206-12-09
+    "how-to-build-an-agentic-home-network-security-system", // 2026-12-09
+    "build-job-search-engine-postgresql-pgvector", // 2026-12-09
+    "how-to-build-a-container-runtime-in-go", // 2026-12-08
+    "how-to-build-a-retro-dashboard-with-webdatarocks-highcharts-and-pure-css", // 2026-12-07
+    "dmarc-rfc-9989-changes", // 2026-12-07
+    "how-to-build-an-llm-traffic-aware-ai-inference-platform-on-kubernetes-with-prefix-cache-aware-routing-and-openrouter-fallback", // 2026-12-05
+    "build-ios-android-apps-with-claude-code-expo-and-parallel-ai-agents", // 2026-12-05
+    "localize-react-app-german-i18next", // 2026-12-04
+    "deploy-genkit-apps-on-cloudflare-workers", // 2026-12-04
+    "ai-agents-for-beginners-from-architecture-to-a-working-sales-lead-enrichment-agent", // 2026-12-04
+    "the-math-behind-using-lora-to-fine-tune-llms", // 2026-12-03
+    "how-to-use-sqlalchemy-orm-to-work-with-databases-in-python", // 2026-12-03
+    "social-engineering-attacks-developers", // 2026-12-02
+    "how-to-standardize-healthcare-data-using-omop-cdm-and-pyspark", // 2026-12-02
+    "learn-cybersecurity-for-back-end-developers", // 2026-12-02
+    "how-to-build-a-secure-password-generator-with-python", // 2206-12-01
+    HOW_TO_BUILD_A_PRODUCTION_READY_AUTHENTICATION_AUTHORIZATION_SYSTEM_WITH_ANGULAR_AND_NESTJS, // 2026-11-30
+    "how-wearables-can-turn-your-body-into-a-dashboard", // 2026-11-26
+    "how-to-deploy-to-amazon-s3-using-gitlab-ci-cd-and-aws-oidc-without-aws-access-keys", // 2026-11-26
+    "how-to-set-up-and-customize-light-and-dark-mode-in-shadcn-with-next-js", // 2026-11-25
+    "how-phishing-attacks-work", // 2026-11-25
+    "pass-the-microsoft-azure-ai-fundamentals-ai-901-certification-exam", // 2026-11-25
+    "how-to-use-the-github-cli-with-github-actions", // 2026-11-24
+    "how-to-standardize-mlops-reporting-and-evaluation-using-an-open-source-python-package", // 2026-11-2
+    "ai-network-firewalls-for-enterprise-security-architecture", // 2026-11-24
+    "how-to-write-an-api-migration-guide", // 2026-11-21
+    "how-to-generate-synthetic-healthcare-data-using-synthea-a-hands-on-tutorial", // 2026-11-20
+    "how-to-scrape-websites-in-python-with-olostep", // 2026-11-20
+    "build-pdf-password-protector-javascript", // 2026-11-20
+    "learn-data-structures-and-algorithms-in-python-with-visualizations", // 2026-11-19
+    "build-nlp-pipeline-python-therapy-notes", // 2026-11-17
+    "how-to-build-a-translator-with-chrome-s-built-in-ai", // 2026-11-17
+    "build-and-train-a-glm-53-flash-model-from-scratch-with-python", // 2026-11-15
+    "speed-up-ci-in-the-age-of-ai-written-code", // 2026-11-13
+    "schema-drift-vs-semantic-drift-in-data-pipelines", // 2026-11-13
+    "build-image-storyboard-to-pdf-tool-javascript", // 2026-11-13
+    "learn-agentic-coding-with-codex-ai-coding-agents", // 2026-11-11
+    "how-file-transfer-services-work", // 2026-11-10
+    BUILD_PDF_STORYBOARD_GENERATOR_JAVASCRIPT, // 2026-11-07
+    "godot-4-roguelike-course-build-a-complete-top-down-action-game", // 2026-11-07
+    "how-to-use-shadcn-ui-in-react-native-applications-full-handbook", // 2026-11-06
+    "captcha-farm-attack", // 2026-11-05
+    "fix-common-technical-seo-issues", // 2026-11-04
+    "how-to-automate-docker-image-creation-for-postgres-using-shell", // 2026-11-04
+    "freelance-developer-design-studios", // 2026-11-04
+    "learn-vector-databases-for-beginners-embeddings-similarity-search-chromadb", // 2026-11-04
+    "how-to-detect-financial-fraud-patterns-with-knowledge-graphs-a-production-guide", // 2026-10-30
+    "ai-search-visibility", // 2026-10-30
+    "learn-real-world-penetration-testing-hands-on-ethical-hacking-crash-course", // 2026-10-30
+    "high-speed-decision-pipelines-jev-and-prefill-only-inference-from-scratch", // 2026-10-30
+    "build-with-gemini-4-argon-fast-track-api-crash-course", // 2026-10-30
+    "secure-your-ai-agents-free-model-context-protocol-mcp-security-course", // 2026-10-30
+    PYTHON_IN_MARKETING_A_PRACTICAL_BOOK, // 2026-10-30
+    "cloud-service-models-explained-iaas-vs-paas-vs-saas", // 2026-10-30
+    "how-to-build-a-command-line-weather-app-with-python", // 2026-10-29
+    "how-to-build-passkey-authentication-with-webauthn-next-js-and-nestjs", // 2026-10-28
+    "how-to-build-a-simple-data-analyzer-in-python-with-pandas", // 2026-10-27
+    "how-noise-cancelling-headphones-work", // 2026-10-26
+    "learn-model-context-protocol-mcp-security", // 2026-10-23
+    "what-is-model-distillation-a-guide-for-developers", // 2026-10-22
+    "diagnose-vite-not-found-npm-ci-container-build", // 2026-10-22
+    "build-a-hybrid-search-engine-in-postgresql-bm25-vector-retrieval", // 2026-10-21
+    "how-neural-networks-work-why-straight-lines-aren-t-enough", // 2026-10-21
+    "how-wearables-can-adapt-when-pregnancy-changes-a-user-s-regular-baseline", // 2026-10-21
+    "how-to-build-an-ai-agent-harness-from-scratch-in-typescript", // 2026-10-20 
+    "how-to-make-your-coding-agent-check-its-work-in-the-browser", // 2026-10-20
+    BUILD_PUBLISH_NATIVE_ANDROID_APP_FROM_JETPACK_COMPOSE_TO_GOOGLE_PLAY_STORE_HANDBOOK, // 2026-10-19
+    "detect-operational-drift-before-incident", // 2026-10-19
+    "how-to-build-a-website-user-interface-faster-using-ai-prompts", // 2026-10-19
+    HOW_TO_MIGRATE_AN_APPLICATION_FROM_AWS_TO_GKE_FULL_BOOK, // 2026-10-17
+    AGENTIC_AI_RELIABILITY_BOOK_BUILD_A_TESTING_HARNESS, // 2026-10-17
+    "the-anatomy-of-an-ai-data-center", // 2026-10-16
+    "learn-how-to-design-software-systems-like-a-senior-engineer-in-our-new-course", // 2026-10-16
     BUILD_EPHEMERAL_PR_PREVIEW_ENVIRONMENTS_ON_GKE_WITH_GITHUB_ACTIONS_INGRESS_AUTOMATIC_TLS, // 2026-10-15
     "how-to-give-ai-agent-safe-access-internal-api-mcp", // 2026-10-15
     "secure-by-design-engineer-security-into-architecture-before-writing-code", // 2026-10-15
@@ -4486,6 +4630,7 @@ export const template: SidebarInfoTemplate = {
         "master-technical-interviews-by-learning-data-structures-and-algorithms", // 2025-10-22
         // END: 2025java
         "learn-modern-kotlin", // 2026-10-03
+        "how-to-generate-synthetic-healthcare-data-using-synthea-a-hands-on-tutorial", // 2026-11-20
         // END: 2026java
         // END: java
       ]], [
@@ -4534,6 +4679,7 @@ export const template: SidebarInfoTemplate = {
         "the-ios-nfc-handbook-how-to-read-write-and-lock-nfc-tags-with-react-native", // 2026-09-20
         "how-to-stop-your-android-app-from-draining-the-battery-with-wake-locks", // 2026-10-01
         "how-to-avoid-jni-crashes-by-managing-local-and-global-references-correctly", // 2026-10-04
+        BUILD_PUBLISH_NATIVE_ANDROID_APP_FROM_JETPACK_COMPOSE_TO_GOOGLE_PLAY_STORE_HANDBOOK, // 2026-10-19
         // END: 2026java-android
         // END: java-android
       ]], [
@@ -4575,6 +4721,8 @@ export const template: SidebarInfoTemplate = {
         "migrate-from-play-core-library", // 2024-06-26
         // END: 2024gradle
         // END: 2025gradle
+        "how-to-generate-synthetic-healthcare-data-using-synthea-a-hands-on-tutorial", // 2026-11-20
+        // END: 2026gradle
         // END: gradle
       ]], [
       "mvn", [
@@ -4746,6 +4894,11 @@ export const template: SidebarInfoTemplate = {
         "how-to-build-a-real-time-word-counter-tool-with-html-css-and-javascript", // 2026-09-30
         "css-content-visibility-rendering-performance", // 2026-10-01
         "how-to-submit-a-quarterly-update-to-hmrc-making-tax-digital-api", // 2026-10-04
+        "fix-common-technical-seo-issues", // 2026-11-04
+        BUILD_PDF_STORYBOARD_GENERATOR_JAVASCRIPT, // 2026-11-07
+        "build-pdf-password-protector-javascript", // 2026-11-20
+        "how-phishing-attacks-work", // 2026-11-25
+        "how-to-build-a-retro-dashboard-with-webdatarocks-highcharts-and-pure-css", // 2026-12-07
         // END: 2026js
         // END: js
       ]], [
@@ -4800,6 +4953,9 @@ export const template: SidebarInfoTemplate = {
         "how-to-build-a-code-graph-in-typescript-using-vs-code-language-apis", // 2026-10-01
         "separate-operational-intent-from-executor", // 2026-10-04
         "measure-conformance-operational-specification-execution", // 2026-10-11
+        "how-to-build-an-ai-agent-harness-from-scratch-in-typescript", // 2026-10-20 
+        "deploy-genkit-apps-on-cloudflare-workers", // 2026-12-04
+        "build-job-search-engine-postgresql-pgvector", // 2026-12-09
         // END: 2026ts
         // END: ts
       ]], [
@@ -4926,7 +5082,10 @@ export const template: SidebarInfoTemplate = {
         "how-webrtc-scales-signaling-nat-traversal-and-the-mesh-sfu-mcu-tradeoff", // 2026-09-16
         "why-you-should-never-embed-your-gemini-api-key-in-client-code-and-how-firebase-ai-logic-fixes-it", // 2026-09-20
         "how-to-break-the-ai-coding-agent-fix-loop", // 2026-10-05
-        "how-to-keep-a-file-for-minutes-not-years-on-cloud-run", // 2026-10-14
+        "how-to-make-your-coding-agent-check-its-work-in-the-browser", // 2026-10-20
+        "diagnose-vite-not-found-npm-ci-container-build", // 2026-10-22
+        "build-with-gemini-4-argon-fast-track-api-crash-course", // 2026-10-30
+        "dmarc-rfc-9989-changes", // 2026-12-07
         // END: 2026js-node
         // END: js-node
       ]], [
@@ -5116,6 +5275,10 @@ export const template: SidebarInfoTemplate = {
         "how-to-build-an-ai-chatbot-with-gemini-and-vercel-serverless-functions", // 2026-09-08
         "the-ios-nfc-handbook-how-to-read-write-and-lock-nfc-tags-with-react-native", // 2026-09-20
         "build-and-publish-a-full-stack-mobile-app-with-ai", // 2026-10-02
+        "how-to-use-shadcn-ui-in-react-native-applications-full-handbook", // 2026-11-06
+        "learn-agentic-coding-with-codex-ai-coding-agents", // 2026-11-11
+        "localize-react-app-german-i18next", // 2026-12-04
+        "build-ios-android-apps-with-claude-code-expo-and-parallel-ai-agents", // 2026-12-05
         // END: 2026js-react
         // END: js-react
       ]], [
@@ -5135,6 +5298,9 @@ export const template: SidebarInfoTemplate = {
         "how-to-create-a-kyc-onboarding-flow-with-shadcn-ui", // 2026-08-14
         "how-to-build-an-ai-chat-app-interface-with-the-ai-sdk", // 2026-09-12
         "how-to-add-shadcn-ui-charts-to-nextjs", // 2026-10-02
+        "how-to-build-a-website-user-interface-faster-using-ai-prompts", // 2026-10-19
+        "how-to-use-shadcn-ui-in-react-native-applications-full-handbook", // 2026-11-06
+        "how-to-set-up-and-customize-light-and-dark-mode-in-shadcn-with-next-js", // 2026-11-25
         // END: 2026js-shadcn
         // END: js-shadcn
       ]], [
@@ -5224,6 +5390,10 @@ export const template: SidebarInfoTemplate = {
         "build-your-own-ai-app-builder-with-next-js-aws-and-sandboxes", // 2026-10-02
         "build-an-ai-support-system-that-automatically-routes-bugs-to-github", // 2026-10-02
         "nextjs-json-ld-structured-data", // 2026-10-11
+        "how-to-build-a-website-user-interface-faster-using-ai-prompts", // 2026-10-19
+        "how-to-build-passkey-authentication-with-webauthn-next-js-and-nestjs", // 2026-10-28
+        "how-to-build-a-translator-with-chrome-s-built-in-ai", // 2026-11-17
+        "how-to-set-up-and-customize-light-and-dark-mode-in-shadcn-with-next-js", // 2026-11-25
         // END: 2026js-next
         // END: js-next
       ]], [
@@ -5291,6 +5461,9 @@ export const template: SidebarInfoTemplate = {
         "how-to-build-a-scholarship-research-mcp-server-with-node-js-express-and-mongodb", // 2026-09-05
         "how-orms-still-let-sql-injection-through-and-how-to-close-the-gaps", // 2026-09-29
         NODEJS_AND_EXPRESSJS_HANDBOOK_FOR_BEGINNERS, // 2026-10-01
+        "how-file-transfer-services-work", // 2026-11-10
+        "learn-cybersecurity-for-back-end-developers", // 2026-12-02
+        "build-ai-agents-from-scratch-with-javascript", // 2026-12-10
         // END: 2026js-express
         // END: js-express
       ]], [
@@ -5320,6 +5493,8 @@ export const template: SidebarInfoTemplate = {
         "the-saga-pattern-in-node-js-roll-back-distributed-transactions-across-microservices", // 2026-06-13
         "how-to-implement-paypal-in-a-microservice-architecture-using-nestjs-grpc-and-docker", // 2026-07-17
         "how-to-use-nestjs-observe-an-observability-handbook-for-devs", // 2026-10-05
+        "how-to-build-passkey-authentication-with-webauthn-next-js-and-nestjs", // 2026-10-28
+        HOW_TO_BUILD_A_PRODUCTION_READY_AUTHENTICATION_AUTHORIZATION_SYSTEM_WITH_ANGULAR_AND_NESTJS, // 2026-11-30
         // END: 2026js-nest
         // END: js-nest
       ]], [
@@ -5332,6 +5507,8 @@ export const template: SidebarInfoTemplate = {
         // END: 2024js-angular
         HOW_TO_BUILD_A_REALTIME_CHAT_APP_WITH_ANGULAR_20_AND_SUPABASE, // 2025-06-17
         // END: 2025js-angular
+        HOW_TO_BUILD_A_PRODUCTION_READY_AUTHENTICATION_AUTHORIZATION_SYSTEM_WITH_ANGULAR_AND_NESTJS, // 2026-11-30
+        // END: 2026js-angular
         // END: js-angular
       ]], [
       "js-svelte", [
@@ -5406,6 +5583,7 @@ export const template: SidebarInfoTemplate = {
         "how-to-build-a-self-hosted-whatsapp-bot-with-n8n-and-waha", // 2026-05-11
         "build-a-self-healing-ci-cd-pipeline-with-ai", // 2026-06-15
         "create-scalable-ai-automations-with-n8n", // 2026-10-10
+        "ai-agents-for-beginners-from-architecture-to-a-working-sales-lead-enrichment-agent", // 2026-12-04
         // END: 2026js-n8n
         // END: js-n8n
       ]], [
@@ -5426,7 +5604,6 @@ export const template: SidebarInfoTemplate = {
         "create-a-cute-room-portfolio-with-threejs-blender-javascript", // 2025-11-19
         // END: 2025js-three
         "3d-web-development-with-blender-and-three-js", // 2026-04-23
-        DISASTER_SIMULATION_REAL_MAP_MAPBOX_THREE_JS, // 2026-10-15
         // END: 2026js-three
         // END: js-three
       ]], [
@@ -5534,6 +5711,9 @@ export const template: SidebarInfoTemplate = {
         "fullscreen-api-javascript-wake-lock", // 2026-09-29
         "how-to-build-a-real-time-word-counter-tool-with-html-css-and-javascript", // 2026-09-30
         "css-content-visibility-rendering-performance", // 2026-10-01
+        BUILD_PDF_STORYBOARD_GENERATOR_JAVASCRIPT, // 2026-11-07
+        "how-to-build-a-retro-dashboard-with-webdatarocks-highcharts-and-pure-css", // 2026-12-07
+        "how-to-debug-scroll-driven-animations-with-chrome-devtools-ai-assistance", // 2206-12-09
         // END: 2026css
         // END`: css
       ]], [
@@ -5557,6 +5737,8 @@ export const template: SidebarInfoTemplate = {
         "how-to-deploy-a-full-stack-next-js-app-on-cloudflare-workers-with-github-actions-ci-cd", // 2026-04-29
         "master-full-stack-mobile-development-with-react-native", // 2026-07-16
         "how-to-build-a-flashcard-study-app-with-next-js-and-mongodb", // 2026-08-27
+        "how-to-build-a-website-user-interface-faster-using-ai-prompts", // 2026-10-19
+        "how-to-set-up-and-customize-light-and-dark-mode-in-shadcn-with-next-js", // 2026-11-25
         // END: 2026css-tailwind
         // END: css-tailwind
       ]], [
@@ -5815,8 +5997,17 @@ export const template: SidebarInfoTemplate = {
         "how-to-build-a-reliable-ai-assistant-with-the-claude-api", // 2026-09-29
         "how-to-debug-a-stuck-kubernetes-rollout-with-a-hands-on-lab", // 2026-10-01
         "how-to-create-system-design-diagrams-using-python", // 2026-10-08
-        "how-to-stop-an-ai-agent-from-inventing-nigerian-postcodes", // 2026-10-15
-        "how-to-give-ai-agent-safe-access-internal-api-mcp", // 2026-10-15
+        AGENTIC_AI_RELIABILITY_BOOK_BUILD_A_TESTING_HARNESS, // 2026-10-17
+        "build-a-hybrid-search-engine-in-postgresql-bm25-vector-retrieval", // 2026-10-21
+        "how-to-build-a-command-line-weather-app-with-python", // 2026-10-29
+        "how-to-detect-financial-fraud-patterns-with-knowledge-graphs-a-production-guide", // 2026-10-30
+        "learn-data-structures-and-algorithms-in-python-with-visualizations", // 2026-11-19
+        "how-to-scrape-websites-in-python-with-olostep", // 2026-11-20
+        "how-to-standardize-mlops-reporting-and-evaluation-using-an-open-source-python-package", // 2026-11-2
+        "how-to-build-a-secure-password-generator-with-python", // 2206-12-01
+        "how-to-use-sqlalchemy-orm-to-work-with-databases-in-python", // 2026-12-03
+        "ai-agents-for-beginners-from-architecture-to-a-working-sales-lead-enrichment-agent", // 2026-12-04
+        "how-to-manage-context-for-long-running-ai-agents", // 2026-12-09
         // END: 2026py
         // END: py
       ]], [
@@ -5945,6 +6136,8 @@ export const template: SidebarInfoTemplate = {
         NEURAL_NETWORKS_EXPLAINED_SIMPLY_IN_PYTHON, // 2026-08-22
         "build-a-self-evaluating-ai-system-automated-testing-and-evaluation-pipelines-for-llm-apps", // 2026-09-12
         "how-to-turn-a-recist-line-into-a-3d-tumor-segmentation-mask", // 2026-09-19
+        PYTHON_IN_MARKETING_A_PRACTICAL_BOOK, // 2026-10-30
+        "build-and-train-a-glm-53-flash-model-from-scratch-with-python", // 2026-11-15
         // END: 2026py-numpy
         // END: py-numpy
       ]], [
@@ -6006,6 +6199,8 @@ export const template: SidebarInfoTemplate = {
         "how-to-train-a-tumor-segmentation-model-on-ultrasound-data-with-monai", // 2026-07-23
         "how-to-customize-an-llm-for-ai-agents-using-sft-and-qlora", // 2026-08-07
         "how-to-turn-a-recist-line-into-a-3d-tumor-segmentation-mask", // 2026-09-19
+        "what-is-model-distillation-a-guide-for-developers", // 2026-10-22
+        "build-and-train-a-glm-53-flash-model-from-scratch-with-python", // 2026-11-15
         // END: 2026py-torch
         // END: py-torch
       ]], [
@@ -6064,6 +6259,9 @@ export const template: SidebarInfoTemplate = {
         BUILD_A_MULTI_AGENT_TRADING_RESEARCH_SYSTEM_WITH_LANGCHAIN_DEEP_AGENTS_HANDBOOK, // 2026-08-15
         HOW_TO_USE_GRADIO_WITH_PYTHON_BEGINNER_TO_ADVANCED_BOOK, // 2026-09-10
         "build-a-self-evaluating-ai-system-automated-testing-and-evaluation-pipelines-for-llm-apps", // 2026-09-12
+        "how-to-build-a-simple-data-analyzer-in-python-with-pandas", // 2026-10-27
+        PYTHON_IN_MARKETING_A_PRACTICAL_BOOK, // 2026-10-30
+        "how-to-generate-synthetic-healthcare-data-using-synthea-a-hands-on-tutorial", // 2026-11-20
         // END: 2026py-pandas
         // END: py-pandas
       ]], [
@@ -6107,6 +6305,8 @@ export const template: SidebarInfoTemplate = {
         "how-to-write-your-first-quantum-circuit-in-python-a-beginner-s-step-by-step-guide", // 2026-06-30
         "switchback-experiments-for-ai-platform-features-in-python", // 2026-07-01
         "stop-early-without-p-hacking-using-msprt-and-sequential-testing-in-python", // 2026-07-03
+        "how-to-build-a-simple-data-analyzer-in-python-with-pandas", // 2026-10-27
+        "build-and-train-a-glm-53-flash-model-from-scratch-with-python", // 2026-11-15
         // END: 2026py-matplotlib
         // END: py-matplotlib
       ]], [
@@ -6143,6 +6343,7 @@ export const template: SidebarInfoTemplate = {
         // END: 2024py-spark
         // END: 2025py-spark
         HOW_TO_OPTIMIZE_PYSPARK_JOBS_HANDBOOK, // 2026-02-06
+        "how-to-standardize-healthcare-data-using-omop-cdm-and-pyspark", // 2026-12-02
         // END: 2026py-spark
         // END: py-spark
       ]], [
@@ -6156,6 +6357,7 @@ export const template: SidebarInfoTemplate = {
         // END: 2025py-pydantic
         "build-ai-applications-that-switch-models-automatically", // 2026-07-29
         "building-agents-with-pydantic-ai", // 2026-08-14
+        "schema-drift-vs-semantic-drift-in-data-pipelines", // 2026-11-13
         // END: 2026py-pydantic
         // END: py-pydantic
       ]], [
@@ -6299,7 +6501,8 @@ export const template: SidebarInfoTemplate = {
         "build-a-dart-package-analytics-tool-with-the-pub-dev-api", // 2026-09-24
         "engineering-anatomy-of-api-vulnerabilities-owasp-api-security-top-10", // 2026-10-05
         "api-authentication-authorization-mechanisms-trade-offs-and-failure-modes", // 2026-10-05
-        "secure-by-design-engineer-security-into-architecture-before-writing-code", // 2026-10-15
+        "how-to-build-an-agentic-home-network-security-system", // 2026-12-09
+        "material-and-cupertino-decoupling-in-flutter-migrate-without-breaking-dependencies", // 2026-12-09
         // END: 2026dart
         // END: dart
       ]], [
@@ -6381,7 +6584,7 @@ export const template: SidebarInfoTemplate = {
         REMOTE_PROCEDURE_CALLS_PROTOCOL_BUFFERS_AND_MODERN_DISTRIBUTED_SYSTEMS_COMMUNICATION, // 2026-07-23
         "how-to-build-kubernetes-operators-a-handbook-for-devs", // 2026-07-29
         "what-to-do-when-your-constants-are-someone-else-s-law", // 2026-10-11
-        BUILD_EPHEMERAL_PR_PREVIEW_ENVIRONMENTS_ON_GKE_WITH_GITHUB_ACTIONS_INGRESS_AUTOMATIC_TLS, // 2026-10-15
+        "how-to-build-a-container-runtime-in-go", // 2026-12-08
         // END: 2026go
         // END: go
       ]], [
@@ -6443,7 +6646,6 @@ export const template: SidebarInfoTemplate = {
         "the-composite-design-pattern-work-with-individual-objects-and-groups-through-the-same-interface", // 2026-09-10
         "engineering-anatomy-of-api-vulnerabilities-owasp-api-security-top-10", // 2026-10-05
         "api-authentication-authorization-mechanisms-trade-offs-and-failure-modes", // 2026-10-05
-        "secure-by-design-engineer-security-into-architecture-before-writing-code", // 2026-10-15
         // END: 2026cs
         // END: cs
       ]], [
@@ -6622,6 +6824,8 @@ export const template: SidebarInfoTemplate = {
         "integrate-ai-into-your-terminal-using-opencode", // 2025-10-10
         "the-secret-life-of-your-cpu-exploring-the-low-power-island-in-android-bluetooth", // 2025-11-14
         "command-line-basics-for-beginners", // 2026-07-01
+        "how-to-automate-docker-image-creation-for-postgres-using-shell", // 2026-11-04
+        "fix-common-technical-seo-issues", // 2026-11-04
         // END: 2025sh
         // END: sh
       ]], [
@@ -6681,6 +6885,8 @@ export const template: SidebarInfoTemplate = {
         "learn-godot-course-for-beginners-in-spanish", // 2025-06-04
         "learn-game-development-by-building-your-first-platformer-with-godot", // 2025-09-10
         // END: 2025gd
+        "godot-4-roguelike-course-build-a-complete-top-down-action-game", // 2026-11-07
+        // END: 2026gd
         // END: gd
       ]], [
       "hs", [
@@ -6723,6 +6929,7 @@ export const template: SidebarInfoTemplate = {
         // END: md2025
         "how-to-use-claude-code-and-marp-to-think-through-presentations", // 2026-03-20
         "how-to-fix-failing-github-pr-ci-lint-build-errors", // 2026-04-23
+        "how-to-write-an-api-migration-guide", // 2026-11-21
         // END: md2026
         // END: md
       ]], [
@@ -6756,6 +6963,7 @@ export const template: SidebarInfoTemplate = {
         "cdn-cache-made-my-site-slower", // 2026-08-28
         "how-to-build-api-documentation-from-scratch-roadmap", // 2026-08-31
         "executable-operational-specifications-software-automation", // 2026-09-25
+        "cloud-service-models-explained-iaas-vs-paas-vs-saas", // 2026-10-30
         // END: 2026devops
         // END: devops
       ]], [
@@ -6842,9 +7050,8 @@ export const template: SidebarInfoTemplate = {
         "how-to-prevent-poisoned-github-actions-dependencies", // 2026-09-19
         "how-to-build-a-reading-focused-blog-with-python-markdown-and-github-pages-for-free", // 2026-09-22
         "build-an-ai-support-system-that-automatically-routes-bugs-to-github", // 2026-10-02
-        THE_STATE_OF_AI_AND_SOFTWARE_ENGINEERING_BOOK, // 2026-10-12
-        "secure-by-design-engineer-security-into-architecture-before-writing-code", // 2026-10-15
-        BUILD_EPHEMERAL_PR_PREVIEW_ENVIRONMENTS_ON_GKE_WITH_GITHUB_ACTIONS_INGRESS_AUTOMATIC_TLS, // 2026-10-15
+        "speed-up-ci-in-the-age-of-ai-written-code", // 2026-11-13
+        "how-to-use-the-github-cli-with-github-actions", // 2026-11-24
         // END: 2026github
         // END: github
       ]], [
@@ -6855,6 +7062,8 @@ export const template: SidebarInfoTemplate = {
         // END: 2024gitlab
         HOW_TO_DEBUG_CICD_PIPELINES_HANDBOOK, // 2025-06-17
         // END: 2025gitlab
+        "how-to-deploy-to-amazon-s3-using-gitlab-ci-cd-and-aws-oidc-without-aws-access-keys", // 2026-11-26
+        // END: 2026gitlab
         // END: gitlab
       ]], [
       "macos", [
@@ -6908,6 +7117,7 @@ export const template: SidebarInfoTemplate = {
         "how-linux-actually-boots-from-firmware-to-the-login-screen", // 2026-09-10
         "how-to-sandbox-a-linux-process-with-landlock-no-root-required", // 2026-09-12
         "how-to-write-a-linux-kernel-module-that-actually-builds", // 2026-09-16
+        "learn-real-world-penetration-testing-hands-on-ethical-hacking-crash-course", // 2026-10-30
         // END: 2026linux-debian
         // END: linux-debian
       ]], [
@@ -7059,6 +7269,11 @@ export const template: SidebarInfoTemplate = {
         "how-to-prevent-race-conditions-in-django", // 2026-09-12
         "build-an-endpoint-data-loss-prevention-strategy-for-your-dev-team", // 2026-09-16
         "claude-code-in-a-docker-sandbox", // 2026-10-06
+        HOW_TO_MIGRATE_AN_APPLICATION_FROM_AWS_TO_GKE_FULL_BOOK, // 2026-10-17
+        "diagnose-vite-not-found-npm-ci-container-build", // 2026-10-22
+        "how-to-detect-financial-fraud-patterns-with-knowledge-graphs-a-production-guide", // 2026-10-30
+        "how-to-build-a-container-runtime-in-go", // 2026-12-08
+        "build-job-search-engine-postgresql-pgvector", // 2026-12-09
         // END: 2026docker
         // END: docker
       ]], [
@@ -7122,7 +7337,8 @@ export const template: SidebarInfoTemplate = {
         "how-to-govern-ai-generated-infrastructure-with-policy-as-code-and-opa-full-handbook", // 2026-09-29
         "how-to-diagnose-and-fix-ai-inference-latency-on-kubernetes", // 2026-09-30
         "how-to-debug-a-stuck-kubernetes-rollout-with-a-hands-on-lab", // 2026-10-01
-        BUILD_EPHEMERAL_PR_PREVIEW_ENVIRONMENTS_ON_GKE_WITH_GITHUB_ACTIONS_INGRESS_AUTOMATIC_TLS, // 2026-10-15
+        HOW_TO_MIGRATE_AN_APPLICATION_FROM_AWS_TO_GKE_FULL_BOOK, // 2026-10-17
+        "how-to-build-an-llm-traffic-aware-ai-inference-platform-on-kubernetes-with-prefix-cache-aware-routing-and-openrouter-fallback", // 2026-12-05
         // END: 2026k8s
         // END: k8s
       ]], [
@@ -7230,6 +7446,9 @@ export const template: SidebarInfoTemplate = {
         "aws-cloud-cost-monitoring-alerting-and-optimization-a-guide-for-devs", // 2026-09-08
         "how-to-govern-ai-generated-infrastructure-with-policy-as-code-and-opa-full-handbook", // 2026-09-29
         "build-your-own-ai-app-builder-with-next-js-aws-and-sandboxes", // 2026-10-02
+        "learn-how-to-design-software-systems-like-a-senior-engineer-in-our-new-course", // 2026-10-16
+        HOW_TO_MIGRATE_AN_APPLICATION_FROM_AWS_TO_GKE_FULL_BOOK, // 2026-10-17
+        "how-to-deploy-to-amazon-s3-using-gitlab-ci-cd-and-aws-oidc-without-aws-access-keys", // 2026-11-26
         // END: 2026aws
         // END: aws
       ]], [
@@ -7252,6 +7471,7 @@ export const template: SidebarInfoTemplate = {
         "cloud-native-development-with-azure-devops-ci-cd-pipelines-in-enterprise-net-applications", // 2026-03-28
         "how-to-organize-and-maintain-azure-repositories-at-scale", // 2026-06-23
         "how-to-manage-secrets-securely-with-azure-key-vault-in-node-js", // 2026-07-20
+        "pass-the-microsoft-azure-ai-fundamentals-ai-901-certification-exam", // 2026-11-25
         // END: 2026azure
         // END: azure
       ]], [
@@ -7279,8 +7499,7 @@ export const template: SidebarInfoTemplate = {
         "how-to-automate-flutter-releases-with-fastlane-and-github-actions", // 2026-08-12
         "how-firestore-structures-data-and-how-to-perform-crud-operations-with-it", // 2026-09-01
         "why-you-should-never-embed-your-gemini-api-key-in-client-code-and-how-firebase-ai-logic-fixes-it", // 2026-09-20
-        "how-to-keep-a-file-for-minutes-not-years-on-cloud-run", // 2026-10-14
-        BUILD_EPHEMERAL_PR_PREVIEW_ENVIRONMENTS_ON_GKE_WITH_GITHUB_ACTIONS_INGRESS_AUTOMATIC_TLS, // 2026-10-15
+        HOW_TO_MIGRATE_AN_APPLICATION_FROM_AWS_TO_GKE_FULL_BOOK, // 2026-10-17
         // END: 2026gcp
         // END: gcp
       ]], [
@@ -7303,6 +7522,7 @@ export const template: SidebarInfoTemplate = {
         "how-to-deploy-a-full-stack-next-js-app-on-cloudflare-workers-with-github-actions-ci-cd", // 2026-04-29
         "how-to-build-a-zero-cost-personal-project-with-php-wasmer-and-cloudflare", // 2026-07-02
         "learn-how-to-deploy-secure-and-automate-full-stack-web-apps", // 2026-09-17
+        "deploy-genkit-apps-on-cloudflare-workers", // 2026-12-04
         // END: 2026cloudflare
         // END: cloudflare
       ]], [
@@ -7452,7 +7672,8 @@ export const template: SidebarInfoTemplate = {
         "how-to-implement-hipaa-technical-safeguards-on-aws-full-handbook", // 2026-08-04
         "aws-cloud-cost-monitoring-alerting-and-optimization-a-guide-for-devs", // 2026-09-08
         "how-to-govern-ai-generated-infrastructure-with-policy-as-code-and-opa-full-handbook", // 2026-09-29
-        BUILD_EPHEMERAL_PR_PREVIEW_ENVIRONMENTS_ON_GKE_WITH_GITHUB_ACTIONS_INGRESS_AUTOMATIC_TLS, // 2026-10-15
+        HOW_TO_MIGRATE_AN_APPLICATION_FROM_AWS_TO_GKE_FULL_BOOK, // 2026-10-17
+        "how-to-build-an-llm-traffic-aware-ai-inference-platform-on-kubernetes-with-prefix-cache-aware-routing-and-openrouter-fallback", // 2026-12-05
         // END: 2026terraform
         // END: terraform
       ]], [
@@ -7616,8 +7837,13 @@ export const template: SidebarInfoTemplate = {
         "engineering-anatomy-of-api-vulnerabilities-owasp-api-security-top-10", // 2026-10-05
         "api-authentication-authorization-mechanisms-trade-offs-and-failure-modes", // 2026-10-05
         "how-to-encrypt-pii-in-data-pipelines-while-keeping-it-searchable", // 2026-10-06
-        THE_STATE_OF_AI_AND_SOFTWARE_ENGINEERING_BOOK, // 2026-10-12
-        "secure-by-design-engineer-security-into-architecture-before-writing-code", // 2026-10-15
+        "secure-your-ai-agents-free-model-context-protocol-mcp-security-course", // 2026-10-30
+        "learn-real-world-penetration-testing-hands-on-ethical-hacking-crash-course", // 2026-10-30
+        "captcha-farm-attack", // 2026-11-05
+        "how-phishing-attacks-work", // 2026-11-25
+        "learn-cybersecurity-for-back-end-developers", // 2026-12-02
+        "social-engineering-attacks-developers", // 2026-12-02
+        "dmarc-rfc-9989-changes", // 2026-12-07
         // END: 2026security
         // END: security
       ]], [
@@ -7722,6 +7948,7 @@ export const template: SidebarInfoTemplate = {
         // END: 2025xls
         "how-to-insert-images-in-google-sheets", // 2026-06-25
         "learn-excel-formulas-and-functions", // 2026-09-02
+        "ai-agents-for-beginners-from-architecture-to-a-working-sales-lead-enrichment-agent", // 2026-12-04
         // END: 2026xls
         // END: xls
       ]], [
@@ -7755,8 +7982,7 @@ export const template: SidebarInfoTemplate = {
         "firestore-data-modeling-guide-embedded-documents-vs-referencing-with-a-blog-case-study", // 2026-07-25
         "how-to-work-with-subqueries-in-sql", // 2026-08-18
         UNDERSTANDING_DATA_MANAGEMENT_WITH_A_REAL_WORLD_USE_CASE_BOOK, // 2026-08-26
-        THE_STATE_OF_AI_AND_SOFTWARE_ENGINEERING_BOOK, // 2026-10-12
-        "secure-by-design-engineer-security-into-architecture-before-writing-code", // 2026-10-15
+        "learn-vector-databases-for-beginners-embeddings-similarity-search-chromadb", // 2026-11-04
         // END: 2026data-science
         // END: data-science
       ]], [
@@ -7812,6 +8038,10 @@ export const template: SidebarInfoTemplate = {
         "how-to-build-a-multi-tenant-saas-api-with-nodejs-rbac-and-audit-logging", // 2026-07-21
         "how-to-fix-the-dual-write-problem-in-node-js-with-the-outbox-pattern", // 2026-08-06
         "timescaledb-course-postgresql-for-time-series-data", // 2026-09-24
+        "build-a-hybrid-search-engine-in-postgresql-bm25-vector-retrieval", // 2026-10-21
+        "how-to-build-passkey-authentication-with-webauthn-next-js-and-nestjs", // 2026-10-28
+        "how-to-automate-docker-image-creation-for-postgres-using-shell", // 2026-11-04
+        "build-job-search-engine-postgresql-pgvector", // 2026-12-09
         // END: 2026postgresql
         // END: postgresql
       ]], [
@@ -7858,6 +8088,7 @@ export const template: SidebarInfoTemplate = {
         "build-professional-web-scrapers-that-actually-work", // 2026-05-30
         "how-to-build-a-flashcard-study-app-with-next-js-and-mongodb", // 2026-08-27
         "how-to-build-a-scholarship-research-mcp-server-with-node-js-express-and-mongodb", // 2026-09-05
+        HOW_TO_BUILD_A_PRODUCTION_READY_AUTHENTICATION_AUTHORIZATION_SYSTEM_WITH_ANGULAR_AND_NESTJS, // 2026-11-30
         // END: 2026mongodb
         // END: mongodb
       ]], [
@@ -7877,6 +8108,9 @@ export const template: SidebarInfoTemplate = {
         "learn-databases-and-sql-from-harvard-university", // 2025-10-09
         // END: 2025sqlite
         HOW_TO_BUILD_A_BASIC_DISCORD_BOT_WITH_PYTHON, // 2026-08-15
+        "learn-agentic-coding-with-codex-ai-coding-agents", // 2026-11-11
+        "schema-drift-vs-semantic-drift-in-data-pipelines", // 2026-11-13
+        "how-to-use-sqlalchemy-orm-to-work-with-databases-in-python", // 2026-12-03
         // END: 2026sqlite
         // END: sqlite
       ]], [
@@ -7901,7 +8135,7 @@ export const template: SidebarInfoTemplate = {
         // END: 2025redis
         "how-to-scale-laravel-applications-for-high-traffic-production-systems", // 2026-06-12
         "how-to-build-a-deployment-checklist-that-actually-prevents-production-incidents", // 2026-09-10
-        "how-to-keep-a-file-for-minutes-not-years-on-cloud-run", // 2026-10-14
+        HOW_TO_BUILD_A_PRODUCTION_READY_AUTHENTICATION_AUTHORIZATION_SYSTEM_WITH_ANGULAR_AND_NESTJS, // 2026-11-30
         // END: 2026redis
         // END: redis
       ]], [
@@ -7930,6 +8164,7 @@ export const template: SidebarInfoTemplate = {
         // END: 2025spark
         HOW_TO_OPTIMIZE_PYSPARK_JOBS_HANDBOOK, // 2026-02-06
         "how-to-build-an-open-source-data-lake-for-batch-ingestion", // 2026-04-16
+        "how-to-standardize-healthcare-data-using-omop-cdm-and-pyspark", // 2026-12-02
         // END: 2026spark
         // END: spark
       ]], [
@@ -8000,6 +8235,7 @@ export const template: SidebarInfoTemplate = {
         "how-to-build-a-google-sheet-ai-agent", // 2025-09-26
         // END: 2025google-drive
         "reclaim-your-time-master-automation-with-zapier", // 2026-04-21
+        "ai-agents-for-beginners-from-architecture-to-a-working-sales-lead-enrichment-agent", // 2026-12-04
         // END: 2026google-drive
         // END: google-drive
       ]], [
@@ -8025,6 +8261,7 @@ export const template: SidebarInfoTemplate = {
         "how-to-turn-performance-audits-into-ai-fix-prompts-with-a-devtools-extension", // 2026-06-23
         "how-to-stop-your-ai-coding-agent-from-writing-outdated-code-with-modern-web-guidance", // 2026-06-25
         "how-the-chrome-dino-game-works", // 2026-08-14
+        "how-to-build-a-translator-with-chrome-s-built-in-ai", // 2026-11-17
         // END: 2026chrome
         // END: chrome
       ]], [
@@ -8115,6 +8352,7 @@ export const template: SidebarInfoTemplate = {
         "how-to-implement-lego-architecture-in-flutter-handbook", // 2026-09-12
         "how-to-design-gifting-features-people-actually-use-evidence-from-58-apps", // 2026-09-14
         "how-to-use-nestjs-observe-an-observability-handbook-for-devs", // 2026-10-05
+        "learn-how-to-design-software-systems-like-a-senior-engineer-in-our-new-course", // 2026-10-16
         // END: 2026system-design
         // END: system-design
       ]], [
@@ -8176,6 +8414,9 @@ export const template: SidebarInfoTemplate = {
         "how-ai-is-changing-malware-detection", // 2026-09-12
         "healthcare-ai-won-t-work-until-you-fix-your-data", // 2026-10-01
         "ai-email-deliverability-explained", // 2026-10-05
+        "the-anatomy-of-an-ai-data-center", // 2026-10-16
+        "ai-search-visibility", // 2026-10-30
+        "ai-network-firewalls-for-enterprise-security-architecture", // 2026-11-24
         // END: 2026ai
         // END: ai
       ]], [
@@ -8321,7 +8562,24 @@ export const template: SidebarInfoTemplate = {
         "separate-operational-intent-from-executor", // 2026-10-04
         "how-to-break-the-ai-coding-agent-fix-loop", // 2026-10-05
         "build-and-train-a-25m-parameter-llm-from-scratch-on-your-cpu", // 2026-10-08
-        THE_STATE_OF_AI_AND_SOFTWARE_ENGINEERING_BOOK, // 2026-10-12
+        AGENTIC_AI_RELIABILITY_BOOK_BUILD_A_TESTING_HARNESS, // 2026-10-17
+        "how-to-build-a-website-user-interface-faster-using-ai-prompts", // 2026-10-19
+        "detect-operational-drift-before-incident", // 2026-10-19
+        "how-neural-networks-work-why-straight-lines-aren-t-enough", // 2026-10-21
+        "what-is-model-distillation-a-guide-for-developers", // 2026-10-22
+        "learn-vector-databases-for-beginners-embeddings-similarity-search-chromadb", // 2026-11-04
+        "learn-agentic-coding-with-codex-ai-coding-agents", // 2026-11-11
+        "how-to-build-a-translator-with-chrome-s-built-in-ai", // 2026-11-17
+        "build-nlp-pipeline-python-therapy-notes", // 2026-11-17
+        "how-to-standardize-mlops-reporting-and-evaluation-using-an-open-source-python-package", // 2026-11-2
+        "pass-the-microsoft-azure-ai-fundamentals-ai-901-certification-exam", // 2026-11-25
+        "the-math-behind-using-lora-to-fine-tune-llms", // 2026-12-03
+        "ai-agents-for-beginners-from-architecture-to-a-working-sales-lead-enrichment-agent", // 2026-12-04
+        "how-to-build-an-llm-traffic-aware-ai-inference-platform-on-kubernetes-with-prefix-cache-aware-routing-and-openrouter-fallback", // 2026-12-05
+        "how-to-debug-scroll-driven-animations-with-chrome-devtools-ai-assistance", // 2206-12-09
+        "how-to-manage-context-for-long-running-ai-agents", // 2026-12-09
+        "build-ai-agents-from-scratch-with-javascript", // 2026-12-10
+        "weight-space-programming-explained", // 2026-12-12
         // END: 2026llm
         // END: llm
       ]], [
@@ -8372,6 +8630,8 @@ export const template: SidebarInfoTemplate = {
         "build-a-self-evaluating-ai-system-automated-testing-and-evaluation-pipelines-for-llm-apps", // 2026-09-12
         "build-and-publish-a-full-stack-mobile-app-with-ai", // 2026-10-02
         "build-your-own-ai-app-builder-with-next-js-aws-and-sandboxes", // 2026-10-02
+        "how-to-make-your-coding-agent-check-its-work-in-the-browser", // 2026-10-20
+        "how-to-build-an-ai-agent-harness-from-scratch-in-typescript", // 2026-10-20 
         // END: 2026openai
         // END: openai
       ]], [
@@ -8406,6 +8666,8 @@ export const template: SidebarInfoTemplate = {
         "agentic-ai-engineering-in-practice-how-to-build-with-claude-code-codex-and-gemini", // 2026-09-05
         "how-to-build-an-ai-chatbot-with-gemini-and-vercel-serverless-functions", // 2026-09-08
         "why-you-should-never-embed-your-gemini-api-key-in-client-code-and-how-firebase-ai-logic-fixes-it", // 2026-09-20
+        "build-with-gemini-4-argon-fast-track-api-crash-course", // 2026-10-30
+        "deploy-genkit-apps-on-cloudflare-workers", // 2026-12-04
         // END: 2026gemini
         // END: gemini
       ]], [
@@ -8416,6 +8678,7 @@ export const template: SidebarInfoTemplate = {
         "make-your-antigravity-agent-skills-configurable-without-forking-them", // 2026-07-29
         "learn-the-ai-sdlc-the-complete-guide-to-building-agent-skills", // 2026-08-31
         HOW_TO_USE_SKILLS_IN_AGENTIC_FLUTTER_DEVELOPMENT_A_HANDBOOK_FOR_DEVS, // 2026-09-03
+        "how-to-build-an-agentic-home-network-security-system", // 2026-12-09
         // END: 2026antigravity
         // END: antigravity
       ]], [
@@ -8484,7 +8747,9 @@ export const template: SidebarInfoTemplate = {
         "how-to-build-a-reliable-ai-assistant-with-the-claude-api", // 2026-09-29
         "build-your-own-ai-app-builder-with-next-js-aws-and-sandboxes", // 2026-10-02
         "claude-code-in-a-docker-sandbox", // 2026-10-06
-        "how-to-stop-an-ai-agent-from-inventing-nigerian-postcodes", // 2026-10-15
+        "how-to-make-your-coding-agent-check-its-work-in-the-browser", // 2026-10-20
+        "build-ios-android-apps-with-claude-code-expo-and-parallel-ai-agents", // 2026-12-05
+        "how-to-build-an-agentic-home-network-security-system", // 2026-12-09
         // END: 2026claude
         // END: claude
       ]], [
@@ -8681,13 +8946,16 @@ export const template: SidebarInfoTemplate = {
         "claude-code-full-course", // 2026-08-05
         "build-a-privacy-first-medical-image-de-identification-agent", // 2026-08-06
         "how-to-build-a-scholarship-research-mcp-server-with-node-js-express-and-mongodb", // 2026-09-05
-        "how-to-give-ai-agent-safe-access-internal-api-mcp", // 2026-10-15
+        "secure-your-ai-agents-free-model-context-protocol-mcp-security-course", // 2026-10-30
+        "learn-agentic-coding-with-codex-ai-coding-agents", // 2026-11-11
+        "how-to-build-an-agentic-home-network-security-system", // 2026-12-09
         // END: 2026mcp
         // END: mcp
       ]], [
       "jev", [
         "build-an-ai-resume-screening-tool-with-next-js-supabase-and-typesafe-jev", // 2026-09-29
         "build-an-ai-support-system-that-automatically-routes-bugs-to-github", // 2026-10-02
+        "high-speed-decision-pipelines-jev-and-prefill-only-inference-from-scratch", // 2026-10-30
         // END: 2026jev
         // END: jev
       ]], [
@@ -8729,6 +8997,9 @@ export const template: SidebarInfoTemplate = {
         THE_MATH_BEHIND_ARTIFICIAL_INTELLIGENCE_BOOK, // 2026-01-07
         "neural-networks-explained-using-y-ax-b", // 2026-01-08
         "data-science-insights-why-the-mean-lies-when-handling-messy-retail-data", // 2026-05-06
+        "how-neural-networks-work-why-straight-lines-aren-t-enough", // 2026-10-21
+        "the-math-behind-using-lora-to-fine-tune-llms", // 2026-12-03
+        "weight-space-programming-explained", // 2026-12-12
         // END: 2026math
         // END: math
       ]], [
@@ -8742,6 +9013,7 @@ export const template: SidebarInfoTemplate = {
         // END: 2025fnce
         "financial-storytelling-using-data-visualization", // 2026-03-12
         "how-to-analyze-insider-transactions-with-python-a-ceo-buying-case-study", // 2026-07-15
+        "how-to-detect-financial-fraud-patterns-with-knowledge-graphs-a-production-guide", // 2026-10-30
         // END: 2026fnce
         // END: fnce
       ]], [
@@ -8845,6 +9117,9 @@ export const template: SidebarInfoTemplate = {
         "the-7-essential-parts-of-your-online-presence", // 2026-09-16
         "migrate-legacy-monolith-incrementally", // 2026-09-18
         "ai-email-deliverability-explained", // 2026-10-05
+        "freelance-developer-design-studios", // 2026-11-04
+        "learn-data-structures-and-algorithms-in-python-with-visualizations", // 2026-11-19
+        "how-to-write-an-api-migration-guide", // 2026-11-21
         // END: 2026coen
         // END: coen
       ]], [
@@ -8889,6 +9164,7 @@ export const template: SidebarInfoTemplate = {
         "the-real-infrastructure-behind-remote-work-it-s-not-just-wi-fi", // 2026-05-07
         "tools-digital-nomads-need-in-2026", // 2026-05-16
         "the-7-essential-parts-of-your-online-presence", // 2026-09-16
+        "freelance-developer-design-studios", // 2026-11-04
         // END: 2026career
         // END: career
       ]], [
@@ -8919,6 +9195,10 @@ export const template: SidebarInfoTemplate = {
         "apple-watch-health-age-whats-it-actually-measuring", // 2026-09-12
         "apple-watch-vo2-max-test-cardiorespiratory-fitness", // 2026-09-12
         "are-screenless-wearables-better-for-health-tracking", // 2026-10-01
+        "the-anatomy-of-an-ai-data-center", // 2026-10-16
+        "how-wearables-can-adapt-when-pregnancy-changes-a-user-s-regular-baseline", // 2026-10-21
+        "how-noise-cancelling-headphones-work", // 2026-10-26
+        "how-wearables-can-turn-your-body-into-a-dashboard", // 2026-11-26
         // END: 2026hw
         // END: hw
       ]], [

@@ -68,7 +68,7 @@ cover: https://blog.master.dev/wp-json/social-image-generator/v1/image/11114
   name="Discover Solo: The Ultimate AI-Integrated Control Panel"
   desc="Discover Solo: the ultimate tool for streamlining coding projects with AI integration, terminal management, and powerful debugging features."
   url="https://blog.master.dev/introducing-solo/"
-  logo="https://master.dev/favicon.ico"
+  logo="https://blog.master.dev/favicon.ico"
   preview="https://blog.master.dev/wp-json/social-image-generator/v1/image/11114"/>
 
 [<VPIcon icon="fas fa-globe"/>Solo](https://soloterm.com/) is one of my favorite new tools. I heard about it recently from its creator, Aaron Francis, while at a conference he was emceeing.

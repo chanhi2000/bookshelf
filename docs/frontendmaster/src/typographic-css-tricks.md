@@ -52,6 +52,40 @@ cover: https://blog.master.dev/wp-json/social-image-generator/v1/image/10601
 
 Like the graphic design of a physical poster, sometimes we need some eye-catching text on the web too. Picking the right font is just the beginning. Text weight, style, spacing, and decoration can go a long way, but sometimes we need more to make the text stand out.
 
+::: info Article Series
+
+```component VPCard
+{
+  "title": "5 CSS Properties You Should Know for Better Text Designs",
+  "desc": "Includes background-clip for masking backgrounds, vertical-align for aligning elements, box-decoration-mode for consistent edge styling, letter-spacing for spacing control, and text-combine-upright for vertical text layouts.",
+  "link": "/blog.master.dev/typographic-css-tricks.md",
+  "logo": "https://blog.master.dev/favicon.ico",
+  "background": "rgba(188,75,52,0.2)"
+}
+```
+
+```component VPCard
+{
+  "title": "5 Good Choices for HTML Containers",
+  "desc": "Divs and spans are fine, but purposefully meaningless. Often the meaning actually matters, so let's look at some of those situations.",
+  "link": "/blog.master.dev/5-good-choices-for-html-containers.md",
+  "logo": "https://master.dev/favicon.ico",
+  "background": "rgba(188,75,52,0.2)"
+}
+```
+
+```component VPCard
+{
+  "title": "5 CSS Values for Easier Text Styling",
+  "desc": "Sometimes picking the right value matters more than picking the right property. Here are five CSS values (unset, AccentColor, ch, from, and revert-layer) that take a lot of the work out of styling text.",
+  "link": "/blog.master.dev/5-css-values-for-easier-text-styling.md",
+  "logo": "https://blog.master.dev/favicon.ico",
+  "background": "rgba(188,75,52,0.2)"
+}
+```
+
+:::
+
 Here are five properties that can help make words look better, or at least more interesting, on the web. They are all fairly simple implementations you can layer into other ideas.
 
 ---
@@ -246,6 +280,40 @@ p {
   :theme="dark"/>
 
 There are plenty of properties that can be useful for typography design, but these five should give you a head start and an understanding of how typography is approached with CSS and what aspects of typography we can work with for some good detailing.
+
+::: info Article Series
+
+```component VPCard
+{
+  "title": "5 CSS Properties You Should Know for Better Text Designs",
+  "desc": "Includes background-clip for masking backgrounds, vertical-align for aligning elements, box-decoration-mode for consistent edge styling, letter-spacing for spacing control, and text-combine-upright for vertical text layouts.",
+  "link": "/blog.master.dev/typographic-css-tricks.md",
+  "logo": "https://blog.master.dev/favicon.ico",
+  "background": "rgba(188,75,52,0.2)"
+}
+```
+
+```component VPCard
+{
+  "title": "5 Good Choices for HTML Containers",
+  "desc": "Divs and spans are fine, but purposefully meaningless. Often the meaning actually matters, so let's look at some of those situations.",
+  "link": "/blog.master.dev/5-good-choices-for-html-containers.md",
+  "logo": "https://master.dev/favicon.ico",
+  "background": "rgba(188,75,52,0.2)"
+}
+```
+
+```component VPCard
+{
+  "title": "5 CSS Values for Easier Text Styling",
+  "desc": "Sometimes picking the right value matters more than picking the right property. Here are five CSS values (unset, AccentColor, ch, from, and revert-layer) that take a lot of the work out of styling text.",
+  "link": "/blog.master.dev/5-css-values-for-easier-text-styling.md",
+  "logo": "https://blog.master.dev/favicon.ico",
+  "background": "rgba(188,75,52,0.2)"
+}
+```
+
+:::
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

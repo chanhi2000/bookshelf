@@ -2,14 +2,14 @@
 lang: en-US
 title: "Practical Accessibility Tips You Can Apply Today"
 description: "Article(s) > Practical Accessibility Tips You Can Apply Today"
-icon: 
+icon: fa-brands fa-css3-alt
 category:
-  - 
+  - CSS
   - Article(s)
 tag:
   - blog
   - piccalil.li
-  - 
+  - css
 head:
   - - meta:
     - property: og:title
@@ -18,7 +18,7 @@ head:
       content: "Practical Accessibility Tips You Can Apply Today"
     - property: og:url
       content: https://chanhi2000.github.io/bookshelf/piccalil.li/practical-accessibility-tips-you-can-apply-today.html
-prev: /articles/README.md
+prev: /programming/css/articles/README.md
 date: 2024-10-03
 isOriginal: false
 author:
@@ -31,9 +31,9 @@ cover: https://piccalil.b-cdn.net/api/og-image?slug=practical-accessibility-tips
 
 ```component VPCard
 {
-  "title": " > Article(s)",
+  "title": "CSS > Article(s)",
   "desc": "Article(s)",
-  "link": "/articles/README.md",
+  "link": "/programming/css/articles/README.md",
   "logo": "/images/ico-wind.svg",
   "background": "rgba(10,10,10,0.2)"
 }

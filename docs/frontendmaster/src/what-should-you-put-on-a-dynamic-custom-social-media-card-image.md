@@ -1,7 +1,7 @@
 ---
 lang: en-US
-title: "Creating Dynamic Social Media Cards for User Content"
-description: "Article(s) > Creating Dynamic Social Media Cards for User Content"
+title: "What should you put on a dynamic custom social media card image?"
+description: "Article(s) > What should you put on a dynamic custom social media card image?"
 icon: fa-brands fa-css3-alt
 category:
   - CSS
@@ -13,9 +13,9 @@ tag:
 head:
   - - meta:
     - property: og:title
-      content: "Article(s) > Creating Dynamic Social Media Cards for User Content"
+      content: "Article(s) > What should you put on a dynamic custom social media card image?"
     - property: og:description
-      content: "Creating Dynamic Social Media Cards for User Content"
+      content: "What should you put on a dynamic custom social media card image?"
     - property: og:url
       content: https://chanhi2000.github.io/bookshelf/blog.master.dev/what-should-you-put-on-a-dynamic-custom-social-media-card-image.html
 prev: /programming/css/articles/README.md
@@ -44,7 +44,7 @@ cover: https://blog.master.dev/wp-json/social-image-generator/v1/image/11458
 ---
 
 <SiteInfo
-  name="Creating Dynamic Social Media Cards for User Content"
+  name="What should you put on a dynamic custom social media card image?"
   desc="Discover how to create dynamic social media cards for user-generated content and e-commerce sites, enhancing SEO and sharing efficiency."
   url="https://blog.master.dev/what-should-you-put-on-a-dynamic-custom-social-media-card-image/"
   logo="https://blog.master.dev/favicon.ico"
@@ -104,7 +104,11 @@ There are more possible tags (see the [<VPIcon icon="fas fa-globe"/>Open Graph p
 
 :::
 
+::: note
+
 I’m *pretty* sure you still use the `twitter:foo` meta tags for X, if you care to. The “X” docs have no guidance on this. Should they just support `og:foo` style tags? Yes. Do they? I don’t think so, but please correct me if I’m wrong.
+
+:::
 
 ::: note
 
@@ -438,7 +442,7 @@ YouTube is in a class of its own. It’s so popular that many platforms have the
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard
 {
-  "title": "Creating Dynamic Social Media Cards for User Content",
+  "title": "What should you put on a dynamic custom social media card image?",
   "desc": "Discover how to create dynamic social media cards for user-generated content and e-commerce sites, enhancing SEO and sharing efficiency.",
   "link": "https://chanhi2000.github.io/bookshelf/blog.master.dev/what-should-you-put-on-a-dynamic-custom-social-media-card-image.html",
   "logo": "https://blog.master.dev/favicon.ico",

@@ -47,7 +47,7 @@ cover: https://blog.master.dev/wp-json/social-image-generator/v1/image/11245
   name="Testing an iframe’s postMessage Handler"
   desc="There are some real complexities using iframes and the postMessage API for communication between a widget and its parent. Security vulnerabilities like cross-origin scripting risks being one."
   url="https://blog.master.dev/testing-an-iframes-postmessage-handler/"
-  logo="https://master.dev/favicon.ico"
+  logo="https://blog.master.dev/favicon.ico"
   preview="https://blog.master.dev/wp-json/social-image-generator/v1/image/11245"/>
 
 An embedded widget lives in a strange spot. An iframe is a separate document, so the parent’s CSS doesn’t automatically cascade into its contents, and the frame’s CSS doesn’t cascade out, regardless of the origins involved. When the origins differ, the [<VPIcon icon="fa-brands fa-firefox"/>same-origin policy](https://developer.mozilla.org/en-US/docs/Web/Security/Defenses/Same-origin_policy) goes further and keeps either side’s scripts out of the other’s DOM. Chris Coyier’s [**Scope in CSS**](/blog.master.dev/scope-in-css.md) calls the iframe a brick wall.

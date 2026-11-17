@@ -26,7 +26,7 @@ head:
     - property: og:description
       content: "How I Migrated My Website to Cloudflare and Saved $228"
     - property: og:url
-      content: https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/https:milanjovanovic.techbloghow-i-migrated-my-website-to-cloudflare-and-saved-228-dollars.html
+      content: https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/how-i-migrated-my-website-to-cloudflare-and-saved-228-dollars.html
 prev: /devops/articles/README.md
 date: 2026-07-18
 isOriginal: false
@@ -83,7 +83,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_203.png
 <SiteInfo
   name="How I Migrated My Website to Cloudflare and Saved $228"
   desc="This website ran on Netlify for years, at $19 a month. Earlier this month I moved it to Cloudflare Pages: same repo, same GitHub Actions pipeline, zero…"
-  url="https://milanjovanovic.tech/blog/https:milanjovanovic.techbloghow-i-migrated-my-website-to-cloudflare-and-saved-228-dollars"
+  url="https://milanjovanovic.tech/blog/how-i-migrated-my-website-to-cloudflare-and-saved-228-dollars"
   logo="https://milanjovanovic.tech/profile_favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_203.png"/>
 
@@ -260,7 +260,7 @@ The best migrations are the ones nobody notices.
 {
   "title": "How I Migrated My Website to Cloudflare and Saved $228",
   "desc": "This website ran on Netlify for years, at $19 a month. Earlier this month I moved it to Cloudflare Pages: same repo, same GitHub Actions pipeline, zero…",
-  "link": "https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/https:milanjovanovic.techbloghow-i-migrated-my-website-to-cloudflare-and-saved-228-dollars.html",
+  "link": "https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/how-i-migrated-my-website-to-cloudflare-and-saved-228-dollars.html",
   "logo": "https://milanjovanovic.tech/profile_favicon.png",
   "background": "rgba(79,70,229,0.2)"
 }

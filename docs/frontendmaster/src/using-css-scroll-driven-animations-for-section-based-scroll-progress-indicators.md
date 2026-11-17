@@ -241,23 +241,35 @@ The animation won’t begin until the 70% mark of the first section crosses the 
 
 That’s it! Hopefully the article gives you an idea on how we can cascade the scroll position value and animation progress beyond a directly-assigned element, allowing us to build more dynamic scroll-based designs with just CSS. Knowing that you can pass a custom property value down to other elements, you might think about how [<VPIcon icon="fa-brands fa-chrome"/>style queries](https://developer.chrome.com/docs/css-ui/style-queries) could play into that idea 🤔.
 
-[![](https://i0.wp.com/blog.master.dev/wp-content/uploads/2024/01/scroll-thumb.jpg?fit=1000%2C500&ssl=1&resize=350%2C200)](https://blog.master.dev/background-size-zooming-with-scroll-driven-animations/ "Background Size Zooming with Scroll Driven Animations")
+```component VPCard
+{
+  "title": "Background Size Zooming with Scroll Driven Animations",
+  "desc": "I've seen all the excitement about scroll-driven animations. I'm excited too. Animations that use scroll position as a timeline rather than a time-based",
+  "link": "/blog.master.dev/background-size-zooming-with-scroll-driven-animations.md",
+  "logo": "https://blog.master.dev/favicon.ico",
+  "background": "rgba(188,75,52,0.2)"
+}
+```
 
-#### [Background Size Zooming with Scroll Driven Animations](https://blog.master.dev/background-size-zooming-with-scroll-driven-animations/ "Background Size Zooming with Scroll Driven Animations")
+```component VPCard
+{
+  "title": "A Scroll-Driven Animation... with a Duration",
+  "desc": "Ryan Mulligan digs into a Jhey Tompkins Pen and discovers a neat little trick involving two @keyframe animations. The first is a ”trigger” animation that",
+  "link": "/blog.master.dev/a-scroll-driven-animation-with-a-duration.md",
+  "logo": "https://blog.master.dev/favicon.ico",
+  "background": "rgba(188,75,52,0.2)"
+}
+```
 
-I've seen all the excitement about scroll-driven animations. I'm excited too. Animations that use scroll position as a timeline rather than a time-based duration is just a clever idea. It's something that websites have been using probably-too-much JavaScript for for a long time and it's nice to see that kind…
-
-[![](https://i0.wp.com/blog.master.dev/wp-content/uploads/2024/01/scroll-driven-toggle-thumb.jpg?fit=1000%2C500&ssl=1&resize=350%2C200)](https://blog.master.dev/a-scroll-driven-animation-with-a-duration/ "A Scroll-Driven Animation&#8230; with a Duration")
-
-#### [A Scroll-Driven Animation… with a Duration](https://blog.master.dev/a-scroll-driven-animation-with-a-duration/ "A Scroll-Driven Animation&#8230; with a Duration")
-
-Ryan Mulligan digs into a Jhey Tompkins Pen and discovers a neat little trick involving two @keyframe animations. The first is a "trigger" animation that triggers when a certain element comes into view, and flips a --trigger custom property. Via a Style Query, that triggers the actual animation. Why bother?…
-
-[![](https://i0.wp.com/blog.master.dev/wp-content/uploads/2024/02/avatar-growing-thumb.jpg?fit=1000%2C500&ssl=1&resize=350%2C200)](https://blog.master.dev/a-practical-introduction-to-scroll-driven-animations-with-css-scroll-and-view/ "A Practical Introduction to Scroll-Driven Animations with CSS scroll() and view()")
-
-#### [A Practical Introduction to Scroll-Driven Animations with CSS scroll() and view()](https://blog.master.dev/a-practical-introduction-to-scroll-driven-animations-with-css-scroll-and-view/ "A Practical Introduction to Scroll-Driven Animations with CSS scroll() and view()")
-
-If you were going to read one article to get you going with Scroll-Driven Animations from scratch, I think Adam Argyle has the one so far.
+```component VPCard
+{
+  "title": "A Practical Introduction to Scroll-Driven Animations with CSS scroll() and view()",
+  "desc": "If you were going to read one article to get you going with Scroll-Driven Animations from scratch, I think Adam Argyle has the one so far.",
+  "link": "/blog.master.dev/a-practical-introduction-to-scroll-driven-animations-with-css-scroll-and-view.md",
+  "logo": "https://blog.master.dev/favicon.ico",
+  "background": "rgba(188,75,52,0.2)"
+}
+```
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

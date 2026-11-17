@@ -71,7 +71,7 @@ cover: https://blog.master.dev/wp-json/social-image-generator/v1/image/11424
   name="Exploring Structured Output in TanStack AI: Streaming Guide"
   desc="Discover structured output and streaming with TanStack AI. Learn to enhance AI responses for workout generation in this insightful guide."
   url="https:///blog.master.dev/structured-output-with-tanstack-ai/"
-  logo="https://master.dev/favicon.ico"
+  logo="https://blog.master.dev/favicon.ico"
   preview="https://blog.master.dev/wp-json/social-image-generator/v1/image/11424"/>
 
 This is part 2 of an introductory post on TanStack AI. In [**part 1**](/blog.master.dev/unlocking-ai-in-your-apps-with-tanstack-ai.md), we covered sending requests to our AI model, processing responses, persisting and streaming them, and even how to recover if the user refreshed or disconnected mid-stream.
@@ -96,6 +96,16 @@ In part 2, we’ll cover structured output and how to stream it.
   "desc": "Discover structured output and streaming with TanStack AI. Learn to enhance AI responses for workout generation in this insightful guide.",
   "link": "/blog.master.dev/structured-output-with-tanstack-ai.md",
   "logo": "https://master.dev/favicon.ico",
+  "background": "rgba(188,75,52,0.2)"
+}
+```
+
+```component VPCard
+{
+  "title": "TanStack AI’s Sandbox API",
+  "desc": "Part 3 of this intro to TanStack AI covers the Sandbox API: spinning up a remote sandbox on Vercel or Railway, running Claude Code inside it with GitHub access, and having it clone your repo, add a feature, and open a pull request.",
+  "link": "/blog.master.dev/tanstack-ai-sandbox-api.md",
+  "logo": "https://blog.master.dev/favicon.ico",
   "background": "rgba(188,75,52,0.2)"
 }
 ```
@@ -429,6 +439,16 @@ We’ve barely scratched the surface of what this library can do. Stay tuned for
   "desc": "Discover structured output and streaming with TanStack AI. Learn to enhance AI responses for workout generation in this insightful guide.",
   "link": "/blog.master.dev/structured-output-with-tanstack-ai.md",
   "logo": "https://master.dev/favicon.ico",
+  "background": "rgba(188,75,52,0.2)"
+}
+```
+
+```component VPCard
+{
+  "title": "TanStack AI’s Sandbox API",
+  "desc": "Part 3 of this intro to TanStack AI covers the Sandbox API: spinning up a remote sandbox on Vercel or Railway, running Claude Code inside it with GitHub access, and having it clone your repo, add a feature, and open a pull request.",
+  "link": "/blog.master.dev/tanstack-ai-sandbox-api.md",
+  "logo": "https://blog.master.dev/favicon.ico",
   "background": "rgba(188,75,52,0.2)"
 }
 ```

@@ -87,11 +87,15 @@ Maybe you answer them yourself, but you’re thinking about them. In this case, 
 }
 ```
 
-[![](https://i0.wp.com/blog.master.dev/wp-content/uploads/2025/06/shape-output-thumb.jpg?fit=1200%2C778&quality=89&ssl=1&resize=350%2C200)](https://blog.master.dev/svg-to-shape/ "SVG to shape()")
-
-#### [SVG to shape()](https://blog.master.dev/svg-to-shape/ "SVG to shape()")
-
-We've been trying to make the point around here that the new shape() in CSS is awesome. It's the powerful in SVG ported to CSS so it can use actual units. It's probably how path() should have ported to begin with, but c’est la vie. I'll make the point…
+```component VPCard
+{
+  "title": "SVG to shape()",
+  "desc": "We’ve been trying to make the point around here that the new shape() in CSS is awesome. It’s the powerful <path> in SVG ported to CSS so it can use actual units. It’s probably how path() should have ported to begin with, but c’est la vie. I’ll make the point in this demo. Resize those […]",
+  "link": "/blog.master.dev/svg-to-shape.md",
+  "logo": "https://blog.master.dev/favicon.ico",
+  "background": "rgba(188,75,52,0.2)"
+}
+```
 
 ```component VPCard
 {

@@ -22,7 +22,7 @@ head:
       content: "What is Vector Search? A Concise Guide"
     - property: og:url
       content: https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/what-is-vector-search-a-concise-guide.html
-prev: /articles/README.md
+prev: /ai/llm/articles/README.md
 date: 2025-04-12
 isOriginal: false
 author: Milan Jovanović
@@ -33,9 +33,9 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_137.png
 
 ```component VPCard
 {
-  "title": " > Article(s)",
+  "title": "LLM > Article(s)",
   "desc": "Article(s)",
-  "link": "/articles/README.md",
+  "link": "/ai/llm/articles/README.md",
   "logo": "/images/ico-wind.svg",
   "background": "rgba(10,10,10,0.2)"
 }

@@ -191,7 +191,7 @@ I [<VPIcon icon="fa-brands fa-wikipedia-w"/>filed an issue against the ARIA Prac
 
 [Marco Zehe not only weighed in (<VPIcon icon="fa-brands fa-x-twitter"/>`MarcoInEnglish`)](https://twitter.com/MarcoInEnglish/status/1042799790390693894) on the mis-use of the menu role in the thread ([as did Léonie Watson (<VPIcon icon="fa-brands fa-x-twitter"/>`LeonieWatson`)](https://twitter.com/LeonieWatson/status/1042800382882275328)), but he wrote a blog post with essentially the same message — do not use ARIA menu roles: [<VPIcon icon="fas fa-globe"/>WAI-ARIA menus, and why you should generally avoid using them](https://web.archive.org/web/20190116170516/https://www.marcozehe.de/2018/09/22/wai-aria-menus-and-why-you-should-generally-avoid-using-them/)
 
-::: info WAI-ARIA menus, and why you should generally avoid using the (<VPIcon icon="fas fa-glboe"/><code>marcozehe.de</code>)
+::: info WAI-ARIA menus, and why you should generally avoid using the (<VPIcon icon="fas fa-globe"/><code>marcozehe.de</code>)
 
 > The solution is plain and simple: Generally, don’t use `menu`, `menuitem`, `menubar`, `menuitemcheckbox`, or `menuitemradio`. Only if you build something like Google Docs and deal with what you get when you press Alt+F (or Alt+Shift+F in Firefox), these are warranted. In most likely all other cases, they are not.
 

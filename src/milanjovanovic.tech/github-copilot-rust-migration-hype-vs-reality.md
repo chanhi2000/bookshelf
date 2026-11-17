@@ -30,7 +30,7 @@ head:
     - property: og:description
       content: "What It Actually Took to Port the GitHub Copilot Runtime to Rust"
     - property: og:url
-      content: https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/https:milanjovanovic.techbloggithub-copilot-rust-migration-hype-vs-reality.html
+      content: https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/github-copilot-rust-migration-hype-vs-reality.html
 prev: /programming/rust/articles/README.md
 date: 2026-10-03
 isOriginal: false
@@ -67,7 +67,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_214.png
 <SiteInfo
   name="What It Actually Took to Port the GitHub Copilot Runtime to Rust"
   desc="GitHub ported the Copilot agent runtime from TypeScript to more than 800,000 lines of Rust, and the headlines credited one engineer and $120,000 in tokens."
-  url="https://milanjovanovic.tech/blog/https:milanjovanovic.techbloggithub-copilot-rust-migration-hype-vs-reality"
+  url="https://milanjovanovic.tech/blog/github-copilot-rust-migration-hype-vs-reality"
   logo="https://milanjovanovic.tech/profile_favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_214.png"/>
 
@@ -258,7 +258,7 @@ Not line by line. Reviewer agents on three different models compared the old Typ
 {
   "title": "What It Actually Took to Port the GitHub Copilot Runtime to Rust",
   "desc": "GitHub ported the Copilot agent runtime from TypeScript to more than 800,000 lines of Rust, and the headlines credited one engineer and $120,000 in tokens.",
-  "link": "https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/https:milanjovanovic.techbloggithub-copilot-rust-migration-hype-vs-reality.html",
+  "link": "https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/github-copilot-rust-migration-hype-vs-reality.html",
   "logo": "https://milanjovanovic.tech/profile_favicon.png",
   "background": "rgba(79,70,229,0.2)"
 }

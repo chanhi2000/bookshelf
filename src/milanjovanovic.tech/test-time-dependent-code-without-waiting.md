@@ -21,7 +21,7 @@ head:
     - property: og:description
       content: "Test Time-Dependent Code Without Waiting"
     - property: og:url
-      content: https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/https:milanjovanovic.techblogtest-time-dependent-code-without-waiting.html
+      content: https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/test-time-dependent-code-without-waiting.html
 prev: /programming/cs/articles/README.md
 date: 2026-10-10
 isOriginal: false
@@ -48,7 +48,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_215.png
 <SiteInfo
   name="Test Time-Dependent Code Without Waiting"
   desc="I have time-dependent code in my application that I need to test. An invitation that expires after five minutes is a good example: I want to check the deadline…"
-  url="https://milanjovanovic.tech/blog/https:milanjovanovic.techblogtest-time-dependent-code-without-waiting"
+  url="https://milanjovanovic.tech/blog/test-time-dependent-code-without-waiting"
   logo="https://milanjovanovic.tech/profile_favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_215.png"/>
 
@@ -230,7 +230,7 @@ Microsoft.Extensions.TimeProvider.Testing provides FakeTimeProvider in the Micro
 {
   "title": "Test Time-Dependent Code Without Waiting",
   "desc": "I have time-dependent code in my application that I need to test. An invitation that expires after five minutes is a good example: I want to check the deadline…",
-  "link": "https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/https:milanjovanovic.techblogtest-time-dependent-code-without-waiting.html",
+  "link": "https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/test-time-dependent-code-without-waiting.html",
   "logo": "https://milanjovanovic.tech/profile_favicon.png",
   "background": "rgba(79,70,229,0.2)"
 }

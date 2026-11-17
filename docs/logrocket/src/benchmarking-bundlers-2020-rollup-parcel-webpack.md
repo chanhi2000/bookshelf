@@ -237,7 +237,7 @@ Web apps are not just about JavaScript; they include many other resources, inclu
 
 In recent times, we have seen JS emerge as a central point that holds and places all of these assets. Though JS doesn’t allow for importing these non-JS assets, bundlers have now made it possible. Keeping in mind the code splitting and hashing features, handling these assets becomes more complicated.
 
-Bundlers consider applications as a graph. It handles each resource as a node connected with all other resources that it imports. This makes it easier to modify resource URLs after hashing and usage-based transformations like namespacing in CSS. For this feature category, the bundlers were [<VPIcon icon="fas fa-glboe"/>compared across 16 criteria](https://bundlers.tooling.report/non-js-resources/).
+Bundlers consider applications as a graph. It handles each resource as a node connected with all other resources that it imports. This makes it easier to modify resource URLs after hashing and usage-based transformations like namespacing in CSS. For this feature category, the bundlers were [<VPIcon icon="fas fa-globe"/>compared across 16 criteria](https://bundlers.tooling.report/non-js-resources/).
 
 ::: info Results
 

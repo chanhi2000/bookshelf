@@ -127,9 +127,7 @@ class My Component extends LitElement {
 }
 ```
 
----
-
-## Demo
+::: tip Demo
 
 <CodePen
   user="anon"
@@ -137,6 +135,8 @@ class My Component extends LitElement {
   title="Basic Demo for CSS Module Scripts in Web Components"
   :default-tab="['css','result']"
   :theme="dark"/>
+
+:::
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

@@ -165,7 +165,7 @@ Add a thin border matching the page’s background to the element if there’s a
 
 ## Animating Only Parts of a Shadow
 
-We can take this a step further. So far we’ve been animating the `box-shadow` property as a whole, but how about [<VPIcon icon="fas fa-globe"/>pin-pointing the animation to individual values](https://css-tricks.com/now-css-custom-properties-thing-value-parts-can-changed-individually/) of a shadow? That will not only produce a different result, but you can also assign different animation times for different aspects of a shadow:
+We can take this a step further. So far we’ve been animating the `box-shadow` property as a whole, but how about [**pin-pointing the animation to individual values**](/css-tricks.com/now-css-custom-properties-thing-value-parts-can-changed-individually.md) of a shadow? That will not only produce a different result, but you can also assign different animation times for different aspects of a shadow:
 
 ```css
 @property --l {
@@ -300,7 +300,7 @@ If you want to keep exploring shadow animations further, I recommend combining t
   logo="https://cpwebassets.codepen.io/assets/favicon/favicon-aec34940fbc1a6e787974dcd360f2c6b63348d4b1f4e06c77743096d55480f33.ico"
   preview="https://shots.codepen.io/username/pen/rNjGevp-800.jpg?version=1619799341"/>
 
-- “[A Few Interesting Ways To Use CSS Shadows For More Than Depth](/smashingmagazine.com/interesting-ways-use-css-shadows.md)” by me on Smashing Magazine
+- “[**A Few Interesting Ways To Use CSS Shadows For More Than Depth**](/smashingmagazine.com/interesting-ways-use-css-shadows.md)” by me on Smashing Magazine
 <!-- TODO: vpcard추가 -->
 
 <SiteInfo

@@ -23,6 +23,12 @@ tag:
   - google
   - gcp
   - google-cloud-platform
+  - ai
+  - artificial-intelligence
+  - llm
+  - large-language-models
+  - gemini
+  - google-gemini
 head:
   - - meta:
     - property: og:title

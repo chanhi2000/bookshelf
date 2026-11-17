@@ -18,6 +18,8 @@ const Y2026: SidebarYeargroupTemplate = {
     "the-end-of-responsive-images", // 2026-04-23
     "a-quick-guide-to-creating-syndication-feeds", // 2026-04-02
     "applying-accessibility-fixes-with-stealth-for-the-greater-good", // 2026-03-26
+    "building-dynamic-toggletips-using-anchored-container-queries", // 2026-03-12
+    "an-in-depth-guide-to-customising-lists-with-css", // 2026-02-19
     "accessible-faux-nested-interactive-controls", // 2026-01-15
     "date-is-out-and-temporal-is-in", // 2026-01-07
   ]
@@ -35,6 +37,8 @@ const Y2025: SidebarYeargroupTemplate = {
     "start-implementing-view-transitions-on-your-websites-today", // 2025-10-28
     "nan-the-not-a-number-number-that-isnt-nan", // 2025-10-23
     "a-pragmatic-guide-to-modern-css-colours-part-one", // 2025-10-07
+    "how-to-write-error-messages-that-actually-help-users-rather-than-frustrate-them", // 2025-04-17
+    "in-praise-of-off-screen-menus", // 2025-02-07
   ]
 }
 
@@ -44,14 +48,17 @@ const Y2024: SidebarYeargroupTemplate = {
   children: [
     // END: 2024
     "practical-accessibility-tips-you-can-apply-today", // 2024-10-03
+    "how-i-build-a-button-component", // 2024-09-18
     "a-handful-of-reasons-javascript-wont-be-available", // 2024-07-31
     "styling-tables-the-modern-css-way", // 2024-07-18
     "its-about-time-i-tried-to-explain-what-progressive-enhancement-actually-is", // 2024-07-03
     "the-time-for-designers-to-learn-to-code-is-now", // 2024-06-28
+    "lets-make-a-floating-button-sign-up-form-pattern", // 2024-06-04
     "masonry-and-tabbing", // 2024-05-13
     "css-inheritance", // 2024-04-29
     "a-primer-on-the-cascade-and-specificity", // 2024-04-18
     "how-were-approaching-theming-with-modern-css", // 2024-04-02 
+    "some-little-ways-im-using-css-has-in-the-real-world", // 2024-03-07
   ]
 }
 
@@ -60,6 +67,8 @@ const Y2023: SidebarYeargroupTemplate = {
   collapsible: true,
   children: [
     // END: 2023
+    "reality-check-1-building-out-a-furniture-site-from-dribbble", // 2023-10-18
+    "some-simple-ways-to-make-content-look-good", // 2023-03-09
     "how-a-minimum-viable-experience-produces-a-resilient-inclusive-end-product", // 2023-02-27
   ]
 }
@@ -78,6 +87,7 @@ const Y2021: SidebarYeargroupTemplate = {
   children: [
     // END: 2021
     "container-queries-are-actually-coming", // 2021-03-31
+    "build-a-fully-responsive-progressively-enhanced-burger-menu", // 2021-01-15
   ],
 }
 
@@ -86,6 +96,11 @@ const Y2020: SidebarYeargroupTemplate = {
   collapsible: true,
   children: [
     // END: 2020
+    "build-a-responsive-media-browser-with-css", // 2020-10-01
+    "visually-hidden", // 2020-08-04
+    "build-a-dashboard-with-cube-css", // 2020-07-29
+    "line-length", // 2020-07-07
+    "cube-css", // 2020-05-06
     "getting-started-with-css-custom-properties", // 2020-03-13
     "creating-a-full-bleed-css-utility", // 2020-03-10
     "create-a-responsive-grid-layout-with-no-media-queries-using-css-grid", // 2020-03-10
@@ -98,6 +113,7 @@ const Y2019: SidebarYeargroupTemplate = {
   children: [
     // END: 2019
     "create-a-semantic-break-out-button-to-make-an-entire-element-clickable", // 2019-09-27
+    "a-progressive-disclosure-component", // 2019-04-03
   ],
 }
 
@@ -228,9 +244,11 @@ export const template: SidebarInfoTemplate = {
       // END: js-node
     ]],[
     "js", [
+      "a-progressive-disclosure-component", // 2019-04-03
       "create-a-semantic-break-out-button-to-make-an-entire-element-clickable", // 2019-09-27
       // END: 2019js
       // END: 2020js
+      "build-a-fully-responsive-progressively-enhanced-burger-menu", // 2021-01-15
       // END: 2021js
       // END: 2022js
       // END: 2023js
@@ -249,23 +267,37 @@ export const template: SidebarInfoTemplate = {
       // END: js
     ]],[
     "css", [
+      // END: 2018css
+      "a-progressive-disclosure-component", // 2019-04-03
       "create-a-semantic-break-out-button-to-make-an-entire-element-clickable", // 2019-09-27
       // END: 2019css
+      "solution-006-auto-scrolling-responsive-grid", // 2020-02-24
       "creating-a-full-bleed-css-utility", // 2020-03-10
       "create-a-responsive-grid-layout-with-no-media-queries-using-css-grid", // 2020-03-10
       "getting-started-with-css-custom-properties", // 2020-03-13
+      "cube-css", // 2020-05-06
+      "line-length", // 2020-07-07
+      "build-a-dashboard-with-cube-css", // 2020-07-29
+      "visually-hidden", // 2020-08-04
+      "build-a-responsive-media-browser-with-css", // 2020-10-01
       // END: 2020css
+      "build-a-fully-responsive-progressively-enhanced-burger-menu", // 2021-01-15
       "container-queries-are-actually-coming", // 2021-03-31
       // END: 2021css
       // END: 2022css
       "how-a-minimum-viable-experience-produces-a-resilient-inclusive-end-product", // 2023-02-27
+      "some-simple-ways-to-make-content-look-good", // 2023-03-09
+      "reality-check-1-building-out-a-furniture-site-from-dribbble", // 2023-10-18
       // END: 2023css
+      "some-little-ways-im-using-css-has-in-the-real-world", // 2024-03-07
       "how-were-approaching-theming-with-modern-css", // 2024-04-02 
       "a-primer-on-the-cascade-and-specificity", // 2024-04-18
       "css-inheritance", // 2024-04-29
       "masonry-and-tabbing", // 2024-05-13
+      "lets-make-a-floating-button-sign-up-form-pattern", // 2024-06-04
       "its-about-time-i-tried-to-explain-what-progressive-enhancement-actually-is", // 2024-07-03
       "styling-tables-the-modern-css-way", // 2024-07-18
+      "how-i-build-a-button-component", // 2024-09-18
       "practical-accessibility-tips-you-can-apply-today", // 2024-10-03
       // END: 2024css
       "a-workaround-for-using-custom-properties-in-media-queries", // 2025-10
@@ -277,6 +309,8 @@ export const template: SidebarInfoTemplate = {
       "why-are-my-view-transitions-blinking", // 2025-12-11
       // END: 2025css
       "accessible-faux-nested-interactive-controls", // 2026-01-15
+      "an-in-depth-guide-to-customising-lists-with-css", // 2026-02-19
+      "building-dynamic-toggletips-using-anchored-container-queries", // 2026-03-12
       "the-end-of-responsive-images", // 2026-04-23
       "framework-agnostic-design-systems-part-1", // 2026-05-21
       "navigating-the-age-old-problem-of-checkmarks-in-ui-with-progressive-enhancement", // 2026-05-28
@@ -295,8 +329,12 @@ export const template: SidebarInfoTemplate = {
       // END: 2020system-design
       // END: 2021system-design
       // END: 2022system-design
+      "how-a-minimum-viable-experience-produces-a-resilient-inclusive-end-product", // 2023-02-27
+      "some-simple-ways-to-make-content-look-good", // 2023-03-09
       // END: 2023system-design
       // END: 2024system-design
+      "in-praise-of-off-screen-menus", // 2025-02-07
+      "how-to-write-error-messages-that-actually-help-users-rather-than-frustrate-them", // 2025-04-17
       // END: 2025system-design
       "applying-accessibility-fixes-with-stealth-for-the-greater-good", // 2026-03-26
       "a-quick-guide-to-creating-syndication-feeds", // 2026-04-02

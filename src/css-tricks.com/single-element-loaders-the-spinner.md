@@ -384,7 +384,7 @@ Here is another idea for a spinner loader similar to the previous one.
   :default-tab="['css','result']"
   :theme="dark"/>
 
-For this one, I am only relying on `background` and `mask` to create the shape (no pseudo-elements needed). I am also defining the configuration with CSS variables to be able to create a lot of variations from the same code — another example of just the powers of CSS variables. [**I wrote another article about this technique**](/freecodecamp.org/how-to-create-a-css-only-loader.md) if you want to more details.
+For this one, I am only relying on `background` and `mask` to create the shape (no pseudo-elements needed). I am also defining the configuration with CSS variables to be able to create a lot of variations from the same code — another example of just the powers of CSS variables. [**I wrote another article about this technique**](https://chanhi2000.github.io/bookshelf/freecodecamp.org/how-to-create-a-css-only-loader.html) if you want to more details.
 
 ::: note
 

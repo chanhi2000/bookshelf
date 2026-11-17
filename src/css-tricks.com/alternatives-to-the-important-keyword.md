@@ -320,8 +320,16 @@ The difference between good and bad use of `!important` really comes down to int
 
 ::: info Further reading
 
-- [**Specifics on CSS Specificity**](/css-tricks.com/specifics-on-css-specificity.md) by Chris Coyier
-- [**Tackling CSS Specificity**](/blog.master.dev/css-specificity.md) by Emma Bostian
+```component VPCard
+{
+  "title": "Tackling CSS Specificity",
+  "desc": "How often have you been frustrated because you’ve just joined a new project and can’t figure out why your styles aren’t being applied properly? Or maybe you’ve just integrated a new library, and suddenly all of your styles are being overridden. You could slap an !important declaration onto your styles and call it a day, but that […]",
+  "link": "/blog.master.dev/css-specificity.md",
+  "logo": "https://blog.master.dev/favicon.ico",
+  "background": "rgba(188,75,52,0.2)"
+}
+```
+
 - [**Cascade Layers Guide**](/css-tricks.com/css-cascade-layers.md) by Miriam Suzanne
 - [**When Using !important is The Right Choice**](/css-tricks.com/when-using-important-is-the-right-choice.md) by Chris Coyier
 

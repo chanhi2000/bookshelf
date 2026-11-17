@@ -21,7 +21,7 @@ head:
     - property: og:description
       content: "Persisting a Rich Domain Model With EF Core"
     - property: og:url
-      content: https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/https:milanjovanovic.techblogpersisting-a-rich-domain-model-with-ef-core.html
+      content: https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/persisting-a-rich-domain-model-with-ef-core.html
 prev: /programming/cs/articles/README.md
 date: 2026-08-08
 isOriginal: false
@@ -48,7 +48,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_206.png
 <SiteInfo
   name="Persisting a Rich Domain Model With EF Core"
   desc="Every time I show a rich domain model, someone tells me it can't work with EF Core: ”EF needs public setters and a public constructor, so the anemic model is…"
-  url="https://milanjovanovic.tech/blog/https:milanjovanovic.techblogpersisting-a-rich-domain-model-with-ef-core"
+  url="https://milanjovanovic.tech/blog/persisting-a-rich-domain-model-with-ef-core"
   logo="https://milanjovanovic.tech/profile_favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_206.png"/>
 
@@ -349,7 +349,7 @@ If you want to go deeper into modeling aggregates, value objects, and rich behav
 {
   "title": "Persisting a Rich Domain Model With EF Core",
   "desc": "Every time I show a rich domain model, someone tells me it can't work with EF Core: ”EF needs public setters and a public constructor, so the anemic model is…",
-  "link": "https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/https:milanjovanovic.techblogpersisting-a-rich-domain-model-with-ef-core.html",
+  "link": "https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/persisting-a-rich-domain-model-with-ef-core.html",
   "logo": "https://milanjovanovic.tech/profile_favicon.png",
   "background": "rgba(79,70,229,0.2)"
 }

@@ -69,6 +69,40 @@ Let’s start with a demo. Drag both circles and see how the arrow follows the m
 
 Except for the drag feature, everything else is controlled using CSS. The position and shape of the arrow, the distance calculation, collision/proximity detection, etc. I know it’s hard to believe, but CSS has evolved a lot to make this possible!
 
+::: info Article Series
+
+```component VPCard
+{
+  "title": "Two Circles, One Arrow, and Anchor Positioning",
+  "desc": "Drawing an line with arrows pointing to the center of two arbitrary elements measuring and displaying the distance between them doesn't seem like it would be possible in CSS alone... but... ",
+  "link": "/blog.master.dev/two-circles-one-arrow-and-anchor-positioning.md",
+  "logo": "https://blog.master.dev/favicon.ico",
+  "background": "rgba(188,75,52,0.2)"
+}
+```
+
+```component VPCard
+{
+  "title": "Mastering CSS Shapes with border-shape for Dynamic Designs",
+  "desc": "Explore dynamic CSS connections with border-shape in this tutorial, enhancing your designs with stylish curves and interactive shapes.",
+  "link": "/blog.master.dev/two-circles-one-connection-and-border-shape.md",
+  "logo": "https://master.dev/favicon.ico",
+  "background": "rgba(188,75,52,0.2)"
+}
+```
+
+```component VPCard
+{
+  "title": "Creating Diagrams and Graphs Using Modern CSS",
+  "desc": "The final part of the connectors series: dynamic connections that pick the closest sides, static connections that always leave from the same edge, and some bendy, zig-zag, and spring connectors, all built with anchor positioning, border-shape, shape(), and if().",
+  "link": "/blog.master.dev/creating-diagrams-and-graphs-using-modern-css.md",
+  "logo": "https://blog.master.dev/favicon.ico",
+  "background": "rgba(188,75,52,0.2)"
+}
+```
+
+:::
+
 ---
 
 ## “Why CSS?!”
@@ -577,6 +611,40 @@ The implementation is, of course, tailored to a particular HTML structure, and w
 ## Conclusion
 
 It was too much for CSS, right? I agree, and again, the main goal was not to create those demos and use them everywhere. It was more about the features and tricks we have learned that will be useful in other situations. We covered a lot of anchor positioning stuff, container queries, `if()` conditions, various calculations, `attr()`, etc.
+
+::: info Article Series
+
+```component VPCard
+{
+  "title": "Two Circles, One Arrow, and Anchor Positioning",
+  "desc": "Drawing an line with arrows pointing to the center of two arbitrary elements measuring and displaying the distance between them doesn't seem like it would be possible in CSS alone... but... ",
+  "link": "/blog.master.dev/two-circles-one-arrow-and-anchor-positioning.md",
+  "logo": "https://blog.master.dev/favicon.ico",
+  "background": "rgba(188,75,52,0.2)"
+}
+```
+
+```component VPCard
+{
+  "title": "Mastering CSS Shapes with border-shape for Dynamic Designs",
+  "desc": "Explore dynamic CSS connections with border-shape in this tutorial, enhancing your designs with stylish curves and interactive shapes.",
+  "link": "/blog.master.dev/two-circles-one-connection-and-border-shape.md",
+  "logo": "https://master.dev/favicon.ico",
+  "background": "rgba(188,75,52,0.2)"
+}
+```
+
+```component VPCard
+{
+  "title": "Creating Diagrams and Graphs Using Modern CSS",
+  "desc": "The final part of the connectors series: dynamic connections that pick the closest sides, static connections that always leave from the same edge, and some bendy, zig-zag, and spring connectors, all built with anchor positioning, border-shape, shape(), and if().",
+  "link": "/blog.master.dev/creating-diagrams-and-graphs-using-modern-css.md",
+  "logo": "https://blog.master.dev/favicon.ico",
+  "background": "rgba(188,75,52,0.2)"
+}
+```
+
+:::
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard
