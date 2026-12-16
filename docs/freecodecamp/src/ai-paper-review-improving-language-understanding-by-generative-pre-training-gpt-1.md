@@ -262,21 +262,21 @@ In my view, this is the moment where things really changed. What started here wi
   logo="https://github.githubassets.com/favicons/favicon-dark.svg"
   preview="https://opengraph.githubassets.com/fdfc1f620539855c2fb8ffb3c0a6cf9a996caac23110da9035eeb5ff4bfa22dc/MOHAMMEDFAHD/Pytorch-Collections"/>
 
-<PDF url="https://arxiv.org/pdf/1301.3781"/>
+<PDFViewer url="https://arxiv.org/pdf/1301.3781"/>
 
-<PDF url="https://aclanthology.org/D14-1162.pdf"/>
+<PDFViewer url="https://aclanthology.org/D14-1162.pdf"/>
 
-<PDF url="https://arxiv.org/pdf/1706.03762"/>
+<PDFViewer url="https://arxiv.org/pdf/1706.03762"/>
 
-<PDF url="https://arxiv.org/pdf/1511.01432"/>
+<PDFViewer url="https://arxiv.org/pdf/1511.01432"/>
 
-<PDF url="https://arxiv.org/pdf/1801.06146"/>
+<PDFViewer url="https://arxiv.org/pdf/1801.06146"/>
 
-<PDF url="https://aclanthology.org/P17-1194.pdf"/>
+<PDFViewer url="https://aclanthology.org/P17-1194.pdf"/>
 
-<PDF url="https://arxiv.org/pdf/1506.06726"/>
+<PDFViewer url="https://arxiv.org/pdf/1506.06726"/>
 
-<PDF url="https://arxiv.org/pdf/1705.02364"/>
+<PDFViewer url="https://arxiv.org/pdf/1705.02364"/>
 
 :::
 

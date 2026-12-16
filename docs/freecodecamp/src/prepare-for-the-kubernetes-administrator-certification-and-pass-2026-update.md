@@ -62,7 +62,7 @@ You can watch the course on [<VPIcon icon="fa-brands fa-youtube"/>the freeCodeCa
 
 This course was made possible by a grant from Linux Foundation. Use code FREECODECAMP to get 30% off training, certifications, and bundles from Linux Foundation.
 
-<VidStack src="youtube/l57xKN6OBhY" />
+<YouTubeEmbed src="https://youtu.be/l57xKN6OBhY" />
 
 There are many demos in the course using Kubernetes. Below you can find all the commands used in the course so it is easier for you to follow along on your local machine.
 

@@ -58,11 +58,11 @@ I am constantly impressed what a docker-compose up gets you now. Networks and Vo
 
 I wanted to share with you how you can also use this functionality, so naturally, I turned it into a video. Using the [example voting app (<VPIcon icon="iconfont icon-github"/>`docker/example-voting-app`)](https://github.com/docker/example-voting-app) we built for DockerCon EU 2015, here is a walk through of how it works:
 
-<VidStack src="youtube/rFQqiuFIjms" />
+<YouTubeEmbed src="https://youtu.be/rFQqiuFIjms" />
 
 And if you want more info on the Docker Compose v2 file format, check out my earlier video:
 
-<VidStack src="youtube/EReEOMS7gsk" />
+<YouTubeEmbed src="https://youtu.be/EReEOMS7gsk" />
 
 ::: info Look fun? Give it a try and share your experience with us:
 

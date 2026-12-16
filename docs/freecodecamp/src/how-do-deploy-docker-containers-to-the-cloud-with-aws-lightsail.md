@@ -124,7 +124,7 @@ Keep in mind that having an AWS account is free if you don’t use any services.
 
 To create an AWS account you can follow the steps in this video:
 
-<VidStack src="youtube/9_wo0FHtVmY" />
+<YouTubeEmbed src="https://youtu.be/9_wo0FHtVmY" />
 
 ### Step 2 - Create your container service
 
@@ -182,7 +182,7 @@ In addition, if you need a domain for your application, you can get one from the
 
 If you want to watch this blog post as a video you can check it out here where we do the same together. [<VPIcon icon="fa-brands fa-youtube"/>This video is also available in Spanish if you prefer](https://youtu.be/V-C_ZJi6-o0&t=432s).
 
-<VidStack src="youtube/V-C_ZJi6-o0" />
+<YouTubeEmbed src="https://youtu.be/V-C_ZJi6-o0" />
 
 **Thanks for reading.**
 

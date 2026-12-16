@@ -117,7 +117,7 @@ Whether you’re just starting out or looking to advance your career, this cours
 
 Watch the [<VPIcon icon="fa-brands fa-youtube"/>full course on the freeCodeCamp.org YouTube channel](https://youtu.be/GAdgTK2Esn4) and begin your journey into cloud data analytics (10-hour watch).
 
-<VidStack src="youtube/GAdgTK2Esn4" />
+<YouTubeEmbed src="https://youtu.be/GAdgTK2Esn4" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

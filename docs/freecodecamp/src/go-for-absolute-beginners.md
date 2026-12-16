@@ -69,5 +69,5 @@ By following this course, you'll not only learn the ins and outs of Go but also 
 
 Watch the full course on [<VPIcon icon="fa-brands fa-youtube"/>the freeCodeCamp.org YouTube channel](https://youtu.be/akosxcqJorU) (5-hour watch).
 
-<VidStack src="youtube/akosxcqJorU" />
+<YouTubeEmbed src="https://youtu.be/akosxcqJorU" />
 

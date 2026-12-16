@@ -71,7 +71,7 @@ By the end of the project, you will have constructed two complete 3D scenes and 
 
 Watch the full course on [<VPIcon icon="fa-brands fa-youtube"/>the freeCodeCamp.org YouTube channel](https://youtu.be/ozWrlHQGuvI) (5-hour watch).
 
-<VidStack src="youtube/ozWrlHQGuvI" />
+<YouTubeEmbed src="https://youtu.be/ozWrlHQGuvI" />
 
 ::: info
 

@@ -105,7 +105,7 @@ That move, where you meet an input you can’t fully resolve and fill the gap wi
 
 All images in this post were created by me, and included in [<VPIcon icon="fa-brands fa-youtube"/>my talk](https://youtu.be/vneV9NIHs44).
 
-<VidStack src="youtube/vneV9NIHs44" />
+<YouTubeEmbed src="https://youtu.be/vneV9NIHs44" />
 
 :::
 

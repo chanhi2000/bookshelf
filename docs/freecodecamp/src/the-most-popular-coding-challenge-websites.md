@@ -62,7 +62,7 @@ Most importantly, solving problems in an efficient manner can make you much more
 
 You can watch this complete video on YouTube as well if you like 🎥
 
-<VidStack src="youtube/45wrQ-RAefI" />
+<YouTubeEmbed src="https://youtu.be/45wrQ-RAefI" />
 
 :::
 

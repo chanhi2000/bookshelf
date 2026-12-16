@@ -169,7 +169,7 @@ Here are all the sections in this massive course:
 
 Watch the course on [<VPIcon icon="fa-brands fa-youtube"/>the freeCodeCamp.org YouTube channel](https://youtu.be/SqQUQHdYWyc) (24-hour watch).
 
-<VidStack src="youtube/SqQUQHdYWyc" />
+<YouTubeEmbed src="https://youtu.be/SqQUQHdYWyc" />
 
 ::: info Course Material(s)
 

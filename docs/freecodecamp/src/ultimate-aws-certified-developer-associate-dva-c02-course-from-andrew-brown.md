@@ -183,5 +183,5 @@ Available for free on the freeCodeCamp.org YouTube channel, making hieducation a
 
 Head over to [<VPIcon icon="fa-brands fa-youtube"/>the freeCodeCamp.org YouTube channel](https://youtu.be/TTcyhhH2FWE) and start learning today (81-hour watch).
 
-<VidStack src="youtube/TTcyhhH2FWE" />
+<YouTubeEmbed src="https://youtu.be/TTcyhhH2FWE" />
 

@@ -45,7 +45,7 @@ cover: https://i.ytimg.com/vi/rCx4SCd4N-s/maxresdefault.jpg
 
 ```component VPCard
 {
-  "title": Azure > Article(s)",
+  "title": "Azure > Article(s)",
   "desc": "Article(s)",
   "link": "/devops/azure/articles/README.md",
   "logo": "/images/ico-wind.svg",
@@ -91,7 +91,7 @@ In this course, you will learn:
 
 Watch the full course on the [<VPIcon icon="fa-brands fa-youtube"/>freeCodeCamp.org YouTube channel](https://youtu.be/rCx4SCd4N-s) (4.5-hour watch).
 
-<VidStack src="youtube/rCx4SCd4N-s" />
+<YouTubeEmbed src="https://youtu.be/rCx4SCd4N-s" />
 
 ::: info
 

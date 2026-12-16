@@ -57,7 +57,7 @@ This a free and open text-based handbook. If you want to get started, just scrol
 1. Try the interactive version of this [<VPIcon icon="fas fa-globe"/>SQL course](https://boot.dev/learn/learn-gsql) on [<VPIcon icon="fas fa-globe"/>Boot.dev](https://boot.dev/), complete with coding challenges and projects
 2. Watch the video walkthrough of this course on FreeCodeCamp's YouTube channel (embedded below):
 
-<VidStack src="youtube/KBDSJU3cGkc" />
+<YouTubeEmbed src="https://youtu.be/KBDSJU3cGkc" />
 
 ---
 

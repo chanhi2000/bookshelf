@@ -255,7 +255,7 @@ Progressive disclosure works beautifully for multi‑step forms and decision flo
 
 Organising actions into meaningful clusters helps users process information faster. For example, placing “Edit” and “Delete” together leverages natural mental grouping.
 
-<VidStack src="youtube/mbYIfRxSkHs" />
+<YouTubeEmbed src="https://youtu.be/mbYIfRxSkHs" />
 
 > Video 2.0: Video description of Progressive Disclosure.
 
@@ -402,7 +402,7 @@ This principle describes the mind's tendency to separate an object (the figure) 
 
 When a user clicks "Login" on a modal/lightbox, the background site often dims (the "Ground") while the login box stays bright and centered (the "Figure"). This immediate depth change tells the user exactly where their attention belongs.
 
-<VidStack src="youtube/UCdjymjASOU" />
+<YouTubeEmbed src="https://youtu.be/UCdjymjASOU" />
 
 > *Video 3.5.0 Video description of Figure/Ground (Gestalt Principle)*
 
@@ -416,11 +416,11 @@ Elements that move in the same direction are perceived as more related than elem
 
 For example, when you click a FAQ header and five sub-items slide down at the exact same speed and direction, the "Common Fate" tells the user that all those items belong to that specific category. If they flew in from different directions, the relationship would be lost.
 
-<VidStack src="youtube/T10xmlne6E4" />
+<YouTubeEmbed src="https://youtu.be/T10xmlne6E4" />
 
 *Video 3.6.1 Video description of common fate (Gestalt Principle)*
 
-<VidStack src="youtube/5FncGLRy0bM" />
+<YouTubeEmbed src="https://youtu.be/5FncGLRy0bM" />
 
 *Video 3.6.2 Video description of common fate (Gestalt Principle)*
 
@@ -660,7 +660,7 @@ Messages like “8 of 10 lessons completed — almost there” or “3 km done, 
 
 Progressive steppers paired with strong visual feedback create interfaces that feel encouraging, structured, and motivating — dramatically improving completion rates.
 
-<VidStack src="youtube/-mDuFB3W2bg" />
+<YouTubeEmbed src="https://youtu.be/-mDuFB3W2bg" />
 
 > *Video 8.0 : Video illustrating goal gradient*
 

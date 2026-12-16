@@ -90,7 +90,7 @@ Taught by cybersecurity instructor Declan Middleton, this 2.5 hour crash course 
 
 Watch the full tutorial on the [<VPIcon icon="fa-brands fa-youtube"/>freeCodeCamp.org YouTube channel](https://youtu.be/cqfl38Ip1ho) to set up your isolated lab and practice ethical hacking techniques from scratch (3-hour watch).
 
-<VidStack src="youtube/cqfl38Ip1ho" />
+<YouTubeEmbed src="https://youtu.be/cqfl38Ip1ho" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

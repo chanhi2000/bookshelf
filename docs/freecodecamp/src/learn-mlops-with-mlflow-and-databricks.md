@@ -99,7 +99,7 @@ This course also covers LLM ops. You will discover how to use the prompt registr
 
 Watch the [<VPIcon icon="fa-brands fa-youtube"/>full course over at freeCodeCamp.org to start](https://youtu.be/tVskbekONlw) building production-ready ML systems today (5-hour watch).
 
-<VidStack src="youtube/tVskbekONlw" />
+<YouTubeEmbed src="https://youtu.be/tVskbekONlw" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

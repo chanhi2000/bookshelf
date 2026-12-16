@@ -5,6 +5,8 @@ const Y2026: SidebarYeargroupTemplate = {
   collapsible: true,
   children: [
     // END: 2026
+    "versioning-sqlite-schemas-in-cloudflare-durable-objects", // 2026-12-18
+    "overshooting-linear", // 2026-12-16
     "key-value-storage-in-cloudflare-workers", // 2026-12-14
     "swipeable-cards-step-by-step", // 2026-12-11
     "5-cool-css-features-that-turned-baseline-in-2026", // 2026-12-09
@@ -520,6 +522,7 @@ export const template: SidebarInfoTemplate = {
       "zod-typescript-schema-validation-made-easy", // 2026-01-16
       "fun-with-typescript-generics", // 2026-02-13
       "building-a-reliable-postgresql-queue-concurrency-crashes-retries-and-scale", // 2026-09-09
+      "versioning-sqlite-schemas-in-cloudflare-durable-objects", // 2026-12-18
       // END: 2026ts
       // END: ts
     ]],[
@@ -958,6 +961,7 @@ export const template: SidebarInfoTemplate = {
       "making-the-most-of-vercels-ai-sdk-with-cloudflare-durable-objects", // 2026-09-28
       "tips-and-tricks-for-using-tanstack-start-with-cloudflare-durable-objects", // 2026-10-12
       "key-value-storage-in-cloudflare-workers", // 2026-12-14
+      "versioning-sqlite-schemas-in-cloudflare-durable-objects", // 2026-12-18
       // END: 2026cloudflare
       // END: cloudflare
     ]],[
@@ -1042,6 +1046,7 @@ export const template: SidebarInfoTemplate = {
     ]],[
     "sqlite", [
       "durable-objects-on-cloudflare", // 2026-07-20
+      "versioning-sqlite-schemas-in-cloudflare-durable-objects", // 2026-12-18
       // END: 2026sqlite
       // END: sqlite
     ]],[

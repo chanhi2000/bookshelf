@@ -80,7 +80,7 @@ This comprehensive video course is designed for all levels, whether you're just 
 
 By the end of this course, you'll not only have a unique developer portfolio but also a solid understanding of game development with Kaboom.js. Watch the full course on [<VPIcon icon="fa-brands fa-youtube"/>the freeCodeCamp.org YouTube channel](https://youtu.be/wy_fSStEgMs) (2-hour watch).
 
-<VidStack src="youtube/wy_fSStEgMs" />
+<YouTubeEmbed src="https://youtu.be/wy_fSStEgMs" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

@@ -701,7 +701,7 @@ val scanSettings = ScanSettings.Builder()
     .build()
 ```
 
-When you use a report delay, your onScanResult callback will be replaced by onBatchScanResults, which gives you a List<ScanResult>.
+When you use a report delay, your onScanResult callback will be replaced by onBatchScanResults, which gives you a `List<ScanResult>`.
 
 ```kotlin
 private val scanCallback = object : ScanCallback() {

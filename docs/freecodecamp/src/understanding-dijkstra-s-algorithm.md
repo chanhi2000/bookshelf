@@ -84,7 +84,7 @@ Finally, you will put theory into practice with a complete Python implementation
 
 You can watch the [<VPIcon icon="fa-brands fa-youtube"/>full video on the YouTube channel](https://youtu.be/n1VUnHD62r0) (22-minute watch).
 
-<VidStack src="youtube/n1VUnHD62r0" />
+<YouTubeEmbed src="https://youtu.be/n1VUnHD62r0" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

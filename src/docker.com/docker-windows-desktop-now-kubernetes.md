@@ -135,7 +135,7 @@ If you are new to Kubernetes and looking for some introductory exercises to try,
 - The [<VPIcon icon="fa-brands fa-docker"/>Docker for Windows Desktop with Kubernetes](https://docs.docker.com/docker-for-windows/kubernetes/) page has instructions for getting an example app up and running
 - Follow along with Docker Developer Advocate [Elton Stoneman (<VPIcon icon="fa-brands fa-x-twitter"/>`EltonStoneman`)](https://twitter.com/EltonStoneman) during his short [<VPIcon icon="fa-brands fa-youtube"/>video](https://youtu.be/jWupQjdjLN0), demonstrating activating Kubernetes and deploying an application using both Docker compose and a Kubernetes manifest. (Note: the video shows Docker for Mac but the application works exactly the same in this beta of Docker for Windows…the power of Docker containers in action!)
 
-<VidStack src="youtube/jWupQjdjLN0" />
+<YouTubeEmbed src="https://youtu.be/jWupQjdjLN0" />
 
 ---
 

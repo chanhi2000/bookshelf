@@ -82,7 +82,7 @@ The course demonstrates how to organize your code with a modular design using ma
 
 Watch the full course on [<VPIcon icon="fa-brands fa-youtube"/>the freeCodeCamp.org YouTube channel](https://youtu.be/mvleESOUTRw) (2-hour watch).
 
-<VidStack src="youtube/mvleESOUTRw" />
+<YouTubeEmbed src="https://youtu.be/mvleESOUTRw" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

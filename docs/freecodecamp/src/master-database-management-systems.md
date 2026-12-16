@@ -84,7 +84,7 @@ Whether you’re studying for a university exam, aiming to ace a technical inter
 
 Watch the full course on [<VPIcon icon="fa-brands fa-youtube"/>the freeCodeCamp.org YouTube channel](https://youtu.be/NdeeSEknp58) (9-hour watch).
 
-<VidStack src="youtube/NdeeSEknp58" />
+<YouTubeEmbed src="https://youtu.be/NdeeSEknp58" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

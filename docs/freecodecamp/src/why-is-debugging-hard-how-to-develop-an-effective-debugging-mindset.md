@@ -86,7 +86,7 @@ But it will enable you to think things through when things break.
 
 Alongside this article, I’m also creating a free YouTube course called “[<VPIcon icon="fa-brands fa-youtube"/>Thinking in Debugging](https://youtube.com/playlist?list=PLIJrr73KDmRwT8Msc4H3_CP5Tf8MqqqVZ)”. It’s a practical series on how professional developers approach debugging in JavaScript, React, CSS, and real-world frontend systems. Here is the first session from the course:
 
-<VidStack src="youtube/CnQ2WN601b4" />
+<YouTubeEmbed src="https://youtu.be/CnQ2WN601b4" />
 
 In modern software development, writing code gets you started. But debugging is what makes you reliable. Reliability is the most important trait both an engineer and a product must have.
 

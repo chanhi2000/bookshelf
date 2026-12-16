@@ -191,5 +191,5 @@ Here are two popular solutions for running **background tasks** that I worked wi
 
 I also have an example of [<VPIcon icon="fa-brands fa-youtube"/>using Quartz for processing Outbox messages](https://youtu.be/XALvnX7MPeo) on my YouTube channel that you can take a look at.
 
-<VidStack src="youtube/XALvnX7MPeo" />
+<YouTubeEmbed src="https://youtu.be/XALvnX7MPeo" />
 

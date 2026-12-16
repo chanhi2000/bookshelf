@@ -72,7 +72,7 @@ The slides are [<VPIcon icon="fas fa-globe"/>up on slidr.io](https://slidr.io/br
 
 The talk was recorded and is embedded below. The recording might be of more help, as the slides themselves lack some explanation and supporting animations to tell the whole story.
 
-<VidStack src="youtube/zEPXyqj7pEA" />
+<YouTubeEmbed src="https://youtu.be/zEPXyqj7pEA" />
 
 ::: info ☝️
 

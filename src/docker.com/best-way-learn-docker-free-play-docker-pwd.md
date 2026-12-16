@@ -58,7 +58,7 @@ PWD is a Docker playground which allows users to run Docker commands in a matter
 
 In case you missed it, Marcos and Jonathan presented PWD during the last DockerCon Moby Cool Hack session. Watch the video below for a deep dive into the infrastructure and roadmaps.
 
-<VidStack src="youtube/h2VTE9WnZs" />
+<YouTubeEmbed src="https://youtu.be/h2VTE9WnZs" />
 
 Over the past few months, the Docker team has been working closely with Marcos, Jonathan and other active members of the Docker community to add new features to the project and Docker labs to the training section.
 

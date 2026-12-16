@@ -79,7 +79,7 @@ Here are the main topics covered in this course:
 
 You can watch the full course now [<VPIcon icon="fa-brands fa-youtube"/>on the freeCodeCamp.org YouTube channel](https://youtu.be/R8h_gpSpEVU) (7-hour watch).
 
-<VidStack src="youtube/R8h_gpSpEVU" />
+<YouTubeEmbed src="https://youtu.be/R8h_gpSpEVU" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

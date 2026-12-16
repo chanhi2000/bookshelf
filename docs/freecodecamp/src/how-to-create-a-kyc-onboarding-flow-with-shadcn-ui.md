@@ -134,7 +134,7 @@ This matters here specifically, since there are now several shadcn-style compone
 
 The Shadcn Components library publishes an MCP server for its free set, connected to v0 by following its [<VPIcon icon="iconfont icon-shadcn"/>getting started guide](https://shadcnspace.com/docs/getting-started/mcp-server-docs). The video below covers the connection step by step. The same generated output can also be copied into Lovable or Bolt through their copy prompt feature, so the workflow isn't locked to one AI builder.
 
-<VidStack src="youtube/ymTlzbkvvPk" />
+<YouTubeEmbed src="https://youtu.be/ymTlzbkvvPk" />
 
 The prompt used to scaffold this flow looked like this:
 

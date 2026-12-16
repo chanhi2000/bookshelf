@@ -68,4 +68,4 @@ Additional topics covered in the course include customizing the tray and menu ba
 
 If you're looking to take your web development skills to the desktop, this course is the perfect opportunity to learn how to harness Electron, React, and TypeScript. Watch the full course [<VPIcon icon="fa-brands fa-youtube"/>on the freeCodeCamp.org YouTube channel](https://youtu.be/fP-371MN0Ck) (4-hour watch).
 
-<VidStack src="youtube/fP-371MN0Ck" />
+<YouTubeEmbed src="https://youtu.be/fP-371MN0Ck" />

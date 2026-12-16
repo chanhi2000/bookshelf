@@ -208,7 +208,7 @@ Microservices is an architecture that is more complex to set up and manage, whic
 
 If you'd like to know more about microservices, [<VPIcon icon="fa-brands fa-youtube"/>here's a very nice explanation](https://youtu.be/CdBtNQZH8a4).
 
-<VidStack src="youtube/CdBtNQZH8a4" />
+<YouTubeEmbed src="https://youtu.be/CdBtNQZH8a4" />
 
 #### What is back-end for front-end (BFF)?
 
@@ -222,7 +222,7 @@ The benefit of the BFF pattern is that we get the benefits of the microservices 
 
 Here's a [video explaining the BFF pattern](https://youtu.be/SSo-z16wEnc) if you'd like to know more about it.
 
-<VidStack src="youtube/SSo-z16wEnc" />
+<YouTubeEmbed src="https://youtu.be/SSo-z16wEnc" />
 
 #### How to use load balancers and horizontal scaling
 
@@ -257,11 +257,11 @@ So after implementing a load balancer, horizontal scaling and DB replication, ou
 
 Here's [<VPIcon icon="fa-brands fa-youtube"/>an awesome video explanation of load balancers](https://youtu.be/sCR3SAVdyCc) if you're interested in knowing more.
 
-<VidStack src="youtube/sCR3SAVdyCc" />
+<YouTubeEmbed src="https://youtu.be/sCR3SAVdyCc" />
 
 Side comment: when we talk about microservices, load balancers, and scaling we're likely always talking about back-end apps. For front-end apps, they're mostly always developed as monoliths, though there's also a weird interesting thing called [<VPIcon icon="fa-brands fa-youtube"/>micro-frontends](https://youtu.be/w58aZjACETQ) as well.🧐
 
-<VidStack src="youtube/w58aZjACETQ" />
+<YouTubeEmbed src="https://youtu.be/w58aZjACETQ" />
 
 ---
 
@@ -335,7 +335,7 @@ As a costumer, you pay only for the amount of times the function gets executed a
 
 If you'd like to learn more, here's an [<VPIcon icon="fa-brands fa-youtube"/>explanation of the serverless pattern.](https://youtu.be/vxJobGtqKVM)
 
-<VidStack src="youtube/vxJobGtqKVM" />
+<YouTubeEmbed src="https://youtu.be/vxJobGtqKVM" />
 
 #### Lots of other services
 
@@ -829,7 +829,7 @@ As always, I hope you enjoyed the handbook and learned something new. If you wan
 
 And [<VPIcon icon="fa-brands fa-youtube"/>here's a little goodbye song](https://youtu.be/PDilu87kQCk) for you, cause... why not? 🤷‍♂️
 
-<VidStack src="youtube/PDilu87kQCk" />
+<YouTubeEmbed src="https://youtu.be/PDilu87kQCk" />
 
 ![](https://freecodecamp.org/news/content/images/2022/07/7zSe.gif)
 

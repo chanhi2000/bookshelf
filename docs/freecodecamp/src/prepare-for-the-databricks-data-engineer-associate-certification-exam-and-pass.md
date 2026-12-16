@@ -88,7 +88,7 @@ Course topics include:
 
 Watch the full course on [<VPIcon icon="fa-brands fa-youtube"/>the freeCodeCamp.org YouTube channel](https://youtu.be/0Hd5vYqin7w) (7.5-hour watch).
 
-<VidStack src="youtube/0Hd5vYqin7w" />
+<YouTubeEmbed src="https://youtu.be/0Hd5vYqin7w" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

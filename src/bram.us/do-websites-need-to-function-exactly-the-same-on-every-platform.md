@@ -66,7 +66,7 @@ Thankfully, the web community eventually came to its senses by embracing [<VPIco
 
 The site was featured in quite a lot of conference talks, such as [<VPIcon icon="fas fa-globe"/>Jeremy Keith](https://adactio.com/)’s talk from [<VPIcon icon="fas fa-globe"/>border:none 2013](https://border-none.net/2013/) *(at the 39:18 mark)*:
 
-<VidStack src="youtube/1dxlVt7MJdc" />
+<YouTubeEmbed src="https://youtu.be/1dxlVt7MJdc" />
 
 ::: *From Youtube* (<VPIcon icon="fa-brands fa-youtube"/><code>@btconf</code>)
 

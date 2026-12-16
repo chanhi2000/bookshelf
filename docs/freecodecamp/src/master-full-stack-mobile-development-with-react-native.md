@@ -85,7 +85,7 @@ Styling your mobile application is streamlined in this course, as it walks you t
 
 You can watch the full course on the [<FontIcon icon="fa-brands fa-youtube"/>freeCodeCamp.org YouTube channel (4-hour watch)](https://youtu.be/4GtVeULrNks).
 
-<VidStack src="youtube/4GtVeULrNks" />
+<YouTubeEmbed src="https://youtu.be/4GtVeULrNks" />
 
 ::: info
 

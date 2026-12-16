@@ -82,5 +82,5 @@ This course provides a hands-on learning experience. By following along with the
 
 Whether you're looking to enhance your competition skills or gain practical data science experience, our course offers the guidance and insights you need. Watch the full course on [<VPIcon icon="fa-brands fa-youtube"/>the freeCodeCamp.org YouTube channel](https://youtu.be/BV03sQ0srcU) (2-hour watch).
 
-<VidStack src="youtube/BV03sQ0srcU" />
+<YouTubeEmbed src="https://youtu.be/BV03sQ0srcU" />
 

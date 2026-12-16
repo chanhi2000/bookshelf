@@ -64,7 +64,7 @@ In this post, we are going to take a look on how to add CSS styling to React Com
 
 ## Tutorial
 
-<VidStack src="youtube/Uo3PFfjgoXo" />
+<YouTubeEmbed src="https://youtu.be/Uo3PFfjgoXo" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

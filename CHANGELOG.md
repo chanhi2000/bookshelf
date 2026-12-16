@@ -5,8 +5,9 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](http://keepachangelog.com)
 and this project adheres to [Semantic Versioning](http://semver.org).
 
+- [v0.2.44: 2026-12-20][v0.2.44]: 컨텐츠 추가
 - [v0.2.43: 2026-12-16][v0.2.43]: 컨텐츠 추가
-- [v0.2.43: 2026-11-18][v0.2.43]: 컨텐츠 추가
+- [v0.2.42: 2026-11-18][v0.2.42]: 컨텐츠 추가
 - [v0.2.41: 2026-10-25][v0.2.41]: 컨텐츠 추가
 - [v0.2.40: 2026-10-11][v0.2.40]: 컨텐츠 추가
 - [v0.2.39: 2026-10-06][v0.2.39]: 컨텐츠 추가
@@ -189,5 +190,6 @@ and this project adheres to [Semantic Versioning](http://semver.org).
 [v0.2.39]: https://github.com/chanhi2000/bookshelf/compare/v0.2.38...v0.2.39
 [v0.2.40]: https://github.com/chanhi2000/bookshelf/compare/v0.2.39...v0.2.40
 [v0.2.41]: https://github.com/chanhi2000/bookshelf/compare/v0.2.40...v0.2.41
-[v0.2.43]: https://github.com/chanhi2000/bookshelf/compare/v0.2.41...v0.2.43
-[v0.2.43]: https://github.com/chanhi2000/bookshelf/compare/v0.2.43...v0.2.43
+[v0.2.42]: https://github.com/chanhi2000/bookshelf/compare/v0.2.41...v0.2.42
+[v0.2.43]: https://github.com/chanhi2000/bookshelf/compare/v0.2.42...v0.2.43
+[v0.2.44]: https://github.com/chanhi2000/bookshelf/compare/v0.2.43...v0.2.44

@@ -83,7 +83,7 @@ This course teaches the answers to all these questions:
 
 You can watch the course below or on [<VPIcon icon="fa-brands fa-youtube"/>the freeCodeCamp.org YouTube channel](https://youtu.be/zOjov-2OZ0E).
 
-<VidStack src="youtube/zOjov-2OZ0E" />
+<YouTubeEmbed src="https://youtu.be/zOjov-2OZ0E" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

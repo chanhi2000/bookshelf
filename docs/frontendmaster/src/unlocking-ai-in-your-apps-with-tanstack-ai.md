@@ -89,7 +89,7 @@ All code samples from both parts are in [this repo (<VPIcon icon="iconfont icon-
   "title": "Getting Started with TanStack AI: Setup and Basics",
   "desc": "Discover TanStack AI, an innovative ecosystem for integrating AI in apps, covering setup, AI requests, streaming, and persistence.",
   "link": "/blog.master.dev/unlocking-ai-in-your-apps-with-tanstack-ai.md",
-  "logo": "https://master.dev/favicon.ico",
+  "logo": "https://blog.master.dev/favicon.ico",
   "background": "rgba(188,75,52,0.2)"
 }
 ```
@@ -99,7 +99,7 @@ All code samples from both parts are in [this repo (<VPIcon icon="iconfont icon-
   "title": "Exploring Structured Output in TanStack AI: Streaming Guide",
   "desc": "Discover structured output and streaming with TanStack AI. Learn to enhance AI responses for workout generation in this insightful guide.",
   "link": "/blog.master.dev/structured-output-with-tanstack-ai.md",
-  "logo": "https://master.dev/favicon.ico",
+  "logo": "https://blog.master.dev/favicon.ico",
   "background": "rgba(188,75,52,0.2)"
 }
 ```
@@ -534,7 +534,7 @@ Stay tuned for part two, where we’ll dive into structured output, and future p
   "title": "Getting Started with TanStack AI: Setup and Basics",
   "desc": "Discover TanStack AI, an innovative ecosystem for integrating AI in apps, covering setup, AI requests, streaming, and persistence.",
   "link": "/blog.master.dev/unlocking-ai-in-your-apps-with-tanstack-ai.md",
-  "logo": "https://master.dev/favicon.ico",
+  "logo": "https://blog.master.dev/favicon.ico",
   "background": "rgba(188,75,52,0.2)"
 }
 ```
@@ -544,7 +544,7 @@ Stay tuned for part two, where we’ll dive into structured output, and future p
   "title": "Exploring Structured Output in TanStack AI: Streaming Guide",
   "desc": "Discover structured output and streaming with TanStack AI. Learn to enhance AI responses for workout generation in this insightful guide.",
   "link": "/blog.master.dev/structured-output-with-tanstack-ai.md",
-  "logo": "https://master.dev/favicon.ico",
+  "logo": "https://blog.master.dev/favicon.ico",
   "background": "rgba(188,75,52,0.2)"
 }
 ```
@@ -566,7 +566,7 @@ Stay tuned for part two, where we’ll dive into structured output, and future p
   "title": "Exploring Structured Output in TanStack AI: Streaming Guide",
   "desc": "Discover structured output and streaming with TanStack AI. Learn to enhance AI responses for workout generation in this insightful guide.",
   "link": "/blog.master.dev/structured-output-with-tanstack-ai.md",
-  "logo": "https://master.dev/favicon.ico",
+  "logo": "https://blog.master.dev/favicon.ico",
   "background": "rgba(188,75,52,0.2)"
 }
 ```
@@ -597,7 +597,7 @@ Stay tuned for part two, where we’ll dive into structured output, and future p
   "title": "Getting Started with TanStack AI: Setup and Basics",
   "desc": "Discover TanStack AI, an innovative ecosystem for integrating AI in apps, covering setup, AI requests, streaming, and persistence.",
   "link": "https://chanhi2000.github.io/bookshelf/blog.master.dev/unlocking-ai-in-your-apps-with-tanstack-ai.html",
-  "logo": "https://master.dev/favicon.ico",
+  "logo": "https://blog.master.dev/favicon.ico",
   "background": "rgba(188,75,52,0.2)"
 }
 ```

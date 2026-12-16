@@ -63,7 +63,7 @@ Browser Support
 :::
 <!-- TODO: baseline -->
 
-<VidStack src="youtube/oDcb3fvtETs" />
+<YouTubeEmbed src="https://youtu.be/oDcb3fvtETs" />
 
 ---
 

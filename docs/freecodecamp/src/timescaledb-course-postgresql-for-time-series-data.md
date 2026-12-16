@@ -89,7 +89,7 @@ The course walks you through building two complete, production-ready projects fr
 
 Watch the full TimescaleDB Course on [<VPIcon icon="fa-brands fa-youtube"/>the freeCodeCamp.org YouTube channel](https://youtu.be/gYTA8nQN030) (4-hour watch).
 
-<VidStack src="youtube/gYTA8nQN030" />
+<YouTubeEmbed src="https://youtu.be/gYTA8nQN030" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

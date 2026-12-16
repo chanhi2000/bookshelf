@@ -75,7 +75,7 @@ In case you didn’t know, Arch Linux introduced a guided installer in 2021 (a m
 
 The video below demonstrates the use of archinstall guided installation:
 
-<VidStack src="youtube/WksxVLrALhg" />
+<YouTubeEmbed src="https://youtu.be/WksxVLrALhg" />
 
 In this tutorial, we focus on configuring things ourselves, **without the need of archinstaller**. It is potentially more time-consuming, and if you are new to Arch Linux, you might want to refer to our separate tutorial, where we use the [guided installer to install Arch Linux using VirtualBox](/itsfoss.com/install-arch-linux-virtualbox.md).
 

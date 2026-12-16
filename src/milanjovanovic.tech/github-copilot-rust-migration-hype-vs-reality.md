@@ -79,7 +79,7 @@ That's how [GitHub promoted it on X (<VPIcon icon="fa-brands fa-x-twitter"/>`git
 
 The headline is true in a narrow sense. But Stephen Toub's full write-up, [<VPIcon icon="iconfont icon-github"/>Migrating the GitHub Copilot runtime to Rust, using Copilot](https://github.blog/ai-and-ml/generative-ai/migrating-the-github-copilot-runtime-to-rust-using-copilot/), tells a more interesting story. In this issue, I want to unpack why they didn't choose .NET, how they ported it, what the performance numbers mean, and who did the work.
 
-<VidStack src="youtube/dN11EApmfkM" />
+<YouTubeEmbed src="https://youtu.be/dN11EApmfkM" />
 
 ---
 

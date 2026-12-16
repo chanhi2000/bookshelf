@@ -72,7 +72,7 @@ Whether you're preparing for a job interview, working on a data science project,
 
 You can watch the full course for free on the [<VPIcon icon="fa-brands fa-youtube"/>freeCodeCamp.org YouTube channel](https://youtu.be/PcbuKRNtCUc) (27-minute watch).
 
-<VidStack src="youtube/PcbuKRNtCUc" />
+<YouTubeEmbed src="https://youtu.be/PcbuKRNtCUc" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

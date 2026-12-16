@@ -90,7 +90,7 @@ It may sound like a difficult task, but a new powerful feature will make it stra
   "title": "Mastering CSS Shapes with border-shape for Dynamic Designs",
   "desc": "Explore dynamic CSS connections with border-shape in this tutorial, enhancing your designs with stylish curves and interactive shapes.",
   "link": "/blog.master.dev/two-circles-one-connection-and-border-shape.md",
-  "logo": "https://master.dev/favicon.ico",
+  "logo": "https://blog.master.dev/favicon.ico",
   "background": "rgba(188,75,52,0.2)"
 }
 ```
@@ -107,7 +107,7 @@ It may sound like a difficult task, but a new powerful feature will make it stra
 
 :::
 
-::: note Prerequisites
+:::: note Prerequisites
 
 Well, you need to read [**the first article**](/blog.master.dev/two-circles-one-arrow-and-anchor-positioning.md) of this series. At least to the section “Linking the Circles” because it’s crucial to understand the anchor positioning part. I will use the same code structure and the same anchor positioning configuration. The only difference will be creating the shapes.
 
@@ -152,13 +152,108 @@ Here is our starting point:
 
 And a demo picked from the previous article with a random shape built with `clip-path`.
 
-<CodePen
+::: normal-demo Untitled
+
+```html
+<div class="circle" size="170px"></div>
+<div class="circle" size="100px"></div>
+
+<div class="link">
+  <a></a>
+  <b></b>
+  <c></c>
+  <d></d>
+</div>
+```
+
+```css
+.link {
+  pointer-events: none;
+}
+.link > * {
+  position: absolute;
+  --_x: calc(anchor(--c1 inside) + anchor-size(--c1)/2);
+  --_y: calc(anchor(--c2 inside) + anchor-size(--c2)/2);
+  background: #556270;
+  clip-path: polygon(0 0, 15px 0,100% calc(100% - 15px), 100% 100%, calc(100% - 15px) 100%,0 15px);
+}
+.link :is(a,b) {top:  var(--_x); bottom: var(--_y);}
+.link :is(a,c) {left: var(--_x); right:  var(--_y);}
+.link :is(c,d) {top:  var(--_y); bottom: var(--_x);}
+.link :is(b,d) {left: var(--_y); right:  var(--_x);}
+
+.link b {scale: -1  1} 
+.link c {scale:  1 -1} 
+.link d {scale: -1 -1} 
+
+.circle {
+  position: absolute;
+  left: 10%;
+  top: 10%;
+  width: calc(attr(size type(<length>)));
+  aspect-ratio: 1;
+  background: #45ADA8;
+  border-radius: 50%;
+  anchor-name: --c1;
+}
+.circle + .circle {
+  anchor-name: --c2;
+  background: #FA6900;
+  left: 72%;
+  top: 40%;
+}
+
+/* body { */
+.code-demo-app {
+  margin: 0;
+  min-height: 40vh;
+  display: grid;
+  grid-auto-flow: column;
+  place-content: center;
+  align-items: center;
+  background: white;
+}
+```
+
+```js
+const A = document.querySelectorAll('.circle');
+let D = [];
+let O = [[]];
+
+for(let i = 0;i<A.length;i++) {
+  D[i] = 0;O[i] = [];
+  A[i].addEventListener('mousedown', (e) => {
+    D[i] = 1;
+    const rect = e.target.getBoundingClientRect();
+    O[i][0] = e.clientX - rect.left;
+    O[i][1] = e.clientY - rect.top;
+  });
+}
+
+document.addEventListener('mousemove', (e) => {
+  for(let i = 0;i<A.length;i++) {
+    if(D[i]) {
+      A[i].style.left = (e.clientX - O[i][0]) + 'px';
+      A[i].style.top = (e.clientY - O[i][1]) + 'px';
+    }
+  }
+});
+
+document.addEventListener('mouseup', () => {
+  for(let i = 0;i<A.length;i++) {D[i] = 0;}
+});
+```
+
+:::
+<!-- <CodePen
   link="https://codepen.io/t_afif/pen/dPpvWxr/02b431fbdaf0aeedb2c6dbe47a6cf841"
   title="Untitled"
   :default-tab="['css','result']"
-  :theme="dark"/>
+  :theme="dark"/> -->
 
 The goal is to update that “ugly” shape with a fancy curved line using `border-shape`.
+
+::::
 
 ---
 
@@ -228,11 +323,42 @@ Now, let’s consider the following example:
 
 Nothing fancy. A triangle with a border and a background.
 
-<CodePen
+::: normal-demo Untitled
+
+```html
+<div class="shape"></div>
+```
+
+```css
+.shape {
+  border: 10px solid #000;
+  background: red;
+  border-shape: polygon(0 0,100% 100%,0 100%);
+  height: 150px;
+  width: 200px;
+}
+
+/* body { */
+.code-demo-app {
+  margin: 0;
+  min-height: 40vh;
+  display: grid;
+  grid-auto-flow: column;
+  place-content: center;
+  align-items: center;
+  background: white;
+}
+```
+
+```js
+```
+
+:::
+<!-- <CodePen
   link="https://codepen.io/editor/t_afif/pen/01a16fbc-5b36-73db-b6a3-e746c019a36e/a663930bb9ba2fec9923a5aaa0485a35"
   title="Untitled"
   :default-tab="['css','result']"
-  :theme="dark"/>
+  :theme="dark"/> -->
 
 Let’s update the shape and try a slightly more complex one using `shape()`.
 
@@ -242,11 +368,39 @@ Let’s update the shape and try a slightly more complex one using `shape()`.
 }
 ```
 
-<CodePen
+::: normal-demo Untitled
+
+```html
+<div class="shape"></div>
+```
+
+```css{4}
+.shape {
+  border: 10px solid #000;
+  background: red;
+  border-shape: shape(from 0 0,curve to 100% 100% with 100% 0,line to 0 100%,close);
+  height: 150px;
+  width: 200px;
+}
+
+/* body { */
+.code-demo-app {
+  margin: 0;
+  min-height: 40vh;
+  display: grid;
+  grid-auto-flow: column;
+  place-content: center;
+  align-items: center;
+  background: white;
+}
+```
+
+:::
+<!-- <CodePen
   link="https://codepen.io/editor/t_afif/pen/01a16fbe-88c5-7431-9eef-50e3d0646e7d/490f38936d0779fdb45d1a9dd3f50179"
   title="Untitled"
   :default-tab="['css','result']"
-  :theme="dark"/>
+  :theme="dark"/> -->
 
 The shape contains 3 parts: one curved line and two straight lines. Let’s remove the straight lines and keep only the curved one:
 
@@ -256,11 +410,39 @@ The shape contains 3 parts: one curved line and two straight lines. Let’s remo
 }
 ```
 
-<CodePen
+::: normal-demo Untitled
+
+```html
+<div class="shape"></div>
+```
+
+```css
+.shape {
+  border: 10px solid #000;
+  background: red;
+  border-shape: shape(from 0 0,curve to 100% 100% with 100% 0);
+  height: 150px;
+  width: 200px;
+}
+
+/* body { */
+.code-demo-app {
+  margin: 0;
+  min-height: 40vh;
+  display: grid;
+  grid-auto-flow: column;
+  place-content: center;
+  align-items: center;
+  background: white;
+}
+```
+
+:::
+<!-- <CodePen
   link="https://codepen.io/editor/t_afif/pen/01a16fc0-8773-7f45-a1a2-d503426e8a06/7da2738ebe249c05aea632d64e44636b"
   title="Untitled"
   :default-tab="['css','result']"
-  :theme="dark"/>
+  :theme="dark"/> -->
 
 Do you see where I am going with this idea? If we remove the background color, only the curved line remains visible.
 
@@ -293,11 +475,111 @@ Let’s take our previous demo and replace `clip-path` with `border-shape`:
 }
 ```
 
-<CodePen
+::: normal-demo Untitled
+
+```html
+<div class="circle" size="170px"></div>
+<div class="circle" size="100px"></div>
+
+<div class="link">
+  <a></a>
+  <b></b>
+  <c></c>
+  <d></d>
+</div>
+```
+
+```css
+.link {
+  pointer-events: none;
+}
+.link > * {
+  position: absolute;
+  --_x: calc(anchor(--c1 inside) + anchor-size(--c1)/2);
+  --_y: calc(anchor(--c2 inside) + anchor-size(--c2)/2);
+  border: 12px solid #556270;
+  border-shape: shape(from 0 0,curve to 100% 100% with 100% 0);
+}
+
+@supports not (border-shape:circle(0)) {
+  .link > * {
+    border-color: #556270 #556270 #0000 #0000;
+  }
+}
+
+.link :is(a,b) {top:  var(--_x); bottom: var(--_y);}
+.link :is(a,c) {left: var(--_x); right:  var(--_y);}
+.link :is(c,d) {top:  var(--_y); bottom: var(--_x);}
+.link :is(b,d) {left: var(--_y); right:  var(--_x);}
+
+.link b {scale: -1  1} 
+.link c {scale:  1 -1} 
+.link d {scale: -1 -1} 
+
+.circle {
+  position: absolute;
+  left: 10%;
+  top: 10%;
+  width: calc(attr(size type(<length>)));
+  aspect-ratio: 1;
+  background: #45ADA8;
+  border-radius: 50%;
+  anchor-name: --c1;
+}
+.circle + .circle {
+  anchor-name: --c2;
+  background: #FA6900;
+  left: 72%;
+  top: 40%;
+}
+
+/* body { */
+.code-demo-app {
+  margin: 0;
+  min-height: 40vh;
+  display: grid;
+  grid-auto-flow: column;
+  place-content: center;
+  align-items: center;
+  background: white;
+}
+```
+
+```js
+const A = document.querySelectorAll('.circle');
+let D = [];
+let O = [[]];
+
+for(let i = 0;i<A.length;i++) {
+  D[i] = 0;O[i] = [];
+  A[i].addEventListener('mousedown', (e) => {
+    D[i] = 1;
+    const rect = e.target.getBoundingClientRect();
+    O[i][0] = e.clientX - rect.left;
+    O[i][1] = e.clientY - rect.top;
+  });
+}
+
+document.addEventListener('mousemove', (e) => {
+  for(let i = 0;i<A.length;i++) {
+    if(D[i]) {
+      A[i].style.left = (e.clientX - O[i][0]) + 'px';
+      A[i].style.top = (e.clientY - O[i][1]) + 'px';
+    }
+  }
+});
+
+document.addEventListener('mouseup', () => {
+  for(let i = 0;i<A.length;i++) {D[i] = 0;}
+});
+```
+
+:::
+<!-- <CodePen
   link="https://codepen.io/editor/t_afif/pen/01a16963-15ce-786a-8599-61b293cdb35d/d35bb48d7064148faf20abcb1948795b"
   title="Untitled"
   :default-tab="['css','result']"
-  :theme="dark"/>
+  :theme="dark"/> -->
 
 Hmm, the result is quite strange. We get more curves than expected. The issue is the use of `border`. The link structure is a set of four elements to distinguish the four possible positions (You have read [**the previous article**](/blog.master.dev/two-circles-one-arrow-and-anchor-positioning.md), so you should know what I am talking about, right?). The anchor positioning configuration is set to make only one element visible at a time, meaning the others have a size of 0 (the width, the height, or both).
 
@@ -317,11 +599,115 @@ By setting a border, they no longer have a size of 0, so all of them are visible
 }
 ```
 
-<CodePen
+::: normal-demo Untitled
+
+```html
+<div class="circle" size="170px"></div>
+<div class="circle" size="100px"></div>
+
+<div class="link">
+  <a></a>
+  <b></b>
+  <c></c>
+  <d></d>
+</div>
+```
+
+```css
+.link {
+  pointer-events: none;
+}
+.link > * {
+  position: absolute;
+  --_x: calc(anchor(--c1 inside) + anchor-size(--c1)/2);
+  --_y: calc(anchor(--c2 inside) + anchor-size(--c2)/2);
+  overflow: hidden;
+}
+.link > *:before {
+  content:"";
+  position: absolute;
+  inset: 0;
+  border: 12px solid #556270;
+  border-shape: shape(from 0 0,curve to 100% 100% with 100% 0);
+}
+@supports not (border-shape:circle(0)) {
+  .link > *:before {
+    border-color: #556270 #556270 #0000 #0000;
+  }
+}
+.link :is(a,b) {top:  var(--_x); bottom: var(--_y);}
+.link :is(a,c) {left: var(--_x); right:  var(--_y);}
+.link :is(c,d) {top:  var(--_y); bottom: var(--_x);}
+.link :is(b,d) {left: var(--_y); right:  var(--_x);}
+
+.link b {scale: -1  1} 
+.link c {scale:  1 -1} 
+.link d {scale: -1 -1} 
+
+.circle {
+  position: absolute;
+  left: 10%;
+  top: 10%;
+  width: calc(attr(size type(<length>)));
+  aspect-ratio: 1;
+  background: #45ADA8;
+  border-radius: 50%;
+  anchor-name: --c1;
+}
+.circle + .circle {
+  anchor-name: --c2;
+  background: #FA6900;
+  left: 72%;
+  top: 40%;
+}
+
+/* body { */
+.code-demo-app {
+  margin: 0;
+  min-height: 40vh;
+  display: grid;
+  grid-auto-flow: column;
+  place-content: center;
+  align-items: center;
+  background: white;
+}
+```
+
+```js
+const A = document.querySelectorAll('.circle');
+let D = [];
+let O = [[]];
+
+for(let i = 0;i<A.length;i++) {
+  D[i] = 0;O[i] = [];
+  A[i].addEventListener('mousedown', (e) => {
+    D[i] = 1;
+    const rect = e.target.getBoundingClientRect();
+    O[i][0] = e.clientX - rect.left;
+    O[i][1] = e.clientY - rect.top;
+  });
+}
+
+document.addEventListener('mousemove', (e) => {
+  for(let i = 0;i<A.length;i++) {
+    if(D[i]) {
+      A[i].style.left = (e.clientX - O[i][0]) + 'px';
+      A[i].style.top = (e.clientY - O[i][1]) + 'px';
+    }
+  }
+});
+
+document.addEventListener('mouseup', () => {
+  for(let i = 0;i<A.length;i++) {D[i] = 0;}
+});
+```
+
+:::
+<!-- <CodePen
   link="https://codepen.io/editor/t_afif/pen/01a1697d-eb9f-7030-9809-f6ef4b54f60a/624e553f916f53bfe0ee2d2bb8d3d98f"
   title="Untitled"
   :default-tab="['css','result']"
-  :theme="dark"/>
+  :theme="dark"/> -->
 
 Better but still not perfect. The start and end of the curve aren’t perfectly centered within the circles, and the curve disappears when the circles align horizontally or vertically.
 
@@ -345,11 +731,116 @@ Our shape is a line with a thickness equal to `border-width`. By default, that l
 
 This fixes the alignment issue:
 
-<CodePen
+::: normal-demo Untitled
+
+```html
+<div class="circle" size="170px"></div>
+<div class="circle" size="100px"></div>
+
+<div class="link">
+  <a></a>
+  <b></b>
+  <c></c>
+  <d></d>
+</div>
+```
+
+```css
+.link {
+  pointer-events: none;
+}
+.link > * {
+  position: absolute;
+  --_x: calc(anchor(--c1 inside) + anchor-size(--c1)/2);
+  --_y: calc(anchor(--c2 inside) + anchor-size(--c2)/2);
+  overflow: hidden;
+}
+.link > *:before {
+  content:"";
+  position: absolute;
+  inset: 0;
+  border: 12px solid #556270;
+  border-shape: shape(from 0 0,curve to 100% 100% with 100% 0) border-box;
+}
+@supports not (border-shape:circle(0)) {
+  .link > *:before {
+    border-color: #556270 #556270 #0000 #0000;
+  }
+}
+.link :is(a,b) {top:  var(--_x); bottom: var(--_y);}
+.link :is(a,c) {left: var(--_x); right:  var(--_y);}
+.link :is(c,d) {top:  var(--_y); bottom: var(--_x);}
+.link :is(b,d) {left: var(--_y); right:  var(--_x);}
+
+.link b {scale: -1  1} 
+.link c {scale:  1 -1} 
+.link d {scale: -1 -1} 
+
+.circle {
+  position: absolute;
+  left: 10%;
+  top: 10%;
+  width: calc(attr(size type(<length>)));
+  aspect-ratio: 1;
+  background: #45ADA8;
+  border-radius: 50%;
+  anchor-name: --c1;
+}
+.circle + .circle {
+  anchor-name: --c2;
+  background: #FA6900;
+  left: 72%;
+  top: 40%;
+}
+
+
+/* body { */
+.code-demo-app {
+  margin: 0;
+  min-height: 40vh;
+  display: grid;
+  grid-auto-flow: column;
+  place-content: center;
+  align-items: center;
+  background: white;
+}
+```
+
+```js
+const A = document.querySelectorAll('.circle');
+let D = [];
+let O = [[]];
+
+for(let i = 0;i<A.length;i++) {
+  D[i] = 0;O[i] = [];
+  A[i].addEventListener('mousedown', (e) => {
+    D[i] = 1;
+    const rect = e.target.getBoundingClientRect();
+    O[i][0] = e.clientX - rect.left;
+    O[i][1] = e.clientY - rect.top;
+  });
+}
+
+document.addEventListener('mousemove', (e) => {
+  for(let i = 0;i<A.length;i++) {
+    if(D[i]) {
+      A[i].style.left = (e.clientX - O[i][0]) + 'px';
+      A[i].style.top = (e.clientY - O[i][1]) + 'px';
+    }
+  }
+});
+
+document.addEventListener('mouseup', () => {
+  for(let i = 0;i<A.length;i++) {D[i] = 0;}
+});
+```
+
+:::
+<!-- <CodePen
   link="https://codepen.io/editor/t_afif/pen/01a16a91-6c0c-7e1a-ac98-46aa60c03b8d/801619979f0caf9bb4bc9fe56e8f0a91"
   title="Untitled"
   :default-tab="['css','result']"
-  :theme="dark"/>
+  :theme="dark"/> -->
 
 Ah, `overflow: hidden` is hiding the outside part of the shape, which is not good. We need something different.
 
@@ -383,11 +874,117 @@ The latter is more robust because it removes the element completely, avoiding we
 
 Now, we are good!
 
-<CodePen
+::: normal-demo Untitled
+
+```html
+<div class="circle" size="170px"></div>
+<div class="circle" size="100px"></div>
+
+<div class="link">
+  <a></a>
+  <b></b>
+  <c></c>
+  <d></d>
+</div>
+```
+
+```css
+.link {
+  pointer-events: none;
+}
+.link > * {
+  position: absolute;
+  --_x: calc(anchor(--c1 inside) + anchor-size(--c1)/2);
+  --_y: calc(anchor(--c2 inside) + anchor-size(--c2)/2);
+  container-type: size;
+}
+.link > *:before {
+  content:"";
+  position: absolute;
+  inset: 0;
+  border: 12px solid #556270;
+  border-shape: shape(from 0 0,curve to 100% 100% with 100% 0) border-box;
+  display: if(style(calc(sign(1cqw)*sign(1cqh)) = 0):none);
+}
+@supports not (border-shape:circle(0)) {
+  .link > *:before {
+    border-color: #556270 #556270 #0000 #0000;
+    opacity: calc(sign(1cqw/1px)*sign(1cqh/1px));
+  }
+}
+.link :is(a,b) {top:  var(--_x); bottom: var(--_y);}
+.link :is(a,c) {left: var(--_x); right:  var(--_y);}
+.link :is(c,d) {top:  var(--_y); bottom: var(--_x);}
+.link :is(b,d) {left: var(--_y); right:  var(--_x);}
+
+.link b {scale: -1  1} 
+.link c {scale:  1 -1} 
+.link d {scale: -1 -1} 
+
+.circle {
+  position: absolute;
+  left: 10%;
+  top: 10%;
+  width: calc(attr(size type(<length>)));
+  aspect-ratio: 1;
+  background: #45ADA8;
+  border-radius: 50%;
+  anchor-name: --c1;
+}
+.circle + .circle {
+  anchor-name: --c2;
+  background: #FA6900;
+  left: 72%;
+  top: 40%;
+}
+
+/* body { */
+.code-demo-app {
+  margin: 0;
+  min-height: 40vh;
+  display: grid;
+  grid-auto-flow: column;
+  place-content: center;
+  align-items: center;
+  background: white;
+}
+```
+
+```js
+const A = document.querySelectorAll('.circle');
+let D = [];
+let O = [[]];
+
+for(let i = 0;i<A.length;i++) {
+  D[i] = 0;O[i] = [];
+  A[i].addEventListener('mousedown', (e) => {
+    D[i] = 1;
+    const rect = e.target.getBoundingClientRect();
+    O[i][0] = e.clientX - rect.left;
+    O[i][1] = e.clientY - rect.top;
+  });
+}
+
+document.addEventListener('mousemove', (e) => {
+  for(let i = 0;i<A.length;i++) {
+    if(D[i]) {
+      A[i].style.left = (e.clientX - O[i][0]) + 'px';
+      A[i].style.top = (e.clientY - O[i][1]) + 'px';
+    }
+  }
+});
+
+document.addEventListener('mouseup', () => {
+  for(let i = 0;i<A.length;i++) {D[i] = 0;}
+});
+```
+
+:::
+<!-- <CodePen
   link="https://codepen.io/editor/t_afif/pen/01a16ace-272a-7f55-9710-8011d77456fb/3d7c18bf79d9690c08e93962c9e40e59"
   title="Untitled"
   :default-tab="['css','result']"
-  :theme="dark"/>
+  :theme="dark"/> -->
 
 Good but still not perfect. If you drag the circles around, you will notice that the curve gets misaligned at some points, and there is a weird jump when moving from one area to another. This is again because of the border.
 
@@ -404,11 +1001,117 @@ Since we cannot avoid that overflow, let’s keep it consistent all the time. In
 }
 ```
 
-<CodePen
+::: normal-demo Untitled
+
+```html
+<div class="circle" size="170px"></div>
+<div class="circle" size="100px"></div>
+
+<div class="link">
+  <a></a>
+  <b></b>
+  <c></c>
+  <d></d>
+</div>
+```
+
+```css
+.link {
+  pointer-events: none;
+}
+.link > * {
+  position: absolute;
+  --_x: calc(anchor(--c1 inside) + anchor-size(--c1)/2);
+  --_y: calc(anchor(--c2 inside) + anchor-size(--c2)/2);
+  container-type: size;
+}
+.link > *:before {
+  content:"";
+  position: absolute;
+  inset: -12px;
+  border: 12px solid #556270;
+  border-shape: shape(from 0 0,curve to 100% 100% with 100% 0) padding-box;
+  display: if(style(calc(sign(1cqw)*sign(1cqh)) = 0):none);
+}
+@supports not (border-shape:circle(0)) {
+  .link > *:before {
+    border-color: #556270 #556270 #0000 #0000;
+    opacity: calc(sign(1cqw/1px)*sign(1cqh/1px));
+  }
+}
+.link :is(a,b) {top:  var(--_x); bottom: var(--_y);}
+.link :is(a,c) {left: var(--_x); right:  var(--_y);}
+.link :is(c,d) {top:  var(--_y); bottom: var(--_x);}
+.link :is(b,d) {left: var(--_y); right:  var(--_x);}
+
+.link b {scale: -1  1} 
+.link c {scale:  1 -1} 
+.link d {scale: -1 -1} 
+
+.circle {
+  position: absolute;
+  left: 10%;
+  top: 10%;
+  width: calc(attr(size type(<length>)));
+  aspect-ratio: 1;
+  background: #45ADA8;
+  border-radius: 50%;
+  anchor-name: --c1;
+}
+.circle + .circle {
+  anchor-name: --c2;
+  background: #FA6900;
+  left: 72%;
+  top: 40%;
+}
+
+/* body { */
+.code-demo-app {
+  margin: 0;
+  min-height: 40vh;
+  display: grid;
+  grid-auto-flow: column;
+  place-content: center;
+  align-items: center;
+  background: white;
+}
+```
+
+```js
+const A = document.querySelectorAll('.circle');
+let D = [];
+let O = [[]];
+
+for(let i = 0;i<A.length;i++) {
+  D[i] = 0;O[i] = [];
+  A[i].addEventListener('mousedown', (e) => {
+    D[i] = 1;
+    const rect = e.target.getBoundingClientRect();
+    O[i][0] = e.clientX - rect.left;
+    O[i][1] = e.clientY - rect.top;
+  });
+}
+
+document.addEventListener('mousemove', (e) => {
+  for(let i = 0;i<A.length;i++) {
+    if(D[i]) {
+      A[i].style.left = (e.clientX - O[i][0]) + 'px';
+      A[i].style.top = (e.clientY - O[i][1]) + 'px';
+    }
+  }
+});
+
+document.addEventListener('mouseup', () => {
+  for(let i = 0;i<A.length;i++) {D[i] = 0;}
+});
+```
+
+:::
+<!-- <CodePen
   link="https://codepen.io/editor/t_afif/pen/01a16adb-4eb0-7132-b829-e0b1fd832b7f/ec2a60c130bc18c9fe36eb058e4dcc05"
   title="Untitled"
   :default-tab="['css','result']"
-  :theme="dark"/>
+  :theme="dark"/> -->
 
 Now, it’s perfect! The curve links both circles from their centers, and everything remains aligned when you update the circles’ positions.
 
@@ -428,11 +1131,117 @@ shape(from 0 0,curve to 50% 50% with 50% 0,smooth to 100% 100%)
 
 This time, I draw a first curve from the top-left corner to the middle, then use the `smooth` command to draw a second curve that mirrors the first one to the bottom-right corner.
 
-<CodePen
+::: normal-demo Untitled
+
+```html
+<div class="circle" size="170px"></div>
+<div class="circle" size="100px"></div>
+
+<div class="link">
+  <a></a>
+  <b></b>
+  <c></c>
+  <d></d>
+</div>
+```
+
+```css
+.link {
+  pointer-events: none;
+}
+.link > * {
+  position: absolute;
+  --_x: calc(anchor(--c1 inside) + anchor-size(--c1)/2);
+  --_y: calc(anchor(--c2 inside) + anchor-size(--c2)/2);
+  container-type: size;
+}
+.link > *:before {
+  content:"";
+  position: absolute;
+  inset: -12px;
+  border: 12px solid #556270;
+  border-shape: shape(from 0 0,curve to 50% 50% with 50% 0,smooth to 100% 100%) padding-box;
+  display: if(style(calc(sign(1cqw)*sign(1cqh)) = 0):none);
+}
+@supports not (border-shape:circle(0)) {
+  .link > *:before {
+    border-color: #556270 #556270 #0000 #0000;
+    opacity: calc(sign(1cqw/1px)*sign(1cqh/1px));
+  }
+}
+.link :is(a,b) {top:  var(--_x); bottom: var(--_y);}
+.link :is(a,c) {left: var(--_x); right:  var(--_y);}
+.link :is(c,d) {top:  var(--_y); bottom: var(--_x);}
+.link :is(b,d) {left: var(--_y); right:  var(--_x);}
+
+.link b {scale: -1  1} 
+.link c {scale:  1 -1} 
+.link d {scale: -1 -1} 
+
+.circle {
+  position: absolute;
+  left: 10%;
+  top: 10%;
+  width: calc(attr(size type(<length>)));
+  aspect-ratio: 1;
+  background: #45ADA8;
+  border-radius: 50%;
+  anchor-name: --c1;
+}
+.circle + .circle {
+  anchor-name: --c2;
+  background: #FA6900;
+  left: 72%;
+  top: 40%;
+}
+
+/* body { */
+.code-demo-app {
+  margin: 0;
+  min-height: 40vh;
+  display: grid;
+  grid-auto-flow: column;
+  place-content: center;
+  align-items: center;
+  background: white;
+}
+```
+
+```js
+const A = document.querySelectorAll('.circle');
+let D = [];
+let O = [[]];
+
+for(let i = 0;i<A.length;i++) {
+  D[i] = 0;O[i] = [];
+  A[i].addEventListener('mousedown', (e) => {
+    D[i] = 1;
+    const rect = e.target.getBoundingClientRect();
+    O[i][0] = e.clientX - rect.left;
+    O[i][1] = e.clientY - rect.top;
+  });
+}
+
+document.addEventListener('mousemove', (e) => {
+  for(let i = 0;i<A.length;i++) {
+    if(D[i]) {
+      A[i].style.left = (e.clientX - O[i][0]) + 'px';
+      A[i].style.top = (e.clientY - O[i][1]) + 'px';
+    }
+  }
+});
+
+document.addEventListener('mouseup', () => {
+  for(let i = 0;i<A.length;i++) {D[i] = 0;}
+});
+```
+
+:::
+<!-- <CodePen
   link="https://codepen.io/editor/t_afif/pen/01a16af0-4e70-75d4-b4af-ddc7fabdb7da/fcde811c31ebc392822cf3d51c42932a"
   title="Untitled"
   :default-tab="['css','result']"
-  :theme="dark"/>
+  :theme="dark"/> -->
 
 A lot better!
 
@@ -451,11 +1260,122 @@ We can still go fancier and update the shape based on the distance between the t
 
 If the vertical or horizontal distance (defined by `100cqw` and `100cqh`) is less than `200px`, we transform the shape into a straight line. Otherwise, we keep the previous curve.
 
-<CodePen
+::: normal-demo Untitled
+
+```html
+<div class="circle" size="170px"></div>
+<div class="circle" size="100px"></div>
+
+<div class="link">
+  <a></a>
+  <b></b>
+  <c></c>
+  <d></d>
+</div>
+```
+
+```css
+.link {
+  pointer-events: none;
+}
+.link > * {
+  position: absolute;
+  --_x: calc(anchor(--c1 inside) + anchor-size(--c1)/2);
+  --_y: calc(anchor(--c2 inside) + anchor-size(--c2)/2);
+  container-type: size;
+}
+.link > *:before {
+  content:"";
+  position: absolute;
+  inset: -12px;
+  border: 12px solid #556270;
+  border-shape: if(
+    style((100cqw < 200px) or (100cqh < 200px)):
+     shape(from 0 0,line to 100% 100%);
+    else:
+     shape(from 0 0,curve to 50% 50% with 50% 0,smooth to 100% 100%);)
+   padding-box;
+  display: if(style(calc(sign(1cqw)*sign(1cqh)) = 0):none);
+}
+@supports not (border-shape:circle(0)) {
+  .link > *:before {
+    border-color: #556270 #556270 #0000 #0000;
+    opacity: calc(sign(1cqw/1px)*sign(1cqh/1px));
+  }
+}
+.link :is(a,b) {top:  var(--_x); bottom: var(--_y);}
+.link :is(a,c) {left: var(--_x); right:  var(--_y);}
+.link :is(c,d) {top:  var(--_y); bottom: var(--_x);}
+.link :is(b,d) {left: var(--_y); right:  var(--_x);}
+
+.link b {scale: -1  1} 
+.link c {scale:  1 -1} 
+.link d {scale: -1 -1} 
+
+.circle {
+  position: absolute;
+  left: 10%;
+  top: 10%;
+  width: calc(attr(size type(<length>)));
+  aspect-ratio: 1;
+  background: #45ADA8;
+  border-radius: 50%;
+  anchor-name: --c1;
+}
+.circle + .circle {
+  anchor-name: --c2;
+  background: #FA6900;
+  left: 72%;
+  top: 40%;
+}
+
+/* body { */
+.code-demo-app {
+  margin: 0;
+  min-height: 40vh;
+  display: grid;
+  grid-auto-flow: column;
+  place-content: center;
+  align-items: center;
+  background: white;
+}
+```
+
+```js
+const A = document.querySelectorAll('.circle');
+let D = [];
+let O = [[]];
+
+for(let i = 0;i<A.length;i++) {
+  D[i] = 0;O[i] = [];
+  A[i].addEventListener('mousedown', (e) => {
+    D[i] = 1;
+    const rect = e.target.getBoundingClientRect();
+    O[i][0] = e.clientX - rect.left;
+    O[i][1] = e.clientY - rect.top;
+  });
+}
+
+document.addEventListener('mousemove', (e) => {
+  for(let i = 0;i<A.length;i++) {
+    if(D[i]) {
+      A[i].style.left = (e.clientX - O[i][0]) + 'px';
+      A[i].style.top = (e.clientY - O[i][1]) + 'px';
+    }
+  }
+});
+
+document.addEventListener('mouseup', () => {
+  for(let i = 0;i<A.length;i++) {D[i] = 0;}
+});
+```
+
+:::
+<!-- <CodePen
   link="https://codepen.io/editor/t_afif/pen/01a16af5-da94-76a1-8fbe-f67be6129f74/f25701e9d7826c4d5825b06e4c5767bd"
   title="Untitled"
   :default-tab="['css','result']"
-  :theme="dark"/>
+  :theme="dark"/> -->
 
 Here is an even better way to achieve the same thing:
 
@@ -474,11 +1394,123 @@ Instead of changing the shape completely, we keep the same structure and update 
 
 It sounds more complex than the first one, but this code lets us have a smooth transition between both shapes since they share the same structure!
 
-<CodePen
+::: normal-demo Untitled
+
+```html
+<div class="circle" size="170px"></div>
+<div class="circle" size="100px"></div>
+
+<div class="link">
+  <a></a>
+  <b></b>
+  <c></c>
+  <d></d>
+</div>
+```
+
+```css
+.link {
+  pointer-events: none;
+}
+.link > * {
+  position: absolute;
+  --_x: calc(anchor(--c1 inside) + anchor-size(--c1)/2);
+  --_y: calc(anchor(--c2 inside) + anchor-size(--c2)/2);
+  container-type: size;
+}
+.link > *:before {
+  content:"";
+  position: absolute;
+  inset: -12px;
+  border: 12px solid #556270;
+  border-shape: if(
+    style((100cqw < 200px) or (100cqh < 200px)):
+     shape(from 0 0,curve to 50% 50% with 0   0,smooth to 100% 100%);
+    else:
+     shape(from 0 0,curve to 50% 50% with 50% 0,smooth to 100% 100%);)
+   padding-box;
+  transition: border-shape .3s;
+  display: if(style(calc(sign(1cqw)*sign(1cqh)) = 0):none);
+}
+@supports not (border-shape:circle(0)) {
+  .link > *:before {
+    border-color: #556270 #556270 #0000 #0000;
+    opacity: calc(sign(1cqw/1px)*sign(1cqh/1px));
+  }
+}
+.link :is(a,b) {top:  var(--_x); bottom: var(--_y);}
+.link :is(a,c) {left: var(--_x); right:  var(--_y);}
+.link :is(c,d) {top:  var(--_y); bottom: var(--_x);}
+.link :is(b,d) {left: var(--_y); right:  var(--_x);}
+
+.link b {scale: -1  1} 
+.link c {scale:  1 -1} 
+.link d {scale: -1 -1} 
+
+.circle {
+  position: absolute;
+  left: 10%;
+  top: 10%;
+  width: calc(attr(size type(<length>)));
+  aspect-ratio: 1;
+  background: #45ADA8;
+  border-radius: 50%;
+  anchor-name: --c1;
+}
+.circle + .circle {
+  anchor-name: --c2;
+  background: #FA6900;
+  left: 72%;
+  top: 40%;
+}
+
+/* body { */
+.code-demo-app {
+  margin: 0;
+  min-height: 40vh;
+  display: grid;
+  grid-auto-flow: column;
+  place-content: center;
+  align-items: center;
+  background: white;
+}
+```
+
+```js
+const A = document.querySelectorAll('.circle');
+let D = [];
+let O = [[]];
+
+for(let i = 0;i<A.length;i++) {
+  D[i] = 0;O[i] = [];
+  A[i].addEventListener('mousedown', (e) => {
+    D[i] = 1;
+    const rect = e.target.getBoundingClientRect();
+    O[i][0] = e.clientX - rect.left;
+    O[i][1] = e.clientY - rect.top;
+  });
+}
+
+document.addEventListener('mousemove', (e) => {
+  for(let i = 0;i<A.length;i++) {
+    if(D[i]) {
+      A[i].style.left = (e.clientX - O[i][0]) + 'px';
+      A[i].style.top = (e.clientY - O[i][1]) + 'px';
+    }
+  }
+});
+
+document.addEventListener('mouseup', () => {
+  for(let i = 0;i<A.length;i++) {D[i] = 0;}
+});
+```
+
+:::
+<!-- <CodePen
   link="https://codepen.io/editor/t_afif/pen/01a16afa-7fab-77f3-bc8d-f028da3a76f5/4630297dbfa45561fe30a0041c7dedba"
   title="Untitled"
   :default-tab="['css','result']"
-  :theme="dark"/>
+  :theme="dark"/> -->
 
 Do you see the potential of this technique? Not only can we easily draw complex curves with `shape()`, but we can also update them conditionally based on the distance between the two elements using `if()` and container query units. For this reason, there will be a third article to complete this series with more examples and more shapes!
 
@@ -488,11 +1520,133 @@ Yes, we can. For that, we have the other pseudo-element we can use to draw the e
 
 Here is an example where I am applying the same CSS to both pseudo-elements. Then each one will have its own `border-shape` configuration.
 
-<CodePen
+::: normal-demo Untitled
+
+```html
+<div class="circle" size="170px"></div>
+<div class="circle" size="100px"></div>
+
+<div class="link">
+  <a></a>
+  <b></b>
+  <c></c>
+  <d></d>
+</div>
+```
+
+```css
+.link {
+  pointer-events: none;
+}
+.link > * {
+  position: absolute;
+  --_x: calc(anchor(--c1 inside) + anchor-size(--c1)/2);
+  --_y: calc(anchor(--c2 inside) + anchor-size(--c2)/2);
+  container-type: size;
+}
+.link > *:before,
+.link > *:after {
+  content: "";
+  position: absolute;
+  inset: -12px;
+  border: 12px solid #556270;
+  border-shape: if(
+    style((100cqw < 200px) or (100cqh < 200px)):
+     shape(from 0 0,curve to 50% 50% with 0   0,smooth to 100% 100%);
+    else:
+     shape(from 0 0,curve to 50% 50% with 50% 0,smooth to 100% 100%);)
+   padding-box;
+  transition: border-shape .3s;
+  display: if(style(calc(sign(1cqw)*sign(1cqh)) = 0):none);
+}
+
+.link > *:after {
+  border-shape: 
+    shape(from 6px 0,arc by 0 .1px of 6px large,
+      move to calc(100% + 6px) 100%,arc by 0 .1px of 6px large) padding-box
+}
+@supports not (border-shape:circle(0)) {
+  .link > *:before {
+    border-color: #556270 #556270 #0000 #0000;
+    opacity: calc(sign(1cqw/1px)*sign(1cqh/1px));
+  }
+  .link > *:after {
+    border: none; 
+  }
+}
+.link :is(a,b) {top:  var(--_x); bottom: var(--_y);}
+.link :is(a,c) {left: var(--_x); right:  var(--_y);}
+.link :is(c,d) {top:  var(--_y); bottom: var(--_x);}
+.link :is(b,d) {left: var(--_y); right:  var(--_x);}
+
+.link b {scale: -1  1} 
+.link c {scale:  1 -1} 
+.link d {scale: -1 -1} 
+
+.circle {
+  position: absolute;
+  left: 10%;
+  top: 10%;
+  width: calc(attr(size type(<length>)));
+  aspect-ratio: 1;
+  background: #45ADA8;
+  border-radius: 50%;
+  anchor-name: --c1;
+}
+.circle + .circle {
+  anchor-name: --c2;
+  background: #FA6900;
+  left: 72%;
+  top: 40%;
+}
+
+/* body { */
+.code-demo-app {
+  margin: 0;
+  min-height: 40vh;
+  display: grid;
+  grid-auto-flow: column;
+  place-content: center;
+  align-items: center;
+  background: white;
+}
+```
+
+```js
+const A = document.querySelectorAll('.circle');
+let D = [];
+let O = [[]];
+
+for(let i = 0;i<A.length;i++) {
+  D[i] = 0;O[i] = [];
+  A[i].addEventListener('mousedown', (e) => {
+    D[i] = 1;
+    const rect = e.target.getBoundingClientRect();
+    O[i][0] = e.clientX - rect.left;
+    O[i][1] = e.clientY - rect.top;
+  });
+}
+
+document.addEventListener('mousemove', (e) => {
+  for(let i = 0;i<A.length;i++) {
+    if(D[i]) {
+      A[i].style.left = (e.clientX - O[i][0]) + 'px';
+      A[i].style.top = (e.clientY - O[i][1]) + 'px';
+    }
+  }
+});
+
+document.addEventListener('mouseup', () => {
+  for(let i = 0;i<A.length;i++) {D[i] = 0;}
+});
+```
+
+:::
+<!-- <CodePen
   link="https://codepen.io/editor/t_afif/pen/01a16d05-898d-7880-931a-6a0704ec6ac8/63161b595a5b15f205cb1e4c78b7f0f3"
   title="Untitled"
   :default-tab="['css','result']"
-  :theme="dark"/>
+  :theme="dark"/> -->
 
 ```css :collapsed-lines
 .link > *:before,
@@ -524,11 +1678,156 @@ How am I creating the circles? This will be your homework. Try to dissect the `s
 
 Here is another example with arrow shapes.
 
-<CodePen
+::: normal-demo Untitled
+
+```html
+<div class="circle" size="170px"></div>
+<div class="circle" size="100px"></div>
+
+<div class="link">
+  <a></a>
+  <b></b>
+  <c></c>
+  <d></d>
+</div>
+```
+
+```css
+.link {
+  --s: 25px; /* size of arrow */
+  --t: 12px; /* line thickness */
+  pointer-events: none;
+}
+.link > * {
+  position: absolute;
+  --_x: calc(anchor(--c1 inside) + anchor-size(--c1)/2);
+  --_y: calc(anchor(--c2 inside) + anchor-size(--c2)/2);
+  container-type: size;
+}
+.link > *:before,
+.link > *:after {
+  content: "";
+  position: absolute;
+  --a: atan(100cqh/100cqw);
+  --d: calc(var(--s)/sqrt(2));
+  display: if(style(calc(sign(1cqw)*sign(1cqh)) = 0):none);
+}
+.link > *:before {
+  inset: calc(-1*var(--t));
+  border: var(--t) solid #556270;
+  border-shape: if(
+    style((100cqw < 200px) or (100cqh < 200px)):
+     shape(from calc(var(--d)*cos(var(--a))) calc(var(--d)*sin(var(--a))),
+          line to calc(100% - calc(var(--d)*cos(var(--a)))) 
+                  calc(100% - calc(var(--d)*sin(var(--a)))));
+    else:
+     shape(from var(--d) 0,curve to 50% 50% with 50% 0,smooth to calc(100% - var(--d)) 100%);)
+   padding-box;
+}
+.link > *:after {
+  inset: 0;
+  border-image: conic-gradient(#556270 0 0) fill 0//99px;
+  clip-path: if(
+    style((100cqw < 200px) or (100cqh < 200px)):
+        shape(from 0 0, 
+           line to calc(var(--s)*cos(var(--a) - 45deg)) calc(var(--s)*sin(var(--a) - 45deg)),
+           line to calc(var(--s)*cos(var(--a) + 45deg)) calc(var(--s)*sin(var(--a) + 45deg)),
+          move to 100% 100%, 
+           line to calc(100% - var(--s)*cos(var(--a) - 45deg)) calc(100% - var(--s)*sin(var(--a) - 45deg)),
+           line to calc(100% - var(--s)*cos(var(--a) + 45deg)) calc(100% - var(--s)*sin(var(--a) + 45deg))
+         );
+    else:
+        shape(from 0 0, 
+            line to var(--d) calc(-1*var(--d)),
+            line to var(--d) var(--d),
+          move to 100% 100%, 
+            line to calc(100% - var(--d)) calc(100% - var(--d)),
+            line to calc(100% - var(--d)) calc(100% + var(--d))
+         ););
+    
+}
+@supports not (border-shape:circle(0)) {
+  .link > *:before {
+    border-color: #556270 #556270 #0000 #0000;
+    opacity: calc(sign(1cqw/1px)*sign(1cqh/1px));
+  }
+  .link > *:after {
+    border-image: none; 
+  }
+}
+.link :is(a,b) {top:  var(--_x); bottom: var(--_y);}
+.link :is(a,c) {left: var(--_x); right:  var(--_y);}
+.link :is(c,d) {top:  var(--_y); bottom: var(--_x);}
+.link :is(b,d) {left: var(--_y); right:  var(--_x);}
+
+.link b {scale: -1  1} 
+.link c {scale:  1 -1} 
+.link d {scale: -1 -1} 
+
+.circle {
+  position: absolute;
+  left: 10%;
+  top: 10%;
+  width: calc(attr(size type(<length>)));
+  aspect-ratio: 1;
+  background: #45ADA8;
+  border-radius: 50%;
+  anchor-name: --c1;
+}
+.circle + .circle {
+  anchor-name: --c2;
+  background: #FA6900;
+  left: 72%;
+  top: 40%;
+}
+
+/* body { */
+.code-demo-app {
+  margin: 0;
+  min-height: 40vh;
+  display: grid;
+  grid-auto-flow: column;
+  place-content: center;
+  align-items: center;
+  background: white;
+}
+```
+
+```js
+const A = document.querySelectorAll('.circle');
+let D = [];
+let O = [[]];
+
+for(let i = 0;i<A.length;i++) {
+  D[i] = 0;O[i] = [];
+  A[i].addEventListener('mousedown', (e) => {
+    D[i] = 1;
+    const rect = e.target.getBoundingClientRect();
+    O[i][0] = e.clientX - rect.left;
+    O[i][1] = e.clientY - rect.top;
+  });
+}
+
+document.addEventListener('mousemove', (e) => {
+  for(let i = 0;i<A.length;i++) {
+    if(D[i]) {
+      A[i].style.left = (e.clientX - O[i][0]) + 'px';
+      A[i].style.top = (e.clientY - O[i][1]) + 'px';
+    }
+  }
+});
+
+document.addEventListener('mouseup', () => {
+  for(let i = 0;i<A.length;i++) {D[i] = 0;}
+});
+```
+
+:::
+<!-- <CodePen
   link="https://codepen.io/editor/t_afif/pen/01a16da0-dd4f-747d-a905-fa97115de366/883ccdd7cf2ad87e6425ac667b2e5aec"
   title="Untitled"
   :default-tab="['css','result']"
-  :theme="dark"/>
+  :theme="dark"/> -->
 
 This time, I am getting back to `clip-path` but still using `shape()` to create the arrows:
 
@@ -607,7 +1906,7 @@ Don’t be discouraged by the complexity of the `shape()` function. It’s one o
   "title": "Mastering CSS Shapes with border-shape for Dynamic Designs",
   "desc": "Explore dynamic CSS connections with border-shape in this tutorial, enhancing your designs with stylish curves and interactive shapes.",
   "link": "/blog.master.dev/two-circles-one-connection-and-border-shape.md",
-  "logo": "https://master.dev/favicon.ico",
+  "logo": "https://blog.master.dev/favicon.ico",
   "background": "rgba(188,75,52,0.2)"
 }
 ```
@@ -656,7 +1955,7 @@ In a previous article, we created flower-like shapes using modern CSS (mask, tri
   "title": "Mastering CSS Shapes with border-shape for Dynamic Designs",
   "desc": "Explore dynamic CSS connections with border-shape in this tutorial, enhancing your designs with stylish curves and interactive shapes.",
   "link": "https://chanhi2000.github.io/bookshelf/blog.master.dev/two-circles-one-connection-and-border-shape.html",
-  "logo": "https://master.dev/favicon.ico",
+  "logo": "https://blog.master.dev/favicon.ico",
   "background": "rgba(188,75,52,0.2)"
 }
 ```

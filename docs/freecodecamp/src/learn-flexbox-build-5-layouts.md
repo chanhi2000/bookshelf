@@ -56,7 +56,7 @@ You can [**<VPIcon icon="iconfont icon-figma"/>check out the Figma design here**
 
 You can also watch this tutorial on my YouTube channel here:
 
-<VidStack src="youtube/m8BSEUUB5so" />
+<YouTubeEmbed src="https://youtu.be/m8BSEUUB5so" />
 
 :::
 

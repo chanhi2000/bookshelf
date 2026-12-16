@@ -92,5 +92,5 @@ This course is perfect for data scientists, machine learning engineers, and anyo
 
 Watch the full course on [<VPIcon icon="fa-brands fa-youtube"/>the freeCodeCamp.org YouTube channel](https://youtu.be/3-4qAkFRpAk) (2-hour watch).
 
-<VidStack src="youtube/3-4qAkFRpAk" />
+<YouTubeEmbed src="https://youtu.be/3-4qAkFRpAk" />
 

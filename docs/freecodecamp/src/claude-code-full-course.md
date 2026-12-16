@@ -102,7 +102,7 @@ In this comprehensive crash course, you will dive deep into the fundamentals of 
 
 You can watch the full course on [<VPIcon icon="fa-brands fa-youtube"/>the freeCodeCamp.org YouTube channel](https://youtu.be/7l6bXLAKyEI) (1.5-hour watch).
 
-<VidStack src="youtube/7l6bXLAKyEI" />
+<YouTubeEmbed src="https://youtu.be/7l6bXLAKyEI" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

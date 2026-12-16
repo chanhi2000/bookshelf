@@ -203,11 +203,11 @@ The **Options pattern** is very flexible and allows us to use strongly typed set
 
 If you want to see how to implement the [<VPIcon icon="fa-brands fa-youtube"/>**Options pattern**](https://youtu.be/wxYt0motww0), I made a [<VPIcon icon="fa-brands fa-youtube"/>**video about it where I go into the details.**](https://youtu.be/wxYt0motww0) I covered the differences between `IOptions`, `IOptionsSnapshot` and `IOptionsMonitor`.
 
-<VidStack src="youtube/wxYt0motww0" />
+<YouTubeEmbed src="https://youtu.be/wxYt0motww0" />
 
 And now you know how to use the `ValidateOnStart` method, which was introduced in **.NET 6**, to validate your application settings on app start up. This allows you to learn about configuration issues as soon as possible, instead of at runtime.
 
 I also made a video showing how to add [<VPIcon icon="fa-brands fa-youtube"/>validation to the Option pattern](https://youtu.be/qRruEdjNVNE).
 
-<VidStack src="youtube/qRruEdjNVNE" />
+<YouTubeEmbed src="https://youtu.be/qRruEdjNVNE" />
 

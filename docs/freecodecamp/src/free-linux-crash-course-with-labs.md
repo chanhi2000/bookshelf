@@ -147,5 +147,5 @@ The course wraps up with a conclusion that summarizes what you've learned and of
 
 By the end of this course, you'll have the foundational skills needed to manage Linux systems effectively. Watch the full course on [<VPIcon icon="fa-brands fa-youtube"/>the freeCodeCamp.org YouTube channel](https://youtu.be/6WatcfENsOU) (2-hour watch).
 
-<VidStack src="youtube/6WatcfENsOU" />
+<YouTubeEmbed src="https://youtu.be/6WatcfENsOU" />
 

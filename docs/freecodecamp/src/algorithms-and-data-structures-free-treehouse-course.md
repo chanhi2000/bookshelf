@@ -92,7 +92,7 @@ By the end of this 6-hour course, you will understand what algorithms and data s
 
 Watch the full course below or [<VPIcon icon="fa-brands fa-youtube"/>on the freeCodeCamp.org YouTube channel](https://youtu.be/8hly31xKli0). Make sure to check the description for the included code snippets.
 
-<VidStack src="youtube/8hly31xKli0" />
+<YouTubeEmbed src="https://youtu.be/8hly31xKli0" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

@@ -171,7 +171,7 @@ Branded types ensure that we enforce a safety check on the type of `b` before it
 
 ::: info Video Tutorial
 
-<VidStack src="youtube/yxoN1Q8innE" />
+<YouTubeEmbed src="https://youtu.be/yxoN1Q8innE" />
 
 :::
 

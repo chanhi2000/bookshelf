@@ -122,5 +122,5 @@ This course offers a hands-on approach to game development with Godot, ensuring 
 
 Dive into the world of game development with Godot and create your very own 3D RPG game. Head over to the [<VPIcon icon="fa-brands fa-youtube"/>freeCodeCamp.org YouTube channel](https://youtu.be/ouqgx1qKSdY) and start learning today (6-hour watch).
 
-<VidStack src="youtube/ouqgx1qKSdY" />
+<YouTubeEmbed src="https://youtu.be/ouqgx1qKSdY" />
 

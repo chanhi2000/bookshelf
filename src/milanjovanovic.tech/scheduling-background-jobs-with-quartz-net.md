@@ -231,7 +231,7 @@ There's some room for improvement to make scheduling jobs easier and reduce boil
 
 If you want to see a tutorial on using **Quartz.NET**, I made an in-depth video about [<VPIcon icon="fa-brands fa-youtube"/>**using Quartz for processing Outbox messages**](https://youtu.be/XALvnX7MPeo).
 
-<VidStack src="youtube/XALvnX7MPeo" />
+<YouTubeEmbed src="https://youtu.be/XALvnX7MPeo" />
 
 That's all for this week.
 

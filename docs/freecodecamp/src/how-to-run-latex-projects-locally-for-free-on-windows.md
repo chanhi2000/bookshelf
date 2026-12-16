@@ -65,7 +65,7 @@ So in this article, I am going to discuss the methods in detail. I have also cre
 
 ::: info Video Tutorial
 
-<VidStack src="youtube/vA45lWrndVHA" />
+<YouTubeEmbed src="https://youtu.be/vA45lWrndVHA" />
 
 :::
 

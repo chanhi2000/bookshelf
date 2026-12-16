@@ -82,7 +82,7 @@ The course focusses on Nvidia's latest hardware, tracing how a dual-die GB300 Bl
 
 You can watch the full course for free [<VPIcon icon="fa-brands fa-youtube"/>on the freeCodeCamp.org YouTube channel](https://youtu.be/FGT7LZbZe-g) (3-hour watch).
 
-<VidStack src="youtube/FGT7LZbZe-g" />
+<YouTubeEmbed src="https://youtu.be/FGT7LZbZe-g" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

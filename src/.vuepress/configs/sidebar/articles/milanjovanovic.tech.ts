@@ -15,6 +15,7 @@ const Y2026: SidebarYeargroupTemplate = {
   collapsible: true,
   children: [
     // END: 2026
+    "my-coding-workflow-with-ai-agents", // 2026-12-19
     "vertical-slices-vs-layered-architecture-ai-agents", // 2026-12-12
     "where-to-draw-module-boundaries", // 2026-12-05
     "claude-code-sandbox-vps", // 2026-11-28
@@ -677,6 +678,7 @@ export const template: SidebarInfoTemplate = {
       // END: 2025claude
       "speech-to-text-in-dotnet-with-assemblyai", // 2026-09-26
       "claude-code-sandbox-vps", // 2026-11-28
+      "my-coding-workflow-with-ai-agents", // 2026-12-19
       // END: 2026claude
       // END: claude
     ]],[

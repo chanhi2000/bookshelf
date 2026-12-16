@@ -271,7 +271,7 @@ In future posts, we will cover additional `git` commands and how they can help u
   logo="https://swimm.io/wp-content/uploads/2023/03/cropped-favicon-192x192.png"
   preview="https://swimm.io/wp-content/uploads/2024/01/HP-featured.png"/>
 
-<PDF url="https://data.cyber.org.il/networks/networks.pdf" />
+<PDFViewer url="https://data.cyber.org.il/networks/networks.pdf" />
 
 :::
 

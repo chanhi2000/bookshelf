@@ -561,7 +561,7 @@ node app.js
 
 Once our backend app starts running, we get a notification from the terminal. Then, we refresh the browser at `localhost:3000` to render our recipes:
 
-![Refresh Localhost Browser Render Recipes](/assets/image/blog.logrocket.com/using-suspense-react-query-tutorial-examples/refresh-localhost-browser-render-recipes.png)
+![Refresh Localhost Browser Render Recipes](/assets/image/blog.logrocket.com/using-suspense-react-query-tutorial-examples/refresh-localhost-browser-render-recipes.avif)
 
 Suspense will inform the user of the app’s status when fetching or loading data from a source. In this case, React Query fetches data, and Suspense keeps us updated with the app status, as instructed in the `App` component.
 

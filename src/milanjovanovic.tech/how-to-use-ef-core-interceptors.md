@@ -342,9 +342,9 @@ But, if you want to see more examples, I have a few videos about:
 - [<VPIcon icon="fa-brands fa-youtube"/>**Publishing domain events**](https://youtu.be/AHzWJ_SMqLo)
 - [<VPIcon icon="fa-brands fa-youtube"/>**Implementing the Outbox pattern**](https://youtu.be/XALvnX7MPeo)
 
-<VidStack src="youtube/mAlO3OuoQvo" />
-<VidStack src="youtube/AHzWJ_SMqLo" />
-<VidStack src="youtube/XALvnX7MPeo" />
+<YouTubeEmbed src="https://youtu.be/mAlO3OuoQvo" />
+<YouTubeEmbed src="https://youtu.be/AHzWJ_SMqLo" />
+<YouTubeEmbed src="https://youtu.be/XALvnX7MPeo" />
 
 Thanks for reading, and stay awesome!
 

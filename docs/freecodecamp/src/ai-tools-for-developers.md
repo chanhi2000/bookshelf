@@ -95,7 +95,7 @@ In this course, you will master AI pair programming and agentic terminal workflo
 
 Watch the full course [<VPIcon icon="fa-brands fa-youtube"/>on the freeCodeCamp.org YouTube](https://youtu.be/wlpBCazAY9Q) channel (1.5 hour watch).
 
-<VidStack src="youtube/wlpBCazAY9Q" />
+<YouTubeEmbed src="https://youtu.be/wlpBCazAY9Q" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

@@ -71,7 +71,7 @@ To prepare you for real-world challenges, we have included a section dedicated t
 
 So, are you ready to embark on this exciting journey and become a SQL expert? Watch the full course on [<VPIcon icon="fa-brands fa-youtube"/>the freeCodeCamp.org YouTube channel](https://youtu.be/-fW2X7fh7Yg) (5.5 hour watch).
 
-<VidStack src="youtube/-fW2X7fh7Yg" />
+<YouTubeEmbed src="https://youtu.be/-fW2X7fh7Yg" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

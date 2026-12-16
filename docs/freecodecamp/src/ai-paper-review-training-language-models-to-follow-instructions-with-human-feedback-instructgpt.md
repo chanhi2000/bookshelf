@@ -934,21 +934,21 @@ And that may ultimately be the transition that defined this era of artificial in
   logo="https://github.githubassets.com/favicons/favicon-dark.svg"
   preview="https://opengraph.githubassets.com/447f26e3e90c7d2b6175958c96ed7535f87d126cd22c005d7a66aa09d1fe81cf/MOHAMMEDFAHD/Pytorch-Collections"/>
 
-<PDF url="https://arxiv.org/pdf/2203.02155" />
-<PDF url="https://arxiv.org/pdf/2005.14165" />
-<PDF url="https://arxiv.org/pdf/2009.01325" />
-<PDF url="https://arxiv.org/pdf/1909.08593" />
-<PDF url="https://arxiv.org/pdf/1706.03741" />
-<PDF url="https://arxiv.org/pdf/2009.01325" />
-<PDF url="https://arxiv.org/pdf/2008.02275" />
-<PDF url="https://arxiv.org/pdf/2107.05637" />
-<PDF url="https://arxiv.org/pdf/2112.09332" />
-<PDF url="https://arxiv.org/pdf/2212.08073" />
-<PDF url="https://arxiv.org/pdf/2109.07958" />
-<PDF url="https://arxiv.org/pdf/2009.11462" />
-<PDF url="https://arxiv.org/pdf/2104.08691" />
-<PDF url="https://arxiv.org/pdf/2109.01652" />
-<PDF url="https://arxiv.org/pdf/2110.08207" />
+<PDFViewer url="https://arxiv.org/pdf/2203.02155" />
+<PDFViewer url="https://arxiv.org/pdf/2005.14165" />
+<PDFViewer url="https://arxiv.org/pdf/2009.01325" />
+<PDFViewer url="https://arxiv.org/pdf/1909.08593" />
+<PDFViewer url="https://arxiv.org/pdf/1706.03741" />
+<PDFViewer url="https://arxiv.org/pdf/2009.01325" />
+<PDFViewer url="https://arxiv.org/pdf/2008.02275" />
+<PDFViewer url="https://arxiv.org/pdf/2107.05637" />
+<PDFViewer url="https://arxiv.org/pdf/2112.09332" />
+<PDFViewer url="https://arxiv.org/pdf/2212.08073" />
+<PDFViewer url="https://arxiv.org/pdf/2109.07958" />
+<PDFViewer url="https://arxiv.org/pdf/2009.11462" />
+<PDFViewer url="https://arxiv.org/pdf/2104.08691" />
+<PDFViewer url="https://arxiv.org/pdf/2109.01652" />
+<PDFViewer url="https://arxiv.org/pdf/2110.08207" />
 
 :::
 

@@ -288,7 +288,7 @@ Once your project setup is solid, the next step is designing scalable boundaries
 
 If you're looking for a practical walkthrough of these steps, check out [<VPIcon icon="fa-brands fa-youtube"/>this video](https://youtu.be/QRgtcbxJlo0).
 
-<VidStack src="youtube/QRgtcbxJlo0" />
+<YouTubeEmbed src="https://youtu.be/QRgtcbxJlo0" />
 
 ---
 

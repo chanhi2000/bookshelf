@@ -82,7 +82,7 @@ Again, it’s wild. I’m not here to speculate, opine, or preach on Generative 
 
 > Generative UI is a new modality where the AI model generates not only content, but the entire user experience. This results in custom interactive experiences, including rich formatting, images, maps, audio and even simulations and games, in response to any prompt (instead of the widely adopted “walls-of-text”).
 
-<PDF url="https://generativeui.github.io/static/pdfs/paper.pdf"/>
+<PDFViewer url="https://generativeui.github.io/static/pdfs/paper.pdf"/>
 
 :::
 

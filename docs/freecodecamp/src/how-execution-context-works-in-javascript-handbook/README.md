@@ -68,7 +68,7 @@ To follow along and get the most out of this guide, you should have:
 
 I’ve also created a video to go along with this handbook. If you’re the type who likes to learn from video as well as text, you can check it out here:
 
-<VidStack src="youtube/Efqj3FV2vjE" />
+<YouTubeEmbed src="https://youtu.be/Efqj3FV2vjE" />
 
 :::
 

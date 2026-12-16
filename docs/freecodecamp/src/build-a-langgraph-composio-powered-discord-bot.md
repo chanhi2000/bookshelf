@@ -1254,7 +1254,7 @@ This project should give you a basic idea of how you can use LangGraph + Composi
 
 Here’s a quick demo of what we’ve built so far:
 
-<VidStack src="youtube/aeQKN0nMGRg" />
+<YouTubeEmbed src="https://youtu.be/aeQKN0nMGRg" />
 
 ---
 

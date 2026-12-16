@@ -93,7 +93,7 @@ When an agent holds all three capabilities simultaneously, it becomes structural
 
 Watch the full course for free on the [<VPIcon icon="fa-brands fa-youtube"/>freeCodeCamp.org YouTube channel](https://youtu.be/gYXLRMycVMk) and start hardening your AI agent integrations today (2-hour watch).
 
-<VidStack src="youtube/gYXLRMycVMk" />
+<YouTubeEmbed src="https://youtu.be/gYXLRMycVMk" />
 
 ::: info
 

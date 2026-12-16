@@ -1059,7 +1059,7 @@ $$
 
 if you are not familiar with row reduction, I recommend [<VPIcon icon="fa-brands fa-youtube"/>this YouTube video](https://youtu.be/eDb6iugi6Uk).
 
-<VidStack src="youtube/eDb6iugi6Uk" />
+<YouTubeEmbed src="https://youtu.be/eDb6iugi6Uk" />
 
 The above simplified matrix is the same thing as this:
 

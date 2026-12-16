@@ -62,7 +62,7 @@ Once you have a firm grasp on the fundamentals, you will apply your new skills b
 
 You can watch the full course on [<VPIcon icon="fa-brands fa-youtube"/>the freeCodeCamp.org YouTube channel](https://youtu.be/oDOw5tB3Udw) (9-hour watch).
 
-<VidStack src="youtube/oDOw5tB3Udw" />
+<YouTubeEmbed src="https://youtu.be/oDOw5tB3Udw" />
 
 ::: info
 

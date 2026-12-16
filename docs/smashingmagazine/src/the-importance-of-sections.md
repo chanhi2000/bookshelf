@@ -60,7 +60,7 @@ Now that HTML5 has finally made [<VPIcon icon="iconfont icon-w3c"/>sectioning el
 
 Make no mistake: Sectioning elements help you improve document structure, and they’re in the spec’ to stay. Once and for all, I will be exploring the problems these elements solve, the opportunities they offer and their important but misunderstood contribution to the semantic Web. If you’re unfamiliar with the concept of the “semantic Web,” [<VPIcon icon="fa-brands fa-youtube"/>this video](https://youtu.be/OGg8A2zfWKg) is a great introduction.
 
-<VidStack src="youtube/OGg8A2zfWKg" />
+<YouTubeEmbed src="https://youtu.be/OGg8A2zfWKg" />
 
 ---
 
@@ -82,7 +82,7 @@ Macromedia’s Dreamweaver didn’t make the creation of valid documents impossi
 
 By the time I made my first website, the Web standards movement, promoting compliance, uniformity and inclusion, was burgeoning. I just wasn’t aware of it until much later. I didn’t have to be: Agency-based Web design was still mainly graphic design with a reluctant programming department clumsily bolted on. If you’re doubtful of the grip that this culture has had on the World Wide Web, look no further than the fact it took until 2010 (*2010!*) for us to concede that [<VPIcon icon="fas fa-globe"/>Web browsers are not really made of paper](https://alistapart.com/articles/responsive-web-design/).
 
-When I finally became familiar with Web standards and the practice of “doing things right,” it was as someone who still worked primarily as a visual designer. Inevitably, my first forays into standards-based design revolved around mastering “CSS layout,” the practice of visually arranging content without relying on the semantically incorrect `<table`` element. We’ve held up `<div>`-based layout as a mark of quality for a number of years now. You might even say that it has become a time-honored rite of passage for graphic designers who are moving into “proper” HTML coding.
+When I finally became familiar with Web standards and the practice of “doing things right,” it was as someone who still worked primarily as a visual designer. Inevitably, my first forays into standards-based design revolved around mastering “CSS layout,” the practice of visually arranging content without relying on the semantically incorrect `<table>` element. We’ve held up `<div>`-based layout as a mark of quality for a number of years now. You might even say that it has become a time-honored rite of passage for graphic designers who are moving into “proper” HTML coding.
 
 As I shall demonstrate, the `<div>` is the ultimate Graphic Design tool. By affecting only appearance, it licenses poor document structure and overengineered interfaces; all without making your document technically invalid. As such, it sanctions **the worst kind of hacks**.
 
@@ -123,9 +123,9 @@ I’ve done something slightly different here by entering the two `<div>`s into 
 
 ```xml
 <h2>Heading</h2>
-  <p>Some content...</p>
-  <h2>Another heading</h2>
-  <p>Some other content...</p>
+<p>Some content...</p>
+<h2>Another heading</h2>
+<p>Some other content...</p>
 ```
 
 As HTML coders interested in sound structure, we should be interested that the above reduction — which omits all meaningless elements — is what we’ve **actually made**, and it’s not what we set out to do: By not really *belonging* to “parent,” “child” has a different contextual status in the document than intended.
@@ -150,7 +150,7 @@ Okay, so that’s a weird one, but the situation only gets more confusing when w
 
 ![This layout has an h1, an h2 for content and an h3 sidebar with a footer div at the bottom](https://archive.smashing.media/assets/344dbf88-fdf9-42bb-adb4-46f01eedd629/82fd7f41-1508-4cad-8796-10d534594d60/drawing3-300x300.png)
 
-In my HTML4 page, I have an `<h1>` to introduce the document, an `<h2>` for the main content and an `<h3>` to mark the start of my “sidebar” (which is just a wishy-washy `<div>`, as in previous examples). The page follows long-standing convention by having an untitled `div#footer` resting at the foot of the document for copyright information and other such necessary evils. (It has to be a `<div>` in HTML4, because the `<foote `` tag doesn’t exist yet.) The question is, to which heading does the footer belong?
+In my HTML4 page, I have an `<h1>` to introduce the document, an `<h2>` for the main content and an `<h3>` to mark the start of my “sidebar” (which is just a wishy-washy `<div>`, as in previous examples). The page follows long-standing convention by having an untitled `div#footer` resting at the foot of the document for copyright information and other such necessary evils. (It has to be a `<div>` in HTML4, because the `<footer>` tag doesn’t exist yet.) The question is, to which heading does the footer belong?
 
 ### Whose Footer Is This?
 

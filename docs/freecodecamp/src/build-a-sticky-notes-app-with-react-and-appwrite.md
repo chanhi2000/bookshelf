@@ -94,5 +94,5 @@ By the end of this course, you will have a fully functional notes application th
 
 Ready to build the coolest notes app ever? Watch the full [<VPIcon icon="fa-brands fa-youtube"/>course on the freeCodeCamp.org YouTube channel](https://youtu.be/yBThHM2pBbE) (2-hour watch).
 
-<VidStack src="youtube/yBThHM2pBbE" />
+<YouTubeEmbed src="https://youtu.be/yBThHM2pBbE" />
 

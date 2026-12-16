@@ -73,7 +73,7 @@ The course also highlights the environmental impact of AI, noting that the giant
 
 Watch the full course on [<VPIcon icon="fa-brands fa-youtube"/>the freeCodeCamp.org YouTube channel](https://youtu.be/tchN4xa4pfg) (1-hour watch).
 
-<VidStack src="youtube/tchN4xa4pfg" />
+<YouTubeEmbed src="https://youtu.be/tchN4xa4pfg" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

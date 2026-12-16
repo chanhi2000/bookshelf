@@ -343,6 +343,6 @@ Hope this was helpful.
 
 See you next week.
 
-<VidStack src="youtube/P5CRea21R2E" />
-<VidStack src="youtube/LhCD5CUSP6g" />
+<YouTubeEmbed src="https://youtu.be/P5CRea21R2E" />
+<YouTubeEmbed src="https://youtu.be/LhCD5CUSP6g" />
 

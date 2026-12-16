@@ -69,7 +69,7 @@ By the end of the course, you’ll have a clear understanding of how Django work
 
 Watch the full course on [<VPIcon icon="fa-brands fa-youtube"/>the freeCodeCamp.org YouTube channel](https://youtu.be/0roB7wZMLqI) (1-hour watch).
 
-<VidStack src="youtube/0roB7wZMLqI" />
+<YouTubeEmbed src="https://youtu.be/0roB7wZMLqI" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

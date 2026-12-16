@@ -72,7 +72,7 @@ This system is modeled after the selective human judgment of a senior engineer. 
 
 Watch the full course on [<VPIcon icon="fa-brands fa-youtube"/>the freeCodeCamp.org YouTube channel](https://youtu.be/iqRcGCah0Kw) (3-hour watch).
 
-<VidStack src="youtube/iqRcGCah0Kw" />
+<YouTubeEmbed src="https://youtu.be/iqRcGCah0Kw" />
 
 ::: info
 

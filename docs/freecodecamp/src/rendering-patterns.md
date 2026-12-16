@@ -82,7 +82,7 @@ A static website is a type of website that consists of a set of HTML, CSS, and J
 
 Static websites are typically created using static site generators, such as [<VPIcon icon="fas fa-globe"/>Jekyll](https://jekyllrb.com/), [<VPIcon icon="fas fa-globe"/>Hugo](https://gohugo.io/), or [<VPIcon icon="fa-brands fa-gatsby"/>Gatsby.js](https://gatsbyjs.com/). These generators compile templates, markdown files, or other data sources into a set of static files that are then deployed to a web server or [<VPIcon icon="fa-brands fa-youtube"/>content delivery network (CDN)](https://youtu.be/RI9np1LWzqw).
 
-<VidStack src="youtube/RI9np1LWzqw" />
+<YouTubeEmbed src="https://youtu.be/RI9np1LWzqw" />
 
 Static websites are often used for small to medium-sized websites that do not require complex dynamic features or server-side processing. They are easy to deploy, scale, and maintain, as they do not require a server-side application or database.
 
@@ -130,7 +130,7 @@ Static site generation (SSG) is a technique for building web pages by pre-genera
 
 In SSG, a static site generator tool like Jekyll, Hugo, or Gatsby.js is used to compile the website's content from data sources such as markdown files, JSON files, or [<VPIcon icon="fa-brands fa-youtube"/>CMS](https://youtu.be/nrbpOmNC_mM) data, and generate a set of static files that can be served directly to the browser without any server-side processing.
 
-<VidStack src="youtube/nrbpOmNC_mM" />
+<YouTubeEmbed src="https://youtu.be/nrbpOmNC_mM" />
 
 The generated static files can be deployed on a web server or a content delivery network (CDN) and served quickly to the end-users with low latency. SSG offers several benefits such as fast loading times, improved security, and scalability.
 

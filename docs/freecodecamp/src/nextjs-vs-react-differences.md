@@ -148,7 +148,7 @@ In server-side rendering, a request is first sent to the server from the browser
 
 For a better understanding of CSR and SSR, I have added a [<VPIcon icon="fa-brands fa-youtube"/>YouTube video here](https://youtu.be/-JXUaydU1J0).
 
-<VidStack src="youtube/-JXUaydU1J0" />
+<YouTubeEmbed src="https://youtu.be/-JXUaydU1J0" />
 
 ### Use Cases for Next.js in web development
 

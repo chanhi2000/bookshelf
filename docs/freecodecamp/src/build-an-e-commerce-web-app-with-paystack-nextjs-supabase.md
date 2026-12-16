@@ -123,7 +123,7 @@ Here are the sections of the video:
 
 Watch the full course on the [<FontIcon icon="fa-brands fa-free-code-camp"/>freeCodeCamp.org](http://freeCodeCamp.org) YouTube channel (8-hour watch).
 
-<VidStack src="youtube/WTw6NZDZ5mQ" />
+<YouTubeEmbed src="https://youtu.be/WTw6NZDZ5mQ" />
 
 ::: info
 

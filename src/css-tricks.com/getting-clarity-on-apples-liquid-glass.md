@@ -66,7 +66,7 @@ So, I’m in the process of gathering notes on the topic as I wrap my head aroun
 
 Always a good idea to start with information straight from the horse’s mouth.
 
-<VidStack src="youtube/jGztGfRujSE" />
+<YouTubeEmbed src="https://youtu.be/jGztGfRujSE" />
 
 In short:
 
@@ -77,7 +77,7 @@ In short:
 
 Apple also released a more in-depth video aimed at introducing liquid glass to designers and developers.
 
-<VidStack src="youtube/IrGYUq1mklk  " />
+<YouTubeEmbed src="https://youtu.be/IrGYUq1mklk  " />
 
 ::: important In short:
 

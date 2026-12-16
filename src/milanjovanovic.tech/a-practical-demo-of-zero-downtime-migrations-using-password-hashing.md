@@ -249,7 +249,7 @@ By allowing the old and new formats to coexist for a period of time, you achieve
 
 If you want to see a practical demo of this, [<VPIcon icon="fa-brands fa-youtube"/>check out this video I made](https://youtu.be/7YUV4O9eMjQ).
 
-<VidStack src="youtube/7YUV4O9eMjQ" />
+<YouTubeEmbed src="https://youtu.be/7YUV4O9eMjQ" />
 
 :::
 

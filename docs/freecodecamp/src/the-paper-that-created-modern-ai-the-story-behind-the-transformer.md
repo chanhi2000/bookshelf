@@ -74,7 +74,7 @@ Parallel processing unlocked the ability to scale models across internet-sized d
 
 Discover the full breakdown of how this paper changed computing on [<VPIcon icon="fa-brands fa-youtube"/>the freeCodeCamp.org YouTube channel](https://youtu.be/jIo2ccqPnLQ).
 
-<VidStack src="youtube/jIo2ccqPnLQ" />
+<YouTubeEmbed src="https://youtu.be/jIo2ccqPnLQ" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

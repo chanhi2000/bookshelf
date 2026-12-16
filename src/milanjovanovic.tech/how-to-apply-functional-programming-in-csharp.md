@@ -184,9 +184,9 @@ We only scratched the surface of what functional programming is, and what you ca
 - [<VPIcon icon="fa-brands fa-youtube"/>How Function Composition Can Make Your Code Better](https://youtu.be/zuy2j8vxgYc)
 - [<VPIcon icon="fa-brands fa-youtube"/>Make Your ASP.NET Core API Controllers Incredibly Simple With Functional Programming](https://youtu.be/AVA2mKG4WOc)
 
-<VidStack src="youtube/dDasAmowFts" />
-<VidStack src="youtube/zuy2j8vxgYc" />
-<VidStack src="youtube/AVA2mKG4WOc" />
+<YouTubeEmbed src="https://youtu.be/dDasAmowFts" />
+<YouTubeEmbed src="https://youtu.be/zuy2j8vxgYc" />
+<YouTubeEmbed src="https://youtu.be/AVA2mKG4WOc" />
 
 Thank you for reading, and have a wonderful Saturday.
 

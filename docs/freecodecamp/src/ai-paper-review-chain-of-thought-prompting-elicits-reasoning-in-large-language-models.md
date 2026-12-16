@@ -84,7 +84,7 @@ In many ways, this paper marked a shift from asking language models **what the a
 
 Here's the original paper if you'd like to explore it directly:
 
-<PDF url="https://arxiv.org/pdf/2201.11903"/>
+<PDFViewer url="https://arxiv.org/pdf/2201.11903"/>
 <!-- Chain-of-Thought Prompting Elicits Reasoning in Large Language Models -->
 
 And here's a quick infographic of what we'll cover throughout this review.
@@ -438,25 +438,25 @@ The infographic below highlights some of the most influential papers and milesto
   logo="https://github.githubassets.com/favicons/favicon-dark.svg"
   preview="https://opengraph.githubassets.com/43c81b406b753b4f315a0087c378be231ab3a47ed8ac0880edcb427e6b7467ac/MOHAMMEDFAHD/Pytorch-Collections"/>
 
-<PDF url="https://arxiv.org/pdf/1706.03762">
-<PDF url="https://cdn.openai.com/research-covers/language-unsupervised/language_understanding_paper.pdf" />
-<PDF url="https://cdn.openai.com/better-language-models/language_models_are_unsupervised_multitask_learners.pdf" />
-<PDF url="https://arxiv.org/pdf/2005.14165" />
-<PDF url="https://arxiv.org/pdf/2001.08361" />
-<PDF url="https://arxiv.org/pdf/2203.02155" />
-<PDF url="https://arxiv.org/pdf/2109.01652" />
-<PDF url="https://arxiv.org/pdf/2201.08239" />
-<PDF url="https://arxiv.org/pdf/2204.02311" />
-<PDF url="https://arxiv.org/pdf/1705.04146" />
-<PDF url="https://arxiv.org/pdf/2110.14168" />
-<PDF url="https://arxiv.org/pdf/2112.00114" />
-<PDF url="https://arxiv.org/pdf/2203.11171" />
-<PDF url="https://arxiv.org/pdf/2203.14465" />
-<PDF url="https://arxiv.org/pdf/2206.07682" />
-<PDF url="https://arxiv.org/pdf/2303.12712" />
-<PDF url="https://arxiv.org/pdf/2305.20050" />
-<PDF url="https://arxiv.org/pdf/2503.19470" />
-<PDF url="https://arxiv.org/pdf/2303.08774" />
+<PDFViewer url="https://arxiv.org/pdf/1706.03762"/>
+<PDFViewer url="https://cdn.openai.com/research-covers/language-unsupervised/language_understanding_paper.pdf" />
+<PDFViewer url="https://cdn.openai.com/better-language-models/language_models_are_unsupervised_multitask_learners.pdf" />
+<PDFViewer url="https://arxiv.org/pdf/2005.14165" />
+<PDFViewer url="https://arxiv.org/pdf/2001.08361" />
+<PDFViewer url="https://arxiv.org/pdf/2203.02155" />
+<PDFViewer url="https://arxiv.org/pdf/2109.01652" />
+<PDFViewer url="https://arxiv.org/pdf/2201.08239" />
+<PDFViewer url="https://arxiv.org/pdf/2204.02311" />
+<PDFViewer url="https://arxiv.org/pdf/1705.04146" />
+<PDFViewer url="https://arxiv.org/pdf/2110.14168" />
+<PDFViewer url="https://arxiv.org/pdf/2112.00114" />
+<PDFViewer url="https://arxiv.org/pdf/2203.11171" />
+<PDFViewer url="https://arxiv.org/pdf/2203.14465" />
+<PDFViewer url="https://arxiv.org/pdf/2206.07682" />
+<PDFViewer url="https://arxiv.org/pdf/2303.12712" />
+<PDFViewer url="https://arxiv.org/pdf/2305.20050" />
+<PDFViewer url="https://arxiv.org/pdf/2503.19470" />
+<PDFViewer url="https://arxiv.org/pdf/2303.08774" />
 
 :::
 

@@ -105,7 +105,7 @@ To read more about running Compose in production, [<VPIcon icon="fa-brands fa-do
 
 ::: info Watch this video on the new version of Docker Compose files
 
-<VidStack src="youtube/EReEOMS7gsk" />
+<YouTubeEmbed src="https://youtu.be/EReEOMS7gsk" />
 
 :::
 

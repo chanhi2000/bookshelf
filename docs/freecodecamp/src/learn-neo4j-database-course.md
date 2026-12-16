@@ -74,7 +74,7 @@ To fully benefit from this course, it is recommended that you have some basic kn
 
 So if you are ready to start learning about this powerful graph database system, watch the full course on the [<VPIcon icon="fa-brands fa-youtube"/>freeCodeCamp.org YouTube channel](https://youtu.be/_IgbB24scLI) (5-hour watch).
 
-<VidStack src="youtube/_IgbB24scLI" />
+<YouTubeEmbed src="https://youtu.be/_IgbB24scLI" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

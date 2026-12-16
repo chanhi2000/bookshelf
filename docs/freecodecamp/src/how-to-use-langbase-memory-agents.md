@@ -436,7 +436,7 @@ With this setup, we’ve built a "Chat with Your Document" agent that uses the p
 
 Here’s a demo of the end result:
 
-<VidStack src="youtube/v2Iev-q3kuc" />
+<YouTubeEmbed src="https://youtu.be/v2Iev-q3kuc" />
 
 Thank you for reading!
 

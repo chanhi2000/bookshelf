@@ -96,4 +96,4 @@ By the end of the course, you’ll have learned how to set up your project, cust
 
 This tutorial is an excellent opportunity for both beginners and experienced developers to create a personal portfolio that stands out, combining cutting-edge technologies with elegant, professional design. Watch the full course [<VPIcon icon="fa-brands fa-youtube"/>on the freeCodeCamp.org YouTube channel](https://youtu.be/aZZrEE_UsIk) (4-hour watch).
 
-<VidStack src="youtube/aZZrEE_UsIk" />
+<YouTubeEmbed src="https://youtu.be/aZZrEE_UsIk" />

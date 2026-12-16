@@ -113,7 +113,7 @@ Whether you're new to Kubernetes or looking to streamline your AWS deployments w
 
 Check out the full course on the [<VPIcon icon="fa-brands fa-youtube"/>freeCodeCamp.org YouTube channel](https://youtu.be/hK8wf18SasY) and take your Kubernetes skills to the next level!
 
-<VidStack src="youtube/hK8wf18SasY" />
+<YouTubeEmbed src="https://youtu.be/hK8wf18SasY" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

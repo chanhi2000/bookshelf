@@ -323,7 +323,7 @@ You can grab the [**source code for this newsletter** (<VPIcon icon="iconfont ic
 
 And if you prefer video, here's a quick tutorial on [<VPIcon icon="fa-brands fa-youtube"/>**integration testing with Testcontainers.**](https://youtu.be/tj5ZCtvgXKY)
 
-<VidStack src="youtube/tj5ZCtvgXKY" />
+<YouTubeEmbed src="https://youtu.be/tj5ZCtvgXKY" />
 
 Hope this was valuable.
 

@@ -124,7 +124,7 @@ The course is structured to gradually introduce concepts, ensuring that learners
 
 By the end of this course, learners will have a strong understanding of object-oriented programming and the ability to confidently apply OOP principles to real-world projects. Watch the full course on [<VPIcon icon="fa-brands fa-youtube"/>the freeCodeCamp.org YouTube channel](https://youtu.be/iLRZi0Gu8Go) (3-hour watch).
 
-<VidStack src="youtube/iLRZi0Gu8Go" />
+<YouTubeEmbed src="https://youtu.be/iLRZi0Gu8Go" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

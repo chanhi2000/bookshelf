@@ -124,7 +124,7 @@ Here are the Tabulation strategies this course covers:
 
 You can watch the full course on [<VPIcon icon="fa-brands fa-youtube"/>the freeCodeCamp.org YouTube channel](https://youtu.be/oBt53YbR9Kk) (5-hour watch).
 
-<VidStack src="youtube/oBt53YbR9Kk" />
+<YouTubeEmbed src="https://youtu.be/oBt53YbR9Kk" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

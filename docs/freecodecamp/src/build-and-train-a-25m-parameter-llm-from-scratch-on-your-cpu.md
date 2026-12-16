@@ -70,7 +70,7 @@ Here are some things covered in the course:
 
 Watch the full tutorial for free on the [<VPIcon icon="fa-brands fa-youtube"/>freeCodeCamp.org YouTube channel](https://youtu.be/-gfgQfw2g_E) (1-hour watch).
 
-<VidStack src="youtube/-gfgQfw2g_E" />
+<YouTubeEmbed src="https://youtu.be/-gfgQfw2g_E" />
 
 ::: info
 

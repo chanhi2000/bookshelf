@@ -431,11 +431,11 @@ Finally, to place this paper in context, the timeline below traces the key miles
   logo="https://github.githubassets.com/favicons/favicon-dark.svg"
   preview="https://opengraph.githubassets.com/5eafd40e26a1244ccee42b2634368760d23faf9c869d113e5c6a92ac719cd528/MOHAMMEDFAHD/Pytorch-Collections"/>
 
-<PDF url="https://arxiv.org/pdf/1312.6114" />
+<PDFViewer url="https://arxiv.org/pdf/1312.6114" />
 
-<PDF url="https://arxiv.org/pdf/1406.2661" />
+<PDFViewer url="https://arxiv.org/pdf/1406.2661" />
 
-<PDF url="https://arxiv.org/pdf/physics/9803008" />
+<PDFViewer url="https://arxiv.org/pdf/physics/9803008" />
 
 ```component VPCard
 {
@@ -447,9 +447,9 @@ Finally, to place this paper in context, the timeline below traces the key miles
 }
 ```
 
-<PDF url="https://arxiv.org/abs/1306.1091" />
+<PDFViewer url="https://arxiv.org/abs/1306.1091" />
 
-<PDF url="https://arxiv.org/abs/1410.8516" />
+<PDFViewer url="https://arxiv.org/abs/1410.8516" />
 
 <SiteInfo
   name="The “Wake-Sleep” Algorithm for Unsupervised Neural Networks"
@@ -458,11 +458,11 @@ Finally, to place this paper in context, the timeline below traces the key miles
   logo="https://science.org/products/aaas/releasedAssets/images/favicon/favicon-32x32-da7530e24672f255e6c1269e845c61a0.png"
   preview="https://science.org/pb-assets/images/logos/Science-1626713665517.png"/>
 
-<PDF url="https://journals.aps.org/pre/pdf/10.1103/PhysRevE.56.5018" />
+<PDFViewer url="https://journals.aps.org/pre/pdf/10.1103/PhysRevE.56.5018" />
 
-<PDF url="https://arxiv.org/abs/1401.4082" />
+<PDFViewer url="https://arxiv.org/abs/1401.4082" />
 
-<PDF url="https://cs.toronto.edu/~hinton/absps/tr00-004.pdf" />
+<PDFViewer url="https://cs.toronto.edu/~hinton/absps/tr00-004.pdf" />
 
 :::
 

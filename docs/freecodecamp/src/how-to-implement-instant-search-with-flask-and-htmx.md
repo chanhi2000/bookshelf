@@ -506,7 +506,7 @@ This template iterates over `results`, which are passed from the `/search` route
 
 Finally, we have implemented instant search with HTMX in our Flask application. Here's what our final application should look like:
 
-<VidStack src="youtube/llCmZXaopX0" />
+<YouTubeEmbed src="https://youtu.be/llCmZXaopX0" />
 
 You'd notice a delay in the search results. This is called debouncing. It is a technique used in programming and web development to limit the rate at which a function or event handler is executed. It ensures that a function is only executed after a certain amount of time has passed since the last invocation of the function.
 

@@ -70,7 +70,7 @@ Today, in this article, you'll learn a couple of mind-blowing tips and tricks th
 
 This is a step-by-step guide that'll help make you comfortable with all the required configurations and get you set up to use it on your web projects. This guide is also available as a video tutorial as part of the [<VPIcon icon="fa-brands fa-youtube"/>Thinking in Debugging](https://youtube.com/playlist?list=PLIJrr73KDmRwT8Msc4H3_CP5Tf8MqqqVZ) series. You can check it out if you’d like:
 
-<VidStack src="youtube/ndrPcDNmwFk" />
+<YouTubeEmbed src="https://youtu.be/ndrPcDNmwFk" />
 
 Let's get started with the problems and their solutions.
 

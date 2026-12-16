@@ -87,7 +87,7 @@ Here are the lectures included in this course:
 
 Watch the full course on [<VPIcon icon="fa-brands fa-youtube"/>the freeCodeCamp.org YouTube channel](https://youtu.be/gmuTjeQUbTM) (25-hour watch).
 
-<VidStack src="youtube/gmuTjeQUbTM" />
+<YouTubeEmbed src="https://youtu.be/gmuTjeQUbTM" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

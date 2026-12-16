@@ -209,7 +209,7 @@ You will have to use [<VPIcon icon="fa-brands fa-microsoft"/>topics](https://lea
 
 I also released a video showing how to [<VPIcon icon="fa-brands fa-youtube"/>publish and consume messages using RabbitMQ](https://youtu.be/CTKWFMZVIWA), and I think you might enjoy it after reading this newsletter.
 
-<VidStack src="youtube/CTKWFMZVIWA" />
+<YouTubeEmbed src="https://youtu.be/CTKWFMZVIWA" />
 
 Have an excellent weekend, and stay awesome!
 

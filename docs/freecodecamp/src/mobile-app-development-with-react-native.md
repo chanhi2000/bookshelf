@@ -116,7 +116,7 @@ This course provides everything you need to get started with React Native, from 
 
 Ready to start your mobile app development journey? Check out the full course on the [<VPIcon icon="fa-brands fa-youtube"/>freeCodeCamp.org YouTube channel](https://youtu.be/sm5Y7Vtuihg) (4-hour watch).
 
-<VidStack src="youtube/sm5Y7Vtuihg" />
+<YouTubeEmbed src="https://youtu.be/sm5Y7Vtuihg" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

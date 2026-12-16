@@ -263,9 +263,9 @@ The rules haven't changed. The excuse has just expired.
   logo="https://dl.acm.org/pb-assets/head-metadata/favicon-16x16-1574252172937.png"
   preview="https://dl.acm.org/cms/asset/a90324c9-8e31-4235-b95f-92127b0aedef/361598.cover.jpg"/>
 
-<PDF url="https://arxiv.org/pdf/2302.06590" />
+<PDFViewer url="https://arxiv.org/pdf/2302.06590" />
 <!-- Peng, S., Kalliamvakou, E., Cihon, P., & Demirer, M. (2023). "The Impact of AI on Developer Productivity: Evidence from GitHub Copilot." *arXiv:2302.06590*. -->
-<PDF url="https://arxiv.org/pdf/2601.20245" />
+<PDFViewer url="https://arxiv.org/pdf/2601.20245" />
 <!-- Shen, J.H. & Tamkin, A. (2026). "How AI Impacts Skill Formation." *arXiv:2601.20245*. -->
 <SiteInfo
   name="Measuring Program Comprehension: A Large-Scale Field Study with Professionals"
@@ -322,7 +322,7 @@ The rules haven't changed. The excuse has just expired.
 ```component VPCard
 {
   "title": "The Wrong Abstraction — Sandi Metz",
-  "desc": "I've been thinking about the consequences of the ”wrong abstraction.” My RailsConf 2014 ”all the little things” talk included a section where I asserted: > duplication is far cheaper than the wrong abstraction  And in the summary, I went on to advise: > ",
+  "desc": "I've been thinking about the consequences of the “wrong abstraction.” My RailsConf 2014 “all the little things” talk included a section where I asserted: > duplication is far cheaper than the wrong abstraction  And in the summary, I went on to advise: > ",
   "link": "https://sandimetz.com/blog/2016/1/20/the-wrong-abstraction/",
   "logo": "https://images.squarespace-cdn.com/content/v1/537c0374e4b0f52ed92942e6/1406474770525-RW497M76YHQT582GRBCV/favicon.ico",
   "background": "rgba(33,33,33,0.2)"
@@ -332,7 +332,7 @@ The rules haven't changed. The excuse has just expired.
 ```component VPCard
 {
   "title": "AI Copilot Code Quality: 2025 Data Suggests 4x Growth in Code Clones - GitClear",
-  "desc": "Emerging trends: 4x more code cloning, "copy/paste" exceeds "moved" code for first time in history. Includes 2025 projections",
+  "desc": "Emerging trends: 4x more code cloning, “copy/paste” exceeds “moved” code for first time in history. Includes 2025 projections",
   "link": "https://gitclear.com/ai_assistant_code_quality_2025_research/",
   "logo": "https://gitclear.com/favicon.ico",
   "background": "rgba(121,172,245,0.2)"

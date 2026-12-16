@@ -134,7 +134,7 @@ Retrieval-Augmented Generation (RAG) combines the text generation capabilities o
 
 This course is packed with everything you need to create and deploy a powerful, real-time chatbot. Watch the full tutorial on [<VPIcon icon="fa-brands fa-youtube"/>the freeCodeCamp.org YouTube channel](https://youtu.be/d-VKYF4Zow0) and unlock the potential of generative AI for JavaScript developers (2-hour watch).
 
-<VidStack src="youtube/d-VKYF4Zow0" />
+<YouTubeEmbed src="https://youtu.be/d-VKYF4Zow0" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

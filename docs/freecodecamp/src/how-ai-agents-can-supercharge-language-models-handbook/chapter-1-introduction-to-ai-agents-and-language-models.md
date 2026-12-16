@@ -90,7 +90,7 @@ LLMs have demonstrated a wide range of capabilities, including:
 
 ## Levels of AI Agents
 
-<PDF url="https://arxiv.org/pdf/2404.02831" />
+<PDFViewer url="https://arxiv.org/pdf/2404.02831" />
 
 AI agents can be classified into different levels based on their capabilities and complexity. According to a paper on arXiv, AI agents are categorized into five levels:
 

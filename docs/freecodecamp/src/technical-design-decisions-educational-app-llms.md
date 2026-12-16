@@ -297,7 +297,7 @@ And if you have ideas for evolving the app further, feel free to contribute or c
 
 - [<VPIcon icon="fa-brands fa-google"/>Watch demo of the final workflow](https://drive.google.com/file/d/1W0rr9O6dBw9_9yCcgufVdCf8nbydHAo1/view?usp=sharing)
 
-<VidStack src="youtube/undefined" />
+<YouTubeEmbed src="https://youtu.be/undefined" />
 
 :::
 

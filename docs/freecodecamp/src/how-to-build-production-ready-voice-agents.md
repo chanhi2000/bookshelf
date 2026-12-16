@@ -899,7 +899,7 @@ If you'd like to see these patterns working together in a realistic scenario (in
 
 ::: info Demo video
 
-<VidStack src="youtube/TqrtOKd8Zug" />
+<YouTubeEmbed src="https://youtu.be/TqrtOKd8Zug" />
 
 This is a hackathon run-through showing client actions, decision boundaries for irreversible actions, and a structured post-call summary.
 

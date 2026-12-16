@@ -69,7 +69,7 @@ Be sure to follow The freeCodeCamp podcast in your favorite podcast app. And sha
 
 You can watch the interview on YouTube:
 
-<VidStack src="youtube/07lfmzGHrSI" />
+<YouTubeEmbed src="https://youtu.be/07lfmzGHrSI" />
 
 Or you can listen to the podcast in Apple Podcasts, Spotify, or your favorite podcast app. You can also listen to the podcast below, right in your browser:
 

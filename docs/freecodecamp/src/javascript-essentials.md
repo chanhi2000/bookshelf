@@ -90,7 +90,7 @@ This course is ideal for anyone who wants to deepen their JavaScript knowledge a
 
 Check out the full course on the [<VPIcon icon="fa-brands fa-youtube"/>freeCodeCamp.org YouTube channel](https://youtu.be/876aSEUA_8c) and start leveling up your JavaScript skills today!
 
-<VidStack src="youtube/876aSEUA_8c" />
+<YouTubeEmbed src="https://youtu.be/876aSEUA_8c" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

@@ -496,7 +496,7 @@ Here are some resources I used when writing this article:
 - [<VPIcon icon="fa-brands fa-youtube"/>The OSI Model Demystified](https://youtu.be/HEEnLZV2wGI)
 - OSI Model for Dummies: [https://www.dummies.com/programming/networking/layers-in-the-osi-model-of-a-computer-network/](https://dummies.com/programming/networking/layers-in-the-osi-model-of-a-computer-network/)
 
-<VidStack src="youtube/HEEnLZV2wGI" />
+<YouTubeEmbed src="https://youtu.be/HEEnLZV2wGI" />
 
 ### About Me
 

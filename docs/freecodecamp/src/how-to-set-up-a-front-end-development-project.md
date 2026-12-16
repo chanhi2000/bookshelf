@@ -60,7 +60,7 @@ We'll cover things like must-have editor extensions, adding JavaScript libraries
 
 You can also [<VPIcon icon="fa-brands fa-youtube"/>watch this article as a video](https://youtu.be/BiBjuphZQxA) on YouTube. Let's dive in.
 
-<VidStack src="youtube/BiBjuphZQxA" />
+<YouTubeEmbed src="https://youtu.be/BiBjuphZQxA" />
 
 ---
 

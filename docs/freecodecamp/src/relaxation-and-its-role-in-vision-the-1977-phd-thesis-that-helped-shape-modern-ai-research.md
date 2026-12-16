@@ -495,10 +495,10 @@ The article is written entirely in my own words and reflects my own interpretati
 ```component VPCard
 {
   "title": "ImageNet Classification with Deep Convolutional Neural Networks",
-  "desc": "We trained a large, deep convolutional neural network to classify the 1.3 million high-resolution images in the LSVRC-2010 ImageNet training set into the 1000 different classes. On the test data, we achieved top-1 and top-5 error rates of 39.7\% and 18.9\% which is considerably better than the previous state-of-the-art results. The neural network, which has 60 million parameters and 500,000 neurons, consists of five convolutional layers, some of which are followed by max-pooling layers, and two globally connected layers with a final 1000-way softmax. To make training faster, we used non-saturating neurons and a very efficient GPU implementation of convolutional nets. To reduce overfitting in the globally connected layers we employed a new regularization method that proved to be very effective.",
+  "desc": "We trained a large, deep convolutional neural network to classify the 1.3 million high-resolution images in the LSVRC-2010 ImageNet training set into the 1000 different classes. On the test data, we achieved top-1 and top-5 error rates of 39.7% and 18.9% which is considerably better than the previous state-of-the-art results. The neural network, which has 60 million parameters and 500,000 neurons, consists of five convolutional layers, some of which are followed by max-pooling layers, and two globally connected layers with a final 1000-way softmax. To make training faster, we used non-saturating neurons and a very efficient GPU implementation of convolutional nets. To reduce overfitting in the globally connected layers we employed a new regularization method that proved to be very effective.",
   "link": "https://papers.nips.cc/paper_files/paper/2012/hash/c399862d3b9d6b76c8436e924a68c45b-Abstract.html/",
   "logo": "https://papers.nips.cc/favicon.ico",
-  "background": "rgba(und74,111,165,0.2)"
+  "background": "rgba(74,111,165,0.2)"
 }
 ```
 
@@ -509,11 +509,11 @@ The article is written entirely in my own words and reflects my own interpretati
   logo="https://books.google.com/favicon.ico"
   preview="https://books.google.com.my/books/publisher/content?id=omivDQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&imgtk=AFLRE70KFrbd5qOTEjThz5POj1OXDhGIQweW4EnX5rkqkZFbWGnKBcdMV2lY0bkUGGmnERakPcVmZxjWKNHCz64PnFWX2KgXnjQWgDDucacXDFwzSWv4r_aNv9RK6kktwROFPgc0vgNj"/>
 
-<PDF url="https://microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf" />
+<PDFViewer url="https://microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf" />
 
-<PDF url="https://arxiv.org/pdf/2006.11239" />
+<PDFViewer url="https://arxiv.org/pdf/2006.11239" />
 
-<PDF url="https://arxiv.org/pdf/2212.13345" />
+<PDFViewer url="https://arxiv.org/pdf/2212.13345" />
 
 :::
 

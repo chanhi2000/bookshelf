@@ -126,7 +126,7 @@ This tells the shadcn CLI where to resolve components prefixed with `@shadcn-spa
 
 For a full walkthrough of registry setup, see the [<VPIcon icon="iconfont icon-shadcn"/>getting started guide](https://shadcnspace.com/docs/getting-started/how-to-use-shadcn-cli). Shadcn Space also ships an [<VPIcon icon="iconfont icon-shadcn"/>MCP server](https://shadcnspace.com/mcp), so you can browse and install components straight from your editor if your workflow uses MCP tooling. If you prefer following along visually with a video, here you go:
 
-<VidStack src="youtube/mMlxAmJlbMI" />
+<YouTubeEmbed src="https://youtu.be/mMlxAmJlbMI" />
 
 ---
 
@@ -614,7 +614,7 @@ These examples are more than just demos. They provide a reusable foundation for 
   logo="https://shadcnspace.com/favicon.ico?favicon.02i7p3n~ow-tn.ico"
   preview="https://shadcnspace.com/images/OG-MCP.webp"/>
 
-<VidStack src="youtube/mMlxAmJlbMI" />
+<YouTubeEmbed src="https://youtu.be/mMlxAmJlbMI" />
 
 <SiteInfo
   name="Introduction"

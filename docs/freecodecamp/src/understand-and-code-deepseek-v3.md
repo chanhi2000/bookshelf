@@ -87,7 +87,7 @@ If you're ready to deepen your understanding of state-of-the-art language models
 
 Head over to [<VPIcon icon="fa-brands fa-youtube"/>the freeCodeCamp.org YouTube channel](https://youtu.be/5avSMc79V-w) now to watch the full course (4-hour watch).
 
-<VidStack src="youtube/5avSMc79V-w" />
+<YouTubeEmbed src="https://youtu.be/5avSMc79V-w" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

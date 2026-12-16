@@ -121,7 +121,7 @@ By the end of the course, you’ll be familiar with the fundamentals of Godot an
 
 If you’re ready to start learning Godot, check out the course on the [freeCodeCamp.org Spanish YouTube channel (<VPIcon icon="fa-brands fa-youtube"/>`freecodecampespanol`)](https://youtube.com/freecodecampespanol):
 
-<VidStack src="youtube/7898KcoAmLE" />
+<YouTubeEmbed src="https://youtu.be/7898KcoAmLE" />
 
 ✍️ Course created by Luis Canary.
 

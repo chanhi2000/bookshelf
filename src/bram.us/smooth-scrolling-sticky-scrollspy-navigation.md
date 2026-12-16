@@ -79,7 +79,7 @@ In this post I’ll lay out the details.
 
 First things first, here’s [<VPIcon icon="fa-brands fa-youtube"/>a recording of the end result](https://youtu.be/ikhrhaU_ps8) so that you get an idea of what I’m talking about:
 
-<VidStack src="youtube/ikhrhaU_ps8" />
+<YouTubeEmbed src="https://youtu.be/ikhrhaU_ps8" />
 
 ---
 

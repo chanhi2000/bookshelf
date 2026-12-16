@@ -67,7 +67,7 @@ The final section explores Abstract Data Types (ADTs), a core concept in compute
 
 By the end of this course, you'll have a strong understanding of programming concepts that are critical for Cambridge A-Level Computer Science and beyond. Watch the full course on the [<VPIcon icon="fa-brands fa-youtube"/>freeCodeCamp.org YouTube channel](https://youtu.be/VvKcxBBqQJ8) (3-hour watch).
 
-<VidStack src="youtube/VvKcxBBqQJ8" />
+<YouTubeEmbed src="https://youtu.be/VvKcxBBqQJ8" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

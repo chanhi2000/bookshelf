@@ -317,7 +317,7 @@ During the view transition, by default, the `view-transition-old` pseudo element
 
 If you filter items out, those items will only have a `view-transition-old` state because they do not exist in the new state:
 
-<VidStack src="youtube/blob:https://iframe.mediadelivery.net/5c1c90d9-6b90-4240-94ae-3fc9a714b9a8" />
+<YouTubeEmbed src="https://youtu.be/blob:https://iframe.mediadelivery.net/5c1c90d9-6b90-4240-94ae-3fc9a714b9a8" />
 
 In the same way, if filters add items back in, they will only have a `view-transition-new` state because they did not exist in the old state:
 

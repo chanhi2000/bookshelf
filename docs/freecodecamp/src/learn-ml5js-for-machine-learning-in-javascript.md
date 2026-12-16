@@ -69,5 +69,5 @@ The course addresses common misconceptions of transfer learning and guides you t
 
 By the end of this course, you'll have a comprehensive understanding of ML5.js and the confidence to implement machine learning in your own web projects. Watch the full course on [<VPIcon icon="fa-brands fa-youtube"/>the freeCodeCamp.org YouTube channel](https://youtu.be/ECotpcPCTaU) (1-hour watch).
 
-<VidStack src="youtube/ECotpcPCTaU" />
+<YouTubeEmbed src="https://youtu.be/ECotpcPCTaU" />
 

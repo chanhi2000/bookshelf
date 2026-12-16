@@ -187,7 +187,7 @@ Classes are reference types, so `MemoryLayout` reports the size of a reference: 
 
 If you want to explore memory layout in greater detail, check out Mike Ash’s excellent talk, [<VPIcon icon="fa-brands fa-youtube"/>Exploring Swift Memory Layout](https://youtu.be/ERYNyrfXjlg/).
 
-<VidStack src="youtube/ERYNyrfXjlg" />
+<YouTubeEmbed src="https://youtu.be/ERYNyrfXjlg" />
 
 ---
 

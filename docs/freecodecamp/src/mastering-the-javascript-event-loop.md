@@ -64,7 +64,7 @@ Through clear animations and step-by-step diagrams, this course breaks down the 
 
 Watch the full course now on [<VPIcon icon="fa-brands fa-youtube"/>the freeCodeCamp.org YouTube channel](https://youtu.be/jzOy07fw2vY) (1-hour watch).
 
-<VidStack src="youtube/jzOy07fw2vY" />
+<YouTubeEmbed src="https://youtu.be/jzOy07fw2vY" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

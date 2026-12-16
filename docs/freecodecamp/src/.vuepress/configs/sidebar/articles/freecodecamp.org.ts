@@ -2387,6 +2387,9 @@ const Y2026: SidebarYeargroupTemplate = {
   collapsible: true,
   children: [
     // END: 2026
+    "n8n-error-handling-and-retries", // 2026-12-18
+    "introducing-contributor-cohorts", // 2026-12-17
+    "what-happens-when-rsa-encryption-actually-breaks", // 2026-12-17
     "how-rate-limiting-works-token-bucket-leaky-bucket-and-sliding-window-explained", // 2026-12-16
     "build-a-data-lake-using-s3-glue-and-athena", // 2026-12-15
     "how-to-build-an-ai-agent-with-encryption-and-cryptographic-authorization", // 2026-12-15
@@ -5085,6 +5088,7 @@ export const template: SidebarInfoTemplate = {
         "how-ai-receptionists-work-the-architecture-behind-ai-phone-agents", // 2026-09-05
         "how-webrtc-scales-signaling-nat-traversal-and-the-mesh-sfu-mcu-tradeoff", // 2026-09-16
         "why-you-should-never-embed-your-gemini-api-key-in-client-code-and-how-firebase-ai-logic-fixes-it", // 2026-09-20
+        "how-to-level-up-your-portfolio-in-the-ai-era-from-technical-writer-to-developer-educator", // 2026-09-27
         "how-to-break-the-ai-coding-agent-fix-loop", // 2026-10-05
         "how-to-make-your-coding-agent-check-its-work-in-the-browser", // 2026-10-20
         "diagnose-vite-not-found-npm-ci-container-build", // 2026-10-22
@@ -5588,6 +5592,7 @@ export const template: SidebarInfoTemplate = {
         "build-a-self-healing-ci-cd-pipeline-with-ai", // 2026-06-15
         "create-scalable-ai-automations-with-n8n", // 2026-10-10
         "ai-agents-for-beginners-from-architecture-to-a-working-sales-lead-enrichment-agent", // 2026-12-04
+        "n8n-error-handling-and-retries", // 2026-12-18
         // END: 2026js-n8n
         // END: js-n8n
       ]], [
@@ -7850,6 +7855,7 @@ export const template: SidebarInfoTemplate = {
         "learn-cybersecurity-for-back-end-developers", // 2026-12-02
         "social-engineering-attacks-developers", // 2026-12-02
         "dmarc-rfc-9989-changes", // 2026-12-07
+        "what-happens-when-rsa-encryption-actually-breaks", // 2026-12-17
         // END: 2026security
         // END: security
       ]], [
@@ -9125,10 +9131,12 @@ export const template: SidebarInfoTemplate = {
         "what-devs-should-know-about-tracking-product-data", // 2026-09-01
         "the-7-essential-parts-of-your-online-presence", // 2026-09-16
         "migrate-legacy-monolith-incrementally", // 2026-09-18
+        "how-to-level-up-your-portfolio-in-the-ai-era-from-technical-writer-to-developer-educator", // 2026-09-27
         "ai-email-deliverability-explained", // 2026-10-05
         "freelance-developer-design-studios", // 2026-11-04
         "learn-data-structures-and-algorithms-in-python-with-visualizations", // 2026-11-19
         "how-to-write-an-api-migration-guide", // 2026-11-21
+        "introducing-contributor-cohorts", // 2026-12-17
         // END: 2026coen
         // END: coen
       ]], [

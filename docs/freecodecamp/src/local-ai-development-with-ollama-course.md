@@ -107,7 +107,7 @@ With detailed lessons, engaging projects, and expert guidance from Paulo Dichone
 
 Whether you're building practical applications or experimenting with new ideas, this course will equip you with the tools and knowledge to succeed. Watch now [on the freeCodeCamp.org YouTube channel](https://youtu.be/GWB9ApTPTv4) (3-hour watch).
 
-<VidStack src="youtube/GWB9ApTPTv4" />
+<YouTubeEmbed src="https://youtu.be/GWB9ApTPTv4" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

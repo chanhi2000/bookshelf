@@ -72,7 +72,7 @@ This is the app we're making today:
   logo="https://github.githubassets.com/favicons/favicon-dark.svg"
   preview="https://opengraph.githubassets.com/33989c00cf38781470fd88cdbbcc68a22c2c7bb5ee9b734f43afb94bff4477db/JoyShaheb/CRUD-Application"/>
 
-<VidStack src="youtube/fL9cts8ykbU" />
+<YouTubeEmbed src="https://youtu.be/fL9cts8ykbU" />
 
 ---
 

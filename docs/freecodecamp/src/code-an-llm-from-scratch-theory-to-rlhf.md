@@ -97,7 +97,7 @@ The goal is to give you both the "why" and the "how" behind LLMs so you can trul
 
 You can watch [the full course on our YouTube channel](https://youtu.be/p3sij8QzONQ) (6-hour watch).
 
-<VidStack src="youtube/p3sij8QzONQ" />
+<YouTubeEmbed src="https://youtu.be/p3sij8QzONQ" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

@@ -128,7 +128,7 @@ This course goes beyond just building a basic app—it offers a deep dive into r
 
 Watch the full course on [<VPIcon icon="fa-brands fa-youtube"/>the freeCodeCamp.org YouTube channel](https://youtu.be/9gpAtzQhYkY) (10-hour watch).
 
-<VidStack src="youtube/9gpAtzQhYkY" />
+<YouTubeEmbed src="https://youtu.be/9gpAtzQhYkY" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

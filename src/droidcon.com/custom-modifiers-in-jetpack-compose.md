@@ -206,7 +206,7 @@ But here’s the catch, the **composed** way has few performance issues and the 
 
 Compose 1.3 introduced the Modifier.Node API where the team has migrated all the pre-defined modifiers to this new API. I would highly recommend to watch [<VPIcon icon="fa-brands fa-youtube"/>this](https://youtu.be/BjGX2RftXsU) *youtube video of Android Dev Summit which explains why this change has been done.
 
-<VidStack src="youtube/BjGX2RftXsU" />
+<YouTubeEmbed src="https://youtu.be/BjGX2RftXsU" />
 
 :::
 

@@ -90,7 +90,7 @@ This project will help you build a fully functional MERN stack application from 
 
 Watch the full course on [<VPIcon icon="fa-brands fa-youtube"/>the freeCodeCamp.org YouTube channel](https://youtu.be/pgw2KPfgK1E) (9-hour watch).
 
-<VidStack src="youtube/pgw2KPfgK1E" />
+<YouTubeEmbed src="https://youtu.be/pgw2KPfgK1E" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

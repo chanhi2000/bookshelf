@@ -2,7 +2,7 @@
 lang: en-US
 title: "What Changed in DMARC in 2026? How to Update Your Records for RFC 9989"
 description: "Article(s) > What Changed in DMARC in 2026? How to Update Your Records for RFC 9989"
-icon: 
+icon: fas fa-shield-halved
 category:
   - Node.js
   - DevOps

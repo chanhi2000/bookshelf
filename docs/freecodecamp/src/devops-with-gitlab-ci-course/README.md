@@ -199,5 +199,5 @@ Here are all the sections covered in this course:
 
 Watch the full course below or on [<VPIcon icon="fa-brands fa-youtube"/>the freeCodeCamp.org YouTube channel](https://youtu.be/PGyhBwLyK2U) (5-hour watch).
 
-<VidStack src="youtube/PGyhBwLyK2U" />
+<YouTubeEmbed src="https://youtu.be/PGyhBwLyK2U" />
 

@@ -100,7 +100,7 @@ Each section is packed with detailed explanations, practical examples, and real-
 
 This comprehensive course on Object-Oriented Programming and Design Patterns will help you become a more proficient software developer. Watch the full course on [<VPIcon icon="fa-brands fa-youtube"/>the freeCodeCamp.org YouTube channel](https://youtu.be/rylaiB2uH2A) (12-hour watch).
 
-<VidStack src="youtube/rylaiB2uH2A" />
+<YouTubeEmbed src="https://youtu.be/rylaiB2uH2A" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

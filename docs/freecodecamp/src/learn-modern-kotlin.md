@@ -70,7 +70,7 @@ Here are the things covered in this course:
 
 The course is completely free and available now [<VPIcon icon="fa-brands fa-youtube"/>on the freeCodeCamp.org YouTube channel](https://youtu.be/nqK3oJ682mQ) (10-hour watch).
 
-<VidStack src="youtube/nqK3oJ682mQ" />
+<YouTubeEmbed src="https://youtu.be/nqK3oJ682mQ" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

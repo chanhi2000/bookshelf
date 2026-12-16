@@ -67,7 +67,7 @@ The tutorial takes you from setting up a free account to building custom automat
 
 Check out the full course on [<VPIcon icon="fa-brands fa-youtube"/>the freeCodeCamp.org YouTube channel](https://youtu.be/2-ZqK1GVQ5U) to start building your own automations.
 
-<VidStack src="youtube/2-ZqK1GVQ5U" />
+<YouTubeEmbed src="https://youtu.be/2-ZqK1GVQ5U" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

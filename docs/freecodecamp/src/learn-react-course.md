@@ -73,7 +73,7 @@ The course covers:
 
 You can watch the video on the [<VPIcon icon="fa-brands fa-youtube"/>the freeCodeCamp.org YouTube channel](https://youtu.be/DLX62G4lc44) (5 hour watch).‌
 
-<VidStack src="youtube/DLX62G4lc44" />
+<YouTubeEmbed src="https://youtu.be/DLX62G4lc44" />
 
 You can also try the interactive version of the course [<VPIcon icon="fas fa-globe"/>here](https://v2.scrimba.com/learn-react-c0e)
 

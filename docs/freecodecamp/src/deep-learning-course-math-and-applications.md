@@ -90,7 +90,7 @@ In the later sections, the course introduces the fundamental principles of machi
 
 Watch the full course on [<VPIcon icon="fa-brands fa-youtube"/>the freeCodeCamp.org YouTube channel](https://youtu.be/HJd1I3FdSnY) (14-hour watch).
 
-<VidStack src="youtube/HJd1I3FdSnY" />
+<YouTubeEmbed src="https://youtu.be/HJd1I3FdSnY" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

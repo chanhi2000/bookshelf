@@ -1330,7 +1330,7 @@ But, after replacing, we'll have two nodes of the same value in both places, so 
 
 This is all done to keep the BST as BST. It might be a bit difficult to wrap your head around at first, but [<VPIcon icon="fa-brands fa-youtube"/>NeetCode has a detailed explanation of this problem](https://youtu.be/LFzAoJJt92M).
 
-<VidStack src="youtube/LFzAoJJt92M" />
+<YouTubeEmbed src="https://youtu.be/LFzAoJJt92M" />
 
 ::: note
 

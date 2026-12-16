@@ -98,7 +98,7 @@ To make the recommendation system accessible to users, you'll create an interact
 
 Ready to build your own intelligent book recommendation engine? Check out the [<VPIcon icon="fa-brands fa-youtube"/>full course on freeCodeCamp’s YouTube channel](https://youtu.be/Q7mS1VHm3Yw) (2-hour watch).
 
-<VidStack src="youtube/Q7mS1VHm3Yw" />
+<YouTubeEmbed src="https://youtu.be/Q7mS1VHm3Yw" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

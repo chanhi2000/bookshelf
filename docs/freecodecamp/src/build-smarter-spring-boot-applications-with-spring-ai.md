@@ -109,7 +109,7 @@ Spring AI offers a streamlined way to integrate AI into your Java applications w
 
 If you’re ready to level up your Spring Boot applications with cutting-edge AI features, head over to the [<VPIcon icon="fa-brands fa-youtube"/>freeCodeCamp.org YouTube channel](https://youtu.be/9Crrhz0pm8s) and watch this course (5-hour watch).
 
-<VidStack src="youtube/9Crrhz0pm8s" />
+<YouTubeEmbed src="https://youtu.be/9Crrhz0pm8s" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

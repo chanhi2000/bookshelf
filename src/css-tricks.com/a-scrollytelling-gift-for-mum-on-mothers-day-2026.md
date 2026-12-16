@@ -82,7 +82,7 @@ Here’s the CodePen, which uses [<VPIcon icon="fa-brands fa-firefox"/>scroll-sn
 
 Alternatively, here’s a video demo with commentary by my eight-year-old. It was bittersweet to realise that this is the closest he has come to interacting with his nana, because she passed before he was born.
 
-<VidStack src="youtube/gu2cj9zO00s" />
+<YouTubeEmbed src="https://youtu.be/gu2cj9zO00s" />
 
 ---
 

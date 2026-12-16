@@ -75,6 +75,6 @@ For example, you can give the CopilotKit chatbot commands like: “Create a Reac
 
 ::: info Video Demo
 
-<VidStack src="youtube/AjnzEDmiu2Y" />
+<YouTubeEmbed src="https://youtu.be/AjnzEDmiu2Y" />
 
 :::

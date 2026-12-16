@@ -78,7 +78,7 @@ This course takes you beyond the basics of JavaScript by applying practical codi
 
 Whether you're a beginner looking to level up your JavaScript skills or an experienced coder seeking a creative outlet, this course is an excellent way to learn by doing. Watch the [<VPIcon icon="fa-brands fa-youtube"/>full course on the freeCodeCamp.org YouTube channel](https://youtu.be/07vQARYrJgw) (3-hour watch).
 
-<VidStack src="youtube/07vQARYrJgw" />
+<YouTubeEmbed src="https://youtu.be/07vQARYrJgw" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

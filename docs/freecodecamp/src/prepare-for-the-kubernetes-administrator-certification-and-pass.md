@@ -60,7 +60,7 @@ We just posted a course on the freeCodeCamp.org YouTube channel to help prepare 
 
 You can watch the course on [<VPIcon icon="fa-brands fa-youtube"/>the freeCodeCamp.org YouTube channel](https://youtu.be/Fr9GqFwl6NM) (2-hour watch).
 
-<VidStack src="youtube/Fr9GqFwl6NM" />
+<YouTubeEmbed src="https://youtu.be/Fr9GqFwl6NM" />
 
 There are many demos in the course using Kubernetes. Below you can find all the commands used in the course so it is easier for you to follow along on your local machine.
 

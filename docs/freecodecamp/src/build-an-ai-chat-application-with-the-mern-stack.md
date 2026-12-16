@@ -137,7 +137,7 @@ Whether you're a beginner looking to strengthen your MERN stack skills or an exp
 
 Watch the full course on the [<VPIcon icon="fa-brands fa-youtube"/>freeCodeCamp.org YouTube channel](https://youtu.be/b-JFDTZ5e1U).
 
-<VidStack src="youtube/b-JFDTZ5e1U" />
+<YouTubeEmbed src="https://youtu.be/b-JFDTZ5e1U" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

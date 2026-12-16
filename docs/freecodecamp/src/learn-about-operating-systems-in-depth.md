@@ -111,5 +111,5 @@ This course is ideal for university students looking to enhance their academic u
 
 Watch the full course on the [<VPIcon icon="fa-brands fa-youtube"/>freeCodeCamp.org YouTube channel](https://youtu.be/yK1uBHPdp30) (25-hour watch).
 
-<VidStack src="youtube/yK1uBHPdp30" />
+<YouTubeEmbed src="https://youtu.be/yK1uBHPdp30" />
 

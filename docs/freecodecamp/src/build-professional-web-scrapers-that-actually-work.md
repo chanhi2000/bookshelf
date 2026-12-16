@@ -132,7 +132,7 @@ Here are the key things you will learn in the course:
 
 Watch the full course on [<VPIcon icon="fa-brands fa-youtube"/>the freeCodeCamp.org YouTube channel](https://youtu.be/V1JmI5sUc5E) (6-hour watch).
 
-<VidStack src="youtube/V1JmI5sUc5E" />
+<YouTubeEmbed src="https://youtu.be/V1JmI5sUc5E" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

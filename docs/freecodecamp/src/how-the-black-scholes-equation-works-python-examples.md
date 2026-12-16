@@ -328,7 +328,7 @@ This precision helped create more stable institutions, which in turn helped crea
 
 If interested in learning more, see this video:
 
-<VidStack src="youtube/A5w-dEgIU1M" />
+<YouTubeEmbed src="https://youtu.be/A5w-dEgIU1M" />
 
 If you are interested in learning more about finance:
 

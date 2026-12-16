@@ -59,7 +59,7 @@ There are [**different filter types**](/code-maze.com/filters-in-asp-net-core-mv
 
 In this article, we are going to talk about Action filters and how to use them to create cleaner and reusable code in our Web API.
 
-<VidStack src="youtube/dsSBooVXvvg" />
+<YouTubeEmbed src="https://youtu.be/dsSBooVXvvg" />
 
 ::: info
 

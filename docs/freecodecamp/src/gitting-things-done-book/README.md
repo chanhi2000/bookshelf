@@ -133,7 +133,7 @@ this is a short list. You can find a longer list of references on the [E-Book (<
   logo="https://yt3.googleusercontent.com/ytc/AIdro_m81J-AHILjlqjRnz8FKSAzO-tNcxsh0A7R8sGL6Zn5Pw=s160-c-k-c0x00ffffff-no-rj"
   preview="https://i.ytimg.com/vi/fWMKue-WBok/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLAJFjvSSg0N5cgiDN4FcpqAUzhBOw&days_since_epoch=19972"/>
 
-<VidStack src="youtube/MYP56QJpDr4" />
+<YouTubeEmbed src="https://youtu.be/MYP56QJpDr4" />
 
 ### Part 2
 

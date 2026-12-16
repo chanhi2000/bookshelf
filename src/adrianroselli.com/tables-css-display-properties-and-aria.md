@@ -287,7 +287,7 @@ Big progress. Chrome 80 no longer drops semantics for HTML tables when the `disp
 
 Léonie Watson has just posted [<VPIcon icon="fas fa-globe"/>How screen readers navigate data tables](https://tink.uk/how-screen-readers-navigate-data-tables/) where she walks through a sample table to get some information, explaining each step, the keyboard commands, and the output. She also links to a video demonstration, which I have embedded below.
 
-<VidStack src="youtube/X1KR4u94cho" />
+<YouTubeEmbed src="https://youtu.be/X1KR4u94cho" />
 
 **2022-12-07**
 

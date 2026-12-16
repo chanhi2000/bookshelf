@@ -74,7 +74,7 @@ By the end, you will be proactively thinking of using this design pattern to imp
 
 This article is also available as a video tutorial as part of the [<VPIcon icon="fa-brands fa-youtube"/>15 Days of React Design Patterns initiative](https://youtube.com/playlist?list=PLIJrr73KDmRyQVT__uFZvaVfWPdfyMFHC). Please check it out.
 
-<VidStack src="youtube/x03yX-yNxas" />
+<YouTubeEmbed src="https://youtu.be/x03yX-yNxas" />
 
 ---
 

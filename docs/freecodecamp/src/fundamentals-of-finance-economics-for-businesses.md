@@ -81,7 +81,7 @@ With these comprehensive modules, Sriram Chundi's course equips you with a well-
 
 You can watch the full course on [<VPIcon icon="fa-brands fa-youtube"/>the freeCodeCamp.org YouTube channel](https://youtu.be/EJHPltmAULA) (2-hour watch).
 
-<VidStack src="youtube/EJHPltmAULA" />
+<YouTubeEmbed src="https://youtu.be/EJHPltmAULA" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

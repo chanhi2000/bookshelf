@@ -99,7 +99,7 @@ The course goes beyond the basics by showing you how to secure your automation u
 
 By the end of this tutorial, you will have the knowledge to reduce downtime and spend more time building great features. Watch the full course on the [<VPIcon icon="fa-brands fa-youtube"/>freeCodeCamp.org YouTube channel](https://youtu.be/vj68el9hRvU) (1-hour watch).
 
-<VidStack src="youtube/vj68el9hRvU" />
+<YouTubeEmbed src="https://youtu.be/vj68el9hRvU" />
 
 ::: info
 

@@ -30,7 +30,7 @@ isOriginal: false
 author:
   - name: Doğacan Bilgili
     url: https://blog.logrocket.com/author/dbilgili/
-cover: /assets/iamge/blog.logrocket.com/building-react-modal-module-with-react-router/banner.png
+cover: /assets/image/blog.logrocket.com/building-react-modal-module-with-react-router/banner.png
 ---
 
 # {{ $frontmatter.title }} 관련
@@ -54,7 +54,7 @@ cover: /assets/iamge/blog.logrocket.com/building-react-modal-module-with-react-r
   desc="In this article, we’ll explore how to build a modal module for React with React Router and discuss the various aspects of modals."
   url="https://blog.logrocket.com/building-react-modal-module-with-react-router"
   logo="/assets/image/blog.logrocket.com/favicon.png"
-  preview="/assets/iamge/blog.logrocket.com/building-react-modal-module-with-react-router/banner.png"/>
+  preview="/assets/image/blog.logrocket.com/building-react-modal-module-with-react-router/banner.png"/>
 
 ::: note Editor’s note
 
@@ -62,7 +62,7 @@ This guide to building a modal module for React with React Router was last updat
 
 :::
 
-![Building a React Modal Module With React Router](/assets/iamge/blog.logrocket.com/building-react-modal-module-with-react-router/banner.png)
+![Building a React Modal Module With React Router](/assets/image/blog.logrocket.com/building-react-modal-module-with-react-router/banner.png)
 
 Modals are very useful for displaying one view on top of another. However, they are more than an absolutely positioned `<div>` element wrapping everything regarding implementation, especially if you need dynamic URLs, page refreshes, or a simple scrolling interaction on a mobile device.
 
@@ -161,7 +161,7 @@ Modals are windows that appear at the top of the screen. We usually use a modal 
 
 The modal component has a wrapper element that spans the whole screen — width and height. So, they have visual priority over all other elements. This area also acts as a `clickedOutside` detector. Then, the actual modal element is positioned relative to that wrapper element. Here’s an example of a modal router element:
 
-![React Router Modal Element Example](/assets/iamge/blog.logrocket.com/building-react-modal-module-with-react-router/React-router-modal-element-example.png)
+![React Router Modal Element Example](/assets/image/blog.logrocket.com/building-react-modal-module-with-react-router/React-router-modal-element-example.png)
 
 ---
 

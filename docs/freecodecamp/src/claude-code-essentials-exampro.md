@@ -127,7 +127,7 @@ s**Core Concepts and Foundations**
 
 Watch the full course on the [<FontIcon icon="fa-brands fa-free-code-camp"/>freeCodeCamp.org](http://freeCodeCamp.org) YouTube channel (12-hour watch).
 
-<VidStack src="youtube/brLhhkUqcn4" />
+<YouTubeEmbed src="https://youtu.be/brLhhkUqcn4" />
 
 ::: info
 

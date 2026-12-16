@@ -77,5 +77,5 @@ Here are the topics covered in the course:
 
 Watch the full course on [<VPIcon icon="fa-brands fa-youtube"/>the freeCodeCamp.org YouTube channel](https://youtu.be/SpwzRDUQ1GI) (6-hour watch).
 
-<VidStack src="youtube/SpwzRDUQ1GI" />
+<YouTubeEmbed src="https://youtu.be/SpwzRDUQ1GI" />
 

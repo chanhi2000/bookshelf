@@ -99,7 +99,7 @@ By following these steps, you’ll be able to run ML frameworks like TensorFlow 
 
 I have also prepared a video for you that’ll help you follow proper guidelines throughout this article.
 
-<VidStack src="youtube/qOJ49nkU4rY" />
+<YouTubeEmbed src="https://youtu.be/qOJ49nkU4rY" />
 
 Also, if this tutorial helps you, then don’t forget to add a star to the GitHub repository [<VPIcon icon="iconfont icon-github"/>`FahimFBA/CUDA-WSL2-Ubuntu-v2`](https://github.com/FahimFBA/CUDA-WSL2-Ubuntu-v2). If you face any issues or have any suggestions/improvements, then please raise an issue in the GitHub repository. Currently, the live website is available at [<VPIcon icon="fas fa-globe"/>ml-win11-v2.fahimbinamin.com](https://ml-win11-v2.fahimbinamin.com/).
 

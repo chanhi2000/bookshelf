@@ -802,7 +802,7 @@ However, even that might not be true for long. As a testament to Python’s flex
 
 The list of ideas in this tutorial isn’t exhaustive. There are countless other fields you can work on with Python. If you’re looking for practical [<VPIcon icon="fa-brands fa-youtube"/>projects](https://youtu.be/7BiLUehbOb8) that Python is well suited for, then check out [**13 Project Ideas for Intermediate Python Developers**](/realpython.com/intermediate-python-project-ideas.md) to find inspiration.
 
-<VidStack src="youtube/7BiLUehbOb8" />
+<YouTubeEmbed src="https://youtu.be/7BiLUehbOb8" />
 
 You can also do your own research to find projects that pique your interest. If you’re not sure where to begin, then [follow *Real Python* on Twitter (<VPIcon icon="fa-brands fa-x-twitter"/>`realpython`)](https://x.com/realpython). You’ll find cool and interesting Python projects from the community there. Maybe you’ll find something you can’t wait to contribute to!
 

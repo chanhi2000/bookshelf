@@ -113,7 +113,7 @@ As mentioned in the introduction, another powerful capability of GraphicsLayer i
 
 Recently, the**Android Developers YouTube channel**released a[<VPIcon icon="fa-brands fa-youtube"/>video](https://youtu.be/KawI7srRvOM)where Rebecca Franks introduced two incredibly useful modifiers that make it easier to apply these effects directly to views. Here’s how you can create these custom modifiers to leverage the power of GraphicsLayer:
 
-<VidStack src="youtube/KawI7srRvOM" />
+<YouTubeEmbed src="https://youtu.be/KawI7srRvOM" />
 
 ### Blend Mode Modifier
 

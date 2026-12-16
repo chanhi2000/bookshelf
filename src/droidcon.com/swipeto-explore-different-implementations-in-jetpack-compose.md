@@ -115,7 +115,7 @@ In this implementation:
 
 This approach is straightforward, but it provides the flexibility to expand and customize as needed. If you want to dive deeper into this solution,[<VPIcon icon="fa-brands fa-youtube"/>Philipp Lackner’s video](https://youtu.be/-L_d-0Emmwc)provides an excellent walkthrough. Philipp shares various Compose techniques in his videos, so consider following him for more useful tips and tutorials.
 
-<VidStack src="youtube/-L_d-0Emmwc" />
+<YouTubeEmbed src="https://youtu.be/-L_d-0Emmwc" />
 
 ---
 

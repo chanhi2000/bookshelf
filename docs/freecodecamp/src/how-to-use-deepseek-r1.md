@@ -90,7 +90,7 @@ This comprehensive course is ideal for AI enthusiasts, developers, and researche
 
 Ready to dive into the world of DeepSeek-R1? Check out the full course on [<VPIcon icon="fa-brands fa-youtube"/>the freeCodeCamp.org YouTube channel](https://youtu.be/_CXwZ5xyFno) (1.5-hour watch).
 
-<VidStack src="youtube/_CXwZ5xyFno" />
+<YouTubeEmbed src="https://youtu.be/_CXwZ5xyFno" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

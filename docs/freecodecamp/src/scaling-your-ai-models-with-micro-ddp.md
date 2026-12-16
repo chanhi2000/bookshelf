@@ -83,7 +83,7 @@ By the end, you will have a deep understanding of the performance trade-offs inv
 
 Watch the full course on [<VPIcon icon="fa-brands fa-youtube"/>the freeCodeCamp.org YouTube channel](https://youtu.be/7q4D6_3syuE) (2-hour watch).
 
-<VidStack src="youtube/7q4D6_3syuE" />
+<YouTubeEmbed src="https://youtu.be/7q4D6_3syuE" />
 
 ::: info
 

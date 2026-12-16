@@ -258,7 +258,7 @@ When you use AsyncLocalStorage, you can store and access information in a simila
 
 James Snell, one of the leading contributors of Node.js explains it further in this video [<VPIcon icon="fa-brands fa-youtube"/>Async Context Tracking in Node with Async Local Storage API](https://youtu.be/ukefzxZ_G9U).
 
-<VidStack src="youtube/ukefzxZ_G9U" />
+<YouTubeEmbed src="https://youtu.be/ukefzxZ_G9U" />
 
 ---
 

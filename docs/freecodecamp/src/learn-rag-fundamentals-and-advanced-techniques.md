@@ -68,5 +68,5 @@ To test your skills and knowledge, the course presents a challenge that lets you
 
 By the end of this course, you'll have a solid understanding of Retrieval-Augmented Generation, equipped with the knowledge and skills to build and enhance your own RAG systems. Watch the full course [<VPIcon icon="fa-brands fa-youtube"/>on the freeCodeCamp.org YouTube channel](https://youtu.be/ea2W8IogX80) (2-hour watch).
 
-<VidStack src="youtube/ea2W8IogX80" />
+<YouTubeEmbed src="https://youtu.be/ea2W8IogX80" />
 

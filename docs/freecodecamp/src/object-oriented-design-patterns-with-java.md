@@ -87,7 +87,7 @@ To view a code playback, click on the comments in the left panel. Each comment u
 
 For more information about code playbacks, you can watch a short demo here.
 
-<VidStack src="youtube/uYbHqCNjVDM" />
+<YouTubeEmbed src="https://youtu.be/uYbHqCNjVDM" />
 
 ---
 

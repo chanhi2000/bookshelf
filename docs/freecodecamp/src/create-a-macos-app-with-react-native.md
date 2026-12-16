@@ -121,5 +121,5 @@ The course is structured into detailed sections, each focusing on a specific asp
 
 Head over to the [<VPIcon icon="fa-brands fa-youtube"/>freeCodeCamp.org YouTube channel](https://youtu.be/-kizZZrh1zM) to watch the course (3-hour watch). Whether you're looking to enhance your current projects or embark on new ones, this course will help you master MacOS application development.
 
-<VidStack src="youtube/kizZZrh1zM" />
+<YouTubeEmbed src="https://youtu.be/kizZZrh1zM" />
 

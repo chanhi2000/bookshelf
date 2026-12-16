@@ -84,7 +84,7 @@ The paper introduced GPT-2 and showed how a language model trained on massive am
 
 Here’s the actual paper if you want to read it yourself:
 
-<PDF url="https://cdn.openai.com/better-language-models/language_models_are_unsupervised_multitask_learners.pdf" />
+<PDFViewer url="https://cdn.openai.com/better-language-models/language_models_are_unsupervised_multitask_learners.pdf" />
 
 And here’s a quick infographic of what we’ll cover in this review:
 

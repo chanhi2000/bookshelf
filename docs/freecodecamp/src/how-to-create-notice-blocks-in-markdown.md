@@ -77,7 +77,7 @@ In this article, I am going to talk about these features in detail.
 
 If you would like to watch a complete video with step-by-step guidelines, then you can watch the video right now!
 
-<VidStack src="youtube/HMeCXobi90E" />
+<YouTubeEmbed src="https://youtu.be/HMeCXobi90E" />
 
 :::
 

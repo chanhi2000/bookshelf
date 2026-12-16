@@ -320,7 +320,7 @@ By the way, here are the resources that I found simple and useful while learning
 - [<VPIcon icon="fa-brands fa-youtube"/>freeCodeCamp video on recursion](https://youtu.be/IJDJ0kBx2LM&t=657s): I have to give a shout-out to freeCodeCamp for their excellent video on recursion, which inspired much of this article.
 - [<VPIcon icon="fas fa-globe"/>Recursion by Programiz Pro](https://programiz.pro/course/learn-recursion-with-python): Another good resource is the Recursion course by Programiz. It's a premium course, so it's not free, but it's thoughtfully designed. Plus, you can actually practice directly on their platform, which makes it well worth it.
 
-<VidStack src="youtube/IJDJ0kBx2LM" />
+<YouTubeEmbed src="https://youtu.be/IJDJ0kBx2LM" />
 
 No matter where you learn from, don't spend too much time searching for the perfect resource. Just grasp the concepts and start practicing—that's the only way you'll truly learn.
 

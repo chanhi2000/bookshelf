@@ -76,7 +76,7 @@ Each concept is broken down and explained step-by-step, making it easy to follow
 
 This course is perfect for anyone looking to sharpen their skills in Tailwind CSS while building practical, real-world projects. Watch the full course [<VPIcon icon="fa-brands fa-youtube"/>on the freeCodeCamp.org YouTube channel](https://youtu.be/cG2rf7hTvsw) (1-hour watch).
 
-<VidStack src="youtube/cG2rf7hTvsw" />
+<YouTubeEmbed src="https://youtu.be/cG2rf7hTvsw" />
 
 <!-- START: ARTICLE CARD -->
 ```component VPCard

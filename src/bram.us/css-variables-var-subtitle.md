@@ -55,7 +55,7 @@ cover:
 
 As per usual, great talk by Lea Verou:
 
-<VidStack src="youtube/2an6-WVPuJU" />
+<YouTubeEmbed src="https://youtu.be/2an6-WVPuJU" />
 
 The key takeaway about CSS Custom Properties to me is the very first one Lea mentioned: they’re *just* properties like the other CSS properties we already know. This means that the normal behavior of inheritance is in place, you can manipulate them from within media queries, and you can even get/set them via `style` attributes or even JavaScript:
 

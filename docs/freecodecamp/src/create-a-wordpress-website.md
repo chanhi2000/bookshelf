@@ -112,7 +112,7 @@ By the end of the course, you’ll have a fully customized WordPress website and
 
 Ready to get started? Watch the full course on [<VPIcon icon="fa-brands fa-youtube"/>freeCodeCamp.org’s YouTube channel](https://youtu.be/R4v_7hh4Yys) (1-hour watch).
 
-<VidStack src="youtube/R4v_7hh4Yys" />
+<YouTubeEmbed src="https://youtu.be/R4v_7hh4Yys" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

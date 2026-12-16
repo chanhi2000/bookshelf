@@ -87,7 +87,7 @@ Vision Transformers are rapidly gaining popularity in AI research and industry a
 
 This course will equip you with the knowledge and practical skills to work with Vision Transformers. Watch the full course on [<VPIcon icon="fa-brands fa-youtube"/>the freeCodeCamp.org YouTube channel](https://youtu.be/4XgDdxpXHEQ).
 
-<VidStack src="youtube/4XgDdxpXHEQ" />
+<YouTubeEmbed src="https://youtu.be/4XgDdxpXHEQ" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

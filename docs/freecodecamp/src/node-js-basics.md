@@ -56,7 +56,7 @@ Let's discover how Node.js code works, and how that code can be integrated withi
 
 This article comes from [<VPIcon icon="fas fa-globe"/>my Complete LPI Web Development Essentials Study Guide course](https://udemy.com/course/complete-lpi-web-development-essentials-exam-study-guide/?referralCode=C92570BCBB38302A9257). If you'd like, you can follow the video version here:
 
-<VidStack src="youtube/pSvvqaXCL30" />
+<YouTubeEmbed src="https://youtu.be/pSvvqaXCL30" />
 
 Node.js allows developers to use JavaScript both on the client-side and the server-side, providing a unified language and ecosystem. This eliminates the need for context switching and enables code reuse between the front-end and back-end. This results in improved productivity and reduced development time.
 

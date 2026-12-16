@@ -64,7 +64,7 @@ In December we had a live webinar focused on Windows Server Docker containers. W
 
 You can view the webinar on YouTube:
 
-<VidStack src="youtube/TWZ1Q0zVQRg" />
+<YouTubeEmbed src="https://youtu.be/TWZ1Q0zVQRg" />
 
 The recording clocks in at just under an hour. Here’s what we covered:
 

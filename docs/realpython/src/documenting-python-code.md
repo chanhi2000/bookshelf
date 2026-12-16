@@ -199,7 +199,7 @@ From examining the type hinting, you can immediately tell that the function expe
 
 You can learn more about type hinting and type checking from [<VPIcon icon="fa-brands fa-youtube"/>this video created by Dan Bader](https://youtu.be/2xWhaALHTvU).
 
-<VidStack src="youtube/2xWhaALHTvU" />
+<YouTubeEmbed src="https://youtu.be/2xWhaALHTvU" />
 
 ---
 

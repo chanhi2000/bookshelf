@@ -239,7 +239,7 @@ The standalone **Aspire Dashboard** is perfect for local development and debuggi
 
 Remember: this is for development only since data is in-memory and disappears on restart. That last part might be fixed soon, according to the [<VPIcon icon="fa-brands fa-youtube"/>Aspire roadmap](https://youtu.be/zvBu0OOCVos). For production, you'll want proper solutions like Jaeger for tracing, Prometheus for metrics, or a commercial APM like Application Insights.
 
-<VidStack src="youtube/zvBu0OOCVos" />
+<YouTubeEmbed src="https://youtu.be/zvBu0OOCVos" />
 
 But for that immediate "what is my code actually doing?" question during development? You've got professional observability in under 5 minutes.
 

@@ -270,9 +270,9 @@ If you aren't already using it, I highly recommend adding MassTransit to your to
 
 Here are some more practical **MassTransit learning resources**:
 
-<VidStack src="youtube/NjsoykEOkrk" />
-<VidStack src="youtube/CTKWFMZVIWA" />
-<VidStack src="youtube/MzC0PgYocmk" />
+<YouTubeEmbed src="https://youtu.be/NjsoykEOkrk" />
+<YouTubeEmbed src="https://youtu.be/CTKWFMZVIWA" />
+<YouTubeEmbed src="https://youtu.be/MzC0PgYocmk" />
 
 ```component VPCard
 {

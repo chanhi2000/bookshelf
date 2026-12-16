@@ -97,7 +97,7 @@ You now have a mental picture of what we’re setting out to build.
 
 Better still, here’s a visual look at how this coach looks and works.
 
-<VidStack src="youtube/C7ijn8Pmhbw" />
+<YouTubeEmbed src="https://youtu.be/C7ijn8Pmhbw" />
 
 ::: info
 

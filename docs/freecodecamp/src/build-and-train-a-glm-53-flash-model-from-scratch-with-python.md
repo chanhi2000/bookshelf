@@ -132,7 +132,7 @@ In this course, you will learn:
 
 After reinforcement learning, the model goes from solving 0 of 24 Python tasks to 16 of 24. Watch the full course on the [<VPIcon icon="fa-brands fa-youtube"/>freeCodeCamp.org YouTube channel](https://youtu.be/-gfgQfw2g_E) (44-minute watch).
 
-<VidStack src="youtube/-gfgQfw2g_E" />
+<YouTubeEmbed src="https://youtu.be/-gfgQfw2g_E" />
 
 ::: info
 

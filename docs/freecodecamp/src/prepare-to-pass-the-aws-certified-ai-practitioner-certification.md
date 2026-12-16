@@ -120,7 +120,7 @@ While the AWS Certified Cloud Practitioner certification provides a foundational
 
 Whether you are looking to enhance your skills for a current role or pivot to a new career path, our AWS Certified AI Practitioner course is an important resource. Watch the full course on [<VPIcon icon="fa-brands fa-youtube"/>the freeCodeCamp.org YouTube channel](https://youtu.be/WZeZZ8_W-M4) (15-hour watch).
 
-<VidStack src="youtube/WZeZZ8_W-M4" />
+<YouTubeEmbed src="https://youtu.be/WZeZZ8_W-M4" />
 
 <!-- TODO: add ARTICLE CARD ... to /ai/articles/README.md /devops/aws/articles/README.md -->
 ```component VPCard

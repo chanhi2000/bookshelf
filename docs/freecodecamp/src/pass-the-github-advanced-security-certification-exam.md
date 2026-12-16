@@ -109,5 +109,5 @@ We just published a course on the [<VPIcon icon="fa-brands fa-free-code-camp"/>f
 
 This course is designed to provide a thorough and practical understanding of GitHub Advanced Security, ensuring you are well-equipped to achieve certification and apply these skills in real-world scenarios. Watch the full course on [<VPIcon icon="fa-brands fa-youtube"/>the freeCodeCamp.org YouTube channel](https://youtu.be/i740xlsqxEM) (3-hour watch).
 
-<VidStack src="youtube/i740xlsqxEM" />
+<YouTubeEmbed src="https://youtu.be/i740xlsqxEM" />
 

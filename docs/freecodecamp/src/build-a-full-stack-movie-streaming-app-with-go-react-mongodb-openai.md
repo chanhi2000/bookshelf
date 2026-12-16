@@ -187,7 +187,7 @@ Once the core features are built and working, you’ll will learn to deploy the 
 
 Watch the full course on [<VPIcon icon="fa-brands fa-youtube"/>the freeCodeCamp.org YouTube channel](https://youtu.be/jBf7of9JTV8) (15-hour watch).
 
-<VidStack src="youtube/jBf7of9JTV8" />
+<YouTubeEmbed src="https://youtu.be/jBf7of9JTV8" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

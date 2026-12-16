@@ -130,7 +130,7 @@ By the end of the course, you’ll be familiar with the fundamentals of SQL and 
 
 If you’re ready to start learning SQL, check out the course on the freeCodeCamp Spanish YouTube channel:
 
-<VidStack src="youtube/6JBsoPOwPew" />
+<YouTubeEmbed src="https://youtu.be/6JBsoPOwPew" />
 
 ::: info ✍️ Course created by Sergie Code.
 

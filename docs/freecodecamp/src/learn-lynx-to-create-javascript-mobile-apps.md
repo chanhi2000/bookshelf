@@ -81,7 +81,7 @@ By the end of this course, you'll have a solid understanding of how to build hig
 
 To get started, watch the full course on [<VPIcon icon="fa-brands fa-youtube"/>the freeCodeCamp.org YouTube channel](https://youtu.be/KCQsP91Wor0) (3-hour watch):
 
-<VidStack src="youtube/KCQsP91Wor0" />
+<YouTubeEmbed src="https://youtu.be/KCQsP91Wor0" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

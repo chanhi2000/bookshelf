@@ -168,7 +168,7 @@ If you’re interested, Amit Sheen also talked about [**building layouts (not ne
 
 If you’re keen for more content, here’s Wes Bos and Scott Tolinski of Syntax.fm discussing [<VPIcon icon="fa-brands fa-youtube"/>10 new CSS and HTML APIs](https://youtu.be/unqPqGeJMck):
 
-<VidStack src="youtube/unqPqGeJMck" />
+<YouTubeEmbed src="https://youtu.be/unqPqGeJMck" />
 
 Until next time!
 

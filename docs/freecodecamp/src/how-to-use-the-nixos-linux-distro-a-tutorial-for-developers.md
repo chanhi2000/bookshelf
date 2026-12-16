@@ -309,7 +309,7 @@ You can install the NixOS distro with a Linux command. Before proceeding, make s
 
 There are multiple steps for installing NixOS on your machine or laptop. You can check out the following tutorial, which describes in detail how you can install NixOS on your machine very easily.
 
-<VidStack src="youtube/N39_cg8QyT4" />
+<YouTubeEmbed src="https://youtu.be/N39_cg8QyT4" />
 
 ---
 
@@ -339,7 +339,7 @@ Then rebuild your NixOS using the `sudo nixos-rebuild switch` command. Remember 
 
 ![Screenshot of a text editor displaying a configuration file with commented instructions and settings for installing software packages like Firefox on a system. The interface includes options such as Exit, Save, and Execute at the bottom. Copyright by Low Orbit Flux](https://cdn.hashnode.com/res/hashnode/image/upload/v1768146169478/d941876f-abf0-49f6-b1cc-182c608c094e.gif)
 
-<VidStack src="youtube/wFP9CbaeMe0" />
+<YouTubeEmbed src="https://youtu.be/wFP9CbaeMe0" />
 
 ---
 

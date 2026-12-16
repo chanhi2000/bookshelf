@@ -116,7 +116,7 @@ Especically when the icon changes colour depending on interactive state, or ligh
   "title": "Unlocking SVG Styling Control with CSS Linked Parameters",
   "desc": "Discover how CSS Linked Parameters transform SVG usage for icons, enhancing styling control while maintaining efficient caching and accessibility.",
   "link": "/blog.master.dev/svg-linked-parameters-will-change-how-we-do-icon-systems.md",
-  "logo": "https://master.dev/favicon.ico",
+  "logo": "https://blog.master.dev/favicon.ico",
   "background": "rgba(188,75,52,0.2)"
 }
 ```

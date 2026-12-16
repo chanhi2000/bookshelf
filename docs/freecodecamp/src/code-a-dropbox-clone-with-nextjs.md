@@ -75,7 +75,7 @@ With built-in assignments, this course ensures you're not just watching—you're
 
 Watch the full course on [<VPIcon icon="fa-brands fa-youtube"/>the freeCodeCamp.org YouTube channel](https://youtu.be/IcOiX-jynfI) (5-hour watch).
 
-<VidStack src="youtube/IcOiX-jynfI" />
+<YouTubeEmbed src="https://youtu.be/IcOiX-jynfI" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

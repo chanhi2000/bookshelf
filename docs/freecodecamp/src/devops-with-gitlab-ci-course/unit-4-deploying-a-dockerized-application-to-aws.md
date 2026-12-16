@@ -56,7 +56,7 @@ head:
   logo="https://cdn.freecodecamp.org/universal/favicons/favicon.ico"
   preview="https://freecodecamp.org/news/content/images/size/w2000/2022/03/qomm1soQ.png"/>
 
-<VidStack src="youtube/PGyhBwLyK2U" />
+<YouTubeEmbed src="https://youtu.be/PGyhBwLyK2U" />
 
 ## Unit overview
 

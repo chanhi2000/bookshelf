@@ -1,3 +1,4 @@
+shared/lib/
 shared-vuepress/lib/
 **/.vuepress/.cache/**
 **/.vuepress/.temp/**

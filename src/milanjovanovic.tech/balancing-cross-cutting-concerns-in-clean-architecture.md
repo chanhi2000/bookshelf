@@ -201,7 +201,7 @@ Caching is an essential cross-cutting concern in software development. It's prim
 
 The caching pipeline behavior, which you see below, implements the [<VPIcon icon="fa-brands fa-microsoft"/>Cache Aside pattern.](https://learn.microsoft.com/en-us/azure/architecture/patterns/cache-aside) This pattern involves checking the cache before processing the request and updating the cache with new data as needed. It's a popular caching strategy due to its simplicity and effectiveness. Here's a [<VPIcon icon="fa-brands fa-youtube"/>video tutorial](https://youtu.be/LOEYZRE72wE) if you want to see how I implemented this.
 
-<VidStack src="youtube/LOEYZRE72wE" />
+<YouTubeEmbed src="https://youtu.be/LOEYZRE72wE" />
 
 When implementing caching, it's crucial to consider:
 

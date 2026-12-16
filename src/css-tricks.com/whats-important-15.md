@@ -132,7 +132,7 @@ Jake Archibald demonstrated [<VPIcon icon="fas fa-globe"/>how to improve the UX 
 
 By “new” I mean anything from still-not-fully-supported-yet to recently released to upcoming. Either way, here’s Bramus and Una Kravets at Google I/O 2026 with [<VPIcon icon="fa-brands fa-chrome"/>35 web platform features](https://developer.chrome.com/blog/new-in-web-ui-io26) that you might not have heard of yet or might want to be reminded of:
 
-<VidStack src="youtube/uT7MVcCQ4rw" />
+<YouTubeEmbed src="https://youtu.be/uT7MVcCQ4rw" />
 
 ::: info New web platform features and updates
 

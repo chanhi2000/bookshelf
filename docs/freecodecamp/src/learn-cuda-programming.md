@@ -123,5 +123,5 @@ Whether you're looking to enhance your career prospects or simply explore the fa
 
 Watch the full course on [<VPIcon icon="fa-brands fa-youtube"/>the freeCodeCamp.org YouTube channel](https://youtu.be/86FAWCzIe_4) (12-hour watch).
 
-<VidStack src="youtube/86FAWCzIe_4" />
+<YouTubeEmbed src="https://youtu.be/86FAWCzIe_4" />
 

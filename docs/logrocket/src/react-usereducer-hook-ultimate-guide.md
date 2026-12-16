@@ -415,7 +415,7 @@ As your application grows in size, you’ll most likely deal with more complex s
 
 If you’re more of a visual learner, the video below gives a detailed explanation with practical examples of when to use the `useReducer` Hook:
 
-<VidStack src="youtube/o-nCM1857AQ" />
+<YouTubeEmbed src="https://youtu.be/o-nCM1857AQ" />
 
 ### Creating a login component
 

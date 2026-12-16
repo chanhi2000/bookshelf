@@ -75,7 +75,7 @@ A code playback shows how a program evolves by replaying all the steps in its de
 
 Here's a short YouTube video explaining how to view a code playback:
 
-<VidStack src="youtube/uYbHqCNjVDM" />
+<YouTubeEmbed src="https://youtu.be/uYbHqCNjVDM" />
 
 @tab Playback Press
 

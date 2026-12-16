@@ -425,7 +425,7 @@ The table below summarizes how these approaches differ in flexibility, training 
 | **Main Strength** | High accuracy on specialized tasks | Simplicity and broad generalization | Strong balance between flexibility and performance | Unified multimodal reasoning with aligned conversational interaction |
 | **Main Weakness** | Poor scalability across many tasks | Can misunderstand task format or intent | Sensitive to prompt quality and examples | Still hallucinates, makes reasoning errors, and requires heavy safety controls |
 | **Most Associated With** | Traditional NLP systems, GPT-1 era | GPT-2 style prompting | GPT-3 and in-context learning | GPT-4 and aligned multimodal foundation models |
-| **Core Idea** | Train specifically for each task | Infer tasks from instructions | Infer tasks from examples in context | Combine scale, alignment, multimodality, and prompting into deployable AI systems</p></td></tr></tbody></table>
+| **Core Idea** | Train specifically for each task | Infer tasks from instructions | Infer tasks from examples in context | Combine scale, alignment, multimodality, and prompting into deployable AI systems |
 
 ---
 
@@ -552,22 +552,21 @@ Earlier systems were often viewed mainly as autocomplete engines or text generat
 
 The figure below visualizes GPT-4’s percentile rankings across multiple exams, highlighting the significant improvement over GPT-3.5 in areas such as reasoning, language understanding, mathematics, and professional testing.
 
-![Source: [<VPIcon icon="iconfont icon-arxiv"/>GPT-4 Technical Report](https://arxiv.org/pdf/2303.08774) (OpenAI, 2023), Figure 4. The report also evaluates GPT-4 on a wide collection of standard NLP benchmarks.](https://cdn.hashnode.com/uploads/covers/69ce92860ff860b6de01ed93/f5c4d70a-7da3-482a-bb57-688bf63bbeb2.png)
+![Source: [<VPIcon icon="iconfont icon-arxiv"/>GPT-4 Technical Report](https://arxiv.org/html/2303.08774) (OpenAI, 2023), Figure 4. The report also evaluates GPT-4 on a wide collection of standard NLP benchmarks.](https://cdn.hashnode.com/uploads/covers/69ce92860ff860b6de01ed93/f5c4d70a-7da3-482a-bb57-688bf63bbeb2.png)
 
 Some of the most important include:
 
-<PDF url="https://arxiv.org/pdf/2009.03300" />
-`
-<PDF url="https://arxiv.org/pdf/1905.07830" />
+<PDFViewer url="https://arxiv.org/pdf/2009.03300" />
 
-<PDF url="https://arxiv.org/pdf/2410.12381" />
+<PDFViewer url="https://arxiv.org/pdf/1905.07830" />
 
-<PDF url="https://arxiv.org/pdf/2110.14168" />
+<PDFViewer url="https://arxiv.org/pdf/2410.12381" />
 
-<PDF url="https://arxiv.org/pdf/2505.11831" />
+<PDFViewer url="https://arxiv.org/pdf/2110.14168" />
 
-<PDF url="https://arxiv.org/pdf/1907.10641" />
+<PDFViewer url="https://arxiv.org/pdf/2505.11831" />
 
+<PDFViewer url="https://arxiv.org/pdf/1907.10641" />
 
 Across most of these evaluations, GPT-4 substantially outperforms GPT-3.5 and often surpasses previous state-of-the-art language models. In several cases, it even exceeds systems that relied on benchmark-specific fine-tuning or specialized engineering pipelines.
 
@@ -1417,35 +1416,24 @@ This component represents reinforcement learning from human feedback (RLHF), whi
   logo="https://github.githubassets.com/favicons/favicon-dark.svg"
   preview="https://opengraph.githubassets.com/511751b5ef15acbd8d4e143be3cbde55f28b3779c4e4c52fcb9356ae72611202/MOHAMMEDFAHD/Pytorch-Collections"/>
 
-<PDF url="https://arxiv.org/pdf/1706.03762" />
+<PDFViewer url="https://arxiv.org/pdf/1706.03762" />
 
-<PDF url="https://cdn.openai.com/research-covers/language-unsupervised/language_understanding_paper.pdf" />
+<PDFViewer url="https://cdn.openai.com/research-covers/language-unsupervised/language_understanding_paper.pdf" />
 
-<PDF url="https://cdn.openai.com/better-language-models/language_models_are_unsupervised_multitask_learners.pdf" />
+<PDFViewer url="https://cdn.openai.com/better-language-models/language_models_are_unsupervised_multitask_learners.pdf" />
 
-<PDF url="https://arxiv.org/pdf/2005.14165" />
-
-<PDF url="https://arxiv.org/pdf/2303.08774" />
-
-<PDF url="https://arxiv.org/pdf/2001.08361" />
-
-<PDF url="https://arxiv.org/pdf/2203.15556" />
-
-<PDF url="https://arxiv.org/pdf/2204.02311" />
-
-<PDF url="https://arxiv.org/pdf/2203.02155" />
-
-<PDF url="https://arxiv.org/pdf/2212.08073" />
-
-<PDF url="https://arxiv.org/pdf/2201.11903" />
-
-<PDF url="https://arxiv.org/pdf/2203.11171" />
-
-<PDF url="https://arxiv.org/pdf/2109.07958" />
-
-<PDF url="https://arxiv.org/pdf/2107.03374" />
-
-<PDF url="https://arxiv.org/pdf/2009.03300" />
+<PDFViewer url="https://arxiv.org/pdf/2005.14165" />
+<PDFViewer url="https://arxiv.org/pdf/2303.08774" />
+<PDFViewer url="https://arxiv.org/pdf/2001.08361" />
+<PDFViewer url="https://arxiv.org/pdf/2203.15556" />
+<PDFViewer url="https://arxiv.org/pdf/2204.02311" />
+<PDFViewer url="https://arxiv.org/pdf/2203.02155" />
+<PDFViewer url="https://arxiv.org/pdf/2212.08073" />
+<PDFViewer url="https://arxiv.org/pdf/2201.11903" />
+<PDFViewer url="https://arxiv.org/pdf/2203.11171" />
+<PDFViewer url="https://arxiv.org/pdf/2109.07958" />
+<PDFViewer url="https://arxiv.org/pdf/2107.03374" />
+<PDFViewer url="https://arxiv.org/pdf/2009.03300" />
 
 ::: info Contact Me
 

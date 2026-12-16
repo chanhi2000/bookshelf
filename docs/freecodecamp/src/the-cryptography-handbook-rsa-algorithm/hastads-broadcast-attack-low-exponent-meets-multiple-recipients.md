@@ -69,7 +69,7 @@ Eve, who intercepts all three $C_{1}$, $C_{2}$, $C_{3}$ can recover $M$ without 
 
 Since each $N_{i}$ is different (and we assume they are pairwise coprime, as RSA keys should be), the attacker can use the Chinese Remainder Theorem (CRT) to combine the three congruences $x\equiv{C}_{i}\left(\text{mod}\:N_{i}\right)$. Note that at this point Eve only has $C_1$, $C_{2}$ and $C_{3}$. They do not have the plaintext $M$ or $M^{3}$ and yet they can reconstruct $M^{3}$ with the intercepted data. To understand the Chinese Remainder Theorem and this reconstruction, you may follow this: [<VPIcon icon="fa-brands fa-youtube"/>CRT, RSA, and Low Exponent Attacks](https://youtube.com/Mt9v7-xBuaA).
 
-<VidStack src="youtube/Mt9v7-xBuaA" />
+<YouTubeEmbed src="https://youtu.be/Mt9v7-xBuaA" />
 
 There is a unique solution modulo $N_{1}N_{2}N_{3}$ for $x$, and that solution turns out to be an integer, $x=M^{3}$ (because the true integer M3 is smaller than the product $N_{1}N_{2}N_{3}$ of each $M\lt{N}_{i}$). In essence, CRT lets Eve reconstruct $M^{3}$ exactly. Once they have $M^{3}$ as an ordinary integer, they simply take the cube root to find $M$. There’s no need to factor any modulus or invert the RSA function - the math falls out due to the low exponent.
 

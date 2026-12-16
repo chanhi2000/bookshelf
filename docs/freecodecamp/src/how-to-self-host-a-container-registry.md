@@ -308,7 +308,7 @@ Whatever your reasons for running a self-hosted registry, you now know how it's 
 
 You can find the full source code for this demo on [GitHub (<VPIcon icon="iconfont icon-github"/>`plutov/packagemain`)](https://github.com/plutov/packagemain/tree/master/26-self-hosted-container-registry). Also, you can watch it as a video on [<VPIcon icon="fa-brands fa-youtube"/>our YouTube channel](https://youtu.be/TGLfQZ9qRaI).
 
-<VidStack src="youtube/TGLfQZ9qRaI" />
+<YouTubeEmbed src="https://youtu.be/TGLfQZ9qRaI" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

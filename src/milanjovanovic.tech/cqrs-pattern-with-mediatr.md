@@ -142,7 +142,7 @@ Implementing CQRS with MediatR has two components:
 
 I made an in-depth video explaining this process, and you can [<VPIcon icon="fa-brands fa-youtube"/>watch it here.](https://youtu.be/vdi-p9StmG0)
 
-<VidStack src="youtube/vdi-p9StmG0" />
+<YouTubeEmbed src="https://youtu.be/vdi-p9StmG0" />
 
 You use the `ISender` interface to `Send` the command or query. MediatR takes care of routing the command or query to the respective handler.
 

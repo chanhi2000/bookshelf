@@ -92,7 +92,7 @@ By the end, you’ll have a working, deployed MLOps project that shows you under
 
 You can [watch the full course on the freeCodeCamp.org YouTube channel](https://youtu.be/gwNPV882tkc) (3-hour watch).
 
-<VidStack src="youtube/gwNPV882tkc" />
+<YouTubeEmbed src="https://youtu.be/gwNPV882tkc" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

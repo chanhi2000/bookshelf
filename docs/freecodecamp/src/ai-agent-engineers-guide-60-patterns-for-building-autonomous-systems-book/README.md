@@ -11886,7 +11886,7 @@ The pattern this implicates: Provenance Tracker (55) and Privacy-Preserving (57)
 
 :::
 
-::: info "Replit Agent production-database incident (2025)" *From Fortune* (<VPIcon icon="fas fa-globe"/><code>fortune.com</copde>)
+::: info "Replit Agent production-database incident (2025)" *From Fortune* (<VPIcon icon="fas fa-globe"/><code>fortune.com</code>)
 
 <SiteInfo
   name="AI-powered coding tool wiped out a software company’s database in ‘catastrophic failure’ | Fortune"

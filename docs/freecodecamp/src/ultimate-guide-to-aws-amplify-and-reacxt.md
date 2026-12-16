@@ -165,7 +165,7 @@ Once we've confirmed our email by submitting the code we were sent, we get onto 
 
 If you want to add data to your React app but don't want to have to build an API, then this is the section for you. We'll be having a look at how we can use AWS amplify inside our React app to allow us to access our database on the back end using GraphQL.
 
-<VidStack src="youtube/kqi4gPfdVHY" />
+<YouTubeEmbed src="https://youtu.be/kqi4gPfdVHY" />
 
 To start we need to go into the terminal and run:
 

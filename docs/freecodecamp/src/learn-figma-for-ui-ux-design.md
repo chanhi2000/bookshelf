@@ -70,7 +70,7 @@ You’ll learn core Figma tools and advanced UI/UX concepts, including:
 
 Watch the full course on [<VPIcon icon="fa-brands fa-youtube"/>the freeCodeCamp.org YouTube channel](https://youtu.be/mT_Jjn8RJdo) (6-hour watch).
 
-<VidStack src="youtube/mT_Jjn8RJdo" />
+<YouTubeEmbed src="https://youtu.be/mT_Jjn8RJdo" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

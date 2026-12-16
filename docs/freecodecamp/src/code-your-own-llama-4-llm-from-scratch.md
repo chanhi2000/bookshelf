@@ -84,7 +84,7 @@ Understanding Llama 4's architecture is crucial for implementing it effectively.
 
 Whether you're a machine learning enthusiast or a developer looking to deepen your understanding of AI, this course offers a unique opportunity to learn how a powerful model like Llama 4 works. Watch the full course on the [freeCodeCamp.org YouTube channel](https://youtu.be/biveB0gOlak) (3-hour watch).
 
-<VidStack src="youtube/biveB0gOlak" />
+<YouTubeEmbed src="https://youtu.be/biveB0gOlak" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

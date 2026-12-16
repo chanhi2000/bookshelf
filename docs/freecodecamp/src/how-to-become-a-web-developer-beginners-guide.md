@@ -279,7 +279,7 @@ The following resources can help you get started with Java:
 - [<VPIcon icon="fa-brands fa-youtube"/>Java Programming for Beginners on freeCodeCamp.org](https://youtu.be/A74TOX803D0)
 - [Objects-Oriented Programming in Java](/freecodecamp.org/object-oriented-programming-concepts-java.md)
 
-<VidStack src="youtube/A74TOX803D0" />
+<YouTubeEmbed src="https://youtu.be/A74TOX803D0" />
 
 ### JavaScript
 
@@ -460,7 +460,7 @@ Connect with me on Twitter for more updates and discussions. If you have any que
 - [Getting started with backend engineering (<VPIcon icon="fa-brands fa-medium"/>`shecodeafrica`)](https://medium.com/shecodeafrica/getting-started-with-backend-engineering-a-beginners-guide-2426759238ea)
 - [<VPIcon icon="fa-brands fa-youtube"/>Developer roadmap](https://youtu.be/CWAi_2oLhYg)
 
-<VidStack src="youtube/CWAi_2oLhYg" />
+<YouTubeEmbed src="https://youtu.be/CWAi_2oLhYg" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

@@ -75,7 +75,7 @@ In this tutorial, you’ll learn:
 
 Watch the full course on [<VPIcon icon="fa-brands fa-youtube"/>the freeCodeCamp.org YouTube channel](https://youtu.be/dSIVVX0vAsY) (10-hour watch).
 
-<VidStack src="youtube/dSIVVX0vAsY" />
+<YouTubeEmbed src="https://youtu.be/dSIVVX0vAsY" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

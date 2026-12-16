@@ -95,7 +95,7 @@ By the end of this course, you’ll have the skills to create your own JavaScrip
 
 If you're ready to get started with game development, check out the [<VPIcon icon="fa-brands fa-youtube"/>course on the freeCodeCamp.org YouTube channel](https://youtu.be/KHxX0CgMGs4) (4-hour watch).
 
-<VidStack src="youtube/KHxX0CgMGs4" />
+<YouTubeEmbed src="https://youtu.be/KHxX0CgMGs4" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

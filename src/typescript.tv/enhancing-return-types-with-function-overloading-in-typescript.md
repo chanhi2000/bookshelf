@@ -110,7 +110,7 @@ Now, when you call the `add` function, TypeScript will automatically select the 
 
 ::: info Video Tutorial
 
-<VidStack src="youtube/xLa0wmolvV8" />
+<YouTubeEmbed src="https://youtu.be/xLa0wmolvV8" />
 
 :::
 

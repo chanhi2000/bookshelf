@@ -17,7 +17,6 @@ tag:
   - c++
   - cpp
   - c-plus-plus
-  - 
 head:
   - - meta:
     - property: og:title

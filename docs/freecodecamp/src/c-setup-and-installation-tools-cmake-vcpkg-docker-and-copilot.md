@@ -89,7 +89,7 @@ Whether you're a beginner looking to set up your first project or a professional
 
 Watch the full course on [<VPIcon icon="fa-brands fa-youtube"/>the freeCodeCamp.org YouTube channel](https://youtu.be/0ffwhxW-uyw) (6-hour watch).
 
-<VidStack src="youtube/0ffwhxW-uyw" />
+<YouTubeEmbed src="https://youtu.be/0ffwhxW-uyw" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

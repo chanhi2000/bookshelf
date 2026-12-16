@@ -488,7 +488,7 @@ Learning science can guide the process, but only sustained effort turns knowledg
 
 ```component VPCard
 {
-  "title": "X에서 Dylan Wiliam 님 : "I've come to the conclusion Sweller's Cognitive Load Theory is the single most important thing for teachers to know",
+  "title": "X에서 Dylan Wiliam 님 : “I've come to the conclusion Sweller's Cognitive Load Theory is the single most important thing for teachers to know",
   "desc": "",
   "link": "https://x.com/dylanwiliam/status/824682504602943489/",
   "logo": "https://abs.twimg.com/favicons/twitter.3.ico",
@@ -500,7 +500,7 @@ Learning science can guide the process, but only sustained effort turns knowledg
 
 - Ericsson, K. A., Krampe, R. T., & Tesch-Römer, C. (1993). *The role of deliberate practice in the acquisition of expert performance.* **Psychological Review, 100(3), 363–406.**
 
-<PDF url="https://crownhouse.co.uk/assets/look-inside/9781785835018.pdf"/>
+<PDFViewer url="https://crownhouse.co.uk/assets/look-inside/9781785835018.pdf"/>
 
 > Garnett, S. (2020.). *Cognitive Load Theory A handbook for teachers*.
 

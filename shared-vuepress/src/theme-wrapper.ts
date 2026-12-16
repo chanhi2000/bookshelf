@@ -1,6 +1,9 @@
 import type { ThemeFunction } from "vuepress/core";
 import type { ThemeOptions } from "vuepress-theme-hope";
 import { hopeTheme } from "vuepress-theme-hope";
+import { iconPlugin } from '@vuepress/plugin-icon'
+import { mediaPlugin } from '@vuepress/plugin-media'
+
 
 export const theme = (
   name: string | null | undefined,
@@ -73,7 +76,9 @@ export const theme = (
       flowchart: true,
       mermaid: true,
       plantuml: true,
-      demo: true,
+      demo: {
+        codepen: true,
+      },
       vuePlayground: true,
       kotlinPlayground: true,
       sandpack: true,
@@ -109,18 +114,26 @@ export const theme = (
       // blog: true,
       icon: {
         assets: [
-          "fontawesome", 
-          "fontawesome-with-brands",
           "https://chanhi2000.github.io/iconfont.css", 
-          "https://chanhi2000.github.io/iconfont-more.css"
+          "https://chanhi2000.github.io/iconfont-more.css",
+          /* "fontawesome",
+          "fontawesome-with-brands" */
         ],
       },
       components: {
         components: [
-          "CodePen"/* , "FontIcon" */, "Badge", "Share", "PDF", "SiteInfo", "VidStack", "VPCard", "VPBanner"
+          "CodePen", "Badge"/* , "Share" */, "SiteInfo", "VPCard", "VPBanner",
         ],
         rootComponents: {
         }
+      },
+      media: {
+        pdf: true,
+        videojs: true,
+        videojsAudio: true,
+        videojsDash: true,
+        videojsProviders: ["youtube", "vimeo"],
+        embeds: ["youtube", "vimeo"],
       },
       copyright: {
         author: 'Chan Hee Lee',

@@ -108,7 +108,7 @@ It aims to avoid painful merges that so often occur when it is time to merge lon
 
 In a [<VPIcon icon="fa-brands fa-youtube"/>Google talk](https://youtu.be/W71BTkUbdqE), Rachel Potvin, who's an Engineering Manager at Google, described one codebase that has (as of Jan 2015):
 
-<VidStack src="youtube/W71BTkUbdqE" />
+<YouTubeEmbed src="https://youtu.be/W71BTkUbdqE" />
 
 - 1 billion files
 - 2 billion lines of code

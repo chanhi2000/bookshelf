@@ -349,7 +349,7 @@ This shorter, demo version of the main course is perfect for learners who need a
 
 You can check out this [<VPIcon icon="fa-brands fa-youtube"/>Linear Algebra Crash Course - Mathematics for Machine Learning and Generative AI [Full 7h]](https://youtu.be/n9jZmymHX6o?si=VnE0wVXg9C16lond) to get started.
 
-<VidStack src="youtube/n9jZmymHX6o" />
+<YouTubeEmbed src="https://youtu.be/n9jZmymHX6o" />
 
 ### freeCodeCamp Linear Algebra Course and Textbook
 

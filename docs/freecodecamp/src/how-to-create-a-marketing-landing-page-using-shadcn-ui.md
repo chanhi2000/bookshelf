@@ -202,7 +202,7 @@ Both approaches install the actual React and Tailwind CSS source code into your 
 
 ## Option 1: Build Using the CLI
 
-<VidStack src="youtube/n6dvjVxy02U" />
+<YouTubeEmbed src="https://youtu.be/n6dvjVxy02U" />
 
 The CLI is the fastest way to browse the registry and install individual blocks into your project. It gives you full control over which sections you want to use and how you customize them.
 
@@ -522,7 +522,7 @@ With just a few content updates, the default blocks evolve into a professional m
 
 ## Option 2: Build Using the MCP Server
 
-<VidStack src="youtube/mMlxAmJlbMI" />
+<YouTubeEmbed src="https://youtu.be/mMlxAmJlbMI" />
 
 If you prefer a faster workflow, you can use the MCP Server to generate your landing page directly inside your editor. Instead of manually browsing and installing individual blocks, you simply describe the page you want to build, and the MCP Server assembles an initial version for you.
 

@@ -81,7 +81,7 @@ This is a hands-on course, so expect to write a lot of code and build real worki
 
 Watch it now on the [<VPIcon icon="fa-brands fa-youtube"/>freeCodeCamp.org YouTube channel](https://youtu.be/jGg_1h0qzaM) (3-hour watch).
 
-<VidStack src="youtube/jGg_1h0qzaM" />
+<YouTubeEmbed src="https://youtu.be/jGg_1h0qzaM" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

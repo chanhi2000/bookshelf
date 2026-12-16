@@ -259,7 +259,7 @@ Following the array example, the computer still iterates over the array like in 
 
 Here's a nice [<VPIcon icon="fa-brands fa-youtube"/>comparison between imperative and declarative programming.](https://youtu.be/E7Fbf7R3x6I)
 
-<VidStack src="youtube/E7Fbf7R3x6I" />
+<YouTubeEmbed src="https://youtu.be/E7Fbf7R3x6I" />
 
 ---
 
@@ -317,13 +317,13 @@ What's nice about OOP is that it facilitates the understanding of a program, by 
 
 In this example I've just scratched the surface of the many features of OOP. If you'd like to know more, here are two great videos explaining the basics of OOP:
 
-<VidStack src="youtube/cg1xvFy1JQQ" />
+<YouTubeEmbed src="https://youtu.be/cg1xvFy1JQQ" />
 
-<VidStack src="youtube/pTB0EiLXUC8" />
+<YouTubeEmbed src="https://youtu.be/pTB0EiLXUC8" />
 
 And [<VPIcon icon="fa-brands fa-youtube"/>here's a nice comparison between imperative, functional and object-oriented programming.](https://youtu.be/08CWw_VD45w)
 
-<VidStack src="youtube/08CWw_VD45w" />
+<YouTubeEmbed src="https://youtu.be/08CWw_VD45w" />
 
 ---
 

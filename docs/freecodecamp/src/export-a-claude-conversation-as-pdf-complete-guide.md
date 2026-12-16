@@ -353,7 +353,7 @@ Use the following recommendations to choose the most appropriate method:
 
 ::: info Video Tutorial: How to Export a Claude Conversation as PDF
 
-<VidStack src="youtube/I8EyooJe3uQ" />
+<YouTubeEmbed src="https://youtu.be/I8EyooJe3uQ" />
 
 :::
 

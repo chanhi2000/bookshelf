@@ -286,7 +286,7 @@ The downside to RNNs is that if the sequence is long, early information reviewed
 
 [<VPIcon icon="fa-brands fa-youtube"/>Here's a video](https://youtu.be/Gafjk7_w1i8?si=dwtNujl5ki6lc9PN) you can watch to learn more about RNNs.
 
-<VidStack src="youtube/Gafjk7_w1i8" />
+<YouTubeEmbed src="https://youtu.be/Gafjk7_w1i8" />
 
 :::
 

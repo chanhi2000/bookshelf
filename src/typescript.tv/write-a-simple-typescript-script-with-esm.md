@@ -148,7 +148,7 @@ Read more about it [**here**](/typescript.tv/fixing-typeerror-err_unknown_file_e
 
 For a full explanation, check out the video I made here:
 
-<VidStack src="youtube/jn370WEIvjs" />
+<YouTubeEmbed src="https://youtu.be/jn370WEIvjs" />
 
 :::
 

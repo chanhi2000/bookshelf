@@ -86,7 +86,7 @@ Here are some of the things you will learn in this course:
 
 In this course you'll gain the expertise needed to optimize and manage complex data systems effectively. Watch the full course on [<VPIcon icon="fa-brands fa-youtube"/>the freeCodeCamp.org YouTube channel](https://youtu.be/pPqazMTzNOM) (4-hour watch).
 
-<VidStack src="youtube/pPqazMTzNOM" />
+<YouTubeEmbed src="https://youtu.be/pPqazMTzNOM" />
 
 <!-- START: ARTICLE CARD -->
 ```component VPCard

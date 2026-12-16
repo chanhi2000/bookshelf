@@ -69,7 +69,7 @@ Towards the end of the course, you'll build a game over scene, polish the game, 
 
 Watch the full course on [<VPIcon icon="fa-brands fa-youtube"/>the freeCodeCamp.org YouTube channel](https://youtu.be/EmMO0yQ7eeY) (2-hour watch).
 
-<VidStack src="youtube/EmMO0yQ7eeY" />
+<YouTubeEmbed src="https://youtu.be/EmMO0yQ7eeY" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

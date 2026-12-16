@@ -59,7 +59,7 @@ When developing class functions that don't rely on an internal state, it's a goo
 
 Static methods are a great concept to share functionality from a class without instantiating the class. In the following live session Benny will show you how to implement a static method. As a bonus you will also learn how to share type definitions with TypeScript to extend the reusability of your own code:
 
-<VidStack src="youtube/qF_iZfc22oo" />
+<YouTubeEmbed src="https://youtu.be/qF_iZfc22oo" />
 
 :::
 

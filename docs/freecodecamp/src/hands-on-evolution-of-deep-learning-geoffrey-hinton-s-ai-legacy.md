@@ -103,7 +103,7 @@ The tutorial explores:
 
 Watch the full course on [<VPIcon icon="fa-brands fa-youtube"/>the freeCodeCamp.org YouTube channel](https://youtu.be/BMYvfVk8Ar0) (27-hour watch).
 
-<VidStack src="youtube/BMYvfVk8Ar0" />
+<YouTubeEmbed src="https://youtu.be/BMYvfVk8Ar0" />
 
 ::: info
 

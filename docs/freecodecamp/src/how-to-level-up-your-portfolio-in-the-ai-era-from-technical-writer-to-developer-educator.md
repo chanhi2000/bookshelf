@@ -2,14 +2,22 @@
 lang: en-US
 title: "How to Level Up Your Portfolio in the AI Era: From Technical Writer to Developer Educator"
 description: "Article(s) > How to Level Up Your Portfolio in the AI Era: From Technical Writer to Developer Educator"
-icon: 
+icon: fas fa-computer
 category:
-  - 
+  - Node.js
+  - Engineering
+  - Computer
   - Article(s)
 tag:
   - blog
   - freecodecamp.org
-  - 
+  - node
+  - nodejs
+  - node-js
+  - engineering
+  - coen
+  - computerengineering
+  - computer-engineering
 head:
   - - meta:
     - property: og:title
@@ -18,7 +26,7 @@ head:
       content: "How to Level Up Your Portfolio in the AI Era: From Technical Writer to Developer Educator"
     - property: og:url
       content: https://chanhi2000.github.io/bookshelf/freecodecamp.org/how-to-level-up-your-portfolio-in-the-ai-era-from-technical-writer-to-developer-educator.html
-prev: /articles/README.md
+prev: /programming/js-node/articles/README.md
 date: 2026-09-27
 isOriginal: false
 author:
@@ -31,9 +39,19 @@ cover: https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/d611049d
 
 ```component VPCard
 {
-  "title": " > Article(s)",
+  "title": "Node.js > Article(s)",
   "desc": "Article(s)",
-  "link": "/articles/README.md",
+  "link": "/programming/js-node/articles/README.md",
+  "logo": "/images/ico-wind.svg",
+  "background": "rgba(10,10,10,0.2)"
+}
+```
+
+```component VPCard
+{
+  "title": "Computer Engineering > Article(s)",
+  "desc": "Article(s)",
+  "link": "/academics/coen/articles/README.md",
   "logo": "/images/ico-wind.svg",
   "background": "rgba(10,10,10,0.2)"
 }
@@ -635,18 +653,13 @@ Technical writers therefore need a habit of checking **source → implementation
 
 When working on a technical project, I think in this sequence:
 
-```plaintext
-        Understand
-            ↓
-          Build
-            ↓
-          Test
-            ↓
-        Document
-            ↓
-         Review
-            ↓
-        Publish
+```mermaid
+flowchart TD
+  A[Understand] --> B[Build]
+  B --> C[Test]
+  C --> D[Document]
+  D --> E[Review]
+  E --> F[Publish]
 ```
 
 The same workflow applies to technical writing.

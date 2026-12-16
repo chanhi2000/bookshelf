@@ -214,7 +214,7 @@ With that in mind, you should be able to dominate [<VPIcon icon="fas fa-globe"/>
 
 If you want to learn more about how modifier order affects UI, and see many practical examples, see [<VPIcon icon="fa-brands fa-youtube"/>my YouTube video](https://youtu.be/ShR7nOfCuaA) about it:
 
-<VidStack src="youtube/ShR7nOfCuaA" />
+<YouTubeEmbed src="https://youtu.be/ShR7nOfCuaA" />
 
 If you want to learn more about Jetpack Compose, check out my new workshops:
 

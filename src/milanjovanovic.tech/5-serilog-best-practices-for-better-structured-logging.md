@@ -299,7 +299,7 @@ When you have structured logging set up, you'll want to search and analyze your 
 
 If you want to get started with Seq, check out my [<VPIcon icon="fa-brands fa-youtube"/>beginner Seq tutorial.](https://youtu.be/mT8ZkXafuZk)
 
-<VidStack src="youtube/mT8ZkXafuZk" />
+<YouTubeEmbed src="https://youtu.be/mT8ZkXafuZk" />
 
 Thanks for reading, and stay awesome!
 

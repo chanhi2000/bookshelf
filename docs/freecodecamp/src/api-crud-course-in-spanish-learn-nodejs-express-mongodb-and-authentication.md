@@ -132,7 +132,7 @@ During the course, you’ll build a RESTful API for a pet adoption system. 🐾
 
 If you’re ready to start working on this project, check out the course in Spanish on the [<VPIcon icon="fa-brands fa-youtube"/>freeCodeCamp.org Spanish YouTube channel](https://youtube.com/freecodecampespanol):
 
-<VidStack src="youtube/Oa5blAV7Fyg" />
+<YouTubeEmbed src="https://youtu.be/Oa5blAV7Fyg" />
 
 ✍️ Course created by Leonardo José Castillo Lacruz.
 

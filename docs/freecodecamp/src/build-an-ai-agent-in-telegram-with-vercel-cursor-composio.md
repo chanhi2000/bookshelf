@@ -103,7 +103,7 @@ The course utilizes Cursor, an agentic AI code editor, to help streamline develo
 
 Watch the full course on [<VPIcon icon="fa-brands fa-youtube"/>the freeCodeCamp.org YouTube channel](https://youtu.be/hIh2O9OL69o) (1-hour watch).
 
-<VidStack src="youtube/hIh2O9OL69o" />
+<YouTubeEmbed src="https://youtu.be/hIh2O9OL69o" />
 
 ::: info
 

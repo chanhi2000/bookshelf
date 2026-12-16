@@ -66,7 +66,7 @@ Effective unit tests not only catch errors but also help you be confident that y
 
 There have been some recent developments in artificial intelligence that promise to help automate the unit test development processes. In February, researchers at Meta released a paper on [<VPIcon icon="iconfont icon-arxiv"/>Automated Unit Test Improvement using Large Language Models](https://arxiv.org/abs/2402.09171). This introduced an innovative method for automating unit testing.
 
-<PDF url="https://arxiv.org/pdf/2402.09171"/>
+<PDFViewer url="https://arxiv.org/pdf/2402.09171"/>
 
 Their research focuses on a new tool called `TestGen-LLM`, which explores the possibilities of using LLMs to analyze already-existing unit tests and improving on them to increase code coverage.
 
@@ -411,7 +411,7 @@ While Meta's research with TestGen-LLM offers valuable insights, the lack of pub
 
 The potential for the TestGen-LLM and Cover-Agent is immense, and further development through contributions by developers will lead to a revolutionary tool that will transform automated test generation forever.
 
-<PDF url="https://arxiv.org/pdf/2402.09171" />
+<PDFViewer url="https://arxiv.org/pdf/2402.09171" />
 
 <SiteInfo
   name="We created the first open-source implementation of Meta’s TestGen-LLM | CodiumAI"

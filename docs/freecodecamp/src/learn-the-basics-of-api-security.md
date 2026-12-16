@@ -71,7 +71,7 @@ Here are the topics you will learn about in this course:
 
 If you're looking to **strengthen your API security knowledge** and learn from an industry expert, this course is for you. Check it out on the [<VPIcon icon="fa-brands fa-youtube"/>freeCodeCamp.org YouTube channel](https://youtu.be/R-4_DbV1Su4) (2-hour watch).
 
-<VidStack src="youtube/R-4_DbV1Su4" />
+<YouTubeEmbed src="https://youtu.be/R-4_DbV1Su4" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

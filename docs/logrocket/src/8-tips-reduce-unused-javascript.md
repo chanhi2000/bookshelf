@@ -105,7 +105,7 @@ However, you can delegate some of the components used as server-side only. This 
 
 Many organizations use this strategy in production, which speaks to its efficiency. Here’s an example of code splitting in action on the Loom website:
 
-![Screenshot Of Loom Website With Browser Developer Tools Open To Show Next Js Splitting Javascript Into Smaller Chunks](/assets/image/blog.logrocket.com/8-tips-reduce-unused-javascript/img2-Loom-site-developer-tools-showing-Next-js-splitting-JavaScript-smaller-chunks.jpeg)
+![Screenshot Of Loom Website With Browser Developer Tools Open To Show Next Js Splitting Javascript Into Smaller Chunks](/assets/image/blog.logrocket.com/8-tips-reduce-unused-javascript/img2-Loom-site-developer-tools-showing-Next-js-splitting-JavaScript-smaller-chunks.webp)
 
 ### Tree shaking
 

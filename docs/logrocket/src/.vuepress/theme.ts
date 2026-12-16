@@ -11,5 +11,3 @@ export default theme("blog.logrocket.com", {
   navbar: navbarEn,
   sidebar: sidebarEn,
 })
-
-

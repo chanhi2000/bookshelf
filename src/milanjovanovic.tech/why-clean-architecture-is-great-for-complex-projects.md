@@ -143,8 +143,8 @@ I also made a few videos covering the Clean Architecture project setup:
 - [<VPIcon icon="fa-brands fa-youtube"/>**Clean Architecture walkthrough**](https://youtu.be/tLk4pZZtiDY) (100k+ views)
 - [<VPIcon icon="fa-brands fa-youtube"/>**Clean Architecture project setup from scratch**](https://youtu.be/fe4iuaoxGbA) (40k+ views)
 
-<VidStack src="youtube/tLk4pZZtiDY" />
-<VidStack src="youtube/fe4iuaoxGbA" />
+<YouTubeEmbed src="https://youtu.be/tLk4pZZtiDY" />
+<YouTubeEmbed src="https://youtu.be/fe4iuaoxGbA" />
 
 ---
 

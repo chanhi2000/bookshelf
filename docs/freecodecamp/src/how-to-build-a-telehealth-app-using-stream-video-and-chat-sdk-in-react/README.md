@@ -1237,7 +1237,7 @@ STREAM_API_SECRET=your_api_secret
 
 Watch the Stream [<VPIcon icon="fa-brands fa-youtube"/>Chat React Quick Start Guide](https://youtu.be/kGKq4giL4ok?si=M_nkWAiq4IzGNYD_) to see how you can set it up.
 
-<VidStack src="youtube/kGKq4giL4ok" />
+<YouTubeEmbed src="https://youtu.be/kGKq4giL4ok" />
 
 Next, store your Stream `APP KEY` and `API_SECRET` in your <VPIcon icon="iconfont icon-doitenv" />`.env`.
 

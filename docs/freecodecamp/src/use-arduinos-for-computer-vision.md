@@ -87,7 +87,7 @@ The instructor, Yılmaz ALACA, walks you through the process step by step and ex
 
 You can watch the full course [<VPIcon icon="fa-brands fa-youtube"/>on the freeCodeCamp.org YouTube channel](https://youtu.be/Q5U-b6gRTaY) (3-hour watch).
 
-<VidStack src="youtube/Q5U-b6gRTaY" />
+<YouTubeEmbed src="https://youtu.be/Q5U-b6gRTaY" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

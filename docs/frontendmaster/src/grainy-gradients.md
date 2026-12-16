@@ -71,7 +71,7 @@ Over time, I’ve seen a couple of approaches commonly recommended for solving t
 
 The way I first went about making gradients grainy was to have a gradient layer and a noise layer (using pseudo-elements for the layers) and then blend them together. I first did this[<VPIcon icon="fa-brands fa-youtube"/>in response to a question](https://youtu.be/xmrfj5qrXAw)asked on X. That video became one of my most watched ones ever, which isn’t something I’m happy about anymore because I’ve come to find that technique to be overly complicated, like scratching behind the right ear with the left foot.
 
-<VidStack src="youtube/xmrfj5qrXAw" />
+<YouTubeEmbed src="https://youtu.be/xmrfj5qrXAw" />
 
 A few months later, I saw[<VPIcon icon="fas fa-globe"/>an article](https://css-tricks.com/grainy-gradients/)that was doing something similar: placing a gradient layer and a noise layer one on top of the other. Unlike my approach, it wasn’t blending the two layers and instead was relying on one end of the gradient being transparent to allow the noise to show through. For the other end to be something other than transparent, it would layer an overlay and blend it. Just like my layered pseudos approach… too complicated! Not to mention that the `contrast()` and `brightness()` tampering (meant to highlight the grain) make this only work for certain gradient inputs and they greatly alter the saturation and luminosity of the original gradient palette.
 
@@ -79,7 +79,7 @@ In time, I would improve upon my initial idea and, almost half a decade later, I
 
 Still, it didn’t take long before I wasn’t happy with this solution anymore, either.
 
-<VidStack src="youtube/cA39j6p3Yho" />
+<YouTubeEmbed src="https://youtu.be/cA39j6p3Yho" />
 
 ---
 

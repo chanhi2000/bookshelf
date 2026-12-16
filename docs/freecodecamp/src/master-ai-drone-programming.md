@@ -68,7 +68,7 @@ The course guides you through the fundamentals of 3D movement and drone componen
 
 Watch the full course on [<VPIcon icon="fa-brands fa-youtube"/>the freeCodeCamp.org YouTube channel](https://youtu.be/k-yDYgc8AmU) (2-hour watch).
 
-<VidStack src="youtube/k-yDYgc8AmU" />
+<YouTubeEmbed src="https://youtu.be/k-yDYgc8AmU" />
 
 ::: info Download
 

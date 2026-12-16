@@ -126,7 +126,7 @@ There are multiple tools that can help create a fluid font-size calculation for 
 
 :::
 
-<VidStack src="youtube/a59ui2j8WU4" />
+<YouTubeEmbed src="https://youtu.be/a59ui2j8WU4" />
 
 The simplest interaction between font-size and viewport width would be a 1-to-1 relationship – keeping the values equal at all times. We can express that in CSS as a font-size of `100vw`.
 

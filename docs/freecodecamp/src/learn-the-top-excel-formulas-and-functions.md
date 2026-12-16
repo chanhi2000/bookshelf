@@ -82,7 +82,7 @@ You'll also learn shortcuts and best practices to make your workflow more effici
 
 Whether you're new to Excel or looking to refine your skills, this course is designed to be practical and easy to follow. Watch the full course below (75 minutes) or on the freeCodeCamp YouTube channel.
 
-<VidStack src="youtube/O3m9m6Ie4gY" />
+<YouTubeEmbed src="https://youtu.be/O3m9m6Ie4gY" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

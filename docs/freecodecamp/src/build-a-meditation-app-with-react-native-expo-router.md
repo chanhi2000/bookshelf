@@ -156,5 +156,5 @@ By the end of this course, you will have built a fully functional meditation app
 
 Watch the full course on [<VPIcon icon="fa-brands fa-youtube"/>the freeCodeCamp.org YouTube channel](https://youtu.be/9UKCv9T_rIo) (2-hour watch).
 
-<VidStack src="youtube/9UKCv9T_rIo" />
+<YouTubeEmbed src="https://youtu.be/9UKCv9T_rIo" />
 

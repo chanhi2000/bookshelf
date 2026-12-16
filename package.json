@@ -1,6 +1,6 @@
 {
   "name": "@bookshelf/root",
-  "version": "0.2.43",
+  "version": "0.2.44",
   "description": "Bookshelf",
   "private": true,
   "license": "MIT",
@@ -12,6 +12,7 @@
   "type": "module",
   "repository": "https://github.com/chanhi2000/bookshelf",
   "workspaces": [
+    "shared",
     "shared-vuepress",
     "docs/*"
   ],
@@ -24,18 +25,21 @@
     "dev:realpython": "pnpm --prefix ./docs/realpython docs:dev",
     "dev:logrocket": "pnpm --prefix ./docs/logrocket docs:dev",
     "dev:yozm": "pnpm --prefix ./docs/yozm docs:dev",
+    "build:shared": "pnpm --prefix ./shared build",
     "build:shared-vuepress": "pnpm --prefix ./shared-vuepress build",
+    "build:freecodecamp": "pnpm --prefix ./docs/freecodecamp docs:build",
     "docs:build": "pnpm run --stream -r docs:build",
     "clean-dev": "cross-env NODE_OPTIONS='--inspect' vuepress-vite dev src --clean-cache",
     "clean-build": "cross-env NODE_OPTIONS='--max-old-space-size=16432' vuepress-vite build src --clean-cache",
     "dev": "cross-env NODE_OPTIONS='--inspect' vuepress-vite dev src",
     "build": "cross-env NODE_OPTIONS='--max-old-space-size=16432' vuepress-vite build src",
+    "build:hub": "cross-env NODE_OPTIONS='--max-old-space-size=4096' vuepress-vite build src",
     "combine": "node scripts/combine-dists.js",
     "mem-check": "node -e 'console.log(v8.getHeapStatistics().heap_size_limit/(1024*1024))'",
     "update-package": "pnpm dlx vp-update"
   },
   "devDependencies": {
-    "@vitejs/plugin-vue": "^6.0.6",
+    "@vitejs/plugin-vue": "^6.1.2",
     "@vuepress/bundler-vite": "catalog:vuepress",
     "@vuepress/helper": "catalog:vuepress",
     "@vuepress/plugin-register-components": "catalog:vuepress",
@@ -44,8 +48,6 @@
     "cpx2": "catalog:",
     "fs-extra": "catalog:range",
     "rollup-plugin-visualizer": "5.12.0",
-    "sandpack-vue3": "3.1.12",
-    "tsdown": "^0.22.0",
     "tsx": "catalog:",
     "typescript": "catalog:",
     "vite": "catalog:",
@@ -53,13 +55,23 @@
     "vue": "catalog:",
     "vue-tsc": "catalog:",
     "vuepress": "catalog:vuepress",
-    "vuepress-plugin-markdown-define2": "catalog:vuepress",
+    "vuepress-plugin-markdown-define2": "1.0.0",
     "vuepress-theme-hope": "catalog:vuepress"
   },
   "dependencies": {
+    "@bookshelf/shared": "workspace:*",
     "@bookshelf/shared-vuepress": "workspace:*",
+    "@embedpdf/vue-pdf-viewer": "catalog:range",
+    "@videojs/dash-video": "catalog:range",
+    "@videojs/html": "catalog:range",
+    "@videojs/vimeo-video": "catalog:range",
+    "@videojs/youtube-video": "catalog:range",
+    "@vue/repl": "catalog:range",
+    "@vuepress/plugin-icon": "catalog:vuepress",
+    "@vuepress/plugin-media": "catalog:vuepress",
     "@vuepress/plugin-photo-swipe": "catalog:vuepress",
     "@vuepress/plugin-prismjs": "catalog:vuepress",
+    "artplayer": "catalog:range",
     "baseline-status": "catalog:range",
     "chart.js": "catalog:range",
     "copyfiles": "2.4.1",
@@ -70,13 +82,10 @@
     "hls.js": "catalog:range",
     "kotlin-playground": "catalog:range",
     "mermaid": "catalog:range",
+    "mpegts.js": "catalog:range",
+    "sandpack-vue3": "catalog:range",
+    "sass": "catalog:range",
     "sass-embedded": "catalog:range",
-    "sass-loader": "catalog:range",
-    "vidstack": "catalog:range"
-  },
-  "pnpm": {
-    "onlyBuiltDependencies": [
-      "esbuild"
-    ]
+    "sass-loader": "catalog:range"
   }
 }

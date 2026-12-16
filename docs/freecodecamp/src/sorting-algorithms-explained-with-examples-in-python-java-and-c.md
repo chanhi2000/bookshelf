@@ -1077,7 +1077,7 @@ Clearly bubble sort is far from the most efficient sorting algorithm. Still, it'
 
 ### Video Explanation
 
-<VidStack src="youtube/Jdtq5uKz-w4" />
+<YouTubeEmbed src="https://youtu.be/Jdtq5uKz-w4" />
 
 ::: tabs
 
@@ -1593,7 +1593,7 @@ Putting it in plain English, we break down the subproblem into two parts at ever
 
 The biggest advantage of using Merge sort is that the [<VPIcon icon="fa-brands fa-youtube"/>time complexity](https://youtu.be/V42FBiohc6c&list=PL2_aWCzGMAwI9HK8YPVBjElbLbI3ufctn) is only $n\times\log{}{(n)}$ to sort an entire Array. It is a lot better than $n^2$ running time of bubble sort or insertion sort.
 
-<VidStack src="youtube/V42FBiohc6c&" />
+<YouTubeEmbed src="https://youtu.be/V42FBiohc6c&" />
 
 Before we write code, let us understand how merge sort works with the help of a diagram.
 
@@ -1735,7 +1735,7 @@ console.log(mergeSort(test));
 
 Here's a good YouTube video that [<VPIcon icon="fa-brands fa-youtube"/>walks through the topic in detail](https://youtu.be/TzeBrDU-JaY).
 
-<VidStack src="youtube/TzeBrDU-JaY" />
+<YouTubeEmbed src="https://youtu.be/TzeBrDU-JaY" />
 
 ::: tabs
 

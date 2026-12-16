@@ -445,7 +445,7 @@ Now PART 2 is available
 
 ## References
 
-<VidStack src="youtube/JfYBCKRjFA0" />
+<YouTubeEmbed src="https://youtu.be/JfYBCKRjFA0" />
 
 <SiteInfo
   name="Scroll | Jetpack Compose | Android Developers"

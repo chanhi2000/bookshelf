@@ -77,7 +77,7 @@ This course offers a step-by-step roadmap for breaking into open-source, making 
 
 Ready to make your mark on the open-source world? Head to the [<VPIcon icon="fa-brands fa-youtube"/>freeCodeCamp.org YouTube channel](https://youtu.be/mklEhT_RLos) to start your open-source journey today (2.5-hour watch).
 
-<VidStack src="youtube/mklEhT_RLos" />
+<YouTubeEmbed src="https://youtu.be/mklEhT_RLos" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

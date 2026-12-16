@@ -90,7 +90,7 @@ Here are the sections in this course:
 
 Watch the full course on [<VPIcon icon="fa-brands fa-youtube"/>the freeCodeCamp.org YouTube channel](https://youtu.be/D5F8kp_azzw) (3-hour watch).
 
-<VidStack src="youtube/D5F8kp_azzw" />
+<YouTubeEmbed src="https://youtu.be/D5F8kp_azzw" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

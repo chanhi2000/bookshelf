@@ -76,5 +76,5 @@ Towards the end of the course, you'll learn about the importance of locks and ho
 
 This course is perfect for anyone looking to master multithreading in Java, from beginners to experienced developers seeking to deepen their understanding. Watch the full course on [<VPIcon icon="fa-brands fa-youtube"/>the freeCodeCamp.org YouTube channel](https://youtu.be/gvQGKRlgop4) (6-hour watch).
 
-<VidStack src="youtube/gvQGKRlgop4" />
+<YouTubeEmbed src="https://youtu.be/gvQGKRlgop4" />
 

@@ -141,7 +141,7 @@ npm init -y
 
 Next, we’ll add some dependencies with `npm i express mongoose body-parser`. Type or copy the command above and hit the <kbd>Enter</kbd> button. You’ll see something like this:
 
-![Adding Project File Dependencies MERN Stack](/assets/image/blog.logrocket.com/mern-stack-tutorial/mern-stack-dependencies-install.png)
+![Adding Project File Dependencies MERN Stack](/assets/image/blog.logrocket.com/mern-stack-tutorial/mern-stack-dependencies-install.avif)
 
 Here’s what we get in the code above:
 
@@ -161,7 +161,7 @@ nodemon is a utility that will monitor any changes in your source and [**automat
 
 After that, your <VPIcon icon="iconfont icon-json"/>`package.json` should look like this:
 
-![MERN Stack package.json File with Dependencies](/assets/image/blog.logrocket.com/mern-stack-tutorial/mern-stack-json-dependencies.jpeg)
+![MERN Stack package.json File with Dependencies](/assets/image/blog.logrocket.com/mern-stack-tutorial/mern-stack-json-dependencies.avif)
 
 ### Setting the entry point
 

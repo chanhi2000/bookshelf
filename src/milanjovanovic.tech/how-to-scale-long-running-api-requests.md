@@ -148,7 +148,7 @@ This isn't a microservices argument. It's a separation between *accepting work* 
 
 If you want the full implementation walkthrough, the [<VPIcon icon="fa-brands fa-youtube"/>video version is here](https://youtu.be/U40HzU_KkDY).
 
-<VidStack src="youtube/U40HzU_KkDY" />
+<YouTubeEmbed src="https://youtu.be/U40HzU_KkDY" />
 
 ---
 

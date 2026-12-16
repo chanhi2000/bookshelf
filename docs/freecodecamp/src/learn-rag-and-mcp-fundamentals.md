@@ -93,7 +93,7 @@ You will learn how to build your own MCP server and client using the Python SDK,
 
 Watch the full course on [<VPIcon icon="fa-brands fa-youtube"/>the freeCodeCamp.org YouTube channel](https://youtu.be/I7_WXKhyGms) (2-hour watch).
 
-<VidStack src="youtube/I7_WXKhyGms" />
+<YouTubeEmbed src="https://youtu.be/I7_WXKhyGms" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

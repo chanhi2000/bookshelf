@@ -60,7 +60,7 @@ Throughout the course, you will learn how computers handle memory by creating an
 
 You can watch the full course [<VPIcon icon="fa-brands fa-youtube"/>on the freeCodeCamp.org YouTube channel](https://youtu.be/wDWKUvTKCaw) (2-hour watch).
 
-<VidStack src="youtube/wDWKUvTKCaw" />
+<YouTubeEmbed src="https://youtu.be/wDWKUvTKCaw" />
 
 ::: info
 

@@ -163,7 +163,7 @@ Bundles are an efficient mechanism for moving multi-service apps from developer 
 
 When you take a look under the hood, Docker 1.12 uses a number of other interesting technologies.Inter-node communication is done using [<VPIcon icon="fas fa-globe"/>gRPC](http://grpc.io/), which gives us HTTP/2 benefits like connection multiplexing and header compression. Our data structures are transmitted efficiently thanks to [<VPIcon icon="fa-brands fa-google"/>protobufs](https://developers.google.com/protocol-buffers/).  
 
-<VidStack src="youtube/F7hoq0KwHD4" />
+<YouTubeEmbed src="https://youtu.be/F7hoq0KwHD4" />
 
 Check out these additional resources on Docker 1.12:
 

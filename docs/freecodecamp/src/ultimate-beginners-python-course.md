@@ -106,7 +106,7 @@ Python is an incredibly versatile language with applications in web development,
 
 You can watch the full course [<VPIcon icon="fa-brands fa-youtube"/>on the freeCodeCamp.org YouTube channel](https://youtu.be/qwAFL1597eM) (9-hour watch).
 
-<VidStack src="youtube/qwAFL1597eM" />
+<YouTubeEmbed src="https://youtu.be/qwAFL1597eM" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

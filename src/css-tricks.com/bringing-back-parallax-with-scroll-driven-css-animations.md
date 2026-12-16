@@ -103,7 +103,7 @@ Here we use the `keyframes` CSS rule to create a start and end position for the 
 
 By default, CSS animations are duration-based and run when the specified selector is loaded in the DOM. If you refresh your browser, you will see the animation running for three seconds as soon as the page loads.
 
-<VidStack src="youtube/26dV5mgW10k" />
+<YouTubeEmbed src="https://youtu.be/26dV5mgW10k" />
 
 We do not want our animation to be triggered immediately. Instead, we intend to use the page’s scroll position as a reference to calculate the animation’s progress.
 
@@ -122,7 +122,7 @@ section.hero {
 
 If you refresh the page, you will notice that as you scroll down, the position of the background of each hero section also changes. If you scroll back up, the animation reverses. As a bonus, this CSS animation is handled off the main thread and thus is not subject to blocking by any JavaScript that may be running.
 
-<VidStack src="youtube/lHJgXMvi96I" />
+<YouTubeEmbed src="https://youtu.be/lHJgXMvi96I" />
 
 ---
 
@@ -150,7 +150,7 @@ Now let’s add a new parallax layer by animating the header text and icons with
 ```
 <!-- TODO: 이거 되는지 확인 -->
 
-<VidStack src="youtube/Hhb0ytMMj5M" />
+<YouTubeEmbed src="https://youtu.be/Hhb0ytMMj5M" />
 
 That’s not quite right. The animation for the sections further down the page is nearly done by the time they come into view. Luckily, the view animation timeline solves this problem. By setting the [<VPIcon icon="iconfont icon-css-tricks"/>`animation-timeline`](https://css-tricks.com/almanac/properties/a/animation-timeline/) property to `view()`, our animation progresses based on the position of the subject within the scrollport, which is the part of the container that is visible when scrolling. Like the scroll animation timeline, scrolling in reverse will also reverse the animation.
 
@@ -166,7 +166,7 @@ Let’s try changing our animation timeline property for the hero text:
 
 That looks pretty good, but there is a problem with the header content flashing into the view when scrolling back up the document. This is because the view timeline is calculated based on the original, pre-animation positioning of the subject element.
 
-<VidStack src="youtube/lclrA2ey0_A" />
+<YouTubeEmbed src="https://youtu.be/lclrA2ey0_A" />
 
 We can solve this by adding an `inset` parameter to the `view()` function. This adjusts the size of the container in which the animation will take place. According to [<VPIcon icon="fa-brands fa-firefox" />MDN’s documentation](https://developer.mozilla.org/en-US/docs/Web/CSS/animation-timeline/view#inset), the “inset is used to determine whether the element is in view which determines the length of the animation timeline. In other words, the animation lasts as long as the element is in the inset-adjusted view.”
 
@@ -212,7 +212,7 @@ We’ll start by adding a `view()` timeline animation to the `#spaceship` emoji:
 
 Again, we see the emoji returning to its `0%` position once its original unanimated position is outside of the scrollport.
 
-<VidStack src="youtube/w1YbhvwXfx0" />
+<YouTubeEmbed src="https://youtu.be/w1YbhvwXfx0" />
 
 As discussed before, animations are based on the original pre-animation position of the subject. Previously, we solved this by adding an inset parameter to the `view()` function. We can also adjust the animation range and tell our animation to continue beyond 100% of the animation timeline without having to manipulate the inset of the view timeline itself.
 
@@ -226,7 +226,7 @@ As discussed before, animations are based on the original pre-animation position
 
 Now the animation continues until we have scrolled an extra 20% beyond the calculated scroll timeline’s normal endpoint.
 
-<VidStack src="youtube/zZPy8XhaFAY" />
+<YouTubeEmbed src="https://youtu.be/zZPy8XhaFAY" />
 
 Let’s say that we want to add an animation to the `#comet` emoji, but we don’t want it to start animating until it has passed `4rem` from the bottom of the scrollport:
 
@@ -250,7 +250,7 @@ Let’s say that we want to add an animation to the `#comet` emoji, but we don�
 
 Here we see the “delayed” animation in action:
 
-<VidStack src="youtube/WZncIi4XePU" />
+<YouTubeEmbed src="https://youtu.be/WZncIi4XePU" />
 
 We can also combine animation ranges to run completely different animations at different points within the same timeline! Let’s illustrate this by combining animation ranges for the `#satellite` icon at the top of the page**.** The result is that the first animation runs until the icon passes 80% of the scrollport, then the second animation takes over for the final 20%.
 
@@ -280,7 +280,7 @@ We can also combine animation ranges to run completely different animations at d
 }
 ```
 
-<VidStack src="youtube/gnYJhJDXNWo" />
+<YouTubeEmbed src="https://youtu.be/gnYJhJDXNWo" />
 
 ---
 

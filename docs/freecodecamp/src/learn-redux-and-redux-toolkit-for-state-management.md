@@ -96,7 +96,7 @@ Redux and Redux Toolkit are must-know tools for React developers aiming to build
 
 Watch the full course on [<VPIcon icon="fa-brands fa-youtube"/>the freeCodeCamp.org YouTube channel](https://youtu.be/SlC8941Wwrk) (8-hour watch).
 
-<VidStack src="youtube/SlC8941Wwrk" />
+<YouTubeEmbed src="https://youtu.be/SlC8941Wwrk" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

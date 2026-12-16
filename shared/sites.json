@@ -1,0 +1,12 @@
+{
+  "base": "/bookshelf",
+  "sites": {
+    "freecodecamp":      { "path": "freecodecamp.org" },
+    "frontendmasters":   { "path": "blog.master.dev" },
+    "hackingwithswift":  { "path": "hackingwithswift.com" },
+    "logrocket":         { "path": "blog.logrocket.com", "enabled": false },
+    "realpython":        { "path": "realpython.com" },
+    "smashingmagazine":  { "path": "smashingmagazine.com" },
+    "yozm":              { "path": "yozm.wishket.com" }
+  }
+}

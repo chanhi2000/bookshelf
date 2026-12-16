@@ -163,7 +163,7 @@ This manual process of taking notes will help you better comprehend and retain t
 
 Watch the [<VPIcon icon="fa-brands fa-youtube"/>full course on the freeCodeCamp.org YouTube channel](https://youtu.be/HfACrKJ_Y2w) (12 hour watch).
 
-<VidStack src="youtube/HfACrKJ_Y2w" />
+<YouTubeEmbed src="https://youtu.be/HfACrKJ_Y2w" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

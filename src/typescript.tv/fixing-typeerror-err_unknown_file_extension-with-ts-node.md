@@ -243,7 +243,7 @@ Be aware that Deno is a completely different environment to Node.js, so you can 
 
 ::: info Video Tutorial
 
-<VidStack src="youtube/jn370WEIvjs" />
+<YouTubeEmbed src="https://youtu.be/jn370WEIvjs" />
 
 :::
 

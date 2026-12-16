@@ -523,7 +523,7 @@ Other editors just need the same command dropped into their MCP config file, for
 
 If you'd rather watch the setup than read it, there's a short walkthrough that covers the same steps end to end.
 
-<VidStack src="youtube/ymTlzbkvvPk" />
+<YouTubeEmbed src="https://youtu.be/ymTlzbkvvPk" />
 
 ---
 

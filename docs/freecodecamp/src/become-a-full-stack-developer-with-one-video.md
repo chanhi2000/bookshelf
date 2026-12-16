@@ -71,7 +71,7 @@ Finally, the course covers Tools of the Trade and a gives practical look at how 
 
 Watch the full course on [<VPIcon icon="fa-brands fa-youtube"/>the freeCodeCamp.org YouTube channel](https://youtu.be/LzMnsfqjzkA) (48-hour watch).
 
-<VidStack src="youtube/LzMnsfqjzkA" />
+<YouTubeEmbed src="https://youtu.be/LzMnsfqjzkA" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

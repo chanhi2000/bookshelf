@@ -71,7 +71,7 @@ This course moves from basic setup to advanced architectural audits. You'll lear
 
 You can watch the full course now [<VPIcon icon="fa-brands fa-youtube"/>on the freeCodeCamp YouTube channel](https://youtu.be/gh2_PhgZGsM) (4-hour watch).
 
-<VidStack src="youtube/gh2_PhgZGsM" />
+<YouTubeEmbed src="https://youtu.be/gh2_PhgZGsM" />
 
 ::: info
 

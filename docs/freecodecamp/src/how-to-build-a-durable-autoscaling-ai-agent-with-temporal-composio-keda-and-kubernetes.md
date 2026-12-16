@@ -742,7 +742,7 @@ And just like that, you have a fully durable, autoscaling AI Agent that you can 
 
 Here's a quick demo of the agent in action (running inside a Kubernetes Cluster):
 
-<VidStack src="youtube/aZy_scANmU4" />
+<YouTubeEmbed src="https://youtu.be/aZy_scANmU4" />
 
 :::
 

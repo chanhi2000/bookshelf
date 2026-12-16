@@ -69,7 +69,7 @@ Like the graphic design of a physical poster, sometimes we need some eye-catchin
   "title": "5 Good Choices for HTML Containers",
   "desc": "Divs and spans are fine, but purposefully meaningless. Often the meaning actually matters, so let's look at some of those situations.",
   "link": "/blog.master.dev/5-good-choices-for-html-containers.md",
-  "logo": "https://master.dev/favicon.ico",
+  "logo": "https://blog.master.dev/favicon.ico",
   "background": "rgba(188,75,52,0.2)"
 }
 ```
@@ -298,7 +298,7 @@ There are plenty of properties that can be useful for typography design, but the
   "title": "5 Good Choices for HTML Containers",
   "desc": "Divs and spans are fine, but purposefully meaningless. Often the meaning actually matters, so let's look at some of those situations.",
   "link": "/blog.master.dev/5-good-choices-for-html-containers.md",
-  "logo": "https://master.dev/favicon.ico",
+  "logo": "https://blog.master.dev/favicon.ico",
   "background": "rgba(188,75,52,0.2)"
 }
 ```

@@ -64,7 +64,7 @@ Also, CodePen, which I’m sure you already know was founded by Chris, announced
 
 ## How to ‘name’ media queries
 
-<VidStack src="youtube/dag6qCNH0Nw" />
+<YouTubeEmbed src="https://youtu.be/dag6qCNH0Nw" />
 
 Kevin Powell shows us [<VPIcon icon="fa-brands fa-youtube"/>how to leverage CSS cascade layers to ‘name’ media queries](https://youtu.be/dag6qCNH0Nw). This technique isn’t as effective as [**`@custom-media`**](/css-tricks.com/can-we-have-custom-media-queries-please.md) ([<VPIcon icon="fa-brands fa-youtube"/>or even container style queries, as one commenter suggested](https://youtu.be/dag6qCNH0Nw)), but until those are supported in all web browsers, Kevin’s trick is pretty creative.
 

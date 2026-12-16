@@ -53,7 +53,7 @@ cover: https://static.learnkube.com/97fccaca51ca06540a85ca3180dd6684.png
   logo="https://static.learnkube.com/f7e5160d4744cf05c46161170b5c11c9.svg"
   preview="https://static.learnkube.com/97fccaca51ca06540a85ca3180dd6684.png"/>
 
-<PDF url="https://static.learnkube.com/532c7f1e378ec57a7794b79d53d11d57.pdf" />
+<PDFViewer url="https://static.learnkube.com/532c7f1e378ec57a7794b79d53d11d57.pdf" />
 
 ![From Linux Primitives to Kubernetes Security Contexts](https://static.learnkube.com/e35dce29118ebe296671cab01d160a5c.png)
 

@@ -56,7 +56,7 @@ The `stretch` keyword, which you can use with `width` and `height` (as well as `
 
 Layout pro [<VPIcon icon="fa-brands fa-youtube"/>Miriam Suzanne recorded an explainer](https://youtu.be/iZZXOuLxagE) shortly thereafter. It’s worth giving this value a closer look.
 
-<VidStack src="youtube/iZZXOuLxagE" />
+<YouTubeEmbed src="https://youtu.be/iZZXOuLxagE" />
 
 ---
 

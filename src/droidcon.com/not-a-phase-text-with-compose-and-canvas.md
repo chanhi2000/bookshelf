@@ -54,7 +54,7 @@ cover: https://droidcon.com/wp-content/uploads/2024/11/1_pG4SZiLOj48ecZ7YtEa81A-
 
 I’ve continued my journey with Compose and Canvas! After exploring drawing and animating shapes, I wanted to learn more about text. Bi-visibility Day was coming, so I drew a small animation to publish on Instagram. The final animation looks like this:
 
-<VidStack src="youtube/FJUn6FlpLqs" />
+<YouTubeEmbed src="https://youtu.be/FJUn6FlpLqs" />
 
 In this blog post, we will look at how to add text to Canvas and position and animate it. We’re also utilizing custom Google Fonts in the drawing.
 

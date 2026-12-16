@@ -328,7 +328,7 @@ I'm sure you can come up with a few use cases yourself.
 
 I made a video showing how to [<VPIcon icon="fa-brands fa-youtube"/>implement delegating handlers](https://youtu.be/_u6v4D6qgDI), and you can [<VPIcon icon="fa-brands fa-youtube"/>watch it here.](https://youtu.be/_u6v4D6qgDI)
 
-<VidStack src="youtube/_u6v4D6qgDI" />
+<YouTubeEmbed src="https://youtu.be/_u6v4D6qgDI" />
 
 Thanks for reading, and stay awesome!
 

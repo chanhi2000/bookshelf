@@ -67,11 +67,11 @@ Let's dive in.
 
 The field of software engineering is constantly evolving, so it's important to stay up-to-date with [<VPIcon icon="fa-brands fa-youtube"/>**new technologies**](https://youtu.be/dDasAmowFts) and best practices.
 
-<VidStack src="youtube/dDasAmowFts" />
+<YouTubeEmbed src="https://youtu.be/dDasAmowFts" />
 
 We have a new .NET release every year, and it's easy to get lost with the latest news. How I stay up to date is through online courses, attending conferences and meetups, or working on [<VPIcon icon="fa-brands fa-youtube"/>**personal projects**](https://youtu.be/Ru6_b50wdfo).
 
-<VidStack src="youtube/Ru6_b50wdfo" />
+<YouTubeEmbed src="https://youtu.be/Ru6_b50wdfo" />
 
 Personal projects transition best to my day job, and I don't shy away from exploring new topics. I shared many of my personal projects on [**GitHub** (<VPIcon icon="iconfont icon-github"/>`m-jovanovic`)](https://github.com/m-jovanovic), maybe you can find some inspiration over there.
 
@@ -85,7 +85,7 @@ This includes things like performance, security, and maintainability. By writing
 
 One way to write clean and quality code is [<VPIcon icon="fa-brands fa-youtube"/>**with the help of static code analysis**](https://youtu.be/0nVT1gM4vPg).
 
-<VidStack src="youtube/0nVT1gM4vPg" />
+<YouTubeEmbed src="https://youtu.be/0nVT1gM4vPg" />
 
 Investing in code quality will pay dividends in the later stages of any project.
 
@@ -109,7 +109,7 @@ If you are working in a business domain with many domain rules, I consider that 
 
 You should strive to always be in a position to work on a challenging project, this will help you grow.
 
-<VidStack src="youtube/Ru6_b50wdfo" />
+<YouTubeEmbed src="https://youtu.be/Ru6_b50wdfo" />
 
 ---
 
@@ -127,7 +127,7 @@ I stayed away from [<VPIcon icon="fa-brands fa-youtube"/>**cloud development**](
 
 You want to be [<VPIcon icon="fa-brands fa-youtube"/>**comfortable in the cloud**](https://youtu.be/QP0pi7xe24s) to be a better software engineer.
 
-<VidStack src="youtube/QP0pi7xe24s" />
+<YouTubeEmbed src="https://youtu.be/QP0pi7xe24s" />
 
 ---
 

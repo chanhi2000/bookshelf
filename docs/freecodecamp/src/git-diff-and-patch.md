@@ -68,7 +68,7 @@ Git’s `diff` is based on the diff utility on UNIX systems. `diff` was develope
 
 ![Git diff takes two inputs, which can be commits or files<br/><Source: [<VPIcon icon="fa-brands fa-youtube"/>Brief](https://youtu.be/eG9oAroMcPk)>)](https://freecodecamp.org/news/content/images/2023/02/image-214.png)
 
-<VidStack src="youtube/eG9oAroMcPk" />
+<YouTubeEmbed src="https://youtu.be/eG9oAroMcPk" />
 
 This is important - `git diff` computes the difference between two strings, which most of the time happen to consist of code, but not necessarily.
 

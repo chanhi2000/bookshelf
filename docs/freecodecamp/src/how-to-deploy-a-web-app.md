@@ -67,5 +67,5 @@ By the end of this course, you'll have the knowledge to choose the most suitable
 
 Watch the full course on [<VPIcon icon="fa-brands fa-youtube"/>the freeCodeCamp.org YouTube channel](https://youtu.be/vROMXzOWqec) (1-hour watch).
 
-<VidStack src="youtube/vROMXzOWqec" />
+<YouTubeEmbed src="https://youtu.be/vROMXzOWqec" />
 

@@ -82,7 +82,7 @@ In this article, we'll build a production-ready form architecture. We'll use `Ta
 
 If you're a visual learner, I've recorded a full masterclass video covering this exact architecture over on my YouTube channel, [tapaScript (<VPIcon icon="fa-brands fa-youtube"/>`tapasadhikary`)](https://youtube.com/tapasadhikary). You can watch it right here:
 
-<VidStack src="youtube/qSR6UeSKnT0" />
+<YouTubeEmbed src="https://youtu.be/qSR6UeSKnT0" />
 
 ---
 
@@ -686,9 +686,9 @@ You can grab the complete starter code and the final project from my GitHub:
 
 If you found this helpful, you'll find these two in-depth video tutorials helpful, too:
 
-<VidStack src="youtube/9VnPRZ0F7yc" />
+<YouTubeEmbed src="https://youtu.be/9VnPRZ0F7yc" />
 
-<VidStack src="youtube/Hu1dtgK_CkU" />
+<YouTubeEmbed src="https://youtu.be/Hu1dtgK_CkU" />
 
 
 :::

@@ -139,7 +139,7 @@ Before running any command, check the [<VPIcon icon="iconfont icon-shadcn"/>Gett
 
 You can also follow along with this video walkthrough:
 
-<VidStack src="youtube/n6dvjVxy02U" />
+<YouTubeEmbed src="https://youtu.be/n6dvjVxy02U" />
 
 :::
 
@@ -571,7 +571,7 @@ You can browse more [<VPIcon icon="iconfont icon-shadcn"/>Shadcn Components](htt
 - [<VPIcon icon="fas fa-globe"/>Lucide React](https://lucide.dev/): icon library used in this tutorial
 - [<VPIcon icon="iconfont icon-shadcn"/>Shadcn/ui Documentation](https://ui.shadcn.com/docs)
 
-<VidStack src="youtube/n6dvjVxy02U" />
+<YouTubeEmbed src="https://youtu.be/n6dvjVxy02U" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

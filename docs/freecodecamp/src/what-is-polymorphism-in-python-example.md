@@ -74,7 +74,7 @@ In this article, to make things easy to understand, I’ll show you a bad code e
 
 Btw, if you learn better by video, checkout my [<VPIcon icon="fa-brands fa-youtube"/>Polymorphism in Python](https://youtu.be/zuPg8_qsL7A) YouTube video.
 
-<VidStack src="youtube/zuPg8_qsL7A" />
+<YouTubeEmbed src="https://youtu.be/zuPg8_qsL7A" />
 
 :::
 

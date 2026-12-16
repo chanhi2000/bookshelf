@@ -95,5 +95,5 @@ By the end of this course, you'll have a comprehensive understanding of how to b
 
 Watch the full course [<VPIcon icon="fa-brands fa-youtube"/>on the freeCodeCamp.org YouTube channel](https://youtu.be/oGhc5Z-WJSw) (10-hour watch).
 
-<VidStack src="youtube/oGhc5Z-WJSw" />
+<YouTubeEmbed src="https://youtu.be/oGhc5Z-WJSw" />
 

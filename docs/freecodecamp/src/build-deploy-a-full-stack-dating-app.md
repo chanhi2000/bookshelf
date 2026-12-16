@@ -122,7 +122,7 @@ This hands-on guide provides a holistic understanding of full-stack development,
 
 Check out the course now on the [<VPIcon icon="fa-brands fa-youtube"/>freeCodeCamp.org YouTube channel](https://youtu.be/JTNBJHba_sE) and start building your next big project (7-hour watch).
 
-<VidStack src="youtube/JTNBJHba_sE" />
+<YouTubeEmbed src="https://youtu.be/JTNBJHba_sE" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

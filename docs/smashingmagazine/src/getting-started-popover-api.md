@@ -168,7 +168,7 @@ So, I tried the Popover API in the smallest way possible. Here’s what that loo
 </div>
 ```
 
-<VidStack src="youtube/vimeo/1168683587" />
+<YouTubeEmbed src="https://youtu.be/vimeo/1168683587" />
 <!-- The complete tooltip implementation using the Popover API -->
 
 No event listeners. No state tracking. No ARIA updates handled in JavaScript. I focused the button, and the tooltip appeared. I pressed the `Esc` key, and it disappeared.

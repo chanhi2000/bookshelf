@@ -67,7 +67,7 @@ cover: https://i0.wp.com/css-tricks.com/wp-content/uploads/2018/10/nth-letter.pn
 
 > “I think I’m done with reality.”
 
-<VidStack src="youtube/oVyZNLx46IA" />
+<YouTubeEmbed src="https://youtu.be/oVyZNLx46IA" />
 :::
 
 We’ve all, at some point, had the [thought (<VPIcon icon="fa-brands fa-medium"/>`@joseph0crick`)](https://medium.com/@joseph0crick/the-awful-css-language-9605534ca6e) that [<VPIcon icon="fas fa-globe"/>CSS sucks](https://forum.level1techs.com/t/css-sucks-and-i-hate-it/171341). Indeed, the overhyped buzz around [<VPIcon icon="fas fa-globe"/>the new pretext.js library](https://blog.damato.design/posts/pretext-review/) as a “CSS killer” reflects how much we all want to strangle CSS at times
@@ -113,7 +113,7 @@ If you prefer to play with an interactive example, here is the invalid syntax `:
 
 And here’s a video demo by my eight-year-old, to demonstrate that using this syntax is child’s play.
 
-<VidStack src="youtube/Nku5thWAM8Y" />
+<YouTubeEmbed src="https://youtu.be/Nku5thWAM8Y" />
 
 If `::nth-letter` existed, we could migrate my [**text vortex scrolling effect**](/css-tricks.com/spiral-scrollytelling-in-css-with-sibling-index.md) to use it, and then delete the JavaScript, as seen below. This is Chrome/Safari-only, due to the use of the new [**`sibling-index()`**](/css-tricks.com/almanac-functions/sibling-index.md) function.
 
@@ -124,7 +124,7 @@ If `::nth-letter` existed, we could migrate my [**text vortex scrolling effect**
   :default-tab="['css','result']"
   :theme="dark"/>
 
-<VidStack src="youtube/hayNFlmN7PY" />
+<YouTubeEmbed src="https://youtu.be/hayNFlmN7PY" />
 
 If we had `::nth-letter`, we could migrate Temani Afif’s amazing [direction-aware elastic hover (<VPIcon icon="fa-brands fa-codepen"/>`t_afif`)](https://codepen.io/t_afif/embed/xbOzxyp), then gleefully delete all the spans in the original markup around each letter. The `::nth-letter` code would be as shown in the CodePen below.
 
@@ -135,7 +135,7 @@ If we had `::nth-letter`, we could migrate Temani Afif’s amazing [direction-aw
   :default-tab="['css','result']"
   :theme="dark"/>
 
-<VidStack src="youtube/n3fcB51CqgY" />
+<YouTubeEmbed src="https://youtu.be/n3fcB51CqgY" />
 
 If only `::nth-letter` existed, I might make it my mission to go around upgrading every [<VPIcon icon="fas fa-globe"/>typography styling](https://letteringjs.com/) demo to use it.
 

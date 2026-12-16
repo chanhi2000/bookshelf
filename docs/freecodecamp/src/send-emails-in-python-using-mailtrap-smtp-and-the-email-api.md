@@ -248,7 +248,7 @@ print('Sent')
 
 Lastly, I’ve included video instructions for the SMTP method - so if that works better for you, feel free to check it out 🔽.
 
-<VidStack src="youtube/ufLpTc9up8s" />
+<YouTubeEmbed src="https://youtu.be/ufLpTc9up8s" />
 
 ---
 

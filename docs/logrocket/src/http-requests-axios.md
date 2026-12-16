@@ -63,7 +63,7 @@ Axios is a client HTTP API based on the `XMLHttpRequest` interface provided by b
 
 If you’re more of a visual learner, check out the video tutorial below. Note that it is a few years old and may not reflect the most current information:
 
-<VidStack src="youtube/rzGGK7BHCAA" />
+<YouTubeEmbed src="https://youtu.be/rzGGK7BHCAA" />
 
 ---
 

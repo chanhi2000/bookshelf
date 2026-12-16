@@ -65,7 +65,7 @@ I hope you enjoy reading along and practising the tasks I have provided at the e
 
 This handbook is also available as a video session as part of the [40 Days of JavaScript](https://youtu.be/t8QXF85YovE&list=PLIJrr73KDmRw2Fwwjt6cPC_tk5vcSICCu) initiative. Please check it out.
 
-<VidStack src="youtube/t8QXF85YovE" />
+<YouTubeEmbed src="https://youtu.be/t8QXF85YovE" />
 
 ---
 

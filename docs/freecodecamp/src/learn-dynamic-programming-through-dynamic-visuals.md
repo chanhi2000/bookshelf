@@ -84,7 +84,7 @@ The course breaks down dynamic programming into six fundamental patterns, explai
 
 Watch the full course on [<VPIcon icon="fa-brands fa-youtube"/>the freeCodeCamp.org YouTube channel](https://youtu.be/66hDgWottdA) (2-hour watch).
 
-<VidStack src="youtube/66hDgWottdA" />
+<YouTubeEmbed src="https://youtu.be/66hDgWottdA" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

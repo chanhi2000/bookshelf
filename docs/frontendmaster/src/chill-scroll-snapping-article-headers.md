@@ -79,7 +79,7 @@ main {
 
 Now you’ve got these headers that just so happen to line up very nicely at the top of the screen when you get close to them:
 
-<VidStack src="youtube/f7hte0cS" />
+<YouTubeEmbed src="https://youtu.be/f7hte0cS" />
 
 Gotta tell ya there: don’t hate it.
 

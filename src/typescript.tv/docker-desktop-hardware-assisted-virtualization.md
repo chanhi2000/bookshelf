@@ -106,7 +106,7 @@ After enabling hardware-assisted virtualization, you need to activate **Hyper-V*
 
 Once Hyper-V is enabled, you can easily run Linux distributions on Windows using the [<VPIcon icon="iconfont icon-wsl"/>Windows Subsystem for Linux](https://docs.microsoft.com/windows/wsl/) (WSL 2):
 
-<VidStack src="youtube/bRW5r7TK6KM" />
+<YouTubeEmbed src="https://youtu.be/bRW5r7TK6KM" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

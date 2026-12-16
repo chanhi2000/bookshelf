@@ -92,7 +92,7 @@ CodexGram is built using Expo (React Native) and TypeScript, styled with NativeW
 
 Watch the full course on the [<VPIcon icon="fa-brands fa-youtube"/>freeCodeCamp.org YouTube channel](https://youtu.be/bGALxRWI10A) (3-hour watch).
 
-<VidStack src="youtube/bGALxRWI10A" />
+<YouTubeEmbed src="https://youtu.be/bGALxRWI10A" />
 
 ::: info
 

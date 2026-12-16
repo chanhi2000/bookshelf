@@ -100,5 +100,5 @@ Here is a list of all the sections in this course:
 
 Check out the full course on [<VPIcon icon="fa-brands fa-youtube"/>the freeCodeCamp.org YouTube channel](https://youtu.be/FTpmwX94_Yo) (5.5-hour watch).
 
-<VidStack src="youtube/FTpmwX94_Yo" />
+<YouTubeEmbed src="https://youtu.be/FTpmwX94_Yo" />
 

@@ -148,7 +148,7 @@ It’s also possible to create a Node.js RESTful CRUD API using Sequelize. [**Se
 
 For more on how to use Sequelize in a Node.js REST API, check out the video tutorial below:
 
-<VidStack src="youtube/VDgXAw7VynQ" />
+<YouTubeEmbed src="https://youtu.be/VDgXAw7VynQ" />
 
 ---
 

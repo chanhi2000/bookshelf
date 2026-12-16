@@ -97,7 +97,7 @@ Course Introduction & Overview
 
 Watch the full course on [<VPIcon icon="fa-brands fa-youtube"/>the freeCodeCamp.org YouTube channel](https://youtu.be/n1sfrc-RjyM) (1-hour watch).
 
-<VidStack src="youtube/n1sfrc-RjyM" />
+<YouTubeEmbed src="https://youtu.be/n1sfrc-RjyM" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

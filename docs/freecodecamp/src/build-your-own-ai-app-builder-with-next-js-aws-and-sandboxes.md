@@ -805,7 +805,7 @@ In my tests, publishing took about 6 seconds, and the published site loaded in 4
 
 Here's a quick demo of the app builder in action:
 
-<VidStack src="youtube/hE96nLJo_fc" />
+<YouTubeEmbed src="https://youtu.be/hE96nLJo_fc" />
 
 I also ran a small eval out of curiosity. It sends the same three prompts (a habit tracker, a kanban board, and an expense dashboard with charts) to two different models, each in a fresh sandbox:
 

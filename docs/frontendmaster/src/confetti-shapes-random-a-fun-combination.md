@@ -162,11 +162,64 @@ We are placing all the elements around the circle following a uniform step.
 
 Here is a demo with different numbers of items to better understand the trick:
 
-<CodePen
-  link="https://codepen.io/t_afif/pen/zxwZgyj/e392c1c4c31a1c29e2198b0e5652ea39"
+::: normal-demo Untitled
+
+```html
+<div class="shape"> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i>  </div>
+
+<div class="shape"> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> </div>
+
+<div class="shape"> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> </div>
+```
+
+```css
+@property --i {syntax: "<integer>";initial-value: 0;inherits: true}
+@property --n {syntax: "<integer>";initial-value: 0;inherits: true}
+
+.shape {
+  --s: circle(50%); /* the shape */
+  
+  width: 200px;
+  aspect-ratio: 1;
+  position: relative;
+  cursor: pointer;
+}
+.shape i {
+  --i: sibling-index();
+  --n: sibling-count();
+}
+.shape i:before,
+.shape i:after {
+  content: "";
+  position: absolute;
+  height: 5px; /* this control the thickness */
+  aspect-ratio: 1.75;
+  background: #ef476f;
+  offset:  var(--s) calc(var(--i)*100%/var(--n));
+  transition: .3s;
+}
+
+
+/* body { */
+.code-demo-app {
+  margin: 0;
+  min-height: 100vh;
+  display: grid;
+  gap: 30px;
+  grid-auto-flow: column;
+  place-content: center;
+  align-items: center;
+  background: #fdf0d5;
+}
+```
+
+:::
+<!-- <CodePen
+  user="t_afif"
+  slug-hash="zxwZgyj/e392c1c4c31a1c29e2198b0e5652ea39"
   title="Untitled"
   :default-tab="['css','result']"
-  :theme="dark"/>
+  :theme="dark"/> -->
 
 By adding more elements, we make the step smaller until they overlap, creating the illusion of a continuous shape!
 
@@ -178,11 +231,65 @@ translate: random(-1*var(--d),var(--d)) random(-1*var(--d),var(--d));
 
 All the elements are now scrambled:
 
-<CodePen
-  link="https://codepen.io/t_afif/pen/yybbBBP/e5a3eec09acb42143e911219fae939c7"
+::: normal-demo Untitled
+
+```html
+<div class="shape"> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i>  </div>
+
+<div class="shape"> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> </div>
+
+<div class="shape"> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> </div>
+```
+
+```css
+@property --i {syntax: "<integer>";initial-value: 0;inherits: true}
+@property --n {syntax: "<integer>";initial-value: 0;inherits: true}
+
+.shape {
+  --d: 10px; /* control the explosion distance */
+  --s: circle(50%); /* the shape */
+  
+  width: 200px;
+  aspect-ratio: 1;
+  position: relative;
+  cursor: pointer;
+}
+.shape i {
+  --i: sibling-index();
+  --n: sibling-count();
+}
+.shape i:before,
+.shape i:after {
+  content: "";
+  position: absolute;
+  height: 5px; /* this control the thickness */
+  aspect-ratio: 1.75;
+  background: #ef476f;
+  offset:  var(--s) calc(var(--i)*100%/var(--n));
+  translate: random(-1*var(--d),var(--d)) random(-1*var(--d),var(--d));
+  transition: .3s;
+}
+
+/* body { */
+.code-demo-app {
+  margin: 0;
+  min-height: 100vh;
+  display: grid;
+  gap: 30px;
+  grid-auto-flow: column;
+  place-content: center;
+  align-items: center;
+  background: #fdf0d5;
+}
+```
+
+:::
+<!-- <CodePen
+  user="t_afif"
+  slug-hash="yybbBBP"
   title="Untitled"
   :default-tab="['css','result']"
-  :theme="dark"/>
+  :theme="dark"/> -->
 
 We `random()`-ize the color as well, and we get our multi-color confetti!
 
@@ -190,11 +297,74 @@ We `random()`-ize the color as well, and we get our multi-color confetti!
 background: color-mix(in hsl,#ef476f random(0%,100%),#ade8f4);
 ```
 
-<CodePen
+::: normal-demo Untitled
+
+```html
+<div class="shape"> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i>  </div>
+
+<div class="shape"> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> </div>
+
+<div class="shape"> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> </div>
+```
+
+```css
+@property --i {syntax: "<integer>";initial-value: 0;inherits: true}
+@property --n {syntax: "<integer>";initial-value: 0;inherits: true}
+
+.shape {
+  --d: 10px; /* control the explosion distance */
+  --s: circle(50%); /* the shape */
+  
+  width: 200px;
+  aspect-ratio: 1;
+  position: relative;
+  cursor: pointer;
+}
+.shape i {
+  --i: sibling-index();
+  --n: sibling-count();
+}
+.shape i:before,
+.shape i:after {
+  content: "";
+  position: absolute;
+  height: 5px; /* this control the thickness */
+  aspect-ratio: 1.75;
+  background: #ef476f;
+  offset:  var(--s) calc(var(--i)*100%/var(--n));
+  translate: random(-1*var(--d),var(--d)) random(-1*var(--d),var(--d));
+  background: color-mix(in hsl,#ef476f random(0%,100%),#ade8f4);
+  transition: .3s;
+}
+
+/* body { */
+.code-demo-app {
+  margin: 0;
+  min-height: 100vh;
+  display: grid;
+  gap: 30px;
+  grid-auto-flow: column;
+  place-content: center;
+  align-items: center;
+  background: #fdf0d5;
+}
+
+@supports (-moz-appearance: none) {
+@property --_r {syntax: "<percentage>";initial-value: 0%;inherits: true}
+  .shape i:before,
+  .shape i:after {
+    --_r: random(0%,100%);
+    background: color-mix(in hsl,#ef476f var(--_r),#ade8f4);
+  }
+}
+```
+
+:::
+<!-- <CodePen
   link="https://codepen.io/editor/t_afif/pen/01a1fdf3-5f75-7ada-bf2e-7ccd94d60175/ada634b0ae40c92c5839362061f1bc56"
   title="Untitled"
   :default-tab="['css','result']"
-  :theme="dark"/>
+  :theme="dark"/> -->
 
 To get the hover effect, we make the translate distance equal to `0px` initially, and all the elements should start with the same color:
 

@@ -89,7 +89,7 @@ A quick note before we get into things: this is a practical guide that covers ma
 
 Finally, this is a pretty long post. Treat every `h2` as an invitation to go make a brew and touch some grass.
 
-<VidStack src="youtube/AWM5ZNdWlqw" />
+<YouTubeEmbed src="https://youtu.be/AWM5ZNdWlqw" />
 
 ---
 

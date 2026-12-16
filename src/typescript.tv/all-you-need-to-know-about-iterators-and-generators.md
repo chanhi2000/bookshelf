@@ -537,7 +537,7 @@ for (const [index, value] of Object.entries(object)) {
 
 ::: info Video Tutorial
 
-<VidStack src="youtube/DwRS6f-UzaA" />
+<YouTubeEmbed src="https://youtu.be/DwRS6f-UzaA" />
 
 :::
 

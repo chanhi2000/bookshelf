@@ -324,7 +324,7 @@ The following CodePen demo is a side-by-side comparison of a standard form versu
 
 - “~~[Form Design Best Practices for Lead Capture](https://blog.hubspot.com/marketing/form-design-best-practices)” (HubSpot)~~
 
-<VidStack src="youtube/h5qqmE83Tes" />
+<YouTubeEmbed src="https://youtu.be/h5qqmE83Tes" />
 
 :::
 

@@ -371,7 +371,7 @@ In other words, the unmodified nodes are shared by both versions. Of course, thi
 
 I won’t go into more detail, but if you want to know more about persistent data structures and structural sharing, I recommend [reading this article (<VPIcon icon="fa-brands fa-medium"/>`@dtinth`)](https://medium.com/@dtinth/immutable-js-persistent-data-structures-and-structural-sharing-6d163fbd73d2) or [<VPIcon icon="fa-brands fa-youtube"/>watching this talk](https://youtu.be/Wo0qiGPSV-s).
 
-<VidStack src="youtube/Wo0qiGPSV-s" />
+<YouTubeEmbed src="https://youtu.be/Wo0qiGPSV-s" />
 
 ---
 

@@ -79,7 +79,7 @@ The course covers Provide/Inject for dependency injection across components, Slo
 
 Watch the full course on the [<VPIcon icon="fa-brands fa-youtube"/>freeCodeCamp.org YouTube channel](https://youtu.be/8pn9KEuXG28) (7-hour watch).
 
-<VidStack src="youtube/8pn9KEuXG28" />
+<YouTubeEmbed src="https://youtu.be/8pn9KEuXG28" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

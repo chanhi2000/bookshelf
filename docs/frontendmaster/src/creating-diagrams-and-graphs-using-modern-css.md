@@ -71,7 +71,7 @@ In this article, we will explore more types of connections commonly used to crea
   "title": "Mastering CSS Shapes with border-shape for Dynamic Designs",
   "desc": "Explore dynamic CSS connections with border-shape in this tutorial, enhancing your designs with stylish curves and interactive shapes.",
   "link": "/blog.master.dev/two-circles-one-connection-and-border-shape.md",
-  "logo": "https://master.dev/favicon.ico",
+  "logo": "https://blog.master.dev/favicon.ico",
   "background": "rgba(188,75,52,0.2)"
 }
 ```
@@ -239,7 +239,7 @@ See that? We have a right-to-left connection, and the good news is that this typ
 
 ![Four pairs of teal and orange rectangles in different positions, each connected from the right side of the teal one to the left side of the orange one, with the line curving or looping around as needed.](https://i0.wp.com/blog.master.dev/wp-content/uploads/2026/11/static-connection-right-to-left.png?resize=1151%2C346&quality=80&ssl=1)
 
-::: noe
+::: note
 
 What symmetry? I don’t get it.
 
@@ -293,11 +293,114 @@ The top and bottom values stay the same, but the left and right ones are updated
 
 Drag the elements in the demo below to understand the different regions. (You can compare it with [the demo (<VPIcon icon="fa-brands fa-codepen"/>`t_afif`)](https://codepen.io/t_afif/pen/LERWyvX/e943ba53f15ff9dd70c149a6bce0cac0) of the first article.)
 
-<CodePen
+::: normal-demo Untitled
+
+```html
+<div class="box" name="--a" ></div>
+<div class="box" name="--b" ></div>
+
+<div class="link" x="--a" y="--b">
+  <a ></a>
+  <b></b>
+  <c></c>
+  <d></d>
+</div>
+```
+
+```css
+.link {
+  --b: 10px; /* line thickness */
+  --d: 150px; /* control the curvature */
+  pointer-events: none;
+  --x: attr(x type(<custom-ident>));
+  --y: attr(y type(<custom-ident>));
+}
+
+.link > * {
+  position: absolute;
+  --_x: calc(anchor(var(--x) inside) + anchor-size(var(--x))/2 - .1px);
+  --_y: calc(anchor(var(--y) inside) + anchor-size(var(--y))/2);
+  container-type: size;
+  opacity: .5;
+}
+
+.link :is(a,b) {top:  var(--_x); bottom: var(--_y)}
+.link :is(a,c) {left: anchor(var(--x) outside); right: anchor(var(--y) outside)}
+.link :is(c,d) {top:  var(--_y); bottom: var(--_x)}
+.link :is(b,d) {left: anchor(var(--y) inside); right: anchor(var(--x) inside)}
+
+.link a {background: red;}
+.link b {background: green;}
+.link c {background: blue;}
+.link d {background: #000;}
+
+.link :is(c,d) {scale:  1 -1}
+
+.box {
+  position: absolute;
+  left: 10%;
+  top: 10%;
+  width: 120px;
+  aspect-ratio: 1;
+  background: #45ADA8;
+  border-radius: 15px;
+  anchor-name: attr(name type(<custom-ident>));
+}
+.box + .box {
+  background-color: #FA6900;
+  width: 150px;
+  aspect-ratio: 1.2;
+  left: 72%;
+  top: 40%;
+}
+
+/* body { */
+.code-demo-app {
+  margin: 0;
+  min-height: 40vh;
+  display: grid;
+  grid-auto-flow: column;
+  place-content: center;
+  align-items: center;
+  background: white;
+}
+```
+
+```js
+const A = document.querySelectorAll('.box');
+let D = [];
+let O = [[]];
+
+for(let i = 0;i<A.length;i++) {
+  D[i] = 0;O[i] = [];
+  A[i].addEventListener('mousedown', (e) => {
+    D[i] = 1;
+    const rect = e.target.getBoundingClientRect();
+    O[i][0] = e.clientX - rect.left;
+    O[i][1] = e.clientY - rect.top;
+  });
+}
+
+document.addEventListener('mousemove', (e) => {
+  for(let i = 0;i<A.length;i++) {
+    if(D[i]) {
+      A[i].style.left = (e.clientX - O[i][0]) + 'px';
+      A[i].style.top = (e.clientY - O[i][1]) + 'px';
+    }
+  }
+});
+
+document.addEventListener('mouseup', () => {
+  for(let i = 0;i<A.length;i++) {D[i] = 0;}
+});
+```
+
+:::
+<!-- <CodePen
   link="https://codepen.io/editor/t_afif/pen/01a18c52-45b6-76a2-afc8-5eefb40b3d1b/70a2bec732e986a14d815871b87e301c"
   title="Untitled"
   :default-tab="['css','result']"
-  :theme="dark"/>
+  :theme="dark"/> -->
 
 Whatever the anchor position configuration, the important requirement is that we always have one visible region at a time. The other requirement when creating the shapes is the continuity between the regions.
 
@@ -307,11 +410,151 @@ If we forget the implementation and play with different demos, it looks like we 
 
 Here is the previous example where I am using different colors:
 
-<CodePen
+::: normal-demo Untitled
+
+```html
+<div class="box" name="--a" ></div>
+<div class="box" name="--b" ></div>
+
+<div class="link" x="--a" y="--b">
+  <a></a>
+  <b></b>
+  <c></c>
+  <d></d>
+</div>
+```
+
+```css
+.link {
+  --b: 10px; /* line thickness */
+  --s: 60px; /* the box sizes */
+  --d: 150px; /* control the curvature of the line */
+  pointer-events: none;
+  --x: attr(x type(<custom-ident>));
+  --y: attr(y type(<custom-ident>));
+}
+
+.link * {
+  position: absolute;
+  --_x: calc(anchor(var(--x) inside) + anchor-size(var(--x))/2 - .1px);
+  --_y: calc(anchor(var(--y) inside) + anchor-size(var(--y))/2);
+  container-type: size;
+}
+.link :is(a,b) {top:  var(--_x); bottom: var(--_y)}
+.link :is(a,c) {left: var(--_x); right:  var(--_y)}
+.link :is(c,d) {top:  var(--_y); bottom: var(--_x)}
+.link :is(b,d) {left: var(--_y); right:  var(--_x)}
+
+.link *:before,
+.link *:after {
+  content: "";
+  position: absolute;
+  inset: calc(-1*var(--b));
+  border: var(--b) solid;
+  display: if(style(calc(sign(1cqw)*sign(1cqh)) = 0):none);
+  transition: .3s linear;
+}
+/* control when each shape is visible based on the distance between the boxes */
+.link *:before,
+.link *:after {
+  border-shape: if(
+    style((hypot(100cqw,100cqh) < 200px)): 
+      var(--shape1);
+    style((100cqh < 200px) and (100cqh < 100cqw)): 
+      var(--shape2);
+    style((100cqw < 250px) and (100cqh > 100cqw)): 
+      var(--shape3);
+    else: 
+      var(--shape4))
+    padding-box;
+}
+/* the shapes of the lines */
+.link *:before {
+  --shape1: shape(from 0 0,curve to 50% 50% with 50% 50%,smooth to 100% 100%);
+  --shape2: shape(from var(--s) 0,curve to 50% 50% with 50% 50%,smooth to calc(100% - var(--s)) 100%);
+  --shape3: shape(from 0 var(--s),curve to 50% 50% with 50% 50%,smooth to 100% calc(100% - var(--s)));
+  --shape4: shape(from var(--s) 0,curve to 50% 50% with calc(var(--s) + var(--d)) 0,smooth to calc(100% - var(--s)) 100%);
+}
+/* the shapes of the dots */
+.link *:after {
+  --shape1: shape(from calc(var(--b)/2) 0,arc by 0 .1px of calc(var(--b)/2) large,
+          move to calc(100% + var(--b)/2) 100%,arc by 0 .1px of calc(var(--b)/2) large);
+  --shape2: shape(from calc(var(--s) + var(--b)/2) 0,arc by 0 .1px of calc(var(--b)/2) large,
+          move to calc(100% - var(--s) + var(--b)/2) 100%,arc by 0 .1px of calc(var(--b)/2) large);
+  --shape3: shape(from calc(var(--b)/2) var(--s),arc by 0 .1px of calc(var(--b)/2) large,
+          move to calc(100% + var(--b)/2) calc(100% - var(--s)),arc by 0 .1px of calc(var(--b)/2) large);
+  --shape4: shape(from calc(var(--s) + var(--b)/2) 0,arc by 0 .1px of calc(var(--b)/2) large,
+          move to calc(100% - var(--s) + var(--b)/2) 100%,arc by 0 .1px of calc(var(--b)/2) large);
+}
+
+.link b {scale: -1  1;color: red;}
+.link c {scale:  1 -1;color: lightblue;}
+.link d {scale: -1 -1;color: green;}
+
+.box {
+  position: absolute;
+  left: 10%;
+  top: 10%;
+  width: 120px;
+  aspect-ratio: 1;
+  background: #45ADA8;
+  border-radius: 15px;
+  anchor-name: attr(name type(<custom-ident>));
+}
+.box + .box {
+  background-color: #FA6900;
+  left: 72%;
+  top: 70%;
+}
+
+/* body { */
+.code-demo-app {
+  margin: 0;
+  min-height: 50vh;
+  display: grid;
+  grid-auto-flow: column;
+  place-content: center;
+  align-items: center;
+  background: white;
+}
+```
+
+```js
+const A = document.querySelectorAll('.box');
+let D = [];
+let O = [[]];
+
+for(let i = 0;i<A.length;i++) {
+  D[i] = 0;O[i] = [];
+  A[i].addEventListener('mousedown', (e) => {
+    D[i] = 1;
+    const rect = e.target.getBoundingClientRect();
+    O[i][0] = e.clientX - rect.left;
+    O[i][1] = e.clientY - rect.top;
+  });
+}
+
+document.addEventListener('mousemove', (e) => {
+  for(let i = 0;i<A.length;i++) {
+    if(D[i]) {
+      A[i].style.left = (e.clientX - O[i][0]) + 'px';
+      A[i].style.top = (e.clientY - O[i][1]) + 'px';
+    }
+  }
+});
+
+document.addEventListener('mouseup', () => {
+  for(let i = 0;i<A.length;i++) {D[i] = 0;}
+});
+```
+
+:::
+
+<!-- <CodePen
   link="https://codepen.io/editor/t_afif/pen/01a18c61-c4fd-7763-b9c6-2579f96d6cb3/167d5c9edf910aa137e067bf230dad7a"
   title="Untitled"
   :default-tab="['css','result']"
-  :theme="dark"/>
+  :theme="dark"/> -->
 
 You can clearly see we have four different connections, but when moving from one to another, they share the same position/shape to create the continuity effect, making it look like it’s one. That’s why I always chose a straight line for the switch because it’s the easiest option.
 
@@ -328,11 +571,129 @@ For this new connection, we need to have continuity between two curved lines!
 
 A and C still share the same shape (and B and D do too).
 
-<CodePen
+::: normal-demo Untitled
+
+```html
+<div class="box" name="--a" ></div>
+<div class="box" name="--b" ></div>
+
+<div class="link" x="--a" y="--b">
+  <a ></a>
+  <b></b>
+  <c></c>
+  <d></d>
+</div>
+```
+
+```css
+.link {
+  --b: 10px; /* line thickness */
+  --d: 150px; /* control the curvature */
+  pointer-events: none;
+  --x: attr(x type(<custom-ident>));
+  --y: attr(y type(<custom-ident>));
+}
+
+.link > * {
+  position: absolute;
+  --_x: calc(anchor(var(--x) inside) + anchor-size(var(--x))/2 - .1px);
+  --_y: calc(anchor(var(--y) inside) + anchor-size(var(--y))/2);
+  container-type: size;
+  opacity: .8;
+}
+.link :is(a,b) {top:  var(--_x); bottom: var(--_y)}
+.link :is(a,c) {left: anchor(var(--x) outside); right: anchor(var(--y) outside)}
+.link :is(c,d) {top:  var(--_y); bottom: var(--_x)}
+.link :is(b,d) {left: anchor(var(--y) inside); right: anchor(var(--x) inside)}
+
+.link *:before {
+  content: "";
+  position: absolute;
+  inset: calc(-1*var(--b));
+  border: var(--b) solid #556270;
+  display: if(style(calc(sign(1cqw)*sign(1cqh)) = 0):none);
+  transition: .3s linear;
+}
+.link :is(a,c):before {
+  border-shape: shape(from 0   0,curve to 50% 50% with 150px 0,smooth to 100% 100%) padding-box;
+  border-color: grey;
+}
+.link :is(b,d):before {
+  border-shape: shape(from 100% 0,curve to 50% 50% with calc(100% + 150px) 0,smooth to 0   100%) padding-box;
+  border-color: purple;
+}
+.link a {background: red;}
+.link b {background: green;}
+.link c {background: blue;}
+.link d {background: #000;}
+
+.link :is(c,d) {scale:  1 -1}
+
+.box {
+  position: absolute;
+  left: 10%;
+  top: 10%;
+  width: 120px;
+  aspect-ratio: 1;
+  background: #45ADA8;
+  border-radius: 15px;
+  anchor-name: attr(name type(<custom-ident>));
+}
+.box + .box {
+  background-color: #FA6900;
+  width: 150px;
+  aspect-ratio: 1.2;
+  left: 72%;
+  top: 40%;
+}
+
+/* body { */
+.code-demo-app {
+  margin: 0;
+  min-height: 40vh;
+  display: grid;
+  grid-auto-flow: column;
+  place-content: center;
+  align-items: center;
+  background: white;
+}
+```
+
+```js
+const A = document.querySelectorAll('.box');
+let D = [];
+let O = [[]];
+
+for(let i = 0;i<A.length;i++) {
+  D[i] = 0;O[i] = [];
+  A[i].addEventListener('mousedown', (e) => {
+    D[i] = 1;
+    const rect = e.target.getBoundingClientRect();
+    O[i][0] = e.clientX - rect.left;
+    O[i][1] = e.clientY - rect.top;
+  });
+}
+
+document.addEventListener('mousemove', (e) => {
+  for(let i = 0;i<A.length;i++) {
+    if(D[i]) {
+      A[i].style.left = (e.clientX - O[i][0]) + 'px';
+      A[i].style.top = (e.clientY - O[i][1]) + 'px';
+    }
+  }
+});
+
+document.addEventListener('mouseup', () => {
+  for(let i = 0;i<A.length;i++) {D[i] = 0;}
+});
+```
+
+:::
+<!-- <CodePen
   link="https://codepen.io/editor/t_afif/pen/01a18c98-e317-7848-8d8f-8ad6ad2c94f3/7c67a943ac79f71c7f3d1c55471a045b"
   title="Untitled"
   :default-tab="['css','result']"
-  :theme="dark"/>
+  :theme="dark"/> -->
 
 See that? The illusion is perfect! The moment we switch between A and B, the curve is the same in both areas.
 
@@ -434,11 +795,54 @@ The idea is to define a static shape, then adjust the height based on the width.
 
 Here is a demo to better understand what’s going on. Resize the element to see how the curve behaves:
 
-<CodePen
+::: normal-demo Untitled
+
+```html
+<div class="container"></div>
+```
+
+```css
+.container {
+  --b: 10px; /* line thickness */
+  --l: 500px; /* the wanted line length */
+  
+  outline: 2px dashed;
+  padding: 20px 10px;
+  container-type: inline-size;
+  width: 400px;
+  margin: 50px;
+  overflow: hidden;
+  resize: horizontal;
+}
+.container:before {
+  content:"";
+  display: block;
+  --n: 4; 
+  height: calc((2/var(--n))*(var(--l) - (pow(100cqw/1px,2)/(var(--l)/1px))*1px));
+  --_b: max(6px,var(--b)*min(1,1.2*var(--l)/100cqw));
+  border-bottom: var(--_b) dashed #556270;
+  border-shape: shape(from 0 50%,curve to 25% 50% with 12.5% 0,smooth to 50% 50%,smooth to 75% 50%,smooth to 100% 50%) padding-box;
+}
+
+/* body { */
+.code-demo-app {
+  margin: 0;
+  min-height: 40vh;
+  display: grid;
+  grid-auto-flow: column;
+  place-content: center;
+  align-items: center;
+  background: white;
+}
+```
+
+:::
+
+<!-- <CodePen
   link="https://codepen.io/t_afif/pen/GgWYLmJ/485f81d03cccf3f0f50923efed37207e"
   title="Untitled"
   :default-tab="['css','result']"
-  :theme="dark"/>
+  :theme="dark"/> -->
 
 And don’t ask me about the math; I had to ask [<VPIcon icon="fas fa-globe"/>two](https://math.stackexchange.com/q/5130987/695610) [<VPIcon icon="fas fa-globe"/>questions](https://math.stackexchange.com/q/5131829/695610) online to find a good approximation of some complex formulas.
 
@@ -464,11 +868,146 @@ There are some scroll-driven animations, but don’t worry, I won’t bother you
 
 And what about a spring connector? You can go wild with this one; it won’t break!
 
-<CodePen
+::: normal-demo Untitled
+
+```html
+<div class="circle" name="--a" ></div>
+<div class="circle" name="--b" ></div>
+
+<div class="link" x="--a" y="--b">
+  <a></a>
+  <b></b>
+  <c></c>
+  <d></d>
+</div>
+```
+
+```css
+.link {
+  --b: 5px; /* line thickness */
+  
+  pointer-events: none;
+  --x: attr(x type(<custom-ident>));
+  --y: attr(y type(<custom-ident>));
+}
+
+.link * {
+  position: absolute;
+  --_x: calc(anchor(var(--x) inside) + anchor-size(var(--x))/2 - .1px);
+  --_y: calc(anchor(var(--y) inside) + anchor-size(var(--y))/2);
+  container-type: size;
+}
+.link :is(a,b) {top:  var(--_x); bottom: var(--_y)}
+.link :is(a,c) {left: var(--_x); right:  var(--_y)}
+.link :is(c,d) {top:  var(--_y); bottom: var(--_x)}
+.link :is(b,d) {left: var(--_y); right:  var(--_x)}
+
+.link *:before {
+  content: "";
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  width: hypot(100cqh,100cqw);
+  height: calc(120px - clamp(0px,(hypot(100cqh,100cqw) - 600px)/6,30px));
+  transform: translate(0,50%) rotate(atan(100cqh/100cqw)) translate(0,calc(var(--b)/2));
+  border-bottom: var(--b) solid #556270;
+  transform-origin: right;
+  display: if(style(calc(sign(1cqw)*sign(1cqh)) = 0):none);
+  --s: 10px;
+  border-shape: shape(from 0,
+     curve  to calc(12.5% + var(--s)) with 5% 100%/calc(12.5% + var(--s)) 100%,
+     smooth to calc(12.5% - var(--s)) with calc(12.5% - var(--s)) 000%,
+     smooth to calc(25%   + var(--s)) with calc(25%   + var(--s)) 100%,
+     smooth to calc(25%   - var(--s)) with calc(25%   - var(--s)) 000%,
+     smooth to calc(37.5% + var(--s)) with calc(37.5% + var(--s)) 100%,
+     smooth to calc(37.5% - var(--s)) with calc(37.5% - var(--s)) 000%,
+     smooth to calc(50%   + var(--s)) with calc(50%   + var(--s)) 100%,
+     smooth to calc(50%   - var(--s)) with calc(50%   - var(--s)) 000%,
+     smooth to calc(62.5% + var(--s)) with calc(62.5% + var(--s)) 100%,
+     smooth to calc(62.5% - var(--s)) with calc(62.5% - var(--s)) 000%,
+     smooth to calc(75%   + var(--s)) with calc(75%   + var(--s)) 100%,
+     smooth to calc(75%   - var(--s)) with calc(75%   - var(--s)) 000%,
+     smooth to calc(87.5% + var(--s)) with calc(87.5% + var(--s)) 100%,
+     smooth to calc(87.5% - var(--s)) with calc(87.5% - var(--s)) 000%,
+     smooth to 100% with 100% 100%,
+  
+  ) padding-box;
+}
+
+.link b {scale: -1  1}
+.link c {scale:  1 -1}
+.link d {scale: -1 -1}
+
+.link :is(b,c):before {
+  transform: translate(0,50%) rotate(atan(100cqh/100cqw)) translate(0,calc(var(--b)/-2)) scale(1,-1);
+}
+
+.circle {
+  position: absolute;
+  left: 10%;
+  top: 10%;
+  width: 120px;
+  aspect-ratio: 1;
+  background: 
+    radial-gradient(#556270 12px,#0000 13px) 
+    #45ADA8;
+  border-radius: 50%;
+  anchor-name: attr(name type(<custom-ident>));
+}
+.circle + .circle {
+  background-color: #FA6900;
+  left: 72%;
+  top: 40%;
+}
+
+/* body { */
+.code-demo-app {
+  margin: 0;
+  min-height: 40vh;
+  display: grid;
+  grid-auto-flow: column;
+  place-content: center;
+  align-items: center;
+  background: white;
+}
+```
+
+```js
+const A = document.querySelectorAll('.circle');
+let D = [];
+let O = [[]];
+
+for(let i = 0;i<A.length;i++) {
+  D[i] = 0;O[i] = [];
+  A[i].addEventListener('mousedown', (e) => {
+    D[i] = 1;
+    const rect = e.target.getBoundingClientRect();
+    O[i][0] = e.clientX - rect.left;
+    O[i][1] = e.clientY - rect.top;
+  });
+}
+
+document.addEventListener('mousemove', (e) => {
+  for(let i = 0;i<A.length;i++) {
+    if(D[i]) {
+      A[i].style.left = (e.clientX - O[i][0]) + 'px';
+      A[i].style.top = (e.clientY - O[i][1]) + 'px';
+    }
+  }
+});
+
+document.addEventListener('mouseup', () => {
+  for(let i = 0;i<A.length;i++) {D[i] = 0;}
+});
+```
+
+:::
+
+<!-- <CodePen
   link="https://codepen.io/t_afif/pen/OPpBYrw/fad6d7e845323f920d5d3119cafb985a"
   title="Untitled"
   :default-tab="['css','result']"
-  :theme="dark"/>
+  :theme="dark"/> -->
 
 Do you have another crazy connector idea? Share it in the comments. I am up for any CSS coding challenge.
 
@@ -497,7 +1036,7 @@ Again, what we have done is not something for production (at least not yet). Use
   "title": "Mastering CSS Shapes with border-shape for Dynamic Designs",
   "desc": "Explore dynamic CSS connections with border-shape in this tutorial, enhancing your designs with stylish curves and interactive shapes.",
   "link": "/blog.master.dev/two-circles-one-connection-and-border-shape.md",
-  "logo": "https://master.dev/favicon.ico",
+  "logo": "https://blog.master.dev/favicon.ico",
   "background": "rgba(188,75,52,0.2)"
 }
 ```
@@ -525,7 +1064,7 @@ In a previous article, we created flower-like shapes using modern CSS (mask, tri
   "title": "Mastering CSS Shapes with border-shape for Dynamic Designs",
   "desc": "Explore dynamic CSS connections with border-shape in this tutorial, enhancing your designs with stylish curves and interactive shapes.",
   "link": "/blog.master.dev/two-circles-one-connection-and-border-shape.md",
-  "logo": "https://master.dev/favicon.ico",
+  "logo": "https://blog.master.dev/favicon.ico",
   "background": "rgba(188,75,52,0.2)"
 }
 ```

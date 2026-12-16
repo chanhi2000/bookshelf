@@ -77,7 +77,7 @@ This course is designed for beginners and is a perfect starting point if you wan
 
 Check out the full course now on the [<VPIcon icon="fa-brands fa-youtube"/>freeCodeCamp.org YouTube channel](https://youtu.be/tmB5JIX3Lxk) (2-hour watch).
 
-<VidStack src="youtube/tmB5JIX3Lxk" />
+<YouTubeEmbed src="https://youtu.be/tmB5JIX3Lxk" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

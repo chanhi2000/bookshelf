@@ -1,7 +1,7 @@
 // src/.vuepress/js/api/Setup
 import axios from 'axios'
 
-const IS_DEBUG = !(process.env.NODE_ENV === 'production')
+const IS_DEBUG = !(import.meta.env.NODE_ENV === 'production')
 
 const BASEURL_PRD = 'https://chanhi2000.github.io'
 const BASEURL_PRD2 = 'https://raw.githubusercontent.com/chanhi2000/devlog/main/src/.vuepress/public'

@@ -69,7 +69,7 @@ The course emphasizes privacy and security through local file management and san
 
 Watch the full course on [<VPIcon icon="fa-brands fa-youtube"/>the freeCodeCamp.org YouTube channel](https://youtu.be/yVga-_gMfIM) (23-minute watch).
 
-<VidStack src="youtube/yVga-_gMfIM" />
+<YouTubeEmbed src="https://youtu.be/yVga-_gMfIM" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

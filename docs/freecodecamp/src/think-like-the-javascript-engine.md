@@ -87,7 +87,7 @@ The course also dives into Block Scope, illustrating why modern let and const va
 
 Head over to the freeCodeCamp [<VPIcon icon="fa-brands fa-youtube"/>channel watch the full course](https://youtu.be/x7u2c0DhWEU) (5-hour watch).
 
-<VidStack src="youtube/x7u2c0DhWEU" />
+<YouTubeEmbed src="https://youtu.be/x7u2c0DhWEU" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

@@ -85,7 +85,7 @@ This course is perfect for developers looking to expand their knowledge of progr
 
 Check out the [<VPIcon icon="fa-brands fa-youtube"/>Lisp for Beginners](https://youtu.be/cKK-Y1-jAHM) course now on the freeCodeCamp.org YouTube channel (3-hour watch).
 
-<VidStack src="youtube/cKK-Y1-jAHM" />
+<YouTubeEmbed src="https://youtu.be/cKK-Y1-jAHM" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

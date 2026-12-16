@@ -11,12 +11,19 @@ tag:
   - smashingmagazine.com
   - css
 head:
-  - - met: - property: og:tit:   content: "Article(s) > It’s Time To Start Using CSS Custom Propertie: - property: og:descripti:   content: "It’s Time To Start Using CSS Custom Propertie: - property: og:u:   content: https://chanhi2000.github.io/bookshelf/smashingmagazine.com/start-using-css-custom-properties.html
+  - - meta:
+    - property: og:title
+      content: "Article(s) > It’s Time To Start Using CSS Custom Propertie"
+    - property: og:description
+      content: "It’s Time To Start Using CSS Custom Propertie"
+    - property: og:url
+      content: https://chanhi2000.github.io/bookshelf/smashingmagazine.com/start-using-css-custom-properties.html
 prev: /programming/css/articles/README.md
 date: 2017-04-19
 isOriginal: false
 author:
-  - name: Serg Hospodare: url: https://smashingmagazine.com/author/serghospodarets/
+  - name: Serg Hospodarets
+    url: https://smashingmagazine.com/author/serghospodarets/
 cover: https://archive.smashing.media/assets/344dbf88-fdf9-42bb-adb4-46f01eedd629/47f90569-ec87-43bf-91b1-460c5c539739/css-variables-780w-opt.png
 ---
 

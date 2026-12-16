@@ -113,7 +113,7 @@ By the end of this course, you'll have a solid grasp of linear algebra concepts 
 
 Watch the full course now on the [<VPIcon icon="fa-brands fa-youtube"/>freeCodeCamp.org YouTube channel](https://youtu.be/QCPJ0VdpM00)!
 
-<VidStack src="youtube/QCPJ0VdpM00" />
+<YouTubeEmbed src="https://youtu.be/QCPJ0VdpM00" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

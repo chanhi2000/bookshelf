@@ -99,7 +99,7 @@ You can access the free 'book' of code playbacks here:
 
 For more info about code playbacks, you can watch a short demo:
 
-<VidStack src="youtube/uYbHqCNjVDM" />
+<YouTubeEmbed src="https://youtu.be/uYbHqCNjVDM" />
 
 Part 1 of the book focuses on core Elixir - syntax basics, pattern matching, functions and modules, key data structures like tuples, maps, lists, functional concepts like closures, recursion, enumeration, and efficient immutability.
 

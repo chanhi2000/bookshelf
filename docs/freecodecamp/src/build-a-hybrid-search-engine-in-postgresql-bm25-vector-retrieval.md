@@ -80,7 +80,7 @@ In this course I build a complete full-stack search application over 240,000 Sim
 
 [<VPIcon icon="fa-brands fa-youtube"/>Watch the PostgreSQL Hybrid Search Course on freeCodeCamp.org](https://youtu.be/kT7nXO32L-Q) (1-hour watch).
 
-<VidStack src="youtube/kT7nXO32L-Q" />
+<YouTubeEmbed src="https://youtu.be/kT7nXO32L-Q" />
 
 ::: info
 

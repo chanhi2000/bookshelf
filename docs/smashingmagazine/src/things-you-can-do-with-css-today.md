@@ -346,7 +346,7 @@ I strongly recommend you [<VPIcon icon="fa-brands fa-youtube"/>watch this video]
 
 ::: info Resources
 
-<VidStack src="youtube/sZS-7RX_c7g" />
+<YouTubeEmbed src="https://youtu.be/sZS-7RX_c7g" />
 
 ```component VPCard
 {
@@ -499,7 +499,7 @@ You can also [<VPIcon icon="iconfont icon-webdev"/>read this great article, too]
 }
 ```
 
-<VidStack src="youtube/FFA-v-CIxJQ" />
+<YouTubeEmbed src="https://youtu.be/FFA-v-CIxJQ" />
 
 - [**A handy article with some useful notes to know about `content-visibility`**](/css-tricks.com/more-on-content-visibility.md)
 

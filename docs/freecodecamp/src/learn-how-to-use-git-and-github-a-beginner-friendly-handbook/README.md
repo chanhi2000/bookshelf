@@ -80,7 +80,7 @@ We’ll start from the very basics and gradually move toward more advanced conce
 
 I’ve also created a video to go along with this article. If you’re the type who likes to learn from video as well as text, you can check it out below:
 
-<VidStack src="youtube/wNrbaAGE2PY" />
+<YouTubeEmbed src="https://youtu.be/wNrbaAGE2PY" />
 
 :::
 

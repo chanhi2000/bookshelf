@@ -76,7 +76,7 @@ With React 19, the developer community has received a list of enhancements and f
 
 If these are exciting to you, I recommend [<VPIcon icon="fa-brands fa-youtube"/>watching this video](https://youtu.be/hiiGUjEkzbM) that explains how each feature will impact you as a React developer. I hope you like it 😊.
 
-<VidStack src="youtube/hiiGUjEkzbM" />
+<YouTubeEmbed src="https://youtu.be/hiiGUjEkzbM" />
 
 The introduction of a `compiler` with `React 19` is set to be a game-changer. From now on, we can let the compiler handle the optimization headache rather than keeping it on us.
 
@@ -86,7 +86,7 @@ How will it do this? Well, we'll get to it. But before that, let's understand wh
 
 If you like to learn from video tutorials as well, this article is also available as a video tutorial here:
 
-<VidStack src="youtube/bdWUVp0TbTU" />
+<YouTubeEmbed src="https://youtu.be/bdWUVp0TbTU" />
 
 ---
 
@@ -357,7 +357,7 @@ This time, you will not see the child components re-rendering. So the timestamp 
 
 You can see it working visually [<VPIcon icon="fa-brands fa-youtube"/>from here](https://youtu.be/bdWUVp0TbTU?t=1326).
 
-<VidStack src="youtube/bdWUVp0TbTU" />
+<YouTubeEmbed src="https://youtu.be/bdWUVp0TbTU" />
 
 ---
 

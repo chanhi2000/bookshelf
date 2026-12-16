@@ -86,7 +86,7 @@ This course is perfect for anyone looking to gain hands-on experience with full-
 
 Check out the full course on the [<VPIcon icon="fa-brands fa-youtube"/>freeCodeCamp.org YouTube channel](https://youtu.be/QtiM87MV27w) and start building your own ASP.NET Core MVC web app today!
 
-<VidStack src="youtube/QtiM87MV27w" />
+<YouTubeEmbed src="https://youtu.be/QtiM87MV27w" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

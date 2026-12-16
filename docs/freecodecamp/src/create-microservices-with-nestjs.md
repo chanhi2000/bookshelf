@@ -83,7 +83,7 @@ Nest.js is a powerful framework that simplifies building scalable server-side ap
 
 Watch the full course now on [<VPIcon icon="fa-brands fa-youtube"/>the freeCodeCamp.org YouTube channel](https://youtu.be/t76UMpwFNs0) (2-hour watch).
 
-<VidStack src="youtube/t76UMpwFNs0" />
+<YouTubeEmbed src="https://youtu.be/t76UMpwFNs0" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

@@ -130,7 +130,7 @@ So if you define the animation like I have above, you are saying the following:
 
 Putting it all together, it should look like this:
 
-<VidStack src="youtube/hJ7SekzMvzg" />
+<YouTubeEmbed src="https://youtu.be/hJ7SekzMvzg" />
 
 Now if you want to animate multiple objects, you can connect the animations together with a timeline. The process for this is just to define a timeline, and then add additional animations like the following (this example was copied from the Anime.js docs):
 
@@ -160,7 +160,7 @@ Then, with the `.add` methods, we add additional animations specific to elements
 
 The resulting behavior looks like the following:
 
-<VidStack src="youtube/LcXEL30r5Ks" />
+<YouTubeEmbed src="https://youtu.be/LcXEL30r5Ks" />
 
 For a complete copy of the code for these elements, please look at the `animejs` component [here (<VPIcon icon="iconfont icon-github"/>`andrewevans0102/compare-javascript-animation-libraries`)](https://github.com/andrewevans0102/compare-javascript-animation-libraries/blob/master/src/components/Anime.js).
 
@@ -279,7 +279,7 @@ export default P5WithSketch;
 
 The final animation that is created looks like the following:
 
-<VidStack src="youtube/gTz_5GQJDBQ" />
+<YouTubeEmbed src="https://youtu.be/gTz_5GQJDBQ" />
 
 This is just the start of what you could do with p5.js. You can easily extend the basic animation here to react to user input as well as render full 3D elements. There are a lot of really great examples of p5.js sketches that showcase this behavior. Check out [<VPIcon icon="fas fa-globe"/>their example page here for more info](https://p5js.org/examples/).
 
@@ -330,7 +330,7 @@ Similar to the way we worked with Anime.js, GSAP offers properties like `duratio
 
 When applied to a template, the above example looks like the following:
 
-<VidStack src="youtube/xGgUDxj3FQo" />
+<YouTubeEmbed src="https://youtu.be/xGgUDxj3FQo" />
 
 Similar to Anime.js, there are a lot of cool things you can do with GSAP. You can also do timelines and other sequenced animations. For a more in-depth walkthrough, check out the [<VPIcon icon="fas fa-globe"/>Getting Started with GSAP page](https://greensock.com/get-started/). For a full list of examples, you can check out the [GSAP CodePen page (<VPIcon icon="fa-brands fa-codepen"/>`GreenSock`)](https://codepen.io/GreenSock).
 
@@ -438,7 +438,7 @@ componentDidMount() {
 
 The resulting animation looks like the following:
 
-<VidStack src="youtube/SKvuFvrdYTc" />
+<YouTubeEmbed src="https://youtu.be/SKvuFvrdYTc" />
 
 There are a lot of cool things you can do with Three.js. I recommend checking out their [<VPIcon icon="fas fa-globe"/>docs here](https://threejs.org/docs/index.html#manual/en/introduction/Creating-a-scene) and [<VPIcon icon="fas fa-globe"/>examples here](https://threejs.org/examples/#webgl_animation_cloth).
 

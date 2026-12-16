@@ -71,7 +71,7 @@ By the end of the bootcamp, you’ll have a strong understanding of GenAI archit
 
 This course is ideal for self-taught developers, students, educators, and professionals looking to pivot into AI or expand their tech toolkit. And best of all, it’s completely free. You can watch the entire 65-hour bootcamp on the [<VPIcon icon="fa-brands fa-youtube"/>freeCodeCamp.org YouTube channel](https://youtu.be/DOXJ7s1D6iE) at your own pace.
 
-<VidStack src="youtube/DOXJ7s1D6iE" />
+<YouTubeEmbed src="https://youtu.be/DOXJ7s1D6iE" />
 
 ::: info
 

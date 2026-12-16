@@ -88,7 +88,7 @@ This course takes you from zero to deployment, covering essential modern develop
 
 You can watch the full course now on the [<VPIcon icon="fa-brands fa-youtube"/>freeCodeCamp.org YouTube channel](https://youtu.be/MnG0ugK2JAI) (2-hour watch).
 
-<VidStack src="youtube/MnG0ugK2JAI" />
+<YouTubeEmbed src="https://youtu.be/MnG0ugK2JAI" />
 
 ::: info
 

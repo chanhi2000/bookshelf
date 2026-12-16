@@ -288,6 +288,7 @@ const Y2020: SidebarYeargroupTemplate = {
     // END: 2020
     "the-raven-technique-one-step-closer-to-container-queries", // 2020-11-10
     "the-css-custom-property-toggle-trick", // 2020-10-29
+    "early-days-of-container-style-queries", // 2022-10-12
     "absolute-relative-fixed-positioining-how-do-they-differ", // 2020-08-13
     "absolute-positioning-inside-relative-positioning", // 2020-07-24
     "practical-css-scroll-snapping", // 2020-06-18
@@ -333,6 +334,7 @@ const Y2017: SidebarYeargroupTemplate = {
     "collection-interesting-facts-css-grid-layout", // 2017-07-21
     "position-sticky-2", // 2017-06-21
     "autoprefixer", // 2017-04-13
+    "creating-non-rectangular-headers", // 2017-02-14
     "the-css-ah-ha-moment", // 2017-02-10
     "introduction-reduced-motion-media-query", // 2017-02-10
     "animating-svg-css", // 2017-01-07
@@ -466,6 +468,7 @@ export const template: SidebarInfoTemplate = {
       "animating-svg-css", // 2017-01-07
       "the-css-ah-ha-moment", // 2017-02-10
       "introduction-reduced-motion-media-query", // 2017-02-10
+      "creating-non-rectangular-headers", // 2017-02-14
       "autoprefixer", // 2017-04-13
       "position-sticky-2", // 2017-06-21
       "collection-interesting-facts-css-grid-layout", // 2017-07-21
@@ -512,6 +515,7 @@ export const template: SidebarInfoTemplate = {
       "single-element-loaders-going-3d", // 2022-07-01
       "exploring-css-grids-implicit-grid-and-auto-placement-powers", // 2022-08-01
       "when-do-you-use-css-columns", // 2022-08-18
+      "early-days-of-container-style-queries", // 2022-10-12
       // END: 2022css
       "define-array-colors-css", // 2023-07-28
       // END: 2023css

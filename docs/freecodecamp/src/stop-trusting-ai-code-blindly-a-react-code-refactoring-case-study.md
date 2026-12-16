@@ -96,7 +96,7 @@ The AI gave me some error-free source code that I could run to see the app. But 
 
 This guide is also available as a video tutorial as part of the [<VPIcon icon="fa-brands fa-youtube"/>Full-Stack: Vibe Coding to Production Ready](https://youtube.com/playlist?list=PLIJrr73KDmRwySan3tObLmLZp0NYWSmCT) series. You can check it out if you’d like:
 
-<VidStack src="youtube/NMkUVKue2jk" />
+<YouTubeEmbed src="https://youtu.be/NMkUVKue2jk" />
 
 Let's start.
 

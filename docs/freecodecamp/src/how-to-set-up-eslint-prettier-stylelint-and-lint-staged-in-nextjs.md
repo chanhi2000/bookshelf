@@ -125,7 +125,7 @@ npm i --save-dev prettier-plugin-tailwindcss
 
 This package is a Prettier plugin and provides rules for reordering of Tailwind classes used in a `class` or `className` attribute according to a canonical ordering. It helps keep the ordering of Tailwind classes used in the markup consistent.
 
-<VidStack src="youtube/tQkBJXwzY8A" />
+<YouTubeEmbed src="https://youtu.be/tQkBJXwzY8A" />
 
 3. Create <VPIcon icon="iconfont icon-json"/>`.prettierrc.json` in youyr project root. If you’re using SCSS for styling, paste the following snippet into this file:
 

@@ -144,7 +144,7 @@ In the case of microservices, customers typically containerize each service and 
 
 We’ve even seen some companies have a hybrid environment where they are slowly restructuring their dockerized monolithic applications to become dockerized distributed applications over time. This is the [<VPIcon icon="fa-brands fa-youtube"/>case with ADP,](https://youtu.be/4ywzwCmML2Y) a Docker Datacenter customer of ours.
 
-<VidStack src="youtube/4ywzwCmML2Y" />
+<YouTubeEmbed src="https://youtu.be/4ywzwCmML2Y" />
 
 :::
 

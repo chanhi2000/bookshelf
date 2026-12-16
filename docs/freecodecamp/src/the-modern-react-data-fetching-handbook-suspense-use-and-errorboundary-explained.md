@@ -74,7 +74,7 @@ Give this one a read, and code along to get a better grip on this pattern’s me
 
 This handbook is also available as a video tutorial as part of the [<VPIcon icon="fa-brands fa-youtube"/>15 Days of React Design Patterns initiative](https://youtube.com/playlist?list=PLIJrr73KDmRyQVT__uFZvaVfWPdfyMFHC). You can check it out if you’d like:
 
-<VidStack src="youtube/tY8rhkLdr2A" />
+<YouTubeEmbed src="https://youtu.be/tY8rhkLdr2A" />
 
 We’ll use a lot of source code to demonstrate the problems with the traditional data-fetching approach and how the Suspense Pattern can improve things. I would suggest that you try the code as you read. But if you want to take a look at the source code ahead of time, you can find it on the [tapaScript GitHub (<VPIcon icon="iconfont icon-github"/>`tapascript/15-days-of-react-design-patterns`)](https://github.com/tapascript/15-days-of-react-design-patterns/tree/main/day-16).
 

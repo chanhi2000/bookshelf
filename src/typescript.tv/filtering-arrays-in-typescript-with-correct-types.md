@@ -197,7 +197,7 @@ When deciding between a custom type guard or an assertion function, keep the fol
 
 ::: info Video Tutorial
 
-<VidStack src="youtube/-dntHgsg5bo" />
+<YouTubeEmbed src="https://youtu.be/-dntHgsg5bo" />
 
 :::
 

@@ -89,7 +89,7 @@ As organizations continue their digital transformation journeys, understanding c
 
 Ready to begin your cloud journey? Head over to the [<VPIcon icon="fa-brands fa-youtube"/>freeCodeCamp.org YouTube channel](https://youtu.be/cbcd6-m8sHg) to access this free course (6.5 hour watch).
 
-<VidStack src="youtube/cbcd6-m8sHg" />
+<YouTubeEmbed src="https://youtu.be/cbcd6-m8sHg" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

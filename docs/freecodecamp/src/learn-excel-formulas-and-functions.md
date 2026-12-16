@@ -78,7 +78,7 @@ This course is taught by Sergio, a former Amazon software engineer and the creat
 
 You can watch the full course right now on [<VPIcon icon="fa-brands fa-youtube"/>the freeCodeCamp.org YouTube channel](https://youtu.be/gvhsKtjAmgc) (2-hour watch).
 
-<VidStack src="youtube/gvhsKtjAmgc" />
+<YouTubeEmbed src="https://youtu.be/gvhsKtjAmgc" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

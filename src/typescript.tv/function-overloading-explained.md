@@ -61,7 +61,7 @@ Please write two sentences here. Yeah, two.
 
 Description of content goes here.
 
-<VidStack src="youtube/qF_iZfc22oo" />
+<YouTubeEmbed src="https://youtu.be/qF_iZfc22oo" />
 
 ```ts
 export type NumberLike = number | string;

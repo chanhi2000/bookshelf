@@ -196,7 +196,7 @@ However, there's a lot of value in grouping by features in general. You don't ha
 
 I made a video about [<VPIcon icon="fa-brands fa-youtube"/>**Vertical Slice Architecture,**](https://youtu.be/msjnfdeDCmo) showing how to implement the concepts discussed in today's issue. Check it out [<VPIcon icon="fa-brands fa-youtube"/>**here.**](https://youtu.be/msjnfdeDCmo)
 
-<VidStack src="youtube/msjnfdeDCmo" />
+<YouTubeEmbed src="https://youtu.be/msjnfdeDCmo" />
 
 Thanks for reading, and stay awesome!
 

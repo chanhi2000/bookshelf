@@ -81,7 +81,7 @@ By the end of the course, you’ll have a complete game with real gameplay mecha
 
 The course is available for free on the [freeCodeCamp.org YouTube channel](https://youtu.be/P7PMA3X1tf8) (1-hour watch).
 
-<VidStack src="youtube/P7PMA3X1tf8" />
+<YouTubeEmbed src="https://youtu.be/P7PMA3X1tf8" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

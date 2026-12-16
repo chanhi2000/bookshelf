@@ -191,7 +191,7 @@ npm run start
 
 You should see the project open in the browser at `port 3000`. If it doesn’t open automatically, visit `http://localhost:3000/` after successfully starting the dev server:
 
-![Initial Page Load Application Loading Message](/assets/image/blog.logrocket.com/using-react-testing-library-debug-method/binitial-page-load-app-loading-message.webp)
+![Initial Page Load Application Loading Message](/assets/image/blog.logrocket.com/using-react-testing-library-debug-method/initial-page-load-app-loading-message.webp)
 
 The application shows a loading message on the initial page load while retrieving and displaying the list of posts from a backend server.
 
@@ -240,7 +240,7 @@ Then, in the test block, we assert that the text in the returned DOM node is pre
 
 If we save the file and run the test with the `npm run test` command, the test should pass with the following result:
 
-![Dom Node Text Present Rtl Test Pass](/assets/image/blog.logrocket.com/using-react-testing-library-debug-method/bdom-node-text-present-rtl-test-pass.png)
+![Dom Node Text Present Rtl Test Pass](/assets/image/blog.logrocket.com/using-react-testing-library-debug-method/dom-node-text-present-rtl-test-pass.png)
 
 ---
 
@@ -256,7 +256,7 @@ const headingText = screen.getByText(
 
 As a result of the change above, the test will fail with the following result:
 
-![Test Fail Query Nonexistent Result](/assets/image/blog.logrocket.com/using-react-testing-library-debug-method/btest-fail-query-nonexistent-result.png)
+![Test Fail Query Nonexistent Result](/assets/image/blog.logrocket.com/using-react-testing-library-debug-method/test-fail-query-nonexistent-result.png)
 
 ---
 
@@ -373,7 +373,7 @@ test('should display loading message', () => {
 
 If we save the file, we should see the current state of the DOM:
 
-![Test File Render Posts](/assets/image/blog.logrocket.com/using-react-testing-library-debug-method/btest-file-render-posts.png)
+![Test File Render Posts](/assets/image/blog.logrocket.com/using-react-testing-library-debug-method/test-file-render-posts.png)
 
 The current state in the DOM contains the loading message, which was expected. At this point, the data hasn’t arrived.
 
@@ -416,7 +416,7 @@ test('should display loading message', () => {
 
 If we save the test file, the test should pass with the following result:
 
-![Asserting String Document Test Pass](/assets/image/blog.logrocket.com/using-react-testing-library-debug-method/basserting-string-document-test-pass.png)
+![Asserting String Document Test Pass](/assets/image/blog.logrocket.com/using-react-testing-library-debug-method/asserting-string-document-test-pass.png)
 
 ---
 
@@ -439,7 +439,7 @@ test('should fetch and display asynchronous posts', async () => {
 
 Notice how we strategically placed the `debug()` method to visualize the DOM tree before and after the post data arrives. See the output below:
 
-![Visualize DOM Tree Date Before And After](/assets/image/blog.logrocket.com/using-react-testing-library-debug-method/bvirtualize-dom-tree-date-before-after.png)
+![Visualize DOM Tree Date Before And After](/assets/image/blog.logrocket.com/using-react-testing-library-debug-method/virtualize-dom-tree-date-before-after.png)
 
 As we can see, the `debug` method helps simulate the app’s behavior. When the page initially loads, it prints a loading message. When the data returns, it replaces the loading message with the data.
 
@@ -455,7 +455,7 @@ test('should fetch and display asynchronous posts', async () => {
 
 The test should pass with the following result:
 
-![Assert Post Item Present DOM](/assets/image/blog.logrocket.com/using-react-testing-library-debug-method/bassert-post-item-present-dom.png)
+![Assert Post Item Present DOM](/assets/image/blog.logrocket.com/using-react-testing-library-debug-method/assert-post-item-present-dom.png)
 
 ### Avoid hitting the actual API
 
@@ -482,7 +482,7 @@ Though not the focus of this article, RTL provides the [<VPIcon icon="fas fa-glo
 
 The `debug()` method placement lets us visualize the DOM tree before and after the loading message disappears. Below is the output:
 
-![Debug Method Placement Visualize Dom Tree](/assets/image/blog.logrocket.com/using-react-testing-library-debug-method/bdebug-method-placement-visualize-dom-tree.png)
+![Debug Method Placement Visualize Dom Tree](/assets/image/blog.logrocket.com/using-react-testing-library-debug-method/debug-method-placement-visualize-dom-tree.png)
 
 As seen in the image above, the first `debug` method prints the DOM tree containing the loading message, while the second `debug` informs us that the message is no longer present because the data has arrived from the server.
 
@@ -490,7 +490,7 @@ Keep in mind that we’ve implemented a mock API using MSW to intercept the netw
 
 Now, the test should pass with the following result:
 
-![Debug Method Print Dom Tree Test Pass](/assets/image/blog.logrocket.com/using-react-testing-library-debug-method/bdebug-method-print-dom-tree-test-pass.png)
+![Debug Method Print Dom Tree Test Pass](/assets/image/blog.logrocket.com/using-react-testing-library-debug-method/debug-method-print-dom-tree-test-pass.png)
 
 ---
 
@@ -522,7 +522,7 @@ test('should view implicit roles with logRoles', async () => {
 
 In the code above, we started by importing `logRoles` from the testing library. Then, we passed the target node as an argument to the function. The output will give us the ARIA role of that element:
 
-![Logroles Target Node Output Argument Function](/assets/image/blog.logrocket.com/using-react-testing-library-debug-method/blogroles-target-node-output-argument-function.png)
+![Logroles Target Node Output Argument Function](/assets/image/blog.logrocket.com/using-react-testing-library-debug-method/logroles-target-node-output-argument-function.png)
 
 As seen in the image above, the ARIA role is `heading`. We can refactor the test code to use the `findByRole` accessible query instead of `findByText`, so we have the following:
 
@@ -553,7 +553,7 @@ test('should view implicit roles with logRoles', async () => {
 
 The output will now look like the image below:
 
-![Print Aria Roles Dom Tree](/assets/image/blog.logrocket.com/using-react-testing-library-debug-method/bprint-aria-roles-dom-tree.png)
+![Print Aria Roles Dom Tree](/assets/image/blog.logrocket.com/using-react-testing-library-debug-method/print-aria-roles-dom-tree.png)
 
 The output, as seen above, contains the DOM elements and their respective ARIA roles. We can target these elements by their implicit roles. For instance, if we want to assert that a `li` item is visible in the DOM, we can write the following test:
 
@@ -604,7 +604,7 @@ While this works, as we mentioned in the `logRoles` section, we should consider 
 
 If we copy the DOM elements into the testing playground (label 1), we can select the element in the view, (label 2). Then, we’ll see a suggested query, label 3, which we can copy into our test:
 
-![Copy Dom Elements Testing Playground](/assets/image/blog.logrocket.com/using-react-testing-library-debug-method/bcopy-demo-elements-testing-playground.png)
+![Copy Dom Elements Testing Playground](/assets/image/blog.logrocket.com/using-react-testing-library-debug-method/copy-demo-elements-testing-playground.png)
 
 Now, with this query, a more accessible test will look like the following code:
 
@@ -629,7 +629,7 @@ test('should display heading text', () => {
 
 Then, RTL will generate a link to the playground after we run the test:
 
-![RTL Generate Playground Link](/assets/image/blog.logrocket.com/using-react-testing-library-debug-method/brtl-generate-playground-link.png)
+![RTL Generate Playground Link](/assets/image/blog.logrocket.com/using-react-testing-library-debug-method/rtl-generate-playground-link.png)
 
 If we visit the link, we’ll get the equivalent of the playground UI shown above. Therefore, we don’t have to use the `debug()` method to print and copy the DOM tree into the playground. Instead, it automatically gets added.
 

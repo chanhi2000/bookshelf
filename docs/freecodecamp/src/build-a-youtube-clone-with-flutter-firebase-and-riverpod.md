@@ -103,5 +103,5 @@ The course is divided into multiple sections, each focusing on a different aspec
 
 Watch the full course on [<VPIcon icon="fa-brands fa-youtube"/>the freeCodeCamp.org YouTube channel](https://youtu.be/NEYcKvwbW-w) (8-hour watch).
 
-<VidStack src="youtube/NEYcKvwbW-w" />
+<YouTubeEmbed src="https://youtu.be/NEYcKvwbW-w" />
 

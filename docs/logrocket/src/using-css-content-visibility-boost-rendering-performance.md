@@ -354,7 +354,7 @@ As our product continues to grow and evolve, we must establish a method to regul
   logo="https://developer.mozilla.org/favicon-48x48.bc390275e955dacb2e65.png"
   preview="https://developer.mozilla.org/mdn-social-share.d893525a4fb5fb1f67a2.png"/>
 
-<VidStack src="youtube/FFA-v-CIxJQ" />
+<YouTubeEmbed src="https://youtu.be/FFA-v-CIxJQ" />
 
 :::
 

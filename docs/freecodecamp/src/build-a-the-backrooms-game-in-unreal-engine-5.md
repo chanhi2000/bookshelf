@@ -65,7 +65,7 @@ Thought In this project, you will develop a fully playable "Body Cam" style horr
 
 Watch the full course on the [<VPIcon icon="fa-brands fa-youtube"/>freeCodeCamp.org YouTube channel](https://youtu.be/2Kw3e-1vbBQ) (3-hour watch).
 
-<VidStack src="youtube/2Kw3e-1vbBQ" />
+<YouTubeEmbed src="https://youtu.be/2Kw3e-1vbBQ" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

@@ -87,5 +87,5 @@ Here are the sections in this course:
 
 This course is a fantastic opportunity to learn game development and desktop application packaging in a hands-on, practical way. Watch the full course on [<VPIcon icon="fa-brands fa-youtube"/>the freeCodeCamp.org YouTube channel](https://youtu.be/fyqRSaSJf0I) (2-hour watch).
 
-<VidStack src="youtube/fyqRSaSJf0I" />
+<YouTubeEmbed src="https://youtu.be/fyqRSaSJf0I" />
 

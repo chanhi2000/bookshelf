@@ -99,7 +99,7 @@ The course wraps up with tips and tools to supercharge your development environm
 
 Ready to take your first step into the world of modern React? Check out the course on the [<VPIcon icon="fas fa-youtube"/>freeCodeCamp.org YouTube channel](https://youtu.be/x4rFhThSX04) (16-hour watch).
 
-<VidStack src="youtube/x4rFhThSX04" />
+<YouTubeEmbed src="https://youtu.be/x4rFhThSX04" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

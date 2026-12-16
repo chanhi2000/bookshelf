@@ -78,7 +78,7 @@ The `useState` Hook in React is the equivalent of `this.state`/`this.setSate` fo
 
 For a visual guide to `useState`, check out the video tutorial below:
 
-<VidStack src="youtube/4qVNaohzDWU" />
+<YouTubeEmbed src="https://youtu.be/4qVNaohzDWU" />
 
 ---
 

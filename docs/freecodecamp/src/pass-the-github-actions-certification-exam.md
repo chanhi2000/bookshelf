@@ -89,7 +89,7 @@ This free course covers all necessary content outlined by the official GitHub Ac
 
 Watch the full course on [<VPIcon icon="fa-brands fa-youtube"/>the freeCodeCamp.org YouTube channel](https://youtu.be/Tz7FsunBbfQ) (3-hour watch).
 
-<VidStack src="youtube/Tz7FsunBbfQ" />
+<YouTubeEmbed src="https://youtu.be/Tz7FsunBbfQ" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

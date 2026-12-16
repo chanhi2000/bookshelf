@@ -227,7 +227,7 @@ Finally, you can store the entry count. And by using the `popa` instruction, you
 
 Here is a video from my YouTube account where I implement and explain the above code:
 
-<VidStack src="youtube/WW3pduHMWkc" />
+<YouTubeEmbed src="https://youtu.be/WW3pduHMWkc" />
 
 ---
 

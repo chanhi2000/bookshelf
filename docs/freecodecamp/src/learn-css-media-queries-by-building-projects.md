@@ -54,7 +54,7 @@ Today we're going to learn how to use CSS Media Queries to build responsive webs
 
 You can watch this tutorial on YouTube as well if you like:
 
-<VidStack src="youtube/HY8q4TD3KGM" />
+<YouTubeEmbed src="https://youtu.be/HY8q4TD3KGM" />
 
 ---
 

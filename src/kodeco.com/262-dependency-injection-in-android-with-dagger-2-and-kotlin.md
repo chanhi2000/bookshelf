@@ -341,7 +341,7 @@ There’s much more to learn about in Dagger 2 and its usage, including:
 
 There are many great resources out there on the interwebs to dive into these topics and one I must suggest is a __talk by Jake Wharton at DevOxx__, where you can get some more information about the history of DI on Android, some theory and some nice examples. As you do, happy injecting!
 
-<VidStack src="youtube/plK0zyRLIP8"/>
+<YouTubeEmbed src="https://youtu.be/plK0zyRLIP8"/>
 
 If you have any questions or comments, please join the discussion below!
 

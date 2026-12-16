@@ -224,7 +224,7 @@ A lot has been written and said about `git`. Specifically, I found these referen
   logo="https://youtube.com/s/desktop/26a583e4/img/logos/favicon_144x144.png"
   preview="https://i.ytimg.com/vi/fWMKue-WBok/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLAJFjvSSg0N5cgiDN4FcpqAUzhBOw&days_since_epoch=20092"/>
 
-<VidStack src="youtube/MYP56QJpDr4" />
+<YouTubeEmbed src="https://youtu.be/MYP56QJpDr4" />
 
 <SiteInfo
   name="Git from the Bottom Up"

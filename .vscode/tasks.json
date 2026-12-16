@@ -222,9 +222,53 @@
         }
       }]
     }, {
+      "label": "build-shared (shared 빌드)",
+      "type": "shell",
+      "command": "pnpm run build:shared",
+      "isBackground": true,
+      "presentation": {
+        "echo": true,
+        "reveal": "always",
+        "focus": false,
+        "panel": "shared"
+      },
+      "problemMatcher": [{
+        "owner": "custom",
+        "pattern": {
+          "regexp": "."
+        },
+        "background": {
+          "activeOnStart": true,
+          // "beginsPattern": "Starting the development server...",
+          // "endsPattern": "Compiled successfully!"
+        }
+      }]
+    }, {
       "label": "build-shared-vuepress (shared-vuepress 빌드)",
       "type": "shell",
       "command": "pnpm run build:shared-vuepress",
+      "isBackground": true,
+      "presentation": {
+        "echo": true,
+        "reveal": "always",
+        "focus": false,
+        "panel": "shared"
+      },
+      "problemMatcher": [{
+        "owner": "custom",
+        "pattern": {
+          "regexp": "."
+        },
+        "background": {
+          "activeOnStart": true,
+          // "beginsPattern": "Starting the development server...",
+          // "endsPattern": "Compiled successfully!"
+        }
+      }]
+    },  {
+      "label": "build-freecodecamp (shared-vuepress 빌드)",
+      "type": "shell",
+      "command": "pnpm run build:freecodecamp",
       "isBackground": true,
       "presentation": {
         "echo": true,

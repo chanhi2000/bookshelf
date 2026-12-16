@@ -106,5 +106,5 @@ Finally, the course covers database design, including sharding, replication, ACI
 
 Hayk Simonyan's course is packed with detailed explanations and practical examples to help you master system design. Watch the full course on [<VPIcon icon="fa-brands fa-youtube"/>the freeCodeCamp.org YouTube channel](https://youtu.be/F2FmTdLtb_4) (1-hour watch).
 
-<VidStack src="youtube/F2FmTdLtb_4" />
+<YouTubeEmbed src="https://youtu.be/F2FmTdLtb_4" />
 

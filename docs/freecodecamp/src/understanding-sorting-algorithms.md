@@ -91,7 +91,7 @@ Here are the algorithms and topics covered in this course:
 
 Watch the course below or [<VPIcon icon="fa-brands fa-youtube"/>on the freeCodeCamp.org YouTube channel](https://youtu.be/l7-f9gS8VOs) (1-hour watch).
 
-<VidStack src="youtube/l7-f9gS8VOs" />
+<YouTubeEmbed src="https://youtu.be/l7-f9gS8VOs" />
 
 ::: details Full Transcript
 

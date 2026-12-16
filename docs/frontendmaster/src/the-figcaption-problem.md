@@ -200,7 +200,7 @@ figcaption {
 
 While I was wrapping my mind around all this, I [popped on a stream (<VPIcon icon="fa-brands fa-twitch"/>chriscoyier)](https://twitch.tv/chriscoyier) to do it. This isn’t like a straightforward tutorial, it’s the exploratory poking around and trying stuff that lead to my own better understanding (and the demos and this blog post).
 
-<VidStack src="youtube/Tsumy1v3zk4" />
+<YouTubeEmbed src="https://youtu.be/Tsumy1v3zk4" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

@@ -83,7 +83,7 @@ cover: https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/dde99ac0
 
 ```component VPCard
 {
-  "title": LLM > Article(s)",
+  "title": "LLM > Article(s)",
   "desc": "Article(s)",
   "link": "/ai/llm/articles/README.md",
   "logo": "/images/ico-wind.svg",
@@ -560,11 +560,11 @@ The experimental literature also contains findings of substantial, well-measured
 
 The clearest of these comes from a randomised controlled experiment involving ninety-five professional developers, all of whom were asked to build the same JavaScript HTTP server.
 
-Developers with access to GitHub Copilot completed the task in an average of one hour and eleven minutes, compared with two hours and forty-one minutes for the control group. This is an improvement in task completion speed of 55.8 percent, with a 95 percent confidence interval running from 21 percent to 89 percent. Completion rates also improved, with 78 percent of the treatment group finishing the task against 70 percent of the control group ([Microsoft](https://microsoft.com/en-us/research/publication/the-impact-of-ai-on-developer-productivity-evidence-from-github-copilot/)).
+Developers with access to GitHub Copilot completed the task in an average of one hour and eleven minutes, compared with two hours and forty-one minutes for the control group. This is an improvement in task completion speed of 55.8 percent, with a 95 percent confidence interval running from 21 percent to 89 percent. Completion rates also improved, with 78 percent of the treatment group finishing the task against 70 percent of the control group ([<VPIcon icon="fa-brands fa-microsoft"/>Microsoft](https://microsoft.com/en-us/research/publication/the-impact-of-ai-on-developer-productivity-evidence-from-github-copilot/)).
 
-::: *From Microsoft* (<VPIcon icon="fa-brands fa-microsoft"/><code>microsoft.com</code>)
+::: info *From Microsoft* (<VPIcon icon="fa-brands fa-microsoft"/><code>microsoft.com</code>)
 
-> In a randomised controlled experiment with 95 professional developers building the same JavaScript HTTP server, GitHub Copilot increased task completion speed by 55.8 percent, reducing average completion time from 2 hours 41 minutes to 1 hour 11 minutes, with completion rates of 78 percent versus 70 percent. ([Microsoft](https://microsoft.com/en-us/research/publication/the-impact-of-ai-on-developer-productivity-evidence-from-github-copilot/))
+> In a randomised controlled experiment with 95 professional developers building the same JavaScript HTTP server, GitHub Copilot increased task completion speed by 55.8 percent, reducing average completion time from 2 hours 41 minutes to 1 hour 11 minutes, with completion rates of 78 percent versus 70 percent. ([<VPIcon icon="fa-brands fa-microsoft"/>Microsoft](https://microsoft.com/en-us/research/publication/the-impact-of-ai-on-developer-productivity-evidence-from-github-copilot/))
 
 ```component VPCard
 {
@@ -889,6 +889,7 @@ Automated evaluation is already demonstrably cheaper than the human kind: in one
   "background": "rgba(40,38,35,0.2)"
 }
 ```
+
 :::
 
 Three things nonetheless stand between that result and the conclusion that verification capacity ceases to bind.
@@ -899,7 +900,7 @@ Google's DORA program measured the opposite. For every 25% increase in AI adopti
 
 That combination is the whole argument of this report compressed into a single finding. The individual experience improves. The organisation's ability to ship reliably degrades. Whatever verification the adopting organisations were performing, machine-assisted or otherwise, it wasn't keeping pace.
 
-::: *From Dora* (<VPIcon icon="fas fa-globe"/><code>dora.dev</code>)
+::: info *From Dora* (<VPIcon icon="fas fa-globe"/><code>dora.dev</code>)
 
 > For every 25 percent increase in AI adoption, DORA found an estimated 2.1 percent increase in individual productivity and 2.6 percent increase in job satisfaction, alongside an estimated 1.5 percent decrease in delivery throughput and a 7.2 percent decrease in delivery stability.
 
@@ -980,7 +981,7 @@ The foundational study prompted a code-generation model across 89 scenarios draw
 
 The result should be read carefully rather than sensationally: the scenarios were deliberately selected to be security-relevant, so the figure isn't a claim about the vulnerability rate of generated code in general. What it establishes is that when a model is asked to write code in a context where a security-critical decision is required, it makes the wrong decision at a rate that would be unacceptable from a human engineer, and it does so while producing output that looks entirely ordinary.
 
-::: "Asleep at the Keyboard? Assessing the Security of GitHub Copilot’s Code Contributions" *From arXiv* (<VPIcon icon="iconfont icon-arxiv"/><code>arxiv.org</code>)
+::: info "Asleep at the Keyboard? Assessing the Security of GitHub Copilot’s Code Contributions" *From arXiv* (<VPIcon icon="iconfont icon-arxiv"/><code>arxiv.org</code>)
 
 > Across 89 security-relevant scenarios drawn from the MITRE top-25 weakness list, generating 1,689 programs, approximately 40 percent contained vulnerabilities.
 
@@ -1171,7 +1172,7 @@ The results were unfavourable to the assisted group across every dimension the s
 
 On the subsequent knowledge assessment, AI-assisted participants scored approximately 50 percent against approximately 67 percent for those who had worked without assistance. The small time advantage observed among some assisted participants wasn't statistically significant, which means the trade the assisted group made wasn't a favourable one on any measure available to the researchers: they didn't clearly finish faster, and they clearly understood less.
 
-::: info "How AI Impacts Skill Formation" *From arXiv* (<VPIcon icon="iconfont icon-arxiv"/><code>arxiv.org</codde>)
+::: info "How AI Impacts Skill Formation" *From arXiv* (<VPIcon icon="iconfont icon-arxiv"/><code>arxiv.org</code>)
 
 > Developers learning an unfamiliar programming library with AI assistance scored approximately 50 percent on a subsequent knowledge assessment, compared with approximately 67 percent among those who worked without AI; the time advantage was not statistically significant.
 

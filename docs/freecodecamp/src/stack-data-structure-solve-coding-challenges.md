@@ -112,7 +112,7 @@ The course is divided into three main sections, each full of coding interview pr
 
 Watch the full course below or on [<VPIcon icon="fa-brands fa-youtube"/>the freeCodeCamp.org YouTube channel](https://youtu.be/O1KeXo8lE8A) (2-hour watch).
 
-<VidStack src="youtube/O1KeXo8lE8A" />
+<YouTubeEmbed src="https://youtu.be/O1KeXo8lE8A" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

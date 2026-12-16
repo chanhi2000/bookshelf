@@ -191,7 +191,7 @@ By embracing messaging patterns with MassTransit, you're building on a much stur
 
 The [<VPIcon icon="fa-brands fa-youtube"/>request-response pattern](https://youtu.be/NjsoykEOkrk) is a powerful tool in your messaging arsenal. MassTransit makes it remarkably easy to implement, ensuring that requests and responses are delivered reliably.
 
-<VidStack src="youtube/NjsoykEOkrk" />
+<YouTubeEmbed src="https://youtu.be/NjsoykEOkrk" />
 
 We can use request-response to implement communication between modules in a [**modular monolith**](/milanjovanovic.tech/modular-monolith-architecture/README.md). However, don't take this to the extreme, or your system might suffer from increased latency.
 

@@ -66,7 +66,7 @@ This course is a deep dive into the modern Kubernetes ecosystem. You will implem
 
 Watch the full course on [<VPIcon icon="fa-brands fa-youtube"/>the freeCodeCamp.org YouTube channel](https://youtu.be/_4uQI4ihGVU) (6-hour watch).
 
-<VidStack src="youtube/_4uQI4ihGVU" />
+<YouTubeEmbed src="https://youtu.be/_4uQI4ihGVU" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

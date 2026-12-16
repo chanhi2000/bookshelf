@@ -195,7 +195,7 @@ From the same nice website as above, look at these slightly more complex transit
 
 One look at [<VPIcon icon="fa-brands fa-youtube"/>a GSAP showreel](https://youtu.be/ic-bHSoIUaA&list=PLLLrVKlAVicLCG0u8WkwLueVU40z0U456&index=2) and you gotta wonder: *how much of this is done in a design tool vs how much of this is just people who know how code works just getting into the browser and just working there?*
 
-<VidStack src="youtube/ic-bHSoIUaA" />
+<YouTubeEmbed src="https://youtu.be/ic-bHSoIUaA" />
 
 Animation isn’t an isolated concept here either, it can be linked to scrolling and state, for instance.
 

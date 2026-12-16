@@ -173,8 +173,8 @@ Want to dive deeper into modular monoliths? Check out these resources:
 - [<VPIcon icon="fa-brands fa-youtube"/>Getting Started with Modular Monoliths in .NET](https://youtu.be/5dilYMii9T4)
 - [Modular Monolith Architecture course](/milanjovanovic.tech/modular-monolith-architecture/README.md)
 
-<VidStack src="youtube/Xo3rsiZYsJQ" />
-<VidStack src="youtube/z3piPJ7x4WU" />
-<VidStack src="youtube/5dilYMii9T4" />
+<YouTubeEmbed src="https://youtu.be/Xo3rsiZYsJQ" />
+<YouTubeEmbed src="https://youtu.be/z3piPJ7x4WU" />
+<YouTubeEmbed src="https://youtu.be/5dilYMii9T4" />
 
 That's all for today. Stay awesome, and I'll see you next week.

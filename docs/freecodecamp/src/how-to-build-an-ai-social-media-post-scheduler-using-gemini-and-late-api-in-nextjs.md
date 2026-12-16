@@ -717,7 +717,7 @@ useEffect(() => {
 
 The source code for this tutorial is available on [GitHub (<VPIcon icon="iconfont icon-github"/>`dha-stix/ai-post-scheduler`)](https://github.com/dha-stix/ai-post-scheduler).
 
-<VidStack src="youtube/pW2GU3r8bTs" />
+<YouTubeEmbed src="https://youtu.be/pW2GU3r8bTs" />
 
 ---
 

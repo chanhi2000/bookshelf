@@ -322,7 +322,7 @@ This ensures there is team cohesion and transparency.
 
 [<VPIcon icon="fa-brands fa-youtube"/>Here is a video example of a standup](https://youtu.be/q_R9wQY4G5I?si=W1AcvcLXB-mnUM1f).
 
-<VidStack src="youtube/q_R9wQY4G5I" />
+<YouTubeEmbed src="https://youtu.be/q_R9wQY4G5I" />
 
 ---
 
@@ -370,7 +370,7 @@ This ensures that everyone - devs, testers, and product owners - shares the same
 
 [<VPIcon icon="fa-brands fa-youtube"/>Here is a great video example](https://youtu.be/7hoGqhb6qAs) thats outlines how to draft effective and powerful user stories.
 
-<VidStack src="youtube/7hoGqhb6qAs" />
+<YouTubeEmbed src="https://youtu.be/7hoGqhb6qAs" />
 
 ---
 
@@ -396,7 +396,7 @@ Everyone should know what done is in a team. Either its Done as per DoD standard
 
 [<VPIcon icon="fa-brands fa-youtube"/>Here is a beautiful video](https://youtu.be/pYOJyQoBT3U?si=nVygkQQx79NaAOo4) highlighting the impotence of DoD.
 
-<VidStack src="youtube/pYOJyQoBT3U" />
+<YouTubeEmbed src="https://youtu.be/pYOJyQoBT3U" />
 
 ---
 
@@ -422,7 +422,7 @@ Over time, retros become the heartbeat of team evolution.
 
 [<VPIcon icon="fa-brands fa-youtube"/>Here is a video](https://youtu.be/5eu1HotNmWs?si=1DZaSmztB6rHyawj) highlighting the importance of a Retro and Sprint Review.
 
-<VidStack src="youtube/5eu1HotNmWs" />
+<YouTubeEmbed src="https://youtu.be/5eu1HotNmWs" />
 
 ### 🧠 Why Retrospection Matters More Than You Think
 

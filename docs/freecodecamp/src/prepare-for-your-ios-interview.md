@@ -74,7 +74,7 @@ Beyond the fundamentals, the course explores more advanced topics such as Protoc
 
 By the end of the video, you’ll also get a summary and feedback section that ties all the concepts together, helping reinforce what you've learned. Watch the full course on [<VPIcon icon="fa-brands fa-youtube"/>the freeCodeCamp.org YouTube channel](https://youtu.be/SLIlyAy-aZs) (1-hour watch).
 
-<VidStack src="youtube/SLIlyAy-aZs" />
+<YouTubeEmbed src="https://youtu.be/SLIlyAy-aZs" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

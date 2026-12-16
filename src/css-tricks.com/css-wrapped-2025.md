@@ -52,7 +52,7 @@ cover: https://i0.wp.com/css-tricks.com/wp-content/uploads/2025/12/chrome-wrappe
 
 The Chrome Dev Team recaps the new CSS features that shipped in Google Chrome this past year in one amazingly designed webpage. They cover new functionality for creating more [<VPIcon icon="fa-brands fa-chrome"/>customizable components](https://chrome.dev/css-wrapped-2025/#customizable-components), [<VPIcon icon="fa-brands fa-chrome"/>next-gen interactions](https://chrome.dev/css-wrapped-2025/#next-gen-interactions), and [<VPIcon icon="fa-brands fa-chrome"/>optimizing ergonomics](https://chrome.dev/css-wrapped-2025/#optimized-ergonomics).
 
-<VidStack src="youtube/rnT1XBZWHMk" />
+<YouTubeEmbed src="https://youtu.be/rnT1XBZWHMk" />
 
 We’ve been tracking many of these features as well:
 

@@ -150,7 +150,7 @@ What you'll learn:
 
 Watch the full course on [<VPIcon icon="fa-brands fa-youtube"/>the freeCodeCamp.org YouTube channel](https://youtu.be/B0TJC4lmzEM) (1-hour watch).
 
-<VidStack src="youtube/B0TJC4lmzEM" />
+<YouTubeEmbed src="https://youtu.be/B0TJC4lmzEM" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

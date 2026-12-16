@@ -107,7 +107,7 @@ And for people looking to bridge the gap between AI and development, the course 
 
 Watch the full course on [<VPIcon icon="fa-brands fa-youtube"/>the freeCodeCamp.org YouTube channel](https://youtu.be/-leIp449qXA) (4-hour watch).
 
-<VidStack src="youtube/-leIp449qXA" />
+<YouTubeEmbed src="https://youtu.be/-leIp449qXA" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

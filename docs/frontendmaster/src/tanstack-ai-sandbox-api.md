@@ -2,7 +2,6 @@
 lang: en-US
 title: "TanStack AI’s Sandbox API"
 description: "Article(s) > TanStack AI’s Sandbox API"
-icon: fa-brands fa-css3-alt
 icon: iconfont icon-tanstack
 category:
   - Node.js
@@ -98,7 +97,7 @@ This post is about doing actual agentic work through TanStack AI, via their Sand
   "title": "Getting Started with TanStack AI: Setup and Basics",
   "desc": "Discover TanStack AI, an innovative ecosystem for integrating AI in apps, covering setup, AI requests, streaming, and persistence.",
   "link": "/blog.master.dev/unlocking-ai-in-your-apps-with-tanstack-ai.md",
-  "logo": "https://master.dev/favicon.ico",
+  "logo": "https://blog.master.dev/favicon.ico",
   "background": "rgba(188,75,52,0.2)"
 }
 ```
@@ -108,7 +107,7 @@ This post is about doing actual agentic work through TanStack AI, via their Sand
   "title": "Exploring Structured Output in TanStack AI: Streaming Guide",
   "desc": "Discover structured output and streaming with TanStack AI. Learn to enhance AI responses for workout generation in this insightful guide.",
   "link": "/blog.master.dev/structured-output-with-tanstack-ai.md",
-  "logo": "https://master.dev/favicon.ico",
+  "logo": "https://blog.master.dev/favicon.ico",
   "background": "rgba(188,75,52,0.2)"
 }
 ```
@@ -395,7 +394,7 @@ TanStack AI’s Sandbox API is a joy to use. It makes remote AI request executio
   "title": "Getting Started with TanStack AI: Setup and Basics",
   "desc": "Discover TanStack AI, an innovative ecosystem for integrating AI in apps, covering setup, AI requests, streaming, and persistence.",
   "link": "/blog.master.dev/unlocking-ai-in-your-apps-with-tanstack-ai.md",
-  "logo": "https://master.dev/favicon.ico",
+  "logo": "https://blog.master.dev/favicon.ico",
   "background": "rgba(188,75,52,0.2)"
 }
 ```
@@ -405,7 +404,7 @@ TanStack AI’s Sandbox API is a joy to use. It makes remote AI request executio
   "title": "Exploring Structured Output in TanStack AI: Streaming Guide",
   "desc": "Discover structured output and streaming with TanStack AI. Learn to enhance AI responses for workout generation in this insightful guide.",
   "link": "/blog.master.dev/structured-output-with-tanstack-ai.md",
-  "logo": "https://master.dev/favicon.ico",
+  "logo": "https://blog.master.dev/favicon.ico",
   "background": "rgba(188,75,52,0.2)"
 }
 ```

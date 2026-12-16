@@ -452,7 +452,7 @@ Finally, we call the `streamText` function, which streams the response instead o
 
 Here's a quick demo of the agent in action:
 
-<VidStack src="youtube/emXE8q1Irao" />
+<YouTubeEmbed src="https://youtu.be/emXE8q1Irao" />
 
 :::
 

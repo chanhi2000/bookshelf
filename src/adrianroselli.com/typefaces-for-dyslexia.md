@@ -371,7 +371,7 @@ I appreciate the article points out that studies relying on comparisons to Arial
 
 It also links to:
 
-<VidStack src="youtube/h8IOqUl1zII" />
+<YouTubeEmbed src="https://youtu.be/h8IOqUl1zII" />
 
 - [Dyslexie font does not benefit reading in children with or without dyslexia](https://pmc.ncbi.nlm.nih.gov/articles/PMC5934461/) from 2017.
 - [The effect of a specialized dyslexia font, OpenDyslexic, on reading rate and accuracy](https://link.springer.com/content/pdf/10.1007/s11881-016-0127-1.pdf) from 2016.

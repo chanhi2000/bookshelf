@@ -90,7 +90,7 @@ Here are the key concepts you will learn:
 
 Check out the full crash course on the [<VPIcon icon="fa-brands fa-youtube"/>freeCodeCamp.org YouTube channel](https://youtu.be/JGly6PSK5iw) to set up your environment and make your first API call (10-minutes).
 
-<VidStack src="youtube/JGly6PSK5iw" />
+<YouTubeEmbed src="https://youtu.be/JGly6PSK5iw" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard
