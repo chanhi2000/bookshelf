@@ -63,7 +63,7 @@ This tutorial covers Dart fundamentals, Flutter basics, and some data storage op
 
 Each playback shows how I built a program step-by-step. They include a built-in AI tutor if you have any questions that I didn't cover. For a quick demo of how code playbacks work, [<VPIcon icon="fa-brands fa-youtube"/>watch this short video](https://youtu.be/uYbHqCNjVDM):
 
-<VidStack src="youtube/uYbHqCNjVDM" />
+<YouTubeEmbed src="https://youtu.be/uYbHqCNjVDM" />
 
 ::: info You can access the free tutorial here
 

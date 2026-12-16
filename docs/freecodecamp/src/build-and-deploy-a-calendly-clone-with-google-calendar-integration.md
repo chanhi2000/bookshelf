@@ -138,7 +138,7 @@ Here’s a quick look at what’s covered:
 
 If you’re serious about full-stack development, this is the kind of project that can make a big difference in your skillset and your portfolio. You can watch the full course now for free on the [<VPIcon icon="fa-brands fa-youtube"/>freeCodeCamp.org YouTube channel](https://youtu.be/cCuvlQvU1eg) (4-hour watch).
 
-<VidStack src="youtube/cCuvlQvU1eg" />
+<YouTubeEmbed src="https://youtu.be/cCuvlQvU1eg" />
 
 :::
 

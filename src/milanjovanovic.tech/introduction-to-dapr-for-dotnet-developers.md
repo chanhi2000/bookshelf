@@ -51,7 +51,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_131.png
   name="Introduction to Dapr for .NET Developers"
   desc="Explore how Dapr helps .NET developers build better microservices with standardized building blocks, practical code examples, and seamless integration with .NET Aspire to simplify your distributed systems journey."
   url="https://milanjovanovic.tech/blog/introduction-to-dapr-for-dotnet-developers"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_131.png"/>
 
 Building distributed systems has never been more important—or more challenging. As .NET developers, we're constantly juggling [**service discovery**](/milanjovanovic.tech/service-discovery-in-microservices-with-net-and-consul.md), state management, [**messaging**](/milanjovanovic.tech/simple-messaging-in-dotnet-with-redis-pubsub.md), [**resilience patterns**](/milanjovanovic.tech/building-resilient-cloud-applications-with-dotnet.md), and various infrastructure SDKs. Our business logic gets buried under mountains of plumbing code, and we become tightly coupled to specific technologies.
@@ -424,7 +424,7 @@ Ready to dive deeper? Check out [<VPIcon icon="fas fa-globe"/>Dapr University](h
   "title": "Introduction to Dapr for .NET Developers",
   "desc": "Explore how Dapr helps .NET developers build better microservices with standardized building blocks, practical code examples, and seamless integration with .NET Aspire to simplify your distributed systems journey.",
   "link": "https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/introduction-to-dapr-for-dotnet-developers.html",
-  "logo": "https://milanjovanovic.tech/profile_favicon.png",
+  "logo": "/assets/image/milanjovanovic.tech/favicon.png",
   "background": "rgba(79,70,229,0.2)"
 }
 ```

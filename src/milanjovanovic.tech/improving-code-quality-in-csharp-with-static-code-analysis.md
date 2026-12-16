@@ -59,7 +59,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_101.png
   name="Improving Code Quality in C# With Static Code Analysis"
   desc="Static code analysis helps you build secure, maintainable, and high-quality C# code. In this week's newsletter, we'll explore how to integrate it into your .NET projects."
   url="https://milanjovanovic.tech/blog/improving-code-quality-in-csharp-with-static-code-analysis/"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_101.png"/>
 
 Writing good code is important for any software project. It's also something I deeply care about. However, it can be hard to spot problems by just reading through everything.

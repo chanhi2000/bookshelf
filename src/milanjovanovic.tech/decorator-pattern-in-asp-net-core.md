@@ -49,7 +49,7 @@ cover: https://www.milanjovanovic.tech/blog-covers/mnw_006.png
   name="Decorator Pattern In ASP.NET Core"
   desc="Let's imagine we have an existing Repository implementation, and we want to introduce caching to reduce the load on the database. How can we achieve this without changing anything about the Repository implementation? Decorator pattern is a structural design pattern that allows you to introduce new behavior to an existing class, without modifying the original class in any way. I'll show you how you can implement this with the ASP.NET Core DI container."
   url="https://milanjovanovic.tech/blog/decorator-pattern-in-asp-net-core/"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://www.milanjovanovic.tech/blog-covers/mnw_006.png"/>
 
 Let's imagine we have an existing `Repository` implementation, and we want to introduce caching to reduce the load on the database.

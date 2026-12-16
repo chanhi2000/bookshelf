@@ -113,7 +113,7 @@ Using the prompts I share in this guide, it took me around 10 minutes to see a w
 To understand and follow along with this tutorial, you'll need:
 
 - [<VPIcon icon="fas fa-globe"/>Serverpod App Studio](https://serverpod.dev/appstudio) for macOS or Windows
-- Any agentic AI code editor of your choice, like [<VPIcon icon="iconfont icon-antigravity"/>Google Antigravity](https://antigravity.google/), [<VPIcon icon="fa-brands fa-claude"/>Claude Code](https://claude.com/product/claude-code), or [<VPIcon icon="fas fa-globe"/>Cursor](https://cursor.com/)
+- Any agentic AI code editor of your choice, like [<VPIcon icon="iconfont icon-antigravity"/>Google Antigravity](https://antigravity.google/), [<VPIcon icon="iconfont icon-claude"/>Claude Code](https://claude.com/product/claude-code), or [<VPIcon icon="fas fa-globe"/>Cursor](https://cursor.com/)
 - A Gemini API key from [<VPIcon icon="fa-brands fa-google"/>Google AI Studio](https://aistudio.google.com/)
 - Optional: A [<VPIcon icon="fas fa-globe"/>Serverpod Cloud](https://serverpod.dev/cloud) account for deploying the finished full-stack app to the web
 

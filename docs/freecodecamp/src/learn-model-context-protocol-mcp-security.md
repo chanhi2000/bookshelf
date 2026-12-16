@@ -91,7 +91,7 @@ In this course, you will learn:
 
 Watch the full course on [<VPIcon icon="fa-brands fa-youtube"/>the freeCodeCamp.org YouTube channel](https://youtu.be/gYXLRMycVMk) (2-hour watch).
 
-<VidStack src="youtube/gYXLRMycVMk" />
+<YouTubeEmbed src="https://youtu.be/gYXLRMycVMk" />
 
 ::: info
 

@@ -49,7 +49,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_137.png
   name="What is Vector Search? A Concise Guide"
   desc="Vector search finds information based on meaning rather than exact keywords, delivering more intuitive results by converting content into numerical vectors that capture semantic relationships."
   url="https://milanjovanovic.tech/blog/what-is-vector-search-a-concise-guide"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_137.png"/>
 
 **Vector search** is changing how we find information. Unlike old search methods that look for exact words, vector search finds content based on meaning. This makes search results more helpful and human-like.
@@ -150,7 +150,7 @@ In a future newsletter, we'll dive into the practical side of vector search. You
   "title": "What is Vector Search? A Concise Guide",
   "desc": "Vector search finds information based on meaning rather than exact keywords, delivering more intuitive results by converting content into numerical vectors that capture semantic relationships.",
   "link": "https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/what-is-vector-search-a-concise-guide.html",
-  "logo": "https://milanjovanovic.tech/profile_favicon.png",
+  "logo": "/assets/image/milanjovanovic.tech/favicon.png",
   "background": "rgba(79,70,229,0.2)"
 }
 ```

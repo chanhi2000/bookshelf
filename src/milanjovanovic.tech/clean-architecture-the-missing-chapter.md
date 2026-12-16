@@ -63,7 +63,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_114.png
   name="Clean Architecture: The Missing Chapter"
   desc="Clean Architecture's famous diagram is often misinterpreted as a project structure, leading developers to create artificial technical layers that scatter business logic across their codebase. Learn what the diagram really means and how to properly organize your code around business capabilities using components and clear boundaries."
   url="https://milanjovanovic.tech/blog/clean-architecture-the-missing-chapter"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_114.png"/>
 
 I see the same mistake happen over and over again.
@@ -477,7 +477,7 @@ That's all for today. Stay awesome, and I'll see you next week.
   "title": "Clean Architecture: The Missing Chapter",
   "desc": "Clean Architecture's famous diagram is often misinterpreted as a project structure, leading developers to create artificial technical layers that scatter business logic across their codebase. Learn what the diagram really means and how to properly organize your code around business capabilities using components and clear boundaries.",
   "link": "https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/clean-architecture-the-missing-chapter.html",
-  "logo": "https://milanjovanovic.tech/profile_favicon.png",
+  "logo": "/assets/image/milanjovanovic.tech/favicon.png",
   "background": "rgba(79,70,229,0.2)"
 }
 ```

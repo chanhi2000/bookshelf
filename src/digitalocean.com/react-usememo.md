@@ -51,7 +51,7 @@ cover: https://digitalocean.com/_next/static/media/intro-to-cloud.d49bc5f7.jpeg
   name="Understanding the React useMemo Hook"
   desc="This article will explore how re-rendering works in React, why that is an important consideration for React applications, and how the useMemo hook can leve… "
   url="https://digitalocean.com/community/tutorials/react-usememo"
-  logo="https://digitalocean.com/_next/static/media/favicon.594d6067.ico"
+  logo="https://digitalocean.com/_do-www-marketing/9de6d707/_next/static/media/favicon.91372345.svg"
   preview="https://digitalocean.com/_next/static/media/intro-to-cloud.d49bc5f7.jpeg"/>
 
 ## Introduction
@@ -163,7 +163,7 @@ To learn more about React’s best practices, follow the full [How To Code in Re
   "title": "Understanding the React useMemo Hook",
   "desc": "This article will explore how re-rendering works in React, why that is an important consideration for React applications, and how the useMemo hook can leve… ",
   "link": "https://chanhi2000.github.io/bookshelf/digitalocean.com/react-usememo.html",
-  "logo": "https://digitalocean.com/_next/static/media/favicon.594d6067.ico",
+  "logo": "https://digitalocean.com/_do-www-marketing/9de6d707/_next/static/media/favicon.91372345.svg",
   "background": "rgba(44,103,246,0.2)"
 }
 ```

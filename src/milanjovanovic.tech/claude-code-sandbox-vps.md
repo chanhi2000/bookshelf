@@ -2,7 +2,7 @@
 lang: en-US
 title: "I Gave Claude Code Its Own VPS and Locked It in a Sandbox"
 description: "Article(s) > I Gave Claude Code Its Own VPS and Locked It in a Sandbox"
-icon: fa-brands fa-claude
+icon: iconfont icon-claude
 category:
   - Node.js
   - DevOps
@@ -81,10 +81,10 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_222.png
   name="I Gave Claude Code Its Own VPS and Locked It in a Sandbox"
   desc="Claude Code can work unattended on a VPS if it runs in a sandbox. I set it up in a Docker dev container on an Ubuntu VPS, with a firewall that only allows the…"
   url="https://milanjovanovic.tech/blog/claude-code-sandbox-vps"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_222.png"/>
 
-You can run [<VPIcon icon="fa-brands fa-claude"/>Claude Code](https://code.claude.com/docs/en/overview) unattended on a VPS by putting it in a Docker **dev container** with a default-deny firewall, where it works without permission prompts. It only sees the repo you mount into it, and its web traffic only reaches the hosts you allow. **Remote Control** lets you send it tasks from your phone.
+You can run [<VPIcon icon="iconfont icon-claude"/>Claude Code](https://code.claude.com/docs/en/overview) unattended on a VPS by putting it in a Docker **dev container** with a default-deny firewall, where it works without permission prompts. It only sees the repo you mount into it, and its web traffic only reaches the hosts you allow. **Remote Control** lets you send it tasks from your phone.
 
 Where do you run Claude Code today? For most of us, it's the laptop that also holds our SSH keys, cloud credentials, and every repo we can push to. I think that's the wrong place for an agent, especially on commercial work. When I let [**nine AI agents rebuild a .NET app**](/milanjovanovic.tech/ai-agents-rebuild-dotnet-app.md) on my machine, one of them ran a bad git command in my main checkout and deleted an untracked file.
 
@@ -108,7 +108,7 @@ If you'd rather watch, I walk through the setup in [<VPIcon icon="fa-brands fa-y
 
 You need an Ubuntu VPS and a non-root user that logs in with an SSH key. I use Hetzner with Ubuntu 24.04, and my [**Ubuntu hardening guide**](/milanjovanovic.tech/ubuntu-server-hardening.md) covers the user setup.
 
-Claude Code's [<VPIcon icon="fa-brands fa-claude"/>system requirements](https://code.claude.com/docs/en/setup#system-requirements) ask for at least 4 GB of RAM, but that's for Claude Code alone. The app it builds runs on the same server, and `dotnet build`, the tests, and a database all compete for memory and CPU, so give it more if you can.
+Claude Code's [<VPIcon icon="iconfont icon-claude"/>system requirements](https://code.claude.com/docs/en/setup#system-requirements) ask for at least 4 GB of RAM, but that's for Claude Code alone. The app it builds runs on the same server, and `dotnet build`, the tests, and a database all compete for memory and CPU, so give it more if you can.
 
 Install Docker with [<VPIcon icon="fa-brands fa-docker"/>Docker's apt steps](https://docs.docker.com/engine/install/ubuntu/). Then add your user to the `docker` group and install the [**Dev Containers CLI**](/milanjovanovic.tech/claude-code-devcontainer-cli.md), which runs dev containers without VS Code:
 
@@ -188,7 +188,7 @@ Claude saves [**the login**](/milanjovanovic.tech/claude-code-devcontainer-login
 
 [**Remote Control**](/milanjovanovic.tech/claude-code-remote-control-vps.md) connects a Claude Code session on your server to the Claude app on your phone. It needs the subscription login from Step 3, not an API key.
 
-Someone told me this gets your account banned. I found no rule against it, and the [<VPIcon icon="fa-brands fa-claude"/>Remote Control docs](https://code.claude.com/docs/en/remote-control) cover exactly this setup. Use the [<VPIcon icon="fa-brands fa-claude"/>unmodified Claude Code](https://code.claude.com/docs/en/legal-and-compliance) with your own account.
+Someone told me this gets your account banned. I found no rule against it, and the [<VPIcon icon="iconfont icon-claude"/>Remote Control docs](https://code.claude.com/docs/en/remote-control) cover exactly this setup. Use the [<VPIcon icon="iconfont icon-claude"/>unmodified Claude Code](https://code.claude.com/docs/en/legal-and-compliance) with your own account.
 
 Start the session inside [**tmux**](/milanjovanovic.tech/claude-code-tmux.md), so it keeps running after you close SSH:
 
@@ -239,7 +239,7 @@ Claude Code has two web tools, and the firewall treats them differently:
 
 ![WebSearch goes through the Anthropic API. WebFetch connects from the container and only reaches allowlisted hosts.](https://milanjovanovic.tech/blogs/mnw_222/web_access.png)
 
-**WebSearch** runs on [<VPIcon icon="fa-brands fa-claude"/>Anthropic's search backend](https://code.claude.com/docs/en/tools-reference#websearch-tool-behavior) and returns titles and URLs. The container only talks to the Anthropic API, so search works behind this firewall as it is.
+**WebSearch** runs on [<VPIcon icon="iconfont icon-claude"/>Anthropic's search backend](https://code.claude.com/docs/en/tools-reference#websearch-tool-behavior) and returns titles and URLs. The container only talks to the Anthropic API, so search works behind this firewall as it is.
 
 **WebFetch** reads the page itself, and that request goes out from the container. The firewall rejects it for any host that isn't on the list.
 
@@ -261,7 +261,7 @@ The script looks each name up again every 10 seconds, because sites behind a CDN
 devcontainer up --workspace-folder . --remove-existing-container
 ```
 
-Opening the whole web would save you that step, but I keep the list short. With bypass permissions on, nothing asks before a request goes out. Data from the container can reach any host on the list, and this firewall also leaves SSH and DNS open. Anthropic recommends this mode only in [<VPIcon icon="fa-brands fa-claude"/>isolated environments without internet access](https://code.claude.com/docs/en/permission-modes#skip-all-checks-with-bypasspermissions-mode), so I only point it at repos I trust.
+Opening the whole web would save you that step, but I keep the list short. With bypass permissions on, nothing asks before a request goes out. Data from the container can reach any host on the list, and this firewall also leaves SSH and DNS open. Anthropic recommends this mode only in [<VPIcon icon="iconfont icon-claude"/>isolated environments without internet access](https://code.claude.com/docs/en/permission-modes#skip-all-checks-with-bypasspermissions-mode), so I only point it at repos I trust.
 
 ---
 
@@ -307,7 +307,7 @@ I found no rule against it. Anthropic's legal page doesn't prevent you from sign
   "title": "I Gave Claude Code Its Own VPS and Locked It in a Sandbox",
   "desc": "Claude Code can work unattended on a VPS if it runs in a sandbox. I set it up in a Docker dev container on an Ubuntu VPS, with a firewall that only allows the…",
   "link": "https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/claude-code-sandbox-vps.html",
-  "logo": "https://milanjovanovic.tech/profile_favicon.png",
+  "logo": "/assets/image/milanjovanovic.tech/favicon.png",
   "background": "rgba(79,70,229,0.2)"
 }
 ```

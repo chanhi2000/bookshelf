@@ -130,7 +130,7 @@ Here are the sections in the course:
 
 Watch the full course on [<VPIcon icon="fa-brands fa-youtube"/>the freeCodeCamp.org YouTube channel](https://youtu.be/lEcULR30-GM) (4-hour watch).
 
-<VidStack src="youtube/lEcULR30-GM" />
+<YouTubeEmbed src="https://youtu.be/lEcULR30-GM" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

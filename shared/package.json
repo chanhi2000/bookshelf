@@ -1,5 +1,6 @@
 {
   "name": "@bookshelf/shared",
+  "version": "0.3.0",
   "private": true,
   "description": "Components used all around this project",
   "license": "MIT",
@@ -8,8 +9,31 @@
     "email": "chanhi2000@gmail.com",
     "url": "https://chanhi2000.github.io"
   },
-  "main": "src/index.ts",
+  "repository": "https://github.com/chanhi2000/bookshelf",
+  "type": "module",
+  "main": "./lib/index.js",
+  "types": "./lib/index.d.ts",
+  "files": ["lib"],
+  "exports": {
+    ".": {
+      "types": "./lib/index.d.ts",
+      "default": "./lib/index.js"
+    },
+    "./*": {
+      "types": "./lib/*",
+      "default": "./lib/*"
+    },
+    "./package.json": "./package.json"
+  },
+  "typings": "./lib/index.d.ts",
+  "scripts": {
+    "build": "pnpm build:ts",
+    "build:ts": "tsc -p tsconfig.release.json"
+  },
+  "devDependencies": {
+    "@types/node": "catalog:"
+  },
   "peerDependencies": {
-    "vue": "^3.0.0"
+    "typescript": "catalog:"
   }
 }

@@ -2,14 +2,18 @@
 lang: en-US
 title: "What a Machine Learning Model is and How to Make One"
 description: "Article(s) > What a Machine Learning Model is and How to Make One"
-icon: 
+icon: fas fa-language
 category:
-  - 
+  - Python
+  - AI
+  - LLM
   - Article(s)
 tag:
   - blog
   - freecodecamp.org
-  - 
+  - py
+  - python
+  - ai
 head:
   - - meta:
     - property: og:title
@@ -18,7 +22,7 @@ head:
       content: "What a Machine Learning Model is and How to Make One"
     - property: og:url
       content: https://chanhi2000.github.io/bookshelf/freecodecamp.org/what-a-machine-learning-model-is-and-how-to-make-one.html
-prev: /articles/README.md
+prev: /ai/llm/articles/README.md
 date: 2026-09-10
 isOriginal: false
 author:
@@ -31,9 +35,19 @@ cover: https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/0b0f8408
 
 ```component VPCard
 {
-  "title": " > Article(s)",
+  "title": "Python > Article(s)",
   "desc": "Article(s)",
-  "link": "/articles/README.md",
+  "link": "/programming/py/articles/README.md",
+  "logo": "/images/ico-wind.svg",
+  "background": "rgba(10,10,10,0.2)"
+}
+```
+
+```component VPCard
+{
+  "title": "LLM > Article(s)",
+  "desc": "Article(s)",
+  "link": "/ai/llm/articles/README.md",
   "logo": "/images/ico-wind.svg",
   "background": "rgba(10,10,10,0.2)"
 }
@@ -56,9 +70,7 @@ But at its core, machine learning is about getting a computer to learn patterns 
 
 In this tutorial, we're going to build a real machine learning model in Python. We'll start with a tiny dataset, train a model to predict whether a student might pass an exam based on the number of hours they studied, and then use the trained model to make predictions about new students.
 
----
-
-## Prerequisites
+::: note Prerequisites
 
 You don't need any previous machine learning experience to follow this tutorial. We'll introduce each machine learning concept as we go.
 
@@ -70,7 +82,6 @@ But having a basic understanding of Python will make the tutorial easier to foll
 - Calling functions
 - Reading and running a Python program
 - Using a terminal or command prompt to run commands
-    
 
 You should also have:
 
@@ -78,9 +89,10 @@ You should also have:
 - A text editor or code editor, such as VS Code
 - A terminal or command prompt
 - An internet connection to install the required Python library
-    
 
 You **do not** need prior knowledge of machine learning, scikit-learn, statistics, or advanced mathematics. I'll explain the machine learning concepts and code step by step.
+
+:::
 
 ---
 
@@ -138,7 +150,6 @@ You **do not** need prior knowledge of machine learning, scikit-learn, statistic
 - [What Should You Learn After This?](#heading-what-should-you-learn-after-this)
 - [The Mental Model to Keep](#heading-the-mental-model-to-keep)
 - [Final Thoughts](#heading-final-thoughts)
-    
 
 The goal isn't just to get the code working. We're going to understand what each important line does, why we need it, and what's actually happening behind the scenes.
 
@@ -366,7 +377,6 @@ We're going to create a Python program that:
 6. Tests how well it performs.
 7. Gives the model new information.
 8. Uses the model to make a prediction.
-    
 
 Our final program will use a **decision tree classifier** from the `scikit-learn` library.
 
@@ -642,7 +652,6 @@ Instead, we'll separate our dataset into:
 
 - Training data
 - Testing data
-    
 
 The training data teaches the model, while the testing data checks whether the model can make predictions on examples it wasn't trained on.
 

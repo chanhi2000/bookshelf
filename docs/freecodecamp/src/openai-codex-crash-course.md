@@ -2,7 +2,7 @@
 lang: en-US
 title: "OpenAI Codex Crash Course"
 description: "Article(s) > OpenAI Codex Crash Course"
-icon: fa-brands fa-openai
+icon: iconfont icon-openai
 category:
   - AI
   - LLM
@@ -67,7 +67,7 @@ To put these concepts into practice, the course demonstrates building a full, vo
 
 Watch the full course [<VPIcon icon="fa-brands fa-youtube"/>on the freeCodeCamp.org](https://youtu.be/o3CX_Y59_74) YouTube channel.
 
-<VidStack src="youtube/o3CX_Y59_74" />
+<YouTubeEmbed src="https://youtu.be/o3CX_Y59_74" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

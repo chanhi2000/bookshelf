@@ -49,7 +49,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_053.png
   name="Solving Race Conditions With EF Core Optimistic Locking"
   desc="Modern software applications rarely work in isolation. On the contrary, a typical application will talk to several external systems like databases, messaging systems, cache providers, and many 3rd party services. And it's up to you to ensure everything functions correctly. Hopefully, I don't have to convince you about the value of writing tests. You should be writing tests. Period. However, I do want to discuss the value of integration testing. Unit tests are helpful to test business logic in isolation, without any external services. They are easy to write and provide almost instant feedback. But you can't be fully confident in your application without integration tests."
   url="https://milanjovanovic.tech/blog/testcontainers-integration-testing-using-docker-in-dotnet/"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_053.png"/>
 
 Modern software applications rarely work in isolation. On the contrary, a typical application will talk to several external systems like databases, messaging systems, cache providers, and many 3rd party services. And it's up to you to ensure everything functions correctly.
@@ -323,7 +323,7 @@ You can grab the [**source code for this newsletter** (<VPIcon icon="iconfont ic
 
 And if you prefer video, here's a quick tutorial on [<VPIcon icon="fa-brands fa-youtube"/>**integration testing with Testcontainers.**](https://youtu.be/tj5ZCtvgXKY)
 
-<VidStack src="youtube/tj5ZCtvgXKY" />
+<YouTubeEmbed src="https://youtu.be/tj5ZCtvgXKY" />
 
 Hope this was valuable.
 

@@ -496,7 +496,7 @@ In this demo, you'll see the Tic Tac Toe game running locally, demonstrating rea
 
 The gameplay showcases features such as turn switching, board updates, and game state announcements (winner or draw). This highlights how the game leverages WebSocket communication to provide a smooth, interactive experience.
 
-<VidStack src="youtube/2aCllaBR6Xg" />
+<YouTubeEmbed src="https://youtu.be/2aCllaBR6Xg" />
 
 ---
 

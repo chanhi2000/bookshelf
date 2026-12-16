@@ -31,7 +31,7 @@ export const navbarEn = navbar([
         link: '/kt.academy/README.md'
       }, {
         text: 'droidcon.com',
-        icon: 'https://droidcon.com/wp-content/uploads/2021/07/favicon-300x300.png',
+        icon: 'https://static.wixstatic.com/media/6e1ab2_220825731a7346f4b70896647d64efda%7Emv2.png/v1/fill/w_192%2Ch_192%2Clg_1%2Cusm_0.66_1.00_0.01/6e1ab2_220825731a7346f4b70896647d64efda%7Emv2.png',
         link: '/droidcon.com/README.md'
       }, {
         text: 'outcomeschool.com',
@@ -59,7 +59,7 @@ export const navbarEn = navbar([
         link: '/realpython.com/README.md'
       }, {
         text: 'digitalocean.com',
-        icon: 'https://digitalocean.com/_next/static/media/favicon.594d6067.ico',
+        icon: 'https://digitalocean.com/_do-www-marketing/9de6d707/_next/static/media/favicon.91372345.svg',
         link: '/digitalocean.com/README.md'
       }, {
         text: 'antonioleiva.com',
@@ -75,7 +75,7 @@ export const navbarEn = navbar([
         link: '/code-maze.com/README.md'
       }, {
         text: 'milanjovanovic.tech',
-        icon: 'https://milanjovanovic.tech/profile_favicon.png',
+        icon: '/assets/image/milanjovanovic.tech/favicon.png',
         link: '/milanjovanovic.tech/README.md'
       }, {
         text: 'shopify.engineering',

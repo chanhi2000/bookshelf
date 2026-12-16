@@ -49,7 +49,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_212.png
   name="Adding an Index Made This Query Slower"
   desc="A query already had a usable index. Adding another index made Postgres choose a plan that discarded almost half a million rows to return ten."
   url="https://milanjovanovic.tech/blog/when-postgres-picks-the-wrong-index"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_212.png"/>
 
 Postgres can choose a slower plan after you add an index, because the planner gains another execution path and can misjudge its cost. Here, an index on `created_at DESC` looked cheap for an `ORDER BY ... LIMIT 10` query, but its scan discarded 495,944 rows and the query went from 16.5ms to 241ms. A composite index on `(user_id, created_at DESC)` fixes it in 0.067ms.
@@ -217,7 +217,7 @@ No. Stale statistics can cause bad estimates, so check them. But the statistics 
   "title": "Adding an Index Made This Query Slower",
   "desc": "A query already had a usable index. Adding another index made Postgres choose a plan that discarded almost half a million rows to return ten.",
   "link": "https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/when-postgres-picks-the-wrong-index.html",
-  "logo": "https://milanjovanovic.tech/profile_favicon.png",
+  "logo": "/assets/image/milanjovanovic.tech/favicon.png",
   "background": "rgba(79,70,229,0.2)"
 }
 ```

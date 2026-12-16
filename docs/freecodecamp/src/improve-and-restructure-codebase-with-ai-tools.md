@@ -665,7 +665,7 @@ With a solid approach, even the messiest codebase can become clean, efficient, a
 - If you want a step by step tutorial on how to revive and refactor your code, check out [<VPIcon icon="fa-brands fa-youtube"/>this youtube video](https://youtu.be/yMQJUaUtiJo?si=CGd2WBcD117p7lrS).
 - Check out [this freecodecamp article](/freecodecamp.org/best-practices-for-refactoring-code.md) on code restructuring to dive deeper.
 
-<VidStack src="youtube/yMQJUaUtiJo" />
+<YouTubeEmbed src="https://youtu.be/yMQJUaUtiJo" />
 
 Connect with me on [LinkedIn (<VPIcon icon="fa-brands fa-linkedin"/>`samuel-oluwadamisi-01b3a4236`)](https://linkedin.com/in/samuel-oluwadamisi-01b3a4236), [X (<VPIcon icon="fa-brands fa-x-twitter"/>`Data_Steve_`)](https://x.com/Data_Steve_), and [my peronal blog (<VPIcon icon="fa-brands fa-dev"/>`dashboard`)](https://dev.to/dashboard) if you found this helpful.
 

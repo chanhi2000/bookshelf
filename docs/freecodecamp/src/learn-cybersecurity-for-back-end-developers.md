@@ -2,7 +2,7 @@
 lang: en-US
 title: "Learn Cybersecurity for Back End Developers"
 description: "Article(s) > Learn Cybersecurity for Back End Developers"
-icon: fas fa-shield-havled
+icon: fas fa-shield-halved
 category:
   - Node.js
   - Express.js
@@ -99,7 +99,7 @@ In this course, you will learn:
 
 Watch the full course on the [<VPIcon icon="fa-brands fa-youtube"/>freeCodeCamp.org YouTube channel](https://youtu.be/aFfeYlz90vw) (5-hour watch).
 
-<VidStack src="youtube/aFfeYlz90vw" />
+<YouTubeEmbed src="https://youtu.be/aFfeYlz90vw" />
 
 ::: info
 

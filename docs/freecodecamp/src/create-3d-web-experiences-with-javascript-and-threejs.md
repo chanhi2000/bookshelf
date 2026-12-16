@@ -72,7 +72,7 @@ Here’s a look at the projects you’ll build in this series:
 
 Watch the full course on [<VPIcon icon="fa-brands fa-youtube"/>the freeCodeCamp.org YouTube channel](https://youtu.be/tPkJLnDqAKk) (2-hour watch).
 
-<VidStack src="youtube/tPkJLnDqAKk" />
+<YouTubeEmbed src="https://youtu.be/tPkJLnDqAKk" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

@@ -49,7 +49,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_128.png
   name="Stop Conflating CQRS and MediatR"
   desc="The .NET ecosystem has gradually fused CQRS and MediatR together, creating a reflexive assumption that they're inseparable, but this mental shortcut has led teams down a path of unnecessary complexity. This article dispels common misconceptions by explaining how CQRS and MediatR are distinct tools solving different problems, and demonstrates how to implement CQRS effectively with or without MediatR."
   url="https://milanjovanovic.tech/blog/stop-conflating-cqrs-and-mediatr"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_128.png"/>
 
 "We need to implement CQRS? Great, let me install MediatR."
@@ -216,7 +216,7 @@ That's all for today. Hope this was helpful.
   "title": "Stop Conflating CQRS and MediatR",
   "desc": "The .NET ecosystem has gradually fused CQRS and MediatR together, creating a reflexive assumption that they're inseparable, but this mental shortcut has led teams down a path of unnecessary complexity. This article dispels common misconceptions by explaining how CQRS and MediatR are distinct tools solving different problems, and demonstrates how to implement CQRS effectively with or without MediatR.",
   "link": "https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/stop-conflating-cqrs-and-mediatr.html",
-  "logo": "https://milanjovanovic.tech/profile_favicon.png",
+  "logo": "/assets/image/milanjovanovic.tech/favicon.png",
   "background": "rgba(79,70,229,0.2)"
 }
 ```

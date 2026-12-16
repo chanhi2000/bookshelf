@@ -53,7 +53,7 @@ cover: https://community-cdn-digitalocean-com.global.ssl.fastly.net/qo9KtH9GERzV
   name="How to Set Up SSH Keys on Ubuntu 18.04"
   desc="SSH-key-based authentication provides a more secure alternative to password-based authentication. In this tutorial we’ll learn how to set up SSH key-based au… "
   url="https://digitalocean.com/community/tutorials/how-to-set-up-ssh-keys-on-ubuntu-1804"
-  logo="https://digitalocean.com/_next/static/media/favicon.594d6067.ico"
+  logo="https://digitalocean.com/_do-www-marketing/9de6d707/_next/static/media/favicon.91372345.svg"
   preview="https://community-cdn-digitalocean-com.global.ssl.fastly.net/qo9KtH9GERzVvAJKeiuSTgCi"/>
 
 SSH, or secure shell, is an encrypted protocol used to administer and communicate with servers. When working with an Ubuntu server, chances are you will spend most of your time in a terminal session connected to your server through SSH.
@@ -322,7 +322,7 @@ If you’d like to learn more about working with SSH, take a look at our [**SSH 
   "title": "How to Set Up SSH Keys on Ubuntu 18.04",
   "desc": "SSH-key-based authentication provides a more secure alternative to password-based authentication. In this tutorial we’ll learn how to set up SSH key-based au… ",
   "link": "https://chanhi2000.github.io/bookshelf/digitalocean.com/how-to-set-up-ssh-keys-on-ubuntu-1804.html",
-  "logo": "https://digitalocean.com/_next/static/media/favicon.594d6067.ico",
+  "logo": "https://digitalocean.com/_do-www-marketing/9de6d707/_next/static/media/favicon.91372345.svg",
   "background": "rgba(44,103,246,0.2)"
 }
 ```

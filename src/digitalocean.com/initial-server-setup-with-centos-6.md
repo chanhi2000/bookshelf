@@ -51,7 +51,7 @@ cover: https://digitalocean.com/_next/static/media/intro-to-cloud.d49bc5f7.jpeg
   name="Initial Server Setup with CentOS 6"
   desc="This tutorial covers how to login with root, how to change the root password, how to create a new user, how to give the new user root privileges, how to chan… "
   url="https://digitalocean.com/initial-server-setup-with-centos-6"
-  logo="https://digitalocean.com/_next/static/media/favicon.594d6067.ico"
+  logo="https://digitalocean.com/_do-www-marketing/9de6d707/_next/static/media/favicon.91372345.svg"
   preview="https://digitalocean.com/_next/static/media/intro-to-cloud.d49bc5f7.jpeg"/>
 
 ::: critical Status: Deprecated
@@ -227,7 +227,7 @@ You can also find the tutorial to install the LAMP stack on the server [here](/d
   "title": "Initial Server Setup with CentOS 6",
   "desc": "This tutorial covers how to login with root, how to change the root password, how to create a new user, how to give the new user root privileges, how to chan… ",
   "link": "https://chanhi2000.github.io/bookshelf/digitalocean.com/initial-server-setup-with-centos-6.html",
-  "logo": "https://digitalocean.com/_next/static/media/favicon.594d6067.ico",
+  "logo": "https://digitalocean.com/_do-www-marketing/9de6d707/_next/static/media/favicon.91372345.svg",
   "background": "rgba(44,103,246,0.2)"
 }
 ```

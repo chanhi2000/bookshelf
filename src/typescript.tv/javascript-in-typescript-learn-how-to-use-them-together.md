@@ -59,7 +59,7 @@ It is possible to use regular JavaScript code in a TypeScript application. TypeS
 
 The following tutorial shows you how to learn TypeScript step by step by importing your JavaScript code into a TypeScript project.
 
-<VidStack src="youtube/AZhZlEbBaB4" />
+<YouTubeEmbed src="https://youtu.be/AZhZlEbBaB4" />
 
 :::
 

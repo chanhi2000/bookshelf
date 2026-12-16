@@ -51,7 +51,7 @@ cover: https://digitalocean.com/_next/static/media/intro-to-cloud.d49bc5f7.jpeg
   name="Code Splitting with React Suspense"
   desc="In this article you will learn how to use React Suspense to code split and lazy load React components. "
   url="https://digitalocean.com/community/tutorials/react-code-splitting-with-react-suspense"
-  logo="https://digitalocean.com/_next/static/media/favicon.594d6067.ico"
+  logo="https://digitalocean.com/_do-www-marketing/9de6d707/_next/static/media/favicon.91372345.svg"
   preview="https://digitalocean.com/_next/static/media/intro-to-cloud.d49bc5f7.jpeg"/>
 
 `React.Suspense`, along with `React.lazy()`, introduced in v16.6, adds new functionality that allows components to wait for something before actually rendering. This new ability makes code splitting and lazy loading of React components a breeze!
@@ -223,7 +223,7 @@ If you’re ready to give `React.Suspense` and `React.lazy()` a spin, you can he
   "title": "Code Splitting with React Suspense",
   "desc": "In this article you will learn how to use React Suspense to code split and lazy load React components. ",
   "link": "https://chanhi2000.github.io/bookshelf/digitalocean.com/react-code-splitting-with-react-suspense.html",
-  "logo": "https://digitalocean.com/_next/static/media/favicon.594d6067.ico",
+  "logo": "https://digitalocean.com/_do-www-marketing/9de6d707/_next/static/media/favicon.91372345.svg",
   "background": "rgba(44,103,246,0.2)"
 }
 ```

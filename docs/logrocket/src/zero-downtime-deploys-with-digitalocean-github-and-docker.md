@@ -200,7 +200,7 @@ Name your load balancer something catchy and easy to remember. In my case, I’v
 
 Once you save your load balancer you should see it listed in the UI. My load balancer looks something like this (notice that 0 of the 2 matched droplets are healthy because the server is not running on them):
 
-![Load-Balancer-Visual-Healthy-Droplets](/assets/image/blog.logrocket.com/zero-downtime-deploys-with-digitalocean-github-and-docker/Load-Balancer-Visual-Healthy-Droplets.png)
+![Load-Balancer-Visual-Healthy-Droplets](/assets/image/blog.logrocket.com/zero-downtime-deploys-with-digitalocean-github-and-docker/Load-Balancer-Visual-Healthy-Droplets.avif)
 
 As was the case with the droplets, the IP Address is the unique IP address that identifies your load balancer. At this point in time you can make a request to your load balancer from your development machine to ensure that it works. Run the following command in your terminal:
 

@@ -71,7 +71,7 @@ The main technologies used are Next.js and Mux. This project will help you under
 
 Watch the full course on the [<FontIcon icon="fa-brands fa-free-code-camp"/>freeCodeCamp.org](http://freeCodeCamp.org) YouTube channel (1-hour watch).
 
-<VidStack src="youtube/IBTx5aGj-6U" />
+<YouTubeEmbed src="https://youtu.be/IBTx5aGj-6U" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

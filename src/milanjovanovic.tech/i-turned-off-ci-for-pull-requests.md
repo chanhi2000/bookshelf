@@ -50,7 +50,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_218.png
   name="I Turned Off CI for Pull Requests. Here's Why"
   desc="My pull requests haven't run GitHub Actions since June. The build and tests run on my machine, and a signoff commit status posted by Basecamp's gh-signoff…"
   url="https://milanjovanovic.tech/blog/i-turned-off-ci-for-pull-requests"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_218.png"/>
 
 You can turn off cloud CI for pull requests and still block merges on a green check. Run the build and tests locally, post a `signoff` commit status with Basecamp's gh-signoff extension, and make GitHub require that status to merge. My repo has merged 833 pull requests this way since June, with cloud CI running only on `main`.
@@ -280,7 +280,7 @@ In the 19 days before the switch, the .NET and Docker workflow ran 588 times for
   "title": "I Turned Off CI for Pull Requests. Here's Why",
   "desc": "My pull requests haven't run GitHub Actions since June. The build and tests run on my machine, and a signoff commit status posted by Basecamp's gh-signoff…",
   "link": "https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/i-turned-off-ci-for-pull-requests.html",
-  "logo": "https://milanjovanovic.tech/profile_favicon.png",
+  "logo": "/assets/image/milanjovanovic.tech/favicon.png",
   "background": "rgba(79,70,229,0.2)"
 }
 ```

@@ -49,7 +49,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_110.png
   name="Implementing the Outbox Pattern"
   desc="Discover how the Outbox pattern solves the dual-write problem in distributed systems, ensuring data consistency between your database and external components. This article provides practical strategies for implementing and scaling the Outbox pattern in .NET applications."
   url="https://milanjovanovic.tech/blog/implementing-the-outbox-pattern"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_110.png"/>
 
 In distributed systems, we often face the challenge of keeping our database and external systems in sync. Imagine saving an order to a database and then publishing a message to a message broker. If either operation fails, your system ends up in an inconsistent state.
@@ -301,7 +301,7 @@ That's all for today. Stay awesome, and I'll see you next week.
   "title": "Implementing the Outbox Pattern",
   "desc": "Discover how the Outbox pattern solves the dual-write problem in distributed systems, ensuring data consistency between your database and external components. This article provides practical strategies for implementing and scaling the Outbox pattern in .NET applications.",
   "link": "https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/implementing-the-outbox-pattern.html",
-  "logo": "https://milanjovanovic.tech/profile_favicon.png",
+  "logo": "/assets/image/milanjovanovic.tech/favicon.png",
   "background": "rgba(79,70,229,0.2)"
 }
 ```

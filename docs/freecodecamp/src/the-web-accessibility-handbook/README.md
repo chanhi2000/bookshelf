@@ -209,7 +209,7 @@ I hope this handbook becomes your go-to resource for anything related to accessi
 
 - [<VPIcon icon="fa-brands fa-youtube"/>Web Dev Simplified- Guide on Accessibility](https://youtu.be/2oiBKSjOOFE)
 
-<VidStack src="youtube/2oiBKSjOOFE" />
+<YouTubeEmbed src="https://youtu.be/2oiBKSjOOFE" />
 
 :::
 

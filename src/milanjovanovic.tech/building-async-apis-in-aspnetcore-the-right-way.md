@@ -49,7 +49,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_117.png
   name="Building Async APIs in ASP.NET Core - The Right Way"
   desc="Not every API request needs to finish right away. Learn how to build better APIs by moving long-running tasks to the background. This guide shows practical examples using image processing in ASP.NET Core 9."
   url="https://milanjovanovic.tech/blog/building-async-apis-in-aspnetcore-the-right-way"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_117.png"/>
 
 Most APIs follow a simple pattern. The client sends a request. The server does some work. The server sends back a response.
@@ -311,7 +311,7 @@ That's all for today. Hope this was helpful.
   "title": "Building Async APIs in ASP.NET Core - The Right Way",
   "desc": "Not every API request needs to finish right away. Learn how to build better APIs by moving long-running tasks to the background. This guide shows practical examples using image processing in ASP.NET Core 9.",
   "link": "https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/building-async-apis-in-aspnetcore-the-right-way.html",
-  "logo": "https://milanjovanovic.tech/profile_favicon.png",
+  "logo": "/assets/image/milanjovanovic.tech/favicon.png",
   "background": "rgba(79,70,229,0.2)"
 }
 ```

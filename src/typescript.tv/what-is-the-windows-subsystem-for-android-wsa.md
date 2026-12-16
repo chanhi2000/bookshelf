@@ -170,7 +170,7 @@ For those who don't plan on using WSA frequently, it's advisable to manage its s
 
 ::: info Video Tutorial
 
-<VidStack src="youtube/XCKNH5ymBN0" />
+<YouTubeEmbed src="https://youtu.be/XCKNH5ymBN0" />
 
 :::
 

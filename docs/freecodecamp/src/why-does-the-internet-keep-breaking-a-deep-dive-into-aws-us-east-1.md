@@ -68,7 +68,7 @@ This is a story about how systems this large don't fail in the ways we predict, 
 
 Watch the full video [<VPIcon icon="fa-brands fa-youtube"/>on the freeCodeCamp.org YouTube channel](https://youtu.be/6C14E9sQ_-w) (16-minute watch).
 
-<VidStack src="youtube/6C14E9sQ_-w" />
+<YouTubeEmbed src="https://youtu.be/6C14E9sQ_-w" />
 
 We hope you enjoy this deeper dive. Let us know what you think of this video essay format and what topics you'd like us to explore next.
 

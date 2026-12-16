@@ -49,7 +49,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_069.png
   name="Value Objects in .NET (DDD Fundamentals)"
   desc="Value Objects are one of the building blocks of Domain-Driven Design. Today, I'll show you some best practices for implementing Value Objects."
   url="https://milanjovanovic.tech/blog/value-objects-in-dotnet-ddd-fundamentals/"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_069.png"/>
 
 **Value Objects** are one of the building blocks of Domain-Driven Design. DDD is a software development approach for solving problems in complex domains.
@@ -343,6 +343,6 @@ Hope this was helpful.
 
 See you next week.
 
-<VidStack src="youtube/P5CRea21R2E" />
-<VidStack src="youtube/LhCD5CUSP6g" />
+<YouTubeEmbed src="https://youtu.be/P5CRea21R2E" />
+<YouTubeEmbed src="https://youtu.be/LhCD5CUSP6g" />
 

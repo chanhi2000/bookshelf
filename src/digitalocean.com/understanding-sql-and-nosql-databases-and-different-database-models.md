@@ -47,7 +47,7 @@ cover: https://digitalocean.com/_next/static/media/intro-to-cloud.d49bc5f7.jpeg
   name="Understanding SQL and NoSQL Databases and Different Database Models"
   desc="In this DigitalOcean article, we are going to go over the basics of databases and database management systems. We will learn about the logic behind how diffe… "
   url="https://digitalocean.com/community/tutorials/understanding-sql-and-nosql-databases-and-different-database-models"
-  logo="https://digitalocean.com/_next/static/media/favicon.594d6067.ico"
+  logo="https://digitalocean.com/_do-www-marketing/9de6d707/_next/static/media/favicon.91372345.svg"
   preview="https://digitalocean.com/_next/static/media/intro-to-cloud.d49bc5f7.jpeg"/>
 
 ::: critical Status: Deprecated
@@ -184,7 +184,7 @@ By nature, relational databases are *the* go-to solution for complex querying an
   "title": "Understanding SQL and NoSQL Databases and Different Database Models",
   "desc": "In this DigitalOcean article, we are going to go over the basics of databases and database management systems. We will learn about the logic behind how diffe… ",
   "link": "https://chanhi2000.github.io/bookshelf/digitalocean.com/understanding-sql-and-nosql-databases-and-different-database-models.html",
-  "logo": "https://digitalocean.com/_next/static/media/favicon.594d6067.ico",
+  "logo": "https://digitalocean.com/_do-www-marketing/9de6d707/_next/static/media/favicon.91372345.svg",
   "background": "rgba(44,103,246,0.2)"
 }
 ```

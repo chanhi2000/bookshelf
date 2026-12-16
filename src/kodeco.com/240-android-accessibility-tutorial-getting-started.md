@@ -438,7 +438,7 @@ Here are some more resources on accessibility for you:
 - [‘How to Earn an “A” for Android Accessibility’ by Nick Bonatsakis](https://www.raizlabs.com/dev/2017/05/android-accessibility/)
 - [<VPIcon icon="fa-brands fa-youtube"/>“Android is for Everyone” by Kelly Shuster](https://youtu.be/fBz5M3CbhYw)
 
-<VidStack src="youtube/fBz5M3CbhYw" />
+<YouTubeEmbed src="https://youtu.be/fBz5M3CbhYw" />
 
 Please join the comments below with any questions or thoughts!
 

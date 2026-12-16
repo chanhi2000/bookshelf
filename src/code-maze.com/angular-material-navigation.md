@@ -127,7 +127,7 @@ Because this series is all about angular material, this article won’t be an ex
 
 :::
 
-<VidStack src="youtube/SerD960-du8" />
+<YouTubeEmbed src="https://youtu.be/SerD960-du8" />
 
 For the complete navigation and all the basic instructions of the Angular Material series, check out: [<VPIcon icon="fas fa-globe"/>Introduction of the Angular Material series.](https://code-maze.com/angular-material-series/)
 

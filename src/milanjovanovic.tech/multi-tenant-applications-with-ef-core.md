@@ -49,7 +49,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_038.png
   name="Multi-Tenant Applications With EF Core"
   desc="Most software applications today are built around the concept of multi-tenancy. One application serves multiple customers, while keeping their data isolated. You can approach multi-tenancy in two ways: - Single database & logical isolation of tenants - Multiple databases & physical isolation of tenants Which option you decide to use will depend mostly on your requirements. Some industries like healthcare require a high degree of data isolation, and using a database per tenant is a must. So how are we going to implement multi-tenancy support with EF Core? We can use Query Filters to apply a tenant filter to all database queries."
   url="https://milanjovanovic.tech/blog/multi-tenant-applications-with-ef-core/"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_038.png"/>
 
 Most software applications today are built around the concept of **multi-tenancy**.

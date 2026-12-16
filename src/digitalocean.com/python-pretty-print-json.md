@@ -45,7 +45,7 @@ cover: https://journaldev.nyc3.cdn.digitaloceanspaces.com/2019/10/Python-Pretty-
   name="Python Pretty Print JSON | DigitalOcean"
   desc="Technical tutorials, Q&A, events — This is an inclusive place where developers can find or lend support and discover new ways to contribute to the community…"
   url="https://digitalocean.com/community/tutorials/python-pretty-print-json"
-  logo="https://digitalocean.com/_next/static/media/favicon.594d6067.ico"
+  logo="https://digitalocean.com/_do-www-marketing/9de6d707/_next/static/media/favicon.91372345.svg"
   preview="https://journaldev.nyc3.cdn.digitaloceanspaces.com/2019/10/Python-Pretty-Print-JSON.png"/>
 
 <!-- TODO: 작성 -->

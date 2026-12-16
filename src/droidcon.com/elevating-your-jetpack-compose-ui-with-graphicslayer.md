@@ -49,7 +49,7 @@ cover: https://droidcon.com/wp-content/uploads/2024/12/1_XeP3JED3Ubhmccah7E6hYg.
   name="Elevating Your Jetpack Compose UI with GraphicsLayer"
   desc="Explore the Power of Layer-based transformations and effects"
   url="https://droidcon.com/elevating-your-jetpack-compose-ui-with-graphicslayer"
-  logo="https://droidcon.com/wp-content/uploads/2021/07/favicon-300x300.png"
+  logo="https://static.wixstatic.com/media/6e1ab2_220825731a7346f4b70896647d64efda%7Emv2.png/v1/fill/w_192%2Ch_192%2Clg_1%2Cusm_0.66_1.00_0.01/6e1ab2_220825731a7346f4b70896647d64efda%7Emv2.png"
   preview="https://droidcon.com/wp-content/uploads/2024/12/1_XeP3JED3Ubhmccah7E6hYg.webp"/>
 
 In**Jetpack Compose**, creating stunning and interactive UIs depends on using the right tools effectively. One of these tools is the**GraphicsLayer modifier**. In this article, we’ll uncover the full potential of GraphicsLayer and demonstrate how it can be used to craft unique, dynamic user experiences.
@@ -113,7 +113,7 @@ As mentioned in the introduction, another powerful capability of GraphicsLayer i
 
 Recently, the**Android Developers YouTube channel**released a[<VPIcon icon="fa-brands fa-youtube"/>video](https://youtu.be/KawI7srRvOM)where Rebecca Franks introduced two incredibly useful modifiers that make it easier to apply these effects directly to views. Here’s how you can create these custom modifiers to leverage the power of GraphicsLayer:
 
-<VidStack src="youtube/KawI7srRvOM" />
+<YouTubeEmbed src="https://youtu.be/KawI7srRvOM" />
 
 ### Blend Mode Modifier
 
@@ -235,7 +235,7 @@ This article is previously published on [<VPIcon icon="fa-brands fa-medium"/>`pr
   "title": "Elevating Your Jetpack Compose UI with GraphicsLayer",
   "desc": "Explore the Power of Layer-based transformations and effects",
   "link": "https://chanhi2000.github.io/bookshelf/droidcon.com/elevating-your-jetpack-compose-ui-with-graphicslayer.html",
-  "logo": "https://droidcon.com/wp-content/uploads/2021/07/favicon-300x300.png",
+  "logo": "https://static.wixstatic.com/media/6e1ab2_220825731a7346f4b70896647d64efda%7Emv2.png/v1/fill/w_192%2Ch_192%2Clg_1%2Cusm_0.66_1.00_0.01/6e1ab2_220825731a7346f4b70896647d64efda%7Emv2.png",
   "background": "rgba(4,20,221,0.2)"
 }
 ```

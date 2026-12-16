@@ -49,7 +49,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_102.png
   name="5 EF Core Features You Need To Know"
   desc="EF Core is powerful, and knowing a few key features can save you lots of time and frustration. I've cherry-picked five essential features that you really need to know."
   url="https://milanjovanovic.tech/blog/5-ef-core-features-you-need-to-know/"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_102.png"/>
 
 Okay, let's be honest.
@@ -337,7 +337,7 @@ While we focused on five key features, there are many other EF Core features wor
   "title": "Solving Race Conditions With EF Core Optimistic Locking",
   "desc": "How often do you think about concurrency conflicts when writing code? You write the code for a new feature, confirm that it works, and call it a day. But one week later, you find out you introduced a nasty bug because you didn't think about concurrency. The most common issue is race conditions with two competing threads executing the same function. If you don't consider this during development, you introduce the risk of leaving the system in a corrupted state.",
   "link": "/milanjovanovic.tech/solving-race-conditions-with-ef-core-optimistic-locking.md",
-  "logo": "https://milanjovanovic.tech/profile_favicon.png",
+  "logo": "/assets/image/milanjovanovic.tech/favicon.png",
   "background": "rgba(79,70,229,0,2)"
 }
 ```
@@ -347,7 +347,7 @@ While we focused on five key features, there are many other EF Core features wor
   "title": "EF Core Migrations: A Detailed Guide",
   "desc": "In this newsletter, we'll break down the essentials of EF Migrations. We'll explore creating migrations, SQL scripts, applying migrations, migration tooling, and more.",
   "link": "/milanjovanovic.tech/efcore-migrations-a-detailed-guide.md",
-  "logo": "https://milanjovanovic.tech/profile_favicon.png",
+  "logo": "/assets/image/milanjovanovic.tech/favicon.png",
   "background": "rgba(79,70,229,0,2)"
 }
 ```
@@ -357,7 +357,7 @@ While we focused on five key features, there are many other EF Core features wor
   "title": "Unleash EF Core Performance With Compiled Queries",
   "desc": "In this week's newsletter I want to introduce you to an interesting feature in EF Core called Compiled Queries. If you have queries that you execute frequently in your application with a different set of parameters, it can be helpful to explicitly compile the query and reuse it throughout the lifetime of your application. Compiled Queries are more performant than standard EF queries, because they can take advantage of some additional optimizations. Let me show you how to use Compiled Queries, and how much performance improvement to expect.",
   "link": "/milanjovanovic.tech/unleash-ef-core-performance-with-compiled-queries.md",
-  "logo": "https://milanjovanovic.tech/profile_favicon.png",
+  "logo": "/assets/image/milanjovanovic.tech/favicon.png",
   "background": "rgba(79,70,229,0,2)"
 }
 ```
@@ -367,7 +367,7 @@ While we focused on five key features, there are many other EF Core features wor
   "title": "Working With Transactions In EF Core",
   "desc": "Every software engineer working with SQL databases needs to know about transactions. And since most of the time the SQL database will be abstracted by an ORM like EF Core, it's important to understand how you can work with transactions using the available abstractions.",
   "link": "/milanjovanovic.tech/working-with-transactions-in-ef-core.md",
-  "logo": "https://milanjovanovic.tech/profile_favicon.png",
+  "logo": "/assets/image/milanjovanovic.tech/favicon.png",
   "background": "rgba(79,70,229,0,2)"
 }
 ```
@@ -377,7 +377,7 @@ While we focused on five key features, there are many other EF Core features wor
   "title": "How To Use EF Core Interceptors",
   "desc": "EF Core is my favorite ORM for .NET applications. Yet, its many fantastic features sometimes go unnoticed. For example, query splitting, query filters, and interceptors. EF interceptors are interesting because you can do powerful things with them. For example, you can hook into materialization, handle optimistic concurrency errors, or add query hints. The most practical use case is adding behavior when saving changes to the database.",
   "link": "/milanjovanovic.tech/how-to-use-ef-core-interceptors.md",
-  "logo": "https://milanjovanovic.tech/profile_favicon.png",
+  "logo": "/assets/image/milanjovanovic.tech/favicon.png",
   "background": "rgba(79,70,229,0,2)"
 }
 ```

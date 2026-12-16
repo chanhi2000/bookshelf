@@ -49,7 +49,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_090.png
   name="EF Core Migrations: A Detailed Guide"
   desc="In this newsletter, we'll break down the essentials of EF Migrations. We'll explore creating migrations, SQL scripts, applying migrations, migration tooling, and more."
   url="https://milanjovanovic.tech/blog/efcore-migrations-a-detailed-guide/"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_090.png"/>
 
 Managing database schemas as your applications grow can quickly become a headache. Manual changes are error-prone and time-consuming. This can easily lead to inconsistencies between development and production environments. I've seen these issues firsthand on countless projects, and it's not pretty. How can we do better?

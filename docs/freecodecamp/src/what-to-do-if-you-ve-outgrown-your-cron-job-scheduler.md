@@ -340,13 +340,13 @@ Save the flow, then execute.
 
 ![Figure 6: Execution results](https://cdn.hashnode.com/uploads/covers/67c9ccd99fc59c702c3edd73/cd4e0202-4769-4e83-bf1d-c1dec91bae8e.png)
 
-Two things just happened. First, tasks listed in sequence run in sequence. Transform_to_parquet only starts after download_csv succeeds, and log_output only after transform_to_parquet succeeds. If a failure occurs, the execution stops, and transform_to_parquet never touches stale data. That's **Wall 1 (dependencies)** gone, with no guesswork about timing.
+Two things just happened. First, tasks listed in sequence run in sequence. `Transform_to_parquet` only starts after `download_csv` succeeds, and log_output only after `transform_to_parquet` succeeds. If a failure occurs, the execution stops, and `transform_to_parquet` never touches stale data. That's **Wall 1 (dependencies)** gone, with no guesswork about timing.
 
-Second, notice the expression within the flow {{ outputs.download_csv.uri }}. Tasks can pass data and metadata to subsequent tasks using expressions like this. That wiring turns a list of scripts into an actual pipeline.
+Second, notice the expression within the flow `{{ outputs.download_csv.uri }}`. Tasks can pass data and metadata to subsequent tasks using expressions like this. That wiring turns a list of scripts into an actual pipeline.
 
 ### Step 3: Surviving Failure with Retries
 
-Now consider the scenario where the download_csv task encounters a network issue, and the flow is unable to download the latest data. Let's make that task resilient declaratively by adding a retry section to the download_csv task:
+Now consider the scenario where the `download_csv` task encounters a network issue, and the flow is unable to download the latest data. Let's make that task resilient declaratively by adding a retry section to the `download_csv` task:
 
 ```yaml
 - id: download_csv

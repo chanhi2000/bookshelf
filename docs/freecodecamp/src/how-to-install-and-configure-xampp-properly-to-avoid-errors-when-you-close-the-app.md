@@ -62,7 +62,7 @@ In this quick tutorial, I’ll walk you through this process so you don’t have
 
 I have prepared a complete video where I show you how to download and install the client. I also teach you how to make some changes so that you don’t encounter any issues when you want to quit the application.
 
-<VidStack src="youtube/3viM71-ULAw" />
+<YouTubeEmbed src="https://youtu.be/3viM71-ULAw" />
 
 ---
 

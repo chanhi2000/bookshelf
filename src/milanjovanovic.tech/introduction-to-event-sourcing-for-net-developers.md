@@ -49,7 +49,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_105.png
   name="Introduction to Event Sourcing for .NET Developers"
   desc="Discover event sourcing in .NET through a beginner's eyes. Explore core concepts, benefits, and real-world challenges."
   url="https://milanjovanovic.tech/blog/introduction-to-event-sourcing-for-net-developers/"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_105.png"/>
 
 <!-- TODO: 작성 -->

@@ -132,7 +132,7 @@ This is a hands-on, project-driven course. By the end of the 24 hours, you will 
 
 Head over to the freeCodeCamp.org [<VPIcon icon="fa-brands fa-youtube"/>YouTube channel to watch the full course](https://youtu.be/Zy7EXDONlTY) (24-hour watch).
 
-<VidStack src="youtube/Zy7EXDONlTY" />
+<YouTubeEmbed src="https://youtu.be/Zy7EXDONlTY" />
 
 ::: info
 

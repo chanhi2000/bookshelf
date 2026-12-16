@@ -56,7 +56,7 @@ cover: https://freecodecamp.org/news/content/images/size/w2000/2022/03/qomm1soQ.
   logo="https://cdn.freecodecamp.org/universal/favicons/favicon.ico"
   preview="https://freecodecamp.org/news/content/images/size/w2000/2022/03/qomm1soQ.png"/>
 
-<VidStack src="youtube/PGyhBwLyK2U" />
+<YouTubeEmbed src="https://youtu.be/PGyhBwLyK2U" />
 
 ## Welcome
 
@@ -191,7 +191,7 @@ build laptop:
   - the GitLab Runner report back to the GitLab server (coordinator) the results of the job execution
   - the GitLab Runner will terminate the Docker container
 
-<VidStack src="youtube/Gjnup-PuquQ"/>
+<YouTubeEmbed src="https://youtu.be/Gjnup-PuquQ"/>
 
 > Docker in 100 Seconds
 

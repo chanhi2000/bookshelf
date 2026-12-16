@@ -45,7 +45,7 @@ cover: https://journaldev.nyc3.cdn.digitaloceanspaces.com/2019/10/how-to-use-bre
   name="How To Use Break, Continue, and Pass Statements when Working with Loops in Python | DigitalOcean"
   desc="In this tutorial, we will go over the break, continue, and pass statements in Python, which will allow you to use for and while loops more effectively in you…"
   url="https://digitalocean.com/community/tutorials/how-to-use-break-continue-and-pass-statements-when-working-with-loops-in-python-3"
-  logo="https://digitalocean.com/_next/static/media/favicon.594d6067.ico"
+  logo="https://digitalocean.com/_do-www-marketing/9de6d707/_next/static/media/favicon.91372345.svg"
   preview="https://journaldev.nyc3.cdn.digitaloceanspaces.com/2019/10/how-to-use-break-continue-and-pass-statements-when-working-with-loops-in-python-3.png"/>
 
 <!-- TODO: 작성 -->

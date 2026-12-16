@@ -75,7 +75,7 @@ By the end of this course, you’ll have a well-rounded skill set, capable of de
 
 Watch the full course on [<VPIcon icon="fa-brands fa-youtube"/>the freeCodeCamp.org YouTube channel](https://youtu.be/F0GQ0l2NfHA) (21-hour watch).
 
-<VidStack src="youtube/F0GQ0l2NfHA" />
+<YouTubeEmbed src="https://youtu.be/F0GQ0l2NfHA" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

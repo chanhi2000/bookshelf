@@ -53,7 +53,7 @@ cover: https://freecodecamp.org/news/content/images/size/w2000/2023/11/jpastream
   logo="https://cdn.freecodecamp.org/universal/favicons/favicon.ico"
   preview="https://freecodecamp.org/news/content/images/size/w2000/2023/11/jpastreamer_featureimage_update.png"/>
 
-<VidStack src="youtube/KZnQ5R8Kd4I" />
+<YouTubeEmbed src="https://youtu.be/KZnQ5R8Kd4I" />
 
 ## Running the Debugger with Quarkus Dev Mode
 

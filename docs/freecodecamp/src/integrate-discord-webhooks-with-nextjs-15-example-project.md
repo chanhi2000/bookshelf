@@ -72,7 +72,7 @@ The primary objective here is to understand:
 
 I hope you’ll like it. If you want to learn from a video, the article is also available as a video tutorial:
 
-<VidStack src="youtube/6h-y1aRzvhY" />
+<YouTubeEmbed src="https://youtu.be/6h-y1aRzvhY" />
 
 ---
 
@@ -610,11 +610,11 @@ All the source code used in this article is in the GitHub repository. You can ta
 
 Here are the resources I mentioned in the article that you may find helpful:
 
-<VidStack src="youtube/vl_aGFMShg0" />
+<YouTubeEmbed src="https://youtu.be/vl_aGFMShg0" />
 
-<VidStack src="youtube/gQ2bVQPFS4U" />
+<YouTubeEmbed src="https://youtu.be/gQ2bVQPFS4U" />
 
-<VidStack src="youtube/PWFKgdGmhxg" />
+<YouTubeEmbed src="https://youtu.be/PWFKgdGmhxg" />
 
 <SiteInfo
   name="useActionState - React"

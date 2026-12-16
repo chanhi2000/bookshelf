@@ -50,7 +50,7 @@ cover: https://bram.us/wordpress/wp-content/uploads/2023/05/new-in-web-animation
   logo="https://bramu.us/favicon.ico"
   preview="https://bram.us/wordpress/wp-content/uploads/2023/05/new-in-web-animations.jpg"/>
 
-<VidStack src="youtube/oDcb3fvtETs" />
+<YouTubeEmbed src="https://youtu.be/oDcb3fvtETs" />
 
 For this year’s Google I/O, I recorded the session [<VPIcon icon="fa-brands fa-google"/>“What’s new in web animations”](https://io.google/2023/program/170b44dc-47f0-409f-92fe-b5c70aab4569/).
 
@@ -69,11 +69,11 @@ Even though I managed to butcher the pronunciation of some words, I’m very hap
 
 Apart from my video, my team also recorded these videos:
 
-<VidStack src="youtube/buChHSdsF9A" />
+<YouTubeEmbed src="https://youtu.be/buChHSdsF9A" />
 
-<VidStack src="youtube/JiVQBqAkkac" />
+<YouTubeEmbed src="https://youtu.be/JiVQBqAkkac" />
 
-<VidStack src="youtube/6oXic6dcn9w" />
+<YouTubeEmbed src="https://youtu.be/6oXic6dcn9w" />
 
 Turning to the wider Chrome DevRel team, I can also recommend Mariko’s talk [<VPIcon icon="fa-brands fa-youtube"/>What’s new in Web](https://youtu.be/x9rh0Du4Czg). Very happy to see that two things I worked on last year – namely [**Individual Transform Properties**](/web.dev/css-individual-transform-properties.md) and [<VPIcon icon="iconfont icon-webdev"/>the new viewport units](https://web.dev/viewport-units/) – also got highlighted in the video.
 

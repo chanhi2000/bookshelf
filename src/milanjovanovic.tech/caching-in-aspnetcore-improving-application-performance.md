@@ -61,7 +61,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_093.png
   name="Caching in ASP.NET Core: Improving Application Performance"
   desc="Caching is one of the simplest techniques to significantly improve your application's performance. In this newsletter, we will explore how to implement caching in ASP.NET Core applications."
   url="https://milanjovanovic.tech/blog/caching-in-aspnetcore-improving-application-performance/"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_093.png"/>
 
 Caching is one of the simplest techniques to significantly improve your application's performance. It's the process of temporarily storing data in a faster access location. You will typically cache the results of expensive operations or frequently accessed data.

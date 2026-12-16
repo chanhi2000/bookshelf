@@ -48,7 +48,7 @@ cover: https://digitalocean.com/_next/static/media/intro-to-cloud.d49bc5f7.jpeg
   name="A Linux Command Line Primer"
   desc="This tutorial will provide users who are new to terminal environments with the basics of using a command-line interface, providing a primer for understanding… "
   url="https://digitalocean.com/community/tutorials/a-linux-command-line-primer"
-  logo="https://digitalocean.com/_next/static/media/favicon.594d6067.ico"
+  logo="https://digitalocean.com/_do-www-marketing/9de6d707/_next/static/media/favicon.91372345.svg"
   preview="https://digitalocean.com/_next/static/media/intro-to-cloud.d49bc5f7.jpeg"/>
 
 ::: note
@@ -649,7 +649,7 @@ To continue your learning, you can take a guided pathway on setting up and manag
   "title": "A Linux Command Line Primer",
   "desc": "This tutorial will provide users who are new to terminal environments with the basics of using a command-line interface, providing a primer for understanding… ",
   "link": "https://chanhi2000.github.io/bookshelf/digitalocean.com/a-linux-command-line-primer.html",
-  "logo": "https://digitalocean.com/_next/static/media/favicon.594d6067.ico",
+  "logo": "https://digitalocean.com/_do-www-marketing/9de6d707/_next/static/media/favicon.91372345.svg",
   "background": "rgba(44,103,246,0.2)"
 }
 ```

@@ -49,7 +49,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_135.png
   name="How .NET Aspire Simplifies Service Discovery"
   desc=".NET Aspire revolutionizes distributed application development by simplifying service discovery through configuration-based approaches that eliminate the complexity of service-to-service communication."
   url="https://milanjovanovic.tech/blog/how-dotnet-aspire-simplifies-service-discovery"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_135.png"/>
 
 Unless you've been living under a rock, you know that [<VPIcon icon="fa-brands fa-microsoft   "/>.NET Aspire](https://learn.microsoft.com/en-us/dotnet/aspire/get-started/aspire-overview) is changing (for the better) how we build distributed applications in .NET. A simple way to think about Aspire: it makes all the difficult things in software development easy.
@@ -302,7 +302,7 @@ For those who found the YARP integration particularly interesting, my [**Modular
   "title": "How .NET Aspire Simplifies Service Discovery",
   "desc": ".NET Aspire revolutionizes distributed application development by simplifying service discovery through configuration-based approaches that eliminate the complexity of service-to-service communication.",
   "link": "https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/how-dotnet-aspire-simplifies-service-discovery.html",
-  "logo": "https://milanjovanovic.tech/profile_favicon.png",
+  "logo": "/assets/image/milanjovanovic.tech/favicon.png",
   "background": "rgba(79,70,229,0.2)"
 }
 ```

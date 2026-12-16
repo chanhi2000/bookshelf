@@ -110,7 +110,7 @@ Here are the sections covered in this course:
 
 Watch the full course on the [<VPIcon icon="fa-brands fa-youtube"/>freeCodeCamp.org YouTube channel](https://youtu.be/HaUe2AN210g) (6-hour watch).
 
-<VidStack src="youtube/HaUe2AN210g" />
+<YouTubeEmbed src="https://youtu.be/HaUe2AN210g" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

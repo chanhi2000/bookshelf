@@ -99,7 +99,7 @@ Learning Kotlin and Android development opens doors to an exciting career in mob
 
 Watch the full course on [<VPIcon icon="fa-brands fa-youtube"/>the freeCodeCamp.org YouTube channel](https://youtu.be/blKkRoZPxLc) (60-hour watch).
 
-<VidStack src="youtube/blKkRoZPxLc" />
+<YouTubeEmbed src="https://youtu.be/blKkRoZPxLc" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

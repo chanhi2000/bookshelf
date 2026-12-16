@@ -67,7 +67,7 @@ This technical quirk forced the entire financial industry to rethink how they ha
 
 Watch the video on [<VPIcon icon="fa-brands fa-youtube"/>the freeCodeCamp.org YouTube channel](https://youtu.be/rQxPGqPq8wk) (6-minute watch).
 
-<VidStack src="youtube/rQxPGqPq8wk" />
+<YouTubeEmbed src="https://youtu.be/rQxPGqPq8wk" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

@@ -49,7 +49,7 @@ cover: https://droidcon.com/wp-content/uploads/2024/11/0_2TTBI_E3ctKXN2eF-1024x1
   name="Integrating AI in Android Apps with ML Kit | Part 1"
   desc="With the rise of AI, integrating intelligent features into mobile apps has become essential for providing an engaging user experience. Google's ML Kit makes this easy for Android developers by providing a powerful suite of machine learning tools directly in the app. This guide will take you"
   url="https://droidcon.com/integrating-ai-in-android-apps-with-ml-kit-part-1"
-  logo="https://droidcon.com/wp-content/uploads/2021/07/favicon-300x300.png"
+  logo="https://static.wixstatic.com/media/6e1ab2_220825731a7346f4b70896647d64efda%7Emv2.png/v1/fill/w_192%2Ch_192%2Clg_1%2Cusm_0.66_1.00_0.01/6e1ab2_220825731a7346f4b70896647d64efda%7Emv2.png"
   preview="https://droidcon.com/wp-content/uploads/2024/11/0_2TTBI_E3ctKXN2eF-1024x1024.webp"/>
 
 ::: info
@@ -389,7 +389,7 @@ This article is previously published on [<VPIcon icon="fa-brands fa-medium"/>`pr
   "title": "Integrating AI in Android Apps with ML Kit | Part 1",
   "desc": "With the rise of AI, integrating intelligent features into mobile apps has become essential for providing an engaging user experience. Google's ML Kit makes this easy for Android developers by providing a powerful suite of machine learning tools directly in the app. This guide will take you",
   "link": "https://chanhi2000.github.io/bookshelf/droidcon.com/integrating-ai-in-android-apps-with-ml-kit-part-1.html",
-  "logo": "https://droidcon.com/wp-content/uploads/2021/07/favicon-300x300.png",
+  "logo": "https://static.wixstatic.com/media/6e1ab2_220825731a7346f4b70896647d64efda%7Emv2.png/v1/fill/w_192%2Ch_192%2Clg_1%2Cusm_0.66_1.00_0.01/6e1ab2_220825731a7346f4b70896647d64efda%7Emv2.png",
   "background": "rgba(4,20,221,0.2)"
 }
 ```

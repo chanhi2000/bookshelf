@@ -63,7 +63,7 @@ Fuzzing is an automated software testing technique that involves inputting a lar
 
 The [<VPIcon icon="fa-brands fa-youtube"/>Fuzz Testing in Go](https://youtu.be/w8STTZWdG9Y) video which I made a few years ago shows a very simple example of the Go code that may work well unless you provide a certain input:
 
-<VidStack src="youtube/w8STTZWdG9Y" />
+<YouTubeEmbed src="https://youtu.be/w8STTZWdG9Y" />
 
 ```go
 func Equal(a []byte, b []byte) bool {
@@ -336,7 +336,7 @@ It’s amazing to see that fuzzing is a part of Go’s built-in testing library,
   logo="https://github.githubassets.com/favicons/favicon-dark.svg"
   preview="https://opengraph.githubassets.com/788f882676cde0a4ce8c6636772191b2f2b3ae8f2c727f6f4601bade9b6b698c/plutov/packagemain"/>
 
-<VidStack src="youtube/w8STTZWdG9Y" />
+<YouTubeEmbed src="https://youtu.be/w8STTZWdG9Y" />
 
 <SiteInfo
   name="Go Fuzzing - The Go Programming Language"

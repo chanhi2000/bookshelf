@@ -49,7 +49,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_061.png
   name="Functional Error Handling in .NET With the Result Pattern"
   desc="How should you handle errors in your code? This has been a topic of many discussions, and I want to share my opinion. One school of thought suggests using exceptions for flow control. This is not a good approach because it makes the code harder to reason about. The caller must know the implementation details and which exceptions to handle. Exceptions are for exceptional situations. Today, I want to show you how to implement error handling using the Result pattern. It's a functional approach to error handling, making your code more expressive."
   url="https://milanjovanovic.tech/blog/functional-error-handling-in-dotnet-with-the-result-pattern/"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_061.png"/>
 
 <!-- TODO: 작성 -->

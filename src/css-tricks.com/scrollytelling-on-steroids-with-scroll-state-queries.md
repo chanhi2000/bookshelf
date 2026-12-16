@@ -102,7 +102,7 @@ But the popularity of Kevin’s article suggests that normal, sane people will g
 
 Evidently, you are game to play with fire, so check out the pure CSS experiment below, which demonstrates a technique I call “nonlinear scrollytelling,” in which the user controls the outcome of a visual story by deciding which direction to scroll next. It’s a scrolling *Choose Your Own Adventure*. But if your browser is less adventurous than you are, watch the screen recording instead. The experiment will only work on Chromium-based browsers for now, because it relies on `scroll-state`, `animation-timeline`, `scroll-initial-target` and [<VPIcon icon="fa-brands fa-chrome"/>CSS inline conditionals](https://developer.chrome.com/blog/if-article).
 
-<VidStack src="youtube/cseY_nbKHaw" />
+<YouTubeEmbed src="https://youtu.be/cseY_nbKHaw" />
 
 <CodePen
   user="leemeyer"

@@ -48,7 +48,7 @@ cover: https://www.milanjovanovic.tech/blog-covers/mnw_001.png
   name="Why I Write My LINQ Queries Tall, Not Wide"
   desc="In this newsletter, I'll show you how you can write tall LINQ queries to improve readability and make your code easier to maintain. We are going to start from a wide LINQ query, and see how we can refactor it into a tall LINQ query."
   url="https://milanjovanovic.tech/blog/why-i-write-tall-linq-queries/"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://www.milanjovanovic.tech/blog-covers/mnw_001.png"/>
 
 ## Wishing You a Warm Welcome

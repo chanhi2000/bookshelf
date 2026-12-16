@@ -2,7 +2,7 @@
 lang: en-US
 title: "How to Use Lovable Responsibly"
 description: "Article(s) > How to Use Lovable Responsibly"
-icon: fas fa-langauge
+icon: fas fa-language
 category:
   - AI
   - LLM

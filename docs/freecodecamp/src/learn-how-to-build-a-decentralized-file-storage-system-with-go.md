@@ -72,5 +72,5 @@ The course is designed to be hands-on, with plenty of coding exercises and pract
 
 Watch the full course on [<VPIcon icon="fa-brands fa-youtube"/>the freeCodeCamp.org YouTube channel](youtu.be/IoY6bE--A54) (10-hour watch).
 
-<VidStack src="youtube/IoY6bE--A54" />
+<YouTubeEmbed src="https://youtu.be/IoY6bE--A54" />
 

@@ -63,7 +63,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_155.png
   name="Building Generative AI Applications With GitHub Models and .NET Aspire"
   desc="Discover how to integrate AI into your .NET applications in under an hour using GitHub Models and .NET Aspire 9.4. I'll walk you through building a simple AI-powered blog analyzer that automatically categorizes your content."
   url="https://milanjovanovic.tech/blog/building-generative-ai-applications-with-github-models-and-dotnet-aspire"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_155.png"/>
 
 I wanted to see what the simplest practical AI app I could build was, and this is what I came up with.
@@ -276,7 +276,7 @@ Whether you're [**adding AI to an existing system**](/milanjovanovic.tech/workin
   "title": "Building Generative AI Applications With GitHub Models and .NET Aspire",
   "desc": "Discover how to integrate AI into your .NET applications in under an hour using GitHub Models and .NET Aspire 9.4. I'll walk you through building a simple AI-powered blog analyzer that automatically categorizes your content.",
   "link": "https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/building-generative-ai-applications-with-github-models-and-dotnet-aspire.html",
-  "logo": "https://milanjovanovic.tech/profile_favicon.png",
+  "logo": "/assets/image/milanjovanovic.tech/favicon.png",
   "background": "rgba(79,70,229,0.2)"
 }
 ```

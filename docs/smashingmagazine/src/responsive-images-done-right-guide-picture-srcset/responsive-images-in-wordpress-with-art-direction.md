@@ -225,9 +225,9 @@ Overall, we’ll have the following image versions available to work with:
 | **medium_large** | 768 | 522 | 1.47 |
 | **medium** (not needed) | 300 | 204 | 1.47 |
 | Cropped hero: ||||
-| **mytheme**</strong> | 767 | 460 | 1.67 |
-| **mytheme**-smaller</strong> | 560 | 336 | 1.67 |
-| **mytheme**-smallest</strong> | 360 | 216 | 1.67 |
+| **mytheme** | 767 | 460 | 1.67 |
+| **mytheme-smaller** | 560 | 336 | 1.67 |
+| **mytheme-smallest** | 360 | 216 | 1.67 |
 | Thumbnail: ||||
 | **thumbnail** (not needed) | 150 | 150 | 1 |
 

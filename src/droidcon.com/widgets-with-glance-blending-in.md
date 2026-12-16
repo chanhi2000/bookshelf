@@ -51,7 +51,7 @@ cover: https://droidcon.com/wp-content/uploads/2024/11/1_cvh9AVHBSgPV4h8PggKlvw.
   name="Widgets with Glance: Blending in"
   desc="Use dynamic colors from your wallpaper in your Widget GlanceTheme"
   url="https://droidcon.com/widgets-with-glance-blending-in"
-  logo="https://droidcon.com/wp-content/uploads/2021/07/favicon-300x300.png"
+  logo="https://static.wixstatic.com/media/6e1ab2_220825731a7346f4b70896647d64efda%7Emv2.png/v1/fill/w_192%2Ch_192%2Clg_1%2Cusm_0.66_1.00_0.01/6e1ab2_220825731a7346f4b70896647d64efda%7Emv2.png"
   preview="https://droidcon.com/wp-content/uploads/2024/11/1_cvh9AVHBSgPV4h8PggKlvw.webp"/>
 
 **Use dynamic colors from your wallpaper in your Widget GlanceTheme**
@@ -181,7 +181,7 @@ this article is previously published on [<VPIcon icon="fa-brands fa-medium"/>pro
   "title": "Widgets with Glance: Blending in",
   "desc": "Use dynamic colors from your wallpaper in your Widget GlanceTheme",
   "link": "https://chanhi2000.github.io/bookshelf/droidcon.com/widgets-with-glance-blending-in.html",
-  "logo": "https://droidcon.com/wp-content/uploads/2021/07/favicon-300x300.png",
+  "logo": "https://static.wixstatic.com/media/6e1ab2_220825731a7346f4b70896647d64efda%7Emv2.png/v1/fill/w_192%2Ch_192%2Clg_1%2Cusm_0.66_1.00_0.01/6e1ab2_220825731a7346f4b70896647d64efda%7Emv2.png",
   "background": "rgba(4,20,221,0.2)"
 }
 ```

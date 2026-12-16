@@ -96,7 +96,7 @@ npm start
 
 will watch for inotify events and automatically recompile when code changes and trigger the browser to refresh automatically, as shown in [<VPIcon icon="fa-brands fa-youtube"/>this video](https://youtu.be/UIJaRp8ESDU). In previous versions of Docker Desktop on Windows we weren’t able to generate inotify events so these styles of development simply wouldn’t work.
 
-<VidStack src="youtube/UIJaRp8ESDU" />
+<YouTubeEmbed src="https://youtu.be/UIJaRp8ESDU" />
 
 Injecting inotify events is quite tricky. Normally a Linux VFS implementation like FUSE wouldn’t generate the events itself; instead the common code in the higher layer generates events as a side-effect of performing actions. For example when the VFS “unlink” is called and returns successfully then the “unlink” event will be generated. So when the user calls “unlink” under Windows, how does Linux find out about it?
 

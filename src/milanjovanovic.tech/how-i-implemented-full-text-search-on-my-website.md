@@ -47,7 +47,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_108.png
   name="How I Implemented Full-Text Search On My Website"
   desc="This article walks you through how I used Lunr.js to add powerful search capabilities to a Next.js static site, dealing with challenges like client-side processing and optimizing for performance along the way."
   url="https://milanjovanovic.tech/blog/how-i-implemented-full-text-search-on-my-website"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_108.png"/>
 
 So, I've got this blog I've been running for a couple of years now. It's a Next.js and TypeScript static site, all optimized for SEO. Sounds pretty standard, right? Well, it was, until I ran into a problem.

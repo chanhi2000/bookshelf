@@ -63,7 +63,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_107.png
   name=".NET Aspire: A Game-Changer for Cloud-Native Development?"
   desc=".NET Aspire promises to revolutionize cloud-native development for .NET applications, but does it live up to the hype? In this hands-on review, I'll share my experience migrating a real project to Aspire, exploring its strengths, limitations, and potential impact on how we build distributed systems."
   url="https://milanjovanovic.tech/blog/dotnet-aspire-a-game-changer-for-cloud-native-development"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_107.png"/>
 
 I've been tinkering with .NET Aspire lately, and I've got some thoughts to share. If you're curious about this new cloud-native development tool from Microsoft, stick around. I'll break down what's great, what's not, and how you can start using it.
@@ -325,7 +325,7 @@ You can find the source code for this example in [this repository (<VPIcon icon=
   "title": ".NET Aspire: A Game-Changer for Cloud-Native Development?",
   "desc": ".NET Aspire promises to revolutionize cloud-native development for .NET applications, but does it live up to the hype? In this hands-on review, I'll share my experience migrating a real project to Aspire, exploring its strengths, limitations, and potential impact on how we build distributed systems.",
   "link": "/milanjovanovic.tech/dotnet-aspire-a-game-changer-for-cloud-native-development.md",
-  "logo": "https://milanjovanovic.tech/profile_favicon.png",
+  "logo": "/assets/image/milanjovanovic.tech/favicon.png",
   "background": "rgba(79,70,229,0.2)"
 }
 ```

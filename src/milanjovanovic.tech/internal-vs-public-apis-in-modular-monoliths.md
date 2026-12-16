@@ -63,7 +63,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_120.png
   name="Internal vs. Public APIs in Modular Monoliths"
   desc="Every article about modular monoliths tells you to use public APIs between modules, but they rarely explain why these APIs exist or how to design them properly. After building several large-scale modular monoliths, I've learned that public APIs are not just about clean code - they're about controlling chaos."
   url="https://milanjovanovic.tech/blog/internal-vs-public-apis-in-modular-monoliths"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_120.png"/>
 
 Every article about modular monoliths tells you to use public APIs between modules. But they rarely tell you why these APIs exist or how to design them properly.
@@ -269,7 +269,7 @@ That's all for today. Stay awesome, and I'll see you next week.
   "title": "Internal vs. Public APIs in Modular Monoliths",
   "desc": "Every article about modular monoliths tells you to use public APIs between modules, but they rarely explain why these APIs exist or how to design them properly. After building several large-scale modular monoliths, I've learned that public APIs are not just about clean code - they're about controlling chaos.",
   "link": "https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/internal-vs-public-apis-in-modular-monoliths.html",
-  "logo": "https://milanjovanovic.tech/profile_favicon.png",
+  "logo": "/assets/image/milanjovanovic.tech/favicon.png",
   "background": "rgba(79,70,229,0.2)"
 }
 ```

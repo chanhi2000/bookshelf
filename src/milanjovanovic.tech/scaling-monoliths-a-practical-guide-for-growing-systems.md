@@ -47,7 +47,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_125.png
   name="Scaling Monoliths: A Practical Guide for Growing Systems"
   desc="A well-designed monolith can scale remarkably well, despite industry trends pushing toward microservices. From database sharding to message queues, learn practical strategies to grow your monolithic system effectively."
   url="https://milanjovanovic.tech/blog/scaling-monoliths-a-practical-guide-for-growing-systems"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_125.png"/>
 
 Monoliths get a bad rap in our industry. We're told they're legacy, that they don't scale, and that we need microservices to succeed. After spending many years scaling systems from startups to enterprises, I can tell you this isn't true. A well-designed monolith is often the right architecture choice, and it can scale remarkably well with the right approach.
@@ -234,7 +234,7 @@ That's all for today. Hope this was helpful.
   "title": "Scaling Monoliths: A Practical Guide for Growing Systems",
   "desc": "A well-designed monolith can scale remarkably well, despite industry trends pushing toward microservices. From database sharding to message queues, learn practical strategies to grow your monolithic system effectively.",
   "link": "https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/scaling-monoliths-a-practical-guide-for-growing-systems.html",
-  "logo": "https://milanjovanovic.tech/profile_favicon.png",
+  "logo": "/assets/image/milanjovanovic.tech/favicon.png",
   "background": "rgba(79,70,229,0.2)"
 }
 ```

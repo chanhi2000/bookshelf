@@ -65,7 +65,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_224.png
   name="Vertical Slices Aged Better Than Layered Architecture in the AI Era"
   desc="Vertical Slice Architecture works better with AI coding agents than layered architecture because the code for a feature lives in one file."
   url="https://milanjovanovic.tech/blog/vertical-slices-vs-layered-architecture-ai-agents"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_224.png"/>
 
 You can use **Vertical Slice Architecture** in your .NET projects to implement the command, handler, and endpoint for a feature in one file. This allows an agent to build a new feature by checking one vertical slice instead of four layered projects. However, you'll still want [**domain entities**](/milanjovanovic.tech/vertical-slice-architecture-where-does-the-shared-logic-live.md) for business rules and architecture tests for your module boundaries.
@@ -248,7 +248,7 @@ Architecture tests are automated tests that verify the structure and design of y
   "title": "Vertical Slices Aged Better Than Layered Architecture in the AI Era",
   "desc": "Vertical Slice Architecture works better with AI coding agents than layered architecture because the code for a feature lives in one file.",
   "link": "https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/vertical-slices-vs-layered-architecture-ai-agents.html",
-  "logo": "https://milanjovanovic.tech/profile_favicon.png",
+  "logo": "/assets/image/milanjovanovic.tech/favicon.png",
   "background": "rgba(79,70,229,0.2)"
 }
 ```

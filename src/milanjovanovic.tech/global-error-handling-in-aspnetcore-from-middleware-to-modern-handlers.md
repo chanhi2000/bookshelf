@@ -49,7 +49,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_150.png
   name="Global Error Handling in ASP.NET Core: From Middleware to Modern Handlers"
   desc="Learn How to handle errors globally in ASP.NET Core using middleware, IProblemDetailsService, and the new IExceptionHandler in .NET 8. This week's issue walks you through pragmatic approaches to error handling, with real-world tips for validation, chaining, and observability."
   url="https://milanjovanovic.tech/blog/global-error-handling-in-aspnetcore-from-middleware-to-modern-handlers"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_150.png"/>
 
 Let's talk about something we all deal with but often put off until the last minute - error handling in our ASP.NET Core apps.
@@ -307,7 +307,7 @@ The key takeaway? Don't let error handling be an afterthought. Set it up early, 
   "title": "Global Error Handling in ASP.NET Core: From Middleware to Modern Handlers",
   "desc": "Learn How to handle errors globally in ASP.NET Core using middleware, IProblemDetailsService, and the new IExceptionHandler in .NET 8. This week's issue walks you through pragmatic approaches to error handling, with real-world tips for validation, chaining, and observability.",
   "link": "https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/global-error-handling-in-aspnetcore-from-middleware-to-modern-handlers.html",
-  "logo": "https://milanjovanovic.tech/profile_favicon.png",
+  "logo": "/assets/image/milanjovanovic.tech/favicon.png",
   "background": "rgba(79,70,229,0.2)"
 }
 ```

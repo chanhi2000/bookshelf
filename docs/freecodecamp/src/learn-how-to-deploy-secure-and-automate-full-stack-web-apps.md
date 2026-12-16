@@ -122,7 +122,7 @@ By the end of this course, you will have successfully transitioned a Vue.js and 
 
 You can watch the full course right now on [<VPIcon icon="fa-brands fa-youtube"/>the freeCodeCamp.org YouTube channel](https://youtu.be/wY5pQOTsGaA) (11-hour watch).
 
-<VidStack src="youtube/wY5pQOTsGaA" />
+<YouTubeEmbed src="https://youtu.be/wY5pQOTsGaA" />
 
 I am continuing to listen—just let me know when you are done talking!
 

@@ -65,7 +65,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_024.png
   name="Messaging Made Easy With Azure Service Bus"
   desc="If you're working in a distributed system, you need to be able to communicate between multiple services. There are a few ways that you can implement this. Depending on your chosen approach, you can either introduce tight coupling between your services or stay loosely coupled. Loose coupling is an important quality in a distributed system. It will allow you to evolve your services independently. So how do you implement loosely coupled communication between services?"
   url="https://milanjovanovic.tech/blog/messaging-made-easy-with-azure-service-bus/"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_024.png"/>
 
 If you're working in a **distributed system**, you need to be able to communicate between multiple services. There are a few ways that you can implement this. Depending on your chosen approach, you can either introduce tight coupling between your services or stay **loosely coupled**.
@@ -209,7 +209,7 @@ You will have to use [<VPIcon icon="fa-brands fa-microsoft"/>topics](https://lea
 
 I also released a video showing how to [<VPIcon icon="fa-brands fa-youtube"/>publish and consume messages using RabbitMQ](https://youtu.be/CTKWFMZVIWA), and I think you might enjoy it after reading this newsletter.
 
-<VidStack src="youtube/CTKWFMZVIWA" />
+<YouTubeEmbed src="https://youtu.be/CTKWFMZVIWA" />
 
 Have an excellent weekend, and stay awesome!
 

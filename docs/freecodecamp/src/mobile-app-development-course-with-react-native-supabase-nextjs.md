@@ -106,7 +106,7 @@ By the end of this course, you'll have a fully functioning e-commerce mobile app
 
 Watch the full course on [<VPIcon icon="fa-brands fa-youtube"/>the freeCodeCamp.org YouTube channel](https://youtu.be/2esQdKzRUCw) (12-hour watch).
 
-<VidStack src="youtube/2esQdKzRUCw" />
+<YouTubeEmbed src="https://youtu.be/2esQdKzRUCw" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

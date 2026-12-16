@@ -2,7 +2,7 @@
 lang: en-US
 title: "AI Paper Review: Language Models are Few-Shot Learners (GPT-3)"
 description: "Article(s) > AI Paper Review: Language Models are Few-Shot Learners (GPT-3)"
-icon: fa-brands fa-openai
+icon: iconfont icon-openai
 category:
   - Python
   - AI
@@ -883,25 +883,25 @@ Finally, the output layer projects the hidden states into vocabulary space, prod
   logo="https://github.githubassets.com/favicons/favicon-dark.svg"
   preview="https://opengraph.githubassets.com/c07215ca40e9dfe63225e0273af43288458338d979b26e96ccfc7b91e674ead4/MOHAMMEDFAHD/Pytorch-Collections"/>
 
-<PDF url="https://arxiv.org/pdf/1706.03762"/>
+<PDFViewer src="https://arxiv.org/pdf/1706.03762"/>
 
-<PDF url="https://cdn.openai.com/research-covers/language-unsupervised/language_understanding_paper.pdf" />
+<PDFViewer src="https://cdn.openai.com/research-covers/language-unsupervised/language_understanding_paper.pdf" />
 
-<PDF url="https://cdn.openai.com/better-language-models/language_models_are_unsupervised_multitask_learners.pdf" />
+<PDFViewer src="https://cdn.openai.com/better-language-models/language_models_are_unsupervised_multitask_learners.pdf" />
 
-<PDF url="https://arxiv.org/abs/1810.04805" />
+<PDFViewer src="https://arxiv.org/abs/1810.04805" />
 
-<PDF url="https://arxiv.org/abs/1906.08237" />
+<PDFViewer src="https://arxiv.org/abs/1906.08237" />
 
-<PDF url="https://arxiv.org/abs/1907.11692" />
+<PDFViewer src="https://arxiv.org/abs/1907.11692" />
 
-<PDF url="https://arxiv.org/abs/1909.08053" />
+<PDFViewer src="https://arxiv.org/abs/1909.08053" />
 
-<PDF url="https://arxiv.org/abs/2009.08366" />
+<PDFViewer src="https://arxiv.org/abs/2009.08366" />
 
-<PDF url="https://arxiv.org/abs/1904.10509" />
+<PDFViewer src="https://arxiv.org/abs/1904.10509" />
 
-<PDF url="https://arxiv.org/abs/2001.08361" />
+<PDFViewer src="https://arxiv.org/abs/2001.08361" />
 
 :::
 

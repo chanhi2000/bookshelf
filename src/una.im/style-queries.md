@@ -78,7 +78,7 @@ Instead of relying on the viewport for styling input (a blunt hammer), users now
 
 I recorded a [<VPIcon icon="fa-brands fa-youtube"/>few videos](https://youtu.be/gCNMyYr7F6w) on container queries if you want to learn more.
 
-<VidStack src="youtube/gCNMyYr7F6w" />
+<YouTubeEmbed src="https://youtu.be/gCNMyYr7F6w" />
 
 :::
 

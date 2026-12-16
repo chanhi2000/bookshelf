@@ -403,7 +403,7 @@ Open your browser and navigate to: `http://localhost:8000/your-file-name.html`
 
 ::: info Watch the Demo:
 
-<VidStack src="youtube/q2X_azntmzY" />
+<YouTubeEmbed src="https://youtu.be/q2X_azntmzY" />
 
 :::
 

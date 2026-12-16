@@ -104,7 +104,7 @@ You will be guided step-by-step through Python fundamentals before learning abou
 
 Watch the full course on [<VPIcon icon="fa-brands fa-youtube"/>the freeCodeCamp.org YouTube channel](https://youtu.be/eDqVqVyCo6k) (7-hour watch).
 
-<VidStack src="youtube/eDqVqVyCo6k" />
+<YouTubeEmbed src="https://youtu.be/eDqVqVyCo6k" />
 
 ::: info
 

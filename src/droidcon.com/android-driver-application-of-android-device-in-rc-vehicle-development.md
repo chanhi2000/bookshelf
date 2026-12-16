@@ -52,7 +52,7 @@ cover: https://droidcon.com/wp-content/uploads/2021/09/droidcon-illustration-170
   name="Android driver - application of Android device in RC vehicle development"
   desc="TL;DR: This talk will showcase development of remote controlled vehicle with Android powered device as its central unit."
   url="https://droidcon.com/2024/11/22/android-driver-application-of-android-device-in-rc-vehicle-development"
-  logo="https://droidcon.com/wp-content/uploads/2021/07/favicon-300x300.png"
+  logo="https://static.wixstatic.com/media/6e1ab2_220825731a7346f4b70896647d64efda%7Emv2.png/v1/fill/w_192%2Ch_192%2Clg_1%2Cusm_0.66_1.00_0.01/6e1ab2_220825731a7346f4b70896647d64efda%7Emv2.png"
   preview="https://droidcon.com/wp-content/uploads/2021/09/droidcon-illustration-1708.svg"/>
 
 <VidStack src="vimeo/1029267101" />
@@ -65,7 +65,7 @@ TL;DR: This talk will showcase development of remote controlled vehicle with And
   "title": "Android driver - application of Android device in RC vehicle development",
   "desc": "TL;DR: This talk will showcase development of remote controlled vehicle with Android powered device as its central unit.",
   "link": "https://chanhi2000.github.io/bookshelf/droidcon.com/android-driver-application-of-android-device-in-rc-vehicle-development.html",
-  "logo": "https://droidcon.com/wp-content/uploads/2021/07/favicon-300x300.png",
+  "logo": "https://static.wixstatic.com/media/6e1ab2_220825731a7346f4b70896647d64efda%7Emv2.png/v1/fill/w_192%2Ch_192%2Clg_1%2Cusm_0.66_1.00_0.01/6e1ab2_220825731a7346f4b70896647d64efda%7Emv2.png",
   "background": "rgba(4,20,221,0.2)"
 }
 ```

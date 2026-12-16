@@ -49,7 +49,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_198.png
   name="Building Dapr Workflows in .NET With Aspire"
   desc="Long-running business processes are hard to get right. Dapr Workflow lets you write them as plain C# code that survives crashes and restarts, and Aspire makes the whole thing run with a single command. Here's how to wire the two together."
   url="https://milanjovanovic.tech/blog/building-dapr-workflows-in-dotnet-with-aspire"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_198.png"/>
 
 Most real business processes don't finish in a single request.
@@ -403,7 +403,7 @@ If you want to go deeper, the free [**Build Dapr Workflows in .NET with Aspire**
   "title": "Building Dapr Workflows in .NET With Aspire",
   "desc": "Long-running business processes are hard to get right. Dapr Workflow lets you write them as plain C# code that survives crashes and restarts, and Aspire makes the whole thing run with a single command. Here's how to wire the two together.",
   "link": "https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/building-dapr-workflows-in-dotnet-with-aspire.html",
-  "logo": "https://milanjovanovic.tech/profile_favicon.png",
+  "logo": "/assets/image/milanjovanovic.tech/favicon.png",
   "background": "rgba(79,70,229,0.2)"
 }
 ```

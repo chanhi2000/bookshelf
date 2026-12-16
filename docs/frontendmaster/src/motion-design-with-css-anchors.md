@@ -348,7 +348,6 @@ The red dot indicator, which remains anchored to the element carrying the anchor
 <CodePen
   link="https://codepen.io/editor/rpsthecoder/pen/01a20cec-235b-7638-8565-bdec2f3d8b0e"
   title="Motion design with anchor animation"
-  title="N/A"
   :default-tab="['css','result']"
   :theme="dark"/>
 

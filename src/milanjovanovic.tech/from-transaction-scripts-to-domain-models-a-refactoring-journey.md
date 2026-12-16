@@ -49,7 +49,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_094.png
   name="From Transaction Scripts to Domain Models: A Refactoring Journey"
   desc="Transaction Scripts organizes business logic by procedures where each procedure handles a single request from the presentation. We will explore when you should consider introducing a Domain Model."
   url="https://milanjovanovic.tech/blog/from-transaction-scripts-to-domain-models-a-refactoring-journey/"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_094.png"/>
 
 <!-- TODO: 작성 -->

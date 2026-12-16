@@ -74,7 +74,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_100.png
   name="Simple Messaging in .NET With Redis Pub/Sub"
   desc="Redis is a popular choice for caching data, but its capabilities go far beyond that. One of its lesser-known features is Pub/Sub support. Redis channels offer an interesting approach for implementing real-time messaging in your .NET applications."
   url="https://milanjovanovic.tech/blog/simple-messaging-in-dotnet-with-redis-pubsub/"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_100.png"/>
 
 Redis is a popular choice for [**caching data**](/milanjovanovic.tech/caching-in-aspnetcore-improving-application-performance.md), but its capabilities go far beyond that. One of its lesser-known features is Pub/Sub support. Redis channels offer an interesting approach for implementing real-time messaging in your .NET applications. However, as you'll soon see, channels also have some drawbacks.

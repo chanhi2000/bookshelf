@@ -49,7 +49,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_143.png
   name="Building a Custom Domain Events Dispatcher in .NET"
   desc="Learn how to build a lightweight, in-process domain events dispatcher in .NET without external dependencies. We'll explore the trade-offs between immediate consistency and coupling while implementing a strongly-typed solution from scratch."
   url="https://milanjovanovic.tech/blog/building-a-custom-domain-events-dispatcher-in-dotnet"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_143.png"/>
 
 Domain events are a powerful way to decouple parts of your system. Instead of tightly coupling your logic, you can publish events and have other parts of your code subscribe to those events. This pattern is especially valuable in [<VPIcon icon="fa-brands fa-wikipedia-w"/>Domain-Driven Design](https://en.wikipedia.org/wiki/Domain-driven_design) (DDD) where business logic should remain focused and cohesive.
@@ -361,7 +361,7 @@ The key insight is understanding your trade-offs upfront rather than discovering
   "title": "Building a Custom Domain Events Dispatcher in .NET",
   "desc": "Learn how to build a lightweight, in-process domain events dispatcher in .NET without external dependencies. We'll explore the trade-offs between immediate consistency and coupling while implementing a strongly-typed solution from scratch.",
   "link": "https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/building-a-custom-domain-events-dispatcher-in-dotnet.html",
-  "logo": "https://milanjovanovic.tech/profile_favicon.png",
+  "logo": "/assets/image/milanjovanovic.tech/favicon.png",
   "background": "rgba(79,70,229,0.2)"
 }
 ```

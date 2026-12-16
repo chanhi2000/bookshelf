@@ -72,7 +72,7 @@ The course walks through the full development stack, breaking down both the quan
 
 Watch the full tutorial on the [<FontIcon icon="fa-brands fa-free-code-camp"/>freeCodeCamp.org YouTube channel (2-hour watch)](http://youtu.be/zH2Mg782XhA).
 
-<VidStack src="youtube/zH2Mg782XhA" />
+<YouTubeEmbed src="https://youtu.be/zH2Mg782XhA" />
 
 ::: info
 

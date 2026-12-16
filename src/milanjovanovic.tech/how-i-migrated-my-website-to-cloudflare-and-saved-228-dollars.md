@@ -84,7 +84,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_203.png
   name="How I Migrated My Website to Cloudflare and Saved $228"
   desc="This website ran on Netlify for years, at $19 a month. Earlier this month I moved it to Cloudflare Pages: same repo, same GitHub Actions pipeline, zero…"
   url="https://milanjovanovic.tech/blog/how-i-migrated-my-website-to-cloudflare-and-saved-228-dollars"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_203.png"/>
 
 Earlier this month, I migrated this website from Netlify to Cloudflare. The site was down for zero seconds, no reader noticed a thing, and the hosting bill went from **$19 a month to $0**. That's $228 a year, for one afternoon of work.
@@ -261,7 +261,7 @@ The best migrations are the ones nobody notices.
   "title": "How I Migrated My Website to Cloudflare and Saved $228",
   "desc": "This website ran on Netlify for years, at $19 a month. Earlier this month I moved it to Cloudflare Pages: same repo, same GitHub Actions pipeline, zero…",
   "link": "https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/how-i-migrated-my-website-to-cloudflare-and-saved-228-dollars.html",
-  "logo": "https://milanjovanovic.tech/profile_favicon.png",
+  "logo": "/assets/image/milanjovanovic.tech/favicon.png",
   "background": "rgba(79,70,229,0.2)"
 }
 ```

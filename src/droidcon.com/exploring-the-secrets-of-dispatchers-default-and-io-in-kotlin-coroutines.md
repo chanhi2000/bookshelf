@@ -51,7 +51,7 @@ cover: https://droidcon.com/wp-content/uploads/2024/11/1_umopuK8jiae4gCm_NzahkQ.
   name="Exploring the Secrets of Dispatchers Default and IO in Kotlin Coroutines"
   desc="Understanding the architecture of CPU cores and threads can be a game-changer when writing optimized code. In this guide, we will explore the differences between CPU cores and threads, the role of Kotlin’sDispatchers.DefaultandDispatchers.IO, and why these distinctions matter when working with CPU and I/O-intensive tasks. This knowledge will help you create more efficient, high-performance applications. 👋🏻"
   url="https://droidcon.com/exploring-the-secrets-of-dispatchers-default-and-io-in-kotlin-coroutines"
-  logo="https://droidcon.com/wp-content/uploads/2021/07/favicon-300x300.png"
+  logo="https://static.wixstatic.com/media/6e1ab2_220825731a7346f4b70896647d64efda%7Emv2.png/v1/fill/w_192%2Ch_192%2Clg_1%2Cusm_0.66_1.00_0.01/6e1ab2_220825731a7346f4b70896647d64efda%7Emv2.png"
   preview="https://droidcon.com/wp-content/uploads/2024/11/1_umopuK8jiae4gCm_NzahkQ.webp"/>
 
 Understanding the architecture of CPU cores and threads can be a game-changer when writing optimized code. In this guide, we will explore the differences between CPU cores and threads, the role of Kotlin’s`Dispatchers.Default`and`Dispatchers.IO`, and why these distinctions matter when working with CPU and I/O-intensive tasks. This knowledge will help you create more efficient, high-performance applications. 👋🏻
@@ -323,7 +323,7 @@ This article is previously published on [<VPIcon icon="fa-brands fa-medium"/>`pr
   "title": "Exploring the Secrets of Dispatchers Default and IO in Kotlin Coroutines",
   "desc": "Understanding the architecture of CPU cores and threads can be a game-changer when writing optimized code. In this guide, we will explore the differences between CPU cores and threads, the role of Kotlin’sDispatchers.DefaultandDispatchers.IO, and why these distinctions matter when working with CPU and I/O-intensive tasks. This knowledge will help you create more efficient, high-performance applications. 👋🏻",
   "link": "https://chanhi2000.github.io/bookshelf/droidcon.com/exploring-the-secrets-of-dispatchers-default-and-io-in-kotlin-coroutines.html",
-  "logo": "https://droidcon.com/wp-content/uploads/2021/07/favicon-300x300.png",
+  "logo": "https://static.wixstatic.com/media/6e1ab2_220825731a7346f4b70896647d64efda%7Emv2.png/v1/fill/w_192%2Ch_192%2Clg_1%2Cusm_0.66_1.00_0.01/6e1ab2_220825731a7346f4b70896647d64efda%7Emv2.png",
   "background": "rgba(4,20,221,0.2)"
 }
 ```

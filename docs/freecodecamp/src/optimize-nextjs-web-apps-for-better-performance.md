@@ -129,7 +129,7 @@ ANALYZE=true npm run build
 
 For a step-by-step guide on how to use the bundle analyzer effectively, check out this detailed [<VPIcon icon="fa-brands fa-youtube"/>video tutorial](https://youtu.be/EIGmcxwbbZw)
 
-<VidStack src="youtube/EIGmcxwbbZw" />
+<YouTubeEmbed src="https://youtu.be/EIGmcxwbbZw" />
 
 ### Browser tools
 

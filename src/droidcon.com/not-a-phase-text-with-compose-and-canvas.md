@@ -49,12 +49,12 @@ cover: https://droidcon.com/wp-content/uploads/2024/11/1_pG4SZiLOj48ecZ7YtEa81A-
   name="Not a Phase — Text with Compose and Canvas"
   desc="I’ve continued my journey with Compose and Canvas! After exploring drawing and animating shapes, I wanted to learn more about text. Bi-visibility Day was coming, so I drew a small animation to publish on Instagram. The final animation looks like this:"
   url="https://droidcon.com/not-a-phase-text-with-compose-and-canvas"
-  logo="https://droidcon.com/wp-content/uploads/2021/07/favicon-300x300.png"
+  logo="https://static.wixstatic.com/media/6e1ab2_220825731a7346f4b70896647d64efda%7Emv2.png/v1/fill/w_192%2Ch_192%2Clg_1%2Cusm_0.66_1.00_0.01/6e1ab2_220825731a7346f4b70896647d64efda%7Emv2.png"
   preview="https://droidcon.com/wp-content/uploads/2024/11/1_pG4SZiLOj48ecZ7YtEa81A-1024x538.webp"/>
 
 I’ve continued my journey with Compose and Canvas! After exploring drawing and animating shapes, I wanted to learn more about text. Bi-visibility Day was coming, so I drew a small animation to publish on Instagram. The final animation looks like this:
 
-<VidStack src="youtube/FJUn6FlpLqs" />
+<YouTubeEmbed src="https://youtu.be/FJUn6FlpLqs" />
 
 In this blog post, we will look at how to add text to Canvas and position and animate it. We’re also utilizing custom Google Fonts in the drawing.
 
@@ -402,7 +402,7 @@ This article is previously published on [<VPIcon icon="fa-brands fa-medium"/>`pr
   "title": "Not a Phase — Text with Compose and Canvas",
   "desc": "I’ve continued my journey with Compose and Canvas! After exploring drawing and animating shapes, I wanted to learn more about text. Bi-visibility Day was coming, so I drew a small animation to publish on Instagram. The final animation looks like this:",
   "link": "https://chanhi2000.github.io/bookshelf/droidcon.com/not-a-phase-text-with-compose-and-canvas.html",
-  "logo": "https://droidcon.com/wp-content/uploads/2021/07/favicon-300x300.png",
+  "logo": "https://static.wixstatic.com/media/6e1ab2_220825731a7346f4b70896647d64efda%7Emv2.png/v1/fill/w_192%2Ch_192%2Clg_1%2Cusm_0.66_1.00_0.01/6e1ab2_220825731a7346f4b70896647d64efda%7Emv2.png",
   "background": "rgba(4,20,221,0.2)"
 }
 ```

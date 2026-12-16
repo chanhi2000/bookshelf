@@ -917,7 +917,7 @@ The TypeSpec ecosystem is still young but very promising, supported by Microsoft
 }
 ```
 
-<VidStack src="youtube/yfCYrKaojDo" />
+<YouTubeEmbed src="https://youtu.be/yfCYrKaojDo" />
 
 :::
 

@@ -82,7 +82,7 @@ This article was last updated by [<VPIcon icon="fas fa-globe"/>Saleh Mubashar](h
 
 Tables are useful in React for displaying structured data, such as financial reports, sports leaderboards, and pricing comparisons:
 
-![TanStack Table Use Cases](/assets/image/blog.logrocket.com/tanstack-table-formerly-react-table/react-table-use-cases.png)
+![TanStack Table Use Cases](/assets/image/blog.logrocket.com/tanstack-table-formerly-react-table/react-table-use-cases.webp)
 
 Popular products like Airtable, Asana List View, Google Sheets, and Notion rely heavily on tables, while major companies like Google, Apple, and Microsoft use TanStack Table in their applications.
 

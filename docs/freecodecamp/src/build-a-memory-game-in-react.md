@@ -78,7 +78,7 @@ By the end of this course, you'll not only have a fully functional memory game b
 
 Check out the full course on the [<VPIcon icon="fa-brands fa-youtube"/>freeCodeCamp.org](https://youtu.be/MzVbgZgGON4) YouTube channel and start building your own interactive memory game today!
 
-<VidStack src="youtube/MzVbgZgGON4" />
+<YouTubeEmbed src="https://youtu.be/MzVbgZgGON4" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

@@ -65,7 +65,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_189.png
   name="Implementing the Saga Pattern With Wolverine"
   desc="Long-running business processes don't fit neatly into a single request. Wolverine's Saga support gives you a convention-based approach to orchestrating workflows in .NET - with built-in timeout handling and compensation. Here's how to implement a user onboarding saga."
   url="https://milanjovanovic.tech/blog/implementing-the-saga-pattern-with-wolverine"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_189.png"/>
 
 Long-running business processes don't fit neatly into a single request.
@@ -321,7 +321,7 @@ Hope this was useful. See you next week.
   "title": "Implementing the Saga Pattern With Wolverine",
   "desc": "Long-running business processes don't fit neatly into a single request. Wolverine's Saga support gives you a convention-based approach to orchestrating workflows in .NET - with built-in timeout handling and compensation. Here's how to implement a user onboarding saga.",
   "link": "https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/implementing-the-saga-pattern-with-wolverine.html",
-  "logo": "https://milanjovanovic.tech/profile_favicon.png",
+  "logo": "/assets/image/milanjovanovic.tech/favicon.png",
   "background": "rgba(79,70,229,0.2)"
 }
 ```

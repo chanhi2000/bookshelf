@@ -49,7 +49,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_170.png
   name="Vertical Slice Architecture: Where Does the Shared Logic Live?"
   desc="Deciding where shared logic lives is the most critical moment in Vertical Slice Architecture adoption, as choosing incorrectly reintroduces the coupling the architecture aims to eliminate. This article proposes a three-tier approach to sharing code that balances technical infrastructure, domain concepts, and local feature logic."
   url="https://milanjovanovic.tech/blog/vertical-slice-architecture-where-does-the-shared-logic-live"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_170.png"/>
 
 [**Vertical Slice Architecture**](/milanjovanovic.tech/vertical-slice-architecture.md) (VSA) seems like a breath of fresh air when you first encounter it. You stop jumping between seven layers to add a single field. You delete the dozens of projects in your solution. You feel liberated.
@@ -323,7 +323,7 @@ And requirements always change.
   "title": "Vertical Slice Architecture: Where Does the Shared Logic Live?",
   "desc": "Deciding where shared logic lives is the most critical moment in Vertical Slice Architecture adoption, as choosing incorrectly reintroduces the coupling the architecture aims to eliminate. This article proposes a three-tier approach to sharing code that balances technical infrastructure, domain concepts, and local feature logic.",
   "link": "https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/vertical-slice-architecture-where-does-the-shared-logic-live.html",
-  "logo": "https://milanjovanovic.tech/profile_favicon.png",
+  "logo": "/assets/image/milanjovanovic.tech/favicon.png",
   "background": "rgba(79,70,229,0.2)"
 }
 ```

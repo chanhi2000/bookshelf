@@ -55,7 +55,7 @@ cover: https://digitalocean.com/_next/static/media/intro-to-cloud.d49bc5f7.jpeg
   name="Initial Server Setup with Ubuntu"
   desc="When you first create a new Ubuntu server, you should perform some important configuration steps as part of the basic setup. These steps will increase the se… "
   url="https://digitalocean.com/community/tutorials/initial-server-setup-with-ubuntu"
-  logo="https://digitalocean.com/_next/static/media/favicon.594d6067.ico"
+  logo="https://digitalocean.com/_do-www-marketing/9de6d707/_next/static/media/favicon.91372345.svg"
   preview="https://digitalocean.com/_next/static/media/intro-to-cloud.d49bc5f7.jpeg"/>
 
 ## Introduction
@@ -248,7 +248,7 @@ If you’d like to get more familiar with Linux commands, you can check our [**L
   "title": "Initial Server Setup with Ubuntu",
   "desc": "When you first create a new Ubuntu server, you should perform some important configuration steps as part of the basic setup. These steps will increase the se… ",
   "link": "https://chanhi2000.github.io/bookshelf/digitalocean.com/initial-server-setup-with-ubuntu.html",
-  "logo": "https://digitalocean.com/_next/static/media/favicon.594d6067.ico",
+  "logo": "https://digitalocean.com/_do-www-marketing/9de6d707/_next/static/media/favicon.91372345.svg",
   "background": "rgba(44,103,246,0.2)"
 }
 ```

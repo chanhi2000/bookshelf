@@ -49,7 +49,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_065.png
   name="5 Awesome C# Refactoring Tip"
   desc="Refactoring is a technique for restructuring existing code without changing its behavior. You can think of refactoring as a series of small code transformations. One change (refactoring) does little. But a sequence of refactors produces a significant transformation. There's no better way to learn refactoring than practicing. So I prepared a refactoring exercise for you."
   url="https://milanjovanovic.tech/blog/5-awesome-csharp-refactoring-tips/"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_065.png"/>
 
 Refactoring is a technique for restructuring existing code without changing its behavior. You can think of refactoring as a series of small code transformations.
@@ -605,7 +605,7 @@ Here are a few ideas on how you could further refactor the code:
   "title": "Functional Error Handling in .NET With the Result Pattern",
   "desc": "How should you handle errors in your code? This has been a topic of many discussions, and I want to share my opinion. One school of thought suggests using exceptions for flow control. This is not a good approach because it makes the code harder to reason about. The caller must know the implementation details and which exceptions to handle. Exceptions are for exceptional situations. Today, I want to show you how to implement error handling using the Result pattern. It's a functional approach to error handling, making your code more expressive.",
   "link": "/milanjovanovic.tech/functional-error-handling-in-dotnet-with-the-result-pattern.md",
-  "logo": "https://milanjovanovic.tech/profile_favicon.png",
+  "logo": "/assets/image/milanjovanovic.tech/favicon.png",
   "background": "rgba(79,70,229,0,2)"
 }
 ```

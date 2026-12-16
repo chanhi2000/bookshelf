@@ -155,7 +155,7 @@ const dateIterable = {
 
 ::: info Video Tutorial
 
-<VidStack src="youtube/qZN0Lo-f3iE" />
+<YouTubeEmbed src="https://youtu.be/qZN0Lo-f3iE" />
 
 :::
 

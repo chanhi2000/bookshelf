@@ -444,7 +444,7 @@ In this project, we walked through setting up i18n, adding a language switcher, 
   logo="https://4236364459-files.gitbook.io/~/files/v0/b/gitbook-legacy-files/o/spaces%2F-L9iS6WpW81N7RGRTQ-K%2Favatar.png?generation=1523345851027218&alt=media"
   preview="https://react.i18next.com/~gitbook/ogimage/-L9iS6Wn3NyImoycW1pV"/>
 
-<VidStack src="youtube/dltHi9GWMIo" />
+<YouTubeEmbed src="https://youtu.be/dltHi9GWMIo" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

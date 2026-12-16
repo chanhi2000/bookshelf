@@ -1758,7 +1758,7 @@ const HOW_TO_SECURE_A_KUBERNETES_CLUSTER_HANDBOOK: SidebarInfoSubgroupTemplate =
 const CLAUDE_CODE_HANDBOOK: SidebarInfoSubgroupTemplate = { // 2026-03-26
   text: "The Claude Code Handbook: A Professional Introduction to Building with AI-Assisted Development",
   collapsible: true,
-  icon: 'fa-brands fa-claude',
+  icon: 'iconfont icon-claude',
   subPath: 'claude-code-handbook',
   children: [
     'README',
@@ -1934,7 +1934,7 @@ const LEARN_COMMAND_LINE_INTERFACE_CLI_DEVELOPMENT_WITH_DART_FROM_ZERO_TO_A_FULL
 const THE_CODEX_HANDBOOK_A_PRACTICAL_GUIDE_TO_OPENAI_S_CODING_PLATFORM: SidebarInfoSubgroupTemplate = { // 2026-05-09
   text: "The Codex Handbook: A Practical Guide to OpenAI's Coding Platform",
   collapsible: true,
-  icon: 'fa-brands fa-openai',
+  icon: 'iconfont icon-openai',
   subPath: 'the-codex-handbook-a-practical-guide-to-openai-s-coding-platform',
   children: [
     'README',
@@ -1967,7 +1967,7 @@ const HOW_TO_BUILD_PRODUCTION_READY_AI_FEATURES_WITH_FLUTTER_HANDBOOK_FOR_DEVS: 
 const HOW_TO_BUILD_SOFTWARE_FACTORY_WITH_CLAUDE_CODE: SidebarInfoSubgroupTemplate = { // 2026-05-22
   text: "How to Build a Software Factory with Claude Code: From Vibe Coding to Agentic Development",
   collapsible: true,
-  icon: 'fa-brands fa-claude',
+  icon: 'iconfont icon-claude',
   subPath: 'how-to-build-software-factory-with-claude-code',
   children: [
     'README',
@@ -2220,7 +2220,7 @@ const BUILD_A_MARKET_TIME_MACHINE_REPLAY_TRADING_SESSIONS_WITH_PYTHON_AND_WEBSOC
 const BUILD_AN_AI_ANALYSIS_AGENT: SidebarInfoSubgroupTemplate = { // 2026-09-02
   text: "How to Build an AI File Analysis Agent with Python",
   collapsible: true,
-  icon: 'fa-brands fa-openai',
+  icon: 'iconfont icon-openai',
   subPath: 'build-an-ai-analysis-agent',
   children: [
     'README',
@@ -2382,11 +2382,27 @@ const HOW_TO_BUILD_A_PRODUCTION_READY_AUTHENTICATION_AUTHORIZATION_SYSTEM_WITH_A
   ]
 }
 
+const SOCKET_IO_HANDBOOK_BUILD_SCALABLE_REAL_TIME_SYSTEMS_WITH_NODE_JS: SidebarInfoSubgroupTemplate = { // 2026-12-19
+  text: "Socket.IO From Fundamentals to Production: Build Scalable Real-Time Systems with Node.js",
+  collapsible: true,
+  icon: 'fa-brands fa-node',
+  subPath: 'socket-io-handbook-build-scalable-real-time-systems-with-node-js',
+  children: [
+    'README',
+    // TODO: 페이지 생성
+  ]
+}
+
 const Y2026: SidebarYeargroupTemplate = {
   text: '2026',
   collapsible: true,
   children: [
     // END: 2026
+    SOCKET_IO_HANDBOOK_BUILD_SCALABLE_REAL_TIME_SYSTEMS_WITH_NODE_JS, // 2026-12-19
+    "multi-layered-security-in-aspnet-core", /// 2026-12-19
+    "n8n-error-handling-and-retries", // 2026-12-18
+    "introducing-contributor-cohorts", // 2026-12-17
+    "what-happens-when-rsa-encryption-actually-breaks", // 2026-12-17
     "how-rate-limiting-works-token-bucket-leaky-bucket-and-sliding-window-explained", // 2026-12-16
     "build-a-data-lake-using-s3-glue-and-athena", // 2026-12-15
     "how-to-build-an-ai-agent-with-encryption-and-cryptographic-authorization", // 2026-12-15
@@ -2895,7 +2911,6 @@ const Y2026: SidebarYeargroupTemplate = {
     "how-to-connect-your-ai-coding-agent-to-a-browser-on-macos", // 2026-05-26
     "cluster-randomization-for-llm-based-tools-in-python", // 2026-05-23
     HOW_TO_USE_DART_CLOUD_FUNCTIONS_AND_THE_FIREBASE_ADMIN_SDK, // 2026-05-23
-    "how-to-use-dart-cloud-functions-and-the-firebase-admin-sdk", // 2026-05-2
     "build-ai-image-de-identification-for-clinical-research", // 2026-05-23
     HOW_TO_BUILD_SOFTWARE_FACTORY_WITH_CLAUDE_CODE, // 2026-05-22
     "how-to-avoid-rebuilding-infrastructure-for-every-new-project", // 2026-05-22
@@ -3286,7 +3301,6 @@ const Y2025: SidebarYeargroupTemplate = {
     "learn-r-programming-from-harvard-university", // 2025-12-03
     "how-to-build-an-ai-driven-search-experience-using-meilisearch", // 2025-11-27
     THEMING_AND_CUSTOMIZATION_IN_FLUTTER_A_HANDBOOK_FOR_DEVELOPERS, // 2025-11-27
-    "theming-and-customization-in-flutter-a-handbook-for-developers", // 2205-11
     "how-to-build-a-secure-authentication-system-with-jwt-and-refresh-tokens", // 2025-11-26
     "learn-css-flexbox-for-beginners-free-2-hour-course", // 2025-11-26
     DEPLOY_YOUR_OWN_COCKROACH_DB_INSTANCE_ON_KUBERNETES_FULL_BOOK_FOR_DEVS, // 2025-11-26
@@ -3357,7 +3371,7 @@ const Y2025: SidebarYeargroupTemplate = {
     "how-to-set-up-a-registry-in-shadcn", // 2025-10-27
     "how-to-work-with-toml-files-in-python", // 2025-10-25
     "how-the-model-context-protocol-works", // 2025-10-25
-    "how-to-use-he-model-context-protocol-mcp-with-flutter-and-dart", // 2025-10-25
+    "how-to-use-the-model-context-protocol-mcp-with-flutter-and-dart", // 2025-10-25
     HOW_TO_IMPLEMENT_MULTI_THREADING_IN_NODEJS_WITH_WORKER_THREADS_FULL_HANDBOOK, // 2025-10-25
     "improve-developer-experience-with-net-aspire", // 2025-10-24
     "how-do-ai-agents-work", // 2025-10-24
@@ -4360,7 +4374,6 @@ const Y2024: SidebarYeargroupTemplate = {
     "throttling-in-javascript", // 2024-05-01
     "how-to-use-oop-in-c-sharp", // 2024-05-01
     "git-checkout-remote-branch-how-to-fetch-and-list-remote-branches", // 2024-05-01
-    "how-to-create-interactive-terminal-based-portfolio", // 2024-04-29
     "how-to-build-a-login-page-with-material-tailwind-framework", // 2024-04-29
     "working-on-a-multiple-library-project-in-android", // 2024-04-27
     "linux-terminal-piping-and-redirection-guide", //2024-04-27
@@ -4392,6 +4405,7 @@ const Y2023: SidebarYeargroupTemplate = {
   children: [
     "effective-error-handling-in-react-applications", // 2023-12-13
     "use-typescript-with-react", // 2023-11-15
+    "how-to-write-commit-messages-maintainers-will-like", // 2023-11-11
     "avoid-prop-drilling-in-react", // 2023-11-07
     GET_STARTED_WITH_QUARKUS_AND_JPASTREAMER_2, // 2023-11-03
     "loop-through-arrays-javascript", // 2023-11-01
@@ -4446,7 +4460,7 @@ const Y2022: SidebarYeargroupTemplate = {
     "binary-search-in-python-with-examples", // 2022-07-19
     "the-most-popular-coding-challenge-websites", // 2022-06-16
     "crud-operations-explained", // 2022-06-16
-    "debouncing-explained.md", // 2022-06-14
+    "debouncing-explained", // 2022-06-14
     "data-structures-in-javascript-with-examples", // 2022-05-17
     "rest-api-design-best-practices-build-a-rest-api", // 2022-05-05
     "prototypes-and-inheritance-in-javascript", // 2022-05-04
@@ -4767,7 +4781,6 @@ export const template: SidebarInfoTemplate = {
         // END: 2023js
         "asynchronous-programming-in-javascript-examples", // 2024-02-03
         "create-a-developer-portfolio-as-a-2d-game", // 2024-04-04
-        "how-to-create-interactive-terminal-based-portfolio", // 2024-04-29
         HOW_TO_CREATE_AN_INTERACTIVE_TERMINAL_PORTFOLIO_WEBSITE, // 2024-04-29
         "higher-order-functions-explained", // 2024-05-03
         "understand-javascript-closures", // 2024-05-07
@@ -5085,6 +5098,7 @@ export const template: SidebarInfoTemplate = {
         "how-ai-receptionists-work-the-architecture-behind-ai-phone-agents", // 2026-09-05
         "how-webrtc-scales-signaling-nat-traversal-and-the-mesh-sfu-mcu-tradeoff", // 2026-09-16
         "why-you-should-never-embed-your-gemini-api-key-in-client-code-and-how-firebase-ai-logic-fixes-it", // 2026-09-20
+        "how-to-level-up-your-portfolio-in-the-ai-era-from-technical-writer-to-developer-educator", // 2026-09-27
         "how-to-break-the-ai-coding-agent-fix-loop", // 2026-10-05
         "how-to-make-your-coding-agent-check-its-work-in-the-browser", // 2026-10-20
         "diagnose-vite-not-found-npm-ci-container-build", // 2026-10-22
@@ -5105,7 +5119,7 @@ export const template: SidebarInfoTemplate = {
         // END: 2021js-react
         "free-react-course-2022", // 2022-01-11
         "test-a-react-app-with-jest-testing-library-and-cypress", // 2022-04-06
-        "debouncing-explained.md", // 2022-06-14
+        "debouncing-explained", // 2022-06-14
         // END: 2022js-react
         "how-to-write-unit-tests-in-react", // 2023-01-24
         "usereducer-hook-react", // 2023-01-31
@@ -5499,6 +5513,7 @@ export const template: SidebarInfoTemplate = {
         "how-to-use-nestjs-observe-an-observability-handbook-for-devs", // 2026-10-05
         "how-to-build-passkey-authentication-with-webauthn-next-js-and-nestjs", // 2026-10-28
         HOW_TO_BUILD_A_PRODUCTION_READY_AUTHENTICATION_AUTHORIZATION_SYSTEM_WITH_ANGULAR_AND_NESTJS, // 2026-11-30
+        SOCKET_IO_HANDBOOK_BUILD_SCALABLE_REAL_TIME_SYSTEMS_WITH_NODE_JS, // 2026-12-19
         // END: 2026js-nest
         // END: js-nest
       ]], [
@@ -5588,6 +5603,7 @@ export const template: SidebarInfoTemplate = {
         "build-a-self-healing-ci-cd-pipeline-with-ai", // 2026-06-15
         "create-scalable-ai-automations-with-n8n", // 2026-10-10
         "ai-agents-for-beginners-from-architecture-to-a-working-sales-lead-enrichment-agent", // 2026-12-04
+        "n8n-error-handling-and-retries", // 2026-12-18
         // END: 2026js-n8n
         // END: js-n8n
       ]], [
@@ -6651,6 +6667,7 @@ export const template: SidebarInfoTemplate = {
         "the-composite-design-pattern-work-with-individual-objects-and-groups-through-the-same-interface", // 2026-09-10
         "engineering-anatomy-of-api-vulnerabilities-owasp-api-security-top-10", // 2026-10-05
         "api-authentication-authorization-mechanisms-trade-offs-and-failure-modes", // 2026-10-05
+        "multi-layered-security-in-aspnet-core", /// 2026-12-19
         // END: 2026cs
         // END: cs
       ]], [
@@ -6857,6 +6874,7 @@ export const template: SidebarInfoTemplate = {
         // END: 2022git
         THE_DEFINITIVE_GUIDE_TO_GIT_MERGE, // 2023-04-28
         GIT_REBASE_HANDBOOK, // 2023-07-03
+        "how-to-write-commit-messages-maintainers-will-like", // 2023-11-11
         // END: 2023git
         GITTING_THINGS_DONE_BOOK, // 2024-01-09
         "guide-to-git-github-for-beginners-and-experienced-devs", // 2024-04-06
@@ -7850,6 +7868,7 @@ export const template: SidebarInfoTemplate = {
         "learn-cybersecurity-for-back-end-developers", // 2026-12-02
         "social-engineering-attacks-developers", // 2026-12-02
         "dmarc-rfc-9989-changes", // 2026-12-07
+        "what-happens-when-rsa-encryption-actually-breaks", // 2026-12-17
         // END: 2026security
         // END: security
       ]], [
@@ -7866,6 +7885,8 @@ export const template: SidebarInfoTemplate = {
         "how-to-fix-common-web-application-security-vulnerabilities-in-node-js", // 2026-07-16
         "oauth-2-0-guide-for-backend-developers", // 2026-07-29
         CSRF_FROM_SCRATCH_BROWSER_MECHANICS_ATTACKS_AND_SPRING_SECURITY_IMPLEMENTATION_HANDBOOK, // 2026-08-07
+        "multi-layered-security-in-aspnet-core", /// 2026-12-19
+        SOCKET_IO_HANDBOOK_BUILD_SCALABLE_REAL_TIME_SYSTEMS_WITH_NODE_JS, // 2026-12-19
         // END: 2026security-jwt
         // END: security-jwt
       ]], [
@@ -8143,6 +8164,7 @@ export const template: SidebarInfoTemplate = {
         "how-to-scale-laravel-applications-for-high-traffic-production-systems", // 2026-06-12
         "how-to-build-a-deployment-checklist-that-actually-prevents-production-incidents", // 2026-09-10
         HOW_TO_BUILD_A_PRODUCTION_READY_AUTHENTICATION_AUTHORIZATION_SYSTEM_WITH_ANGULAR_AND_NESTJS, // 2026-11-30
+        SOCKET_IO_HANDBOOK_BUILD_SCALABLE_REAL_TIME_SYSTEMS_WITH_NODE_JS, // 2026-12-19
         // END: 2026redis
         // END: redis
       ]], [
@@ -9125,10 +9147,12 @@ export const template: SidebarInfoTemplate = {
         "what-devs-should-know-about-tracking-product-data", // 2026-09-01
         "the-7-essential-parts-of-your-online-presence", // 2026-09-16
         "migrate-legacy-monolith-incrementally", // 2026-09-18
+        "how-to-level-up-your-portfolio-in-the-ai-era-from-technical-writer-to-developer-educator", // 2026-09-27
         "ai-email-deliverability-explained", // 2026-10-05
         "freelance-developer-design-studios", // 2026-11-04
         "learn-data-structures-and-algorithms-in-python-with-visualizations", // 2026-11-19
         "how-to-write-an-api-migration-guide", // 2026-11-21
+        "introducing-contributor-cohorts", // 2026-12-17
         // END: 2026coen
         // END: coen
       ]], [

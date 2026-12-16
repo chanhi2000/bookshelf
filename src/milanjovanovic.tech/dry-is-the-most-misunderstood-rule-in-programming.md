@@ -49,7 +49,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_197.png
   name="DRY Is the Most Misunderstood Rule in Programming"
   desc="DRY was never about code that looks the same. It's about knowledge. Most of the tangled abstractions I've had to unwind started as a well-meaning attempt to remove duplication that was never really duplication. Here's how I think about it now, and the rule I use instead."
   url="https://milanjovanovic.tech/blog/dry-is-the-most-misunderstood-rule-in-programming"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_197.png"/>
 
 Every developer learns DRY early, and almost everyone learns it wrong.
@@ -194,7 +194,7 @@ If you want to see how I draw these boundaries in a real system, with independen
   "title": "DRY Is the Most Misunderstood Rule in Programming",
   "desc": "DRY was never about code that looks the same. It's about knowledge. Most of the tangled abstractions I've had to unwind started as a well-meaning attempt to remove duplication that was never really duplication. Here's how I think about it now, and the rule I use instead.",
   "link": "https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/dry-is-the-most-misunderstood-rule-in-programming.html",
-  "logo": "https://milanjovanovic.tech/profile_favicon.png",
+  "logo": "/assets/image/milanjovanovic.tech/favicon.png",
   "background": "rgba(79,70,229,0.2)"
 }
 ```

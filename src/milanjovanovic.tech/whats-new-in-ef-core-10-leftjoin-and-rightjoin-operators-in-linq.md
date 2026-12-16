@@ -49,7 +49,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_166.png
   name="What's New in EF Core 10: LeftJoin and RightJoin Operators in LINQ"
   desc=".NET 10 finally adds proper LeftJoin and RightJoin methods to LINQ, replacing the complex GroupJoin + DefaultIfEmpty pattern with clean, readable code that does exactly what it says."
   url="https://milanjovanovic.tech/blog/whats-new-in-ef-core-10-leftjoin-and-rightjoin-operators-in-linq"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_166.png"/>
 
 If you've ever worked with databases, you know about `LEFT JOIN` (and conversely `RIGHT JOIN`). It's one of those things we use often, if not all the time. But in Entity Framework Core, doing a left join has always been... well, a bit of a pain.
@@ -240,7 +240,7 @@ That's it. With `LeftJoin` and `RightJoin`, the code finally matches the mental 
   "title": "What's New in EF Core 10: LeftJoin and RightJoin Operators in LINQ",
   "desc": ".NET 10 finally adds proper LeftJoin and RightJoin methods to LINQ, replacing the complex GroupJoin + DefaultIfEmpty pattern with clean, readable code that does exactly what it says.",
   "link": "https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/whats-new-in-ef-core-10-leftjoin-and-rightjoin-operators-in-linq.html",
-  "logo": "https://milanjovanovic.tech/profile_favicon.png",
+  "logo": "/assets/image/milanjovanovic.tech/favicon.png",
   "background": "rgba(79,70,229,0.2)"
 }
 ```

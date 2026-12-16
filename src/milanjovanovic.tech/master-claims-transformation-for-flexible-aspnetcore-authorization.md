@@ -49,7 +49,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_084.png
   name="Master Claims Transformation for Flexible ASP.NET Core Authorization"
   desc="Claims-based authorization mechanisms are central to modern authorization in ASP.NET Core. However, the access tokens issued by your Identity Provider (IDP) might not always perfectly align with your application's internal authorization needs. The solution? Claims transformation."
   url="https://milanjovanovic.tech/blog/master-claims-transformation-for-flexible-aspnetcore-authorization/"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_084.png"/>
 
 [<VPIcon icon="fa-brands fa-microsoft"/>Claims-based authorization](https://learn.microsoft.com/en-us/aspnet/core/security/authorization/claims) mechanisms are central to modern authorization in ASP.NET Core. However, the access tokens issued by your Identity Provider (IDP) might not always perfectly align with your application's internal authorization needs.

@@ -103,7 +103,7 @@ Here are the topics covered in this exam:
 
 Watch the full course on [<VPIcon icon="fa-brands fa-youtube"/>the freeCodeCamp.org YouTube channel](https://youtu.be/0WjfKQdfeMU) (4-hour watch).
 
-<VidStack src="youtube/0WjfKQdfeMU" />
+<YouTubeEmbed src="https://youtu.be/0WjfKQdfeMU" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

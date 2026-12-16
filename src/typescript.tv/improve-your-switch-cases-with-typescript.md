@@ -59,7 +59,7 @@ In this tutorial Benny shows you simple techniques on how to improve your **swit
 
 ## Video
 
-<VidStack src="youtube/8N_P-l5Kukk" />
+<YouTubeEmbed src="https://youtu.be/8N_P-l5Kukk" />
 
 Errors fixed in the video:
 

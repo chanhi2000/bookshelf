@@ -58,7 +58,7 @@ I still think of web components as a recent feature. The first time we even took
 
 But nay! Jay Hoffman dug up the 1998 proposal cited above and shared it with me [<VPIcon icon="fa-brands fa-youtube"/>from a recent Igalia Chat](https://youtu.be/GJlhzxVftCk&list=PL_BRVuWxk8sr7N-e2JT5R2fDcKLvK8WIC&index=1) (which is a [<VPIcon icon="fa-brands fa-youtube"/>great podcast](https://youtube.com/playlist?list=PL_BRVuWxk8sr7N-e2JT5R2fDcKLvK8WIC), by the way) he had with Brian Kardell, Eric Meyer, and Jeremy Keith.
 
-<VidStack src="youtube/GJlhzxVftCk" />
+<YouTubeEmbed src="https://youtu.be/GJlhzxVftCk" />
 
 So, we’re really talking about a feature that’s been in the works for nearly *30 years*. Style encapsulation is firmly a part of the time capsule that is web history.
 

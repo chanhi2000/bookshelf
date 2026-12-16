@@ -91,7 +91,7 @@ By the end of this course, you will have a solid foundation in managing your sof
 
 Watch the full course on [<VPIcon icon="fa-brands fa-youtube"/>the freeCodeCamp.org YouTube channel](https://youtu.be/zTjRZNkhiEU) (4-hour watch).
 
-<VidStack src="youtube/zTjRZNkhiEU" />
+<YouTubeEmbed src="https://youtu.be/zTjRZNkhiEU" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

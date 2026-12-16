@@ -255,7 +255,7 @@ We could take my responsive-default approach even further by providing site-spec
 
 > The real advance in accessibility is providing options and adapting to user preferences.
 
-<VidStack src="youtube/BF6LnePk_Ws" />
+<YouTubeEmbed src="https://youtu.be/BF6LnePk_Ws" />
 
 :::
 

@@ -71,7 +71,7 @@ Here are the core things you will learn in this course:
 
 Watch the full course on [<VPIcon icon="fa-brands fa-youtube"/>the freeCodeCamp.org YouTube channel](https://youtu.be/AZDSpS5v57w) (3-hour watch).
 
-<VidStack src="youtube/AZDSpS5v57w" />
+<YouTubeEmbed src="https://youtu.be/AZDSpS5v57w" />
 
 ::: info
 

@@ -20,7 +20,6 @@ tag:
   - artificial-intelligence
   - llm
   - large-language-models
-  - 
 head:
   - - meta:
     - property: og:title
@@ -28,7 +27,7 @@ head:
     - property: og:description
       content: "How to Customize an LLM for AI Agents using SFT and QLoRA"
     - property: og:url
-      content: https://chanhi2000.github.io/bookshelf/freecodecamp.org/how-to-customize-an-llm-for-ai-agents-using-sft-and-qlora.html
+      content: https://chanhi2000.github.io/bookshelf/freecodecamp.org/houw-to-customize-an-llm-for-ai-agents-using-sft-and-qlora.html
 prev: /programming/py-torch/articles/README.md
 date: 2026-08-07
 isOriginal: false

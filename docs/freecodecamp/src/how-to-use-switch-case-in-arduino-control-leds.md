@@ -311,7 +311,7 @@ You learned how to control different LEDs based on the value of a potentiometer.
 
 You can watch the video version of this project [<VPIcon icon="fa-brands fa-youtube"/>here](https://youtu.be/TAU_osZ6aGQ). The full project code is available on [GitHub (<VPIcon icon="iconfont icon-github"/>`ihechikara/switch-case-arduino`)](https://github.com/ihechikara/switch-case-arduino).
 
-<VidStack src="youtube/TAU_osZ6aGQ" />
+<YouTubeEmbed src="https://youtu.be/TAU_osZ6aGQ" />
 
 Check out [<VPIcon icon="fas fa-globe"/>my blog](https://ihechikara.com/) for articles about embedded systems, IoT, and web development.
 

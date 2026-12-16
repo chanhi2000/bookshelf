@@ -214,7 +214,7 @@ import { RESTClient } from './client/RESTClient.js';
 
 You can skip the manual work by using a code conversion tool like [TS2ESM (<VPIcon icon="iconfont icon-github"/>`bennycode/ts2esm`)](https://github.com/bennycode/ts2esm).
 
-<VidStack src="youtube/bgGQgSQSpI8" />
+<YouTubeEmbed src="https://youtu.be/bgGQgSQSpI8" />
 
 :::
 

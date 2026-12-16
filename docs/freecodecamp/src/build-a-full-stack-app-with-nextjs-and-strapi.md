@@ -95,7 +95,7 @@ This course is perfect for developers looking to improve their **Next.js and Str
 
 Watch the full course now on the [<VPIcon icon="fa-brands fa-youtube"/>freeCodeCamp.org YouTube channel](https://youtu.be/Q-cPtlYG1cY), and start building your own content-rich, dynamic website.
 
-<VidStack src="youtube/Q-cPtlYG1cY" />
+<YouTubeEmbed src="https://youtu.be/Q-cPtlYG1cY" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

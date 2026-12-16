@@ -79,7 +79,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_211.png
   name="Let Postgres Enforce Tenant Isolation"
   desc="EF Core query filters can be bypassed. PostgreSQL row-level security enforces tenant isolation on reads and writes, if you connect with the right database role…"
   url="https://milanjovanovic.tech/blog/postgres-row-level-security-with-ef-core"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_211.png"/>
 
 PostgreSQL **row-level security** (RLS) adds a database check behind EF Core query filters. It covers reads and writes, as long as the application connects as a non-owner role and sets the tenant every time a connection opens.
@@ -220,7 +220,7 @@ dotnet run
   "title": "Let Postgres Enforce Tenant Isolation",
   "desc": "EF Core query filters can be bypassed. PostgreSQL row-level security enforces tenant isolation on reads and writes, if you connect with the right database role…",
   "link": "https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/postgres-row-level-security-with-ef-core.html",
-  "logo": "https://milanjovanovic.tech/profile_favicon.png",
+  "logo": "/assets/image/milanjovanovic.tech/favicon.png",
   "background": "rgba(79,70,229,0.2)"
 }
 ```

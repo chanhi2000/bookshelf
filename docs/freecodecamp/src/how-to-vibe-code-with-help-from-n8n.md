@@ -107,7 +107,7 @@ Here are the different sections covered in this course:
 
 By the end of this course, you’ll have the VibeCoding mindset and a production-ready AI automation system built with n8n and AI tools. Watch the full course [<VPIcon icon="fa-brands fa-youtube"/>on the freeCodeCamp.org YouTube channel](https://youtu.be/qDtVzumlb8M) (2-hour watch).
 
-<VidStack src="youtube/qDtVzumlb8M" />
+<YouTubeEmbed src="https://youtu.be/qDtVzumlb8M" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

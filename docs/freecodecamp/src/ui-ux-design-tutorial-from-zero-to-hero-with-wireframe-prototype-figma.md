@@ -60,7 +60,7 @@ This article will cover how to build a full website design from scratch followin
 
 Watch the full video course with the step-by-step process in the YouTube embed below for free:
 
-<VidStack src="youtube/c9Wg6Cb_YlU" />
+<YouTubeEmbed src="https://youtu.be/c9Wg6Cb_YlU" />
 
 ---
 

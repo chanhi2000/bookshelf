@@ -63,7 +63,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_159.png
   name="Vertical Slice Architecture Is Easier Than You Think"
   desc="Learn how Vertical Slice Architecture organizes .NET code by business features instead of technical layers, keeping related functionality together and making your codebase easier to navigate and maintain."
   url="https://milanjovanovic.tech/blog/vertical-slice-architecture-is-easier-than-you-think"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_159.png"/>
 
 Let's say you need to add an "export user data" **feature** to your .NET application. Users click a button, your system generates their data export, uploads it to cloud storage, and emails them a secure download link.
@@ -285,7 +285,7 @@ Here are a few resources if you want to learn more:
   "title": "Clean Architecture: The Missing Chapter",
   "desc": "Clean Architecture's famous diagram is often misinterpreted as a project structure, leading developers to create artificial technical layers that scatter business logic across their codebase. Learn what the diagram really means and how to properly organize your code around business capabilities using components and clear boundaries.",
   "link": "/milanjovanovic.tech/clean-architecture-the-missing-chapter.md",
-  "logo": "https://milanjovanovic.tech/profile_favicon.png",
+  "logo": "/assets/image/milanjovanovic.tech/favicon.png",
   "background": "rgba(79,70,229,0.2)"
 }
 ```
@@ -296,7 +296,7 @@ Here are a few resources if you want to learn more:
   "title": "What Is a Modular Monolith?",
   "desc": "Modular monoliths blend the simplicity and robustness of traditional monolithic applications with the flexibility and scalability of microservices. Today, I'll introduce you to the modular monolith architecture and why you should know about it.",
   "link": "/milanjovanovic.tech/what-is-a-modular-monolith.md",
-  "logo": "https://milanjovanovic.tech/profile_favicon.png",
+  "logo": "/assets/image/milanjovanovic.tech/favicon.png",
   "background": "rgba(79,70,229,0.2)"
 }
 ```
@@ -313,7 +313,7 @@ All of these concepts tie together to help you build maintainable, scalable .NET
   "title": "Vertical Slice Architecture Is Easier Than You Think",
   "desc": "Learn how Vertical Slice Architecture organizes .NET code by business features instead of technical layers, keeping related functionality together and making your codebase easier to navigate and maintain.",
   "link": "https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/vertical-slice-architecture-is-easier-than-you-think.html",
-  "logo": "https://milanjovanovic.tech/profile_favicon.png",
+  "logo": "/assets/image/milanjovanovic.tech/favicon.png",
   "background": "rgba(79,70,229,0.2)"
 }
 ```

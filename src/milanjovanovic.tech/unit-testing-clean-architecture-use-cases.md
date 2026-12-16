@@ -49,7 +49,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_123.png
   name="Unit Testing Clean Architecture Use Cases"
   desc="Drawing from years of experience, I share my battle-tested approach to unit testing Clean Architecture use cases in .NET, focusing on the critical balance between code coverage and test quality. Through practical examples and real-world scenarios, I'll demonstrate how to write effective tests that not only catch bugs but also provide confidence in your code deployments."
   url="https://milanjovanovic.tech/blog/unit-testing-clean-architecture-use-cases"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_123.png"/>
 
 Writing tests is a crucial part of my daily work. Over the years, I've learned that good tests can make or break a project.
@@ -375,7 +375,7 @@ See you next week.
   "title": "Unit Testing Clean Architecture Use Cases",
   "desc": "Drawing from years of experience, I share my battle-tested approach to unit testing Clean Architecture use cases in .NET, focusing on the critical balance between code coverage and test quality. Through practical examples and real-world scenarios, I'll demonstrate how to write effective tests that not only catch bugs but also provide confidence in your code deployments.",
   "link": "https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/unit-testing-clean-architecture-use-cases.html",
-  "logo": "https://milanjovanovic.tech/profile_favicon.png",
+  "logo": "/assets/image/milanjovanovic.tech/favicon.png",
   "background": "rgba(79,70,229,0.2)"
 }
 ```

@@ -49,7 +49,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_032.png
   name="How To Use Rate Limiting In ASP.NET Core"
   desc="Rate limiting is a technique to limit the number of requests to a server or an API. A limit is introduced within a given time period to prevent server overload and protect against abuse. In ASP.NET Core 7 we have a built-in rate limiter middleware, that's easy to integrate into your API."
   url="https://milanjovanovic.tech/blog/how-to-use-rate-limiting-in-aspnet-core/"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_032.png"/>
 
 Rate limiting is a technique to limit the number of requests to a server or an API.

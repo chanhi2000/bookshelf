@@ -79,7 +79,7 @@ The course covers:
 
 Watch the full course on the [<VPIcon icon="fa-brands fa-youtube"/>freeCodeCamp.org YouTube channel](https://youtu.be/21_I-12f5JE) (2-hour watch).
 
-<VidStack src="youtube/21_I-12f5JE" />
+<YouTubeEmbed src="https://youtu.be/21_I-12f5JE" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

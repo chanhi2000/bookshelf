@@ -49,7 +49,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_097.png
   name="Service Discovery in Microservices With .NET and Consul"
   desc="Service discovery is a pattern that allows developers to use logical names to refer to external services, instead of physical IP addresses and ports. In this week's issue, we'll see how to implement service discovery in your .NET microservices with Consul."
   url="https://milanjovanovic.tech/blog/service-discovery-in-microservices-with-net-and-consul/"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_097.png"/>
 
 Microservices have revolutionized how we build and scale applications. By breaking down larger systems into smaller, independent services, we gain flexibility, agility, and the ability to adapt to changing requirements quickly. However, microservices systems are also very dynamic. Services can come and go, scale up or down, and even move around within your infrastructure.

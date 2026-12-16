@@ -90,7 +90,7 @@ Whether you're looking to solidify your backend skills or bring stronger type sa
 
 Watch the full tutorial [<VPIcon icon="fa-brands fa-youtube"/>on the freeCodeCamp.org YouTube channel](https://youtu.be/bYgphDEWwvs) (1-hour watch).
 
-<VidStack src="youtube/bYgphDEWwvs" />
+<YouTubeEmbed src="https://youtu.be/bYgphDEWwvs" />
 
 ::: info
 

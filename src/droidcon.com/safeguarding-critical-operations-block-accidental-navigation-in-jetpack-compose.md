@@ -49,7 +49,7 @@ cover: https://miro.medium.com/v2/resize:fit:1400/format:webp/1*wRuW7MmW_wkj3hRs
   name="Safeguarding Critical Operations: Block Accidental Navigation in Jetpack Compose"
   desc="The Problem: Unintended Navigation During Critical Operations During a critical phase (like during some payment processing), it’s essential to prevent the user from accidentally navigating away, pressing the back button, or interacting with the app in ways that could disrupt the process."
   url="https://droidcon.com/2025/02/12/safeguarding-critical-operations-block-accidental-navigation-in-jetpack-compose"
-  logo="https://droidcon.com/wp-content/uploads/2021/07/favicon-300x300.png"
+  logo="https://static.wixstatic.com/media/6e1ab2_220825731a7346f4b70896647d64efda%7Emv2.png/v1/fill/w_192%2Ch_192%2Clg_1%2Cusm_0.66_1.00_0.01/6e1ab2_220825731a7346f4b70896647d64efda%7Emv2.png"
   preview="https://miro.medium.com/v2/resize:fit:1400/format:webp/1*wRuW7MmW_wkj3hRsexLIAA.png"/>
 
 ![](https://miro.medium.com/v2/resize:fit:1400/format:webp/1*wRuW7MmW_wkj3hRsexLIAA.png)
@@ -448,7 +448,7 @@ This article is previously published on [proandroiddev.com.](https://proandroidd
   "title": "Safeguarding Critical Operations: Block Accidental Navigation in Jetpack Compose",
   "desc": "The Problem: Unintended Navigation During Critical Operations During a critical phase (like during some payment processing), it’s essential to prevent the user from accidentally navigating away, pressing the back button, or interacting with the app in ways that could disrupt the process.",
   "link": "https://chanhi2000.github.io/bookshelf/droidcon.com/safeguarding-critical-operations-block-accidental-navigation-in-jetpack-compose.html",
-  "logo": "https://droidcon.com/wp-content/uploads/2021/07/favicon-300x300.png",
+  "logo": "https://static.wixstatic.com/media/6e1ab2_220825731a7346f4b70896647d64efda%7Emv2.png/v1/fill/w_192%2Ch_192%2Clg_1%2Cusm_0.66_1.00_0.01/6e1ab2_220825731a7346f4b70896647d64efda%7Emv2.png",
   "background": "rgba(4,20,221,0.2)"
 }
 ```

@@ -49,7 +49,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_056.png
   name="Monolith to Microservices: How a Modular Monolith Helps"
   desc="You start building a beautiful monolith system. Maybe a modular monolith. The system grows, and requirements are ever-changing. Slowly, cracks begin to appear in the system. This could be for organizational reasons and distributing the work across a team. Or it could be because of scaling issues and performance bottlenecks. You begin the process of evaluating the benefits and tradeoffs of possible solutions. At last, you come to a decision. It's time to migrate parts of the system to individual services. So, how do we approach this migration from monolith to microservices?"
   url="https://milanjovanovic.tech/blog/monolith-to-microservices-how-a-modular-monolith-helps/"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_056.png"/>
 
 You start building a beautiful monolith system. Maybe a modular monolith.

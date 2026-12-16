@@ -49,7 +49,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_014.png
   name="Running Background Tasks In ASP.NET Core"
   desc="In this week's newsletter we will talk about running background tasks in ASP .NET Core. After reading this newsletter, you will be able to set up a background task and have it up and running within minutes. Background tasks are used to offload some work in your application to the background, outside of the normal application flow. A typical example can be asynchronously processing messages from a queue. I will show you how to create a simple background task that runs once and completes. And you will also see how to configure a continuous background task, that repeats after a specific period."
   url="https://milanjovanovic.tech/blog/running-background-tasks-in-asp-net-core/"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_014.png"/>
 
 In this week's newsletter we will talk about running **background tasks** in **ASP.NET Core**. After reading this newsletter, you will be able to set up a **background task** and have it up and running within minutes.
@@ -191,5 +191,5 @@ Here are two popular solutions for running **background tasks** that I worked wi
 
 I also have an example of [<VPIcon icon="fa-brands fa-youtube"/>using Quartz for processing Outbox messages](https://youtu.be/XALvnX7MPeo) on my YouTube channel that you can take a look at.
 
-<VidStack src="youtube/XALvnX7MPeo" />
+<YouTubeEmbed src="https://youtu.be/XALvnX7MPeo" />
 

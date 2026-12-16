@@ -49,7 +49,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_174.png
   name="How to Build a High-Performance Cache Without External Libraries"
   desc="Learn how to build a high-performance cache from scratch in .NET, moving from a simple ConcurrentDictionary to an optimized keyed-locking system. This deep dive explores how to master concurrency patterns like double-checked locking to protect your APIs and improve application scalability."
   url="https://milanjovanovic.tech/blog/how-to-build-a-high-performance-cache-without-external-libraries"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_174.png"/>
 
 A couple of days ago, I was looking at a piece of code that's doing too much work. I'm sure you'll be able to draw a parallel to something in your own applications. Maybe it's a database call that should be faster, or an external API that's starting to bill you by the thousands.
@@ -391,7 +391,7 @@ And since this is the last issue of the year, I wish you a fantastic New Year! ð
   "title": "How to Build a High-Performance Cache Without External Libraries",
   "desc": "Learn how to build a high-performance cache from scratch in .NET, moving from a simple ConcurrentDictionary to an optimized keyed-locking system. This deep dive explores how to master concurrency patterns like double-checked locking to protect your APIs and improve application scalability.",
   "link": "https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/how-to-build-a-high-performance-cache-without-external-libraries.html",
-  "logo": "https://milanjovanovic.tech/profile_favicon.png",
+  "logo": "/assets/image/milanjovanovic.tech/favicon.png",
   "background": "rgba(79,70,229,0.2)"
 }
 ```

@@ -63,7 +63,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_148.png
   name="Testcontainers Best Practices for .NET Integration Testing"
   desc="Integration tests shouldn't rely on external infrastructure—but they also shouldn't mock everything away. In this post, we look at how to use Testcontainers in .NET to spin up real Postgres and Redis instances in your tests, how to manage container lifecycle using IAsyncLifetime, and how to structure your xUnit fixtures for speed and reliability"
   url="https://milanjovanovic.tech/blog/testcontainers-best-practices-dotnet-integration-testing"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_148.png"/>
 
 Integration tests with Testcontainers are powerful, but they can quickly become a maintenance nightmare if you don't follow the right patterns.
@@ -298,7 +298,7 @@ See you next week.
   "title": "Testcontainers Best Practices for .NET Integration Testing",
   "desc": "Integration tests shouldn't rely on external infrastructure—but they also shouldn't mock everything away. In this post, we look at how to use Testcontainers in .NET to spin up real Postgres and Redis instances in your tests, how to manage container lifecycle using IAsyncLifetime, and how to structure your xUnit fixtures for speed and reliability",
   "link": "https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/testcontainers-best-practices-dotnet-integration-testing.html",
-  "logo": "https://milanjovanovic.tech/profile_favicon.png",
+  "logo": "/assets/image/milanjovanovic.tech/favicon.png",
   "background": "rgba(79,70,229,0.2)"
 }
 ```

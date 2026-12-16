@@ -49,7 +49,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_087.png
   name="Implementing API Gateway Authentication With YARP"
   desc="In this newsletter, we'll explore how you can implement API gateway authentication using YARP (Yet Another Reverse Proxy), a powerful and flexible reverse proxy library for .NET applications."
   url="https://milanjovanovic.tech/blog/implementing-api-gateway-authentication-with-yarp/"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_087.png"/>
 
 API gateways provide clients with a single point of entry. This streamlines their interactions with your system and ensures the security of your microservices or distributed system.

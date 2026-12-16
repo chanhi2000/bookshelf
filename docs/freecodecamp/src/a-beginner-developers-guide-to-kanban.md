@@ -152,7 +152,7 @@ If there are more than 5 tasks in the “To Do” column, the team doesn’t tak
 
 [<VPIcon icon="fa-brands fa-youtube"/>Here’s a video](https://youtu.be/R8dYLbJiTUE?si=Hh00XXI4_1urv4Mp) recapping key concepts.
 
-<VidStack src="youtube/R8dYLbJiTUE" />
+<YouTubeEmbed src="https://youtu.be/R8dYLbJiTUE" />
 
 ---
 
@@ -183,7 +183,7 @@ So how do they compare in practice? Let’s break it down:
 
 [<VPIcon icon="fa-brands fa-youtube"/>Here’s a video](https://youtu.be/F5QIqFEDv2k?si=jvNoAiHmrv_iq-Lx) on the main differences between Scrum and Kanban you can watch if you want more detail.
 
-<VidStack src="youtube/F5QIqFEDv2k" />
+<YouTubeEmbed src="https://youtu.be/F5QIqFEDv2k" />
 
 ---
 
@@ -201,7 +201,7 @@ And yes, there’s such a thing as **Scrumban** - a hybrid approach where teams 
 
 [<VPIcon icon="fa-brands fa-youtube"/>Here is a detailed video](https://youtu.be/kiI3IweyAeQ?si=M1mtS5HCCcGcT78J) that’'ll teach you more about how Scrumban works in practice.
 
-<VidStack src="youtube/kiI3IweyAeQ" />
+<YouTubeEmbed src="https://youtu.be/kiI3IweyAeQ" />
 
 Watch the Scrumban video only when you are familiar and comfortable with both Scrum and Kanban - otherwise, you might get confused from the cross-pollination of ideas and frameworks.
 

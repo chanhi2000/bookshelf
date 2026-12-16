@@ -49,7 +49,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_151.png
   name="PDF Reporting in .NET With HTML Templates and PuppeteerSharp (and it's free)"
   desc="Generate PDF reports in .NET using HTML templates and a headless browser. We'll explore Handlebars.NET and PuppeteerSharp, compare alternatives, and analyze performance tradeoffs."
   url="https://milanjovanovic.tech/blog/pdf-reporting-in-dotnet-with-html-templates-and-puppeteersharp"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_151.png"/>
 
 Sooner or later, every .NET developer needs to generate PDF reports. And generating polished PDF reports in .NET doesn't have to be painful. Let me explain how.
@@ -478,7 +478,7 @@ You'll trade some performance and setup cost for flexibility, but for most inter
   "title": "PDF Reporting in .NET With HTML Templates and PuppeteerSharp (and it's free)",
   "desc": "Generate PDF reports in .NET using HTML templates and a headless browser. We'll explore Handlebars.NET and PuppeteerSharp, compare alternatives, and analyze performance tradeoffs.",
   "link": "https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/pdf-reporting-in-dotnet-with-html-templates-and-puppeteersharp.html",
-  "logo": "https://milanjovanovic.tech/profile_favicon.png",
+  "logo": "/assets/image/milanjovanovic.tech/favicon.png",
   "background": "rgba(79,70,229,0.2)"
 }
 ```

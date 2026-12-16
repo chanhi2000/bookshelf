@@ -49,7 +49,7 @@ cover: https://droidcon.com/wp-content/uploads/2024/11/1_vhOf2s2bGrVMycE24fzFPg-
   name="Koin: My Favorite Dependency Injection Library for Android"
   desc="In Android development, Hilt is often the go-to library for dependency injection due to its official support from Google and deep integration with Android libraries. However, I prefer Koin for its simplicity, fast adoption and Kotlin-first approach. In my experience, Koin’s lightweight design makes it easier to set up and maintain, while providing a powerful DI solution that doesn’t compromise on flexibility. Let’s explore why Koin is my favorite DI library and how you can use it effectively in your Android projects."
   url="https://droidcon.com/koin-my-favorite-dependency-injection-library-for-android"
-  logo="https://droidcon.com/wp-content/uploads/2021/07/favicon-300x300.png"
+  logo="https://static.wixstatic.com/media/6e1ab2_220825731a7346f4b70896647d64efda%7Emv2.png/v1/fill/w_192%2Ch_192%2Clg_1%2Cusm_0.66_1.00_0.01/6e1ab2_220825731a7346f4b70896647d64efda%7Emv2.png"
   preview="https://droidcon.com/wp-content/uploads/2024/11/1_vhOf2s2bGrVMycE24fzFPg-600x338.webp"/>
 
 ![](https://droidcon.com/wp-content/uploads/2024/11/1_vhOf2s2bGrVMycE24fzFPg-600x338.webp)
@@ -407,7 +407,7 @@ This article is previously published on [<VPIcon icon="fa-brands fa-medium"/>pro
   "title": "Koin: My Favorite Dependency Injection Library for Android",
   "desc": "In Android development, Hilt is often the go-to library for dependency injection due to its official support from Google and deep integration with Android libraries. However, I prefer Koin for its simplicity, fast adoption and Kotlin-first approach. In my experience, Koin’s lightweight design makes it easier to set up and maintain, while providing a powerful DI solution that doesn’t compromise on flexibility. Let’s explore why Koin is my favorite DI library and how you can use it effectively in your Android projects.",
   "link": "https://chanhi2000.github.io/bookshelf/droidcon.com/koin-my-favorite-dependency-injection-library-for-android.html",
-  "logo": "https://droidcon.com/wp-content/uploads/2021/07/favicon-300x300.png",
+  "logo": "https://static.wixstatic.com/media/6e1ab2_220825731a7346f4b70896647d64efda%7Emv2.png/v1/fill/w_192%2Ch_192%2Clg_1%2Cusm_0.66_1.00_0.01/6e1ab2_220825731a7346f4b70896647d64efda%7Emv2.png",
   "background": "rgba(4,20,221,0.2)"
 }
 ```

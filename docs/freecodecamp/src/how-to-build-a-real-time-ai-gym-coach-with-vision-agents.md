@@ -81,7 +81,7 @@ We'll integrate [<VPIcon icon="fas fa-globe"/>Vision Agents](https://visionagent
 
 Here is a [<VPIcon icon="fa-brands fa-youtube"/>demo video](https://youtu.be/etqq68p-RGE) of the AI gym companion during a workout session:
 
-<VidStack src="youtube/etqq68p-RGE" />
+<YouTubeEmbed src="https://youtu.be/etqq68p-RGE" />
 
 ::: nnote Prerequisites
 
@@ -89,7 +89,7 @@ Here is a [<VPIcon icon="fa-brands fa-youtube"/>demo video](https://youtu.be/etq
 - API keys for:
   - [<VPIcon icon="iconfont icon-gemini"/>Gemini](https://ai.google.dev/) (for real-time LLM with vision)
   - [<VPIcon icon="fas fa-globe"/>Stream](https://getstream.io/video/) (for video/audio infrastructure)
-  - Alternatively: [<VPIcon icon="fa-brands fa-openai"/>OpenAI](https://openai.com) (if using [<VPIcon icon="fa-brands fa-openai"/>OpenAI Realtime](https://platform.openai.com/docs/guides/realtime) instead)
+  - Alternatively: [<VPIcon icon="iconfont icon-openai"/>OpenAI](https://openai.com) (if using [<VPIcon icon="iconfont icon-openai"/>OpenAI Realtime](https://platform.openai.com/docs/guides/realtime) instead)
 - Code editor like VS Code or Windsurf
 
 ---
@@ -463,7 +463,7 @@ When you perform a squat, the Vision Agent (powered by Gemini) analyses the vide
 
 Here is a [<VPIcon icon="fa-brands fa-youtube"/>demo video](https://youtu.be/etqq68p-RGE) of the AI gym companion during a workout session:
 
-<VidStack src="youtube/etqq68p-RGE" />
+<YouTubeEmbed src="https://youtu.be/etqq68p-RGE" />
 
 You can also copy the link and share it, or scan the QR code below to test the Gym Companion on your mobile phone.
 

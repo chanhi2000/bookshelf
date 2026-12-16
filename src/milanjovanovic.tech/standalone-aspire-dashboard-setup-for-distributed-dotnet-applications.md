@@ -78,7 +78,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_157.png
   name="Standalone Aspire Dashboard Setup for Distributed .NET Applications"
   desc="Learn how to run the Aspire Dashboard as a standalone container for instant traces, logs, and metrics in your .NET applications."
   url="https://milanjovanovic.tech/blog/standalone-aspire-dashboard-setup-for-distributed-dotnet-applications"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_157.png"/>
 
 You've built a distributed .NET application. Multiple services, databases, message queues. Now something's slow, and you need to figure out why.
@@ -239,7 +239,7 @@ The standalone **Aspire Dashboard** is perfect for local development and debuggi
 
 Remember: this is for development only since data is in-memory and disappears on restart. That last part might be fixed soon, according to the [<VPIcon icon="fa-brands fa-youtube"/>Aspire roadmap](https://youtu.be/zvBu0OOCVos). For production, you'll want proper solutions like Jaeger for tracing, Prometheus for metrics, or a commercial APM like Application Insights.
 
-<VidStack src="youtube/zvBu0OOCVos" />
+<YouTubeEmbed src="https://youtu.be/zvBu0OOCVos" />
 
 But for that immediate "what is my code actually doing?" question during development? You've got professional observability in under 5 minutes.
 
@@ -253,7 +253,7 @@ Just add the container, configure OpenTelemetry, and start debugging like a pro.
   "title": "Standalone Aspire Dashboard Setup for Distributed .NET Applications",
   "desc": "Learn how to run the Aspire Dashboard as a standalone container for instant traces, logs, and metrics in your .NET applications.",
   "link": "https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/standalone-aspire-dashboard-setup-for-distributed-dotnet-applications.html",
-  "logo": "https://milanjovanovic.tech/profile_favicon.png",
+  "logo": "/assets/image/milanjovanovic.tech/favicon.png",
   "background": "rgba(79,70,229,0.2)"
 }
 ```

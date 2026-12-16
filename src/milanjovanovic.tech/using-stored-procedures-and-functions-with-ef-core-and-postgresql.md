@@ -65,7 +65,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_162.png
   name="Using Stored Procedures and Functions With EF Core and PostgreSQL"
   desc="Learn how to use PostgreSQL stored procedures and functions with EF Core to handle complex queries, atomic operations with locking, and database-specific features while keeping the type safety and convenience of EF Core."
   url="https://milanjovanovic.tech/blog/using-stored-procedures-and-functions-with-ef-core-and-postgresql"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_162.png"/>
 
 You're building a .NET application with [<VPIcon icon="fa-brands fa-microsoft"/>EF Core](https://learn.microsoft.com/en-us/ef/core/). Most of your queries work fine with [**LINQ**](/milanjovanovic.tech/why-i-write-tall-linq-queries.md), but now you're hitting scenarios where you need something more.
@@ -378,7 +378,7 @@ That's all for today. Hope this was helpful.
   "title": "Using Stored Procedures and Functions With EF Core and PostgreSQL",
   "desc": "Learn how to use PostgreSQL stored procedures and functions with EF Core to handle complex queries, atomic operations with locking, and database-specific features while keeping the type safety and convenience of EF Core.",
   "link": "https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/using-stored-procedures-and-functions-with-ef-core-and-postgresql.html",
-  "logo": "https://milanjovanovic.tech/profile_favicon.png",
+  "logo": "/assets/image/milanjovanovic.tech/favicon.png",
   "background": "rgba(79,70,229,0.2)"
 }
 ```

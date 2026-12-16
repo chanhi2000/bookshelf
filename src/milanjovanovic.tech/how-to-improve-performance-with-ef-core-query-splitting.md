@@ -48,7 +48,7 @@ cover: https://www.milanjovanovic.tech/blog-covers/mnw_003.png
   name="How To Improve Performance With EF Core Query Splitting"
   desc="I recently ran into an issue with Entity Framework Core. The query I was running was constantly timing out. So I used a new EF Core feature called Query Splitting to significantly improve my performance."
   url="https://milanjovanovic.tech/blog/how-to-improve-performance-with-ef-core-query-splitting/"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://www.milanjovanovic.tech/blog-covers/mnw_003.png"/>
 
 I recently ran into an issue with **Entity Framework Core**.

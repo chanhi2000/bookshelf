@@ -69,7 +69,7 @@ In CSS, *properties* are many, but *values* are myriad. Between data types, keyw
   "title": "5 Good Choices for HTML Containers",
   "desc": "Divs and spans are fine, but purposefully meaningless. Often the meaning actually matters, so let's look at some of those situations.",
   "link": "/blog.master.dev/5-good-choices-for-html-containers.md",
-  "logo": "https://master.dev/favicon.ico",
+  "logo": "https://blog.master.dev/favicon.ico",
   "background": "rgba(188,75,52,0.2)"
 }
 ```
@@ -154,7 +154,7 @@ summary {
 ```
 
 <CodePen
-  link="https://codepen.io/editor/rpsthecoder/pen/01a1db5f-3cf8-761b-8383-346997e70681s"
+  link="https://codepen.io/editor/rpsthecoder/pen/01a1db5f-3cf8-761b-8383-346997e70681"
   title="`AccentColor` usage example"
   :default-tab="['css','result']"
   :theme="dark"/>
@@ -198,7 +198,7 @@ li {
 ```
 
 <CodePen
-  user="https://codepen.io/editor/rpsthecoder/pen/01a1db62-d140-7218-bbe3-40baf24136ad"
+  link="https://codepen.io/editor/rpsthecoder/pen/01a1db62-d140-7218-bbe3-40baf24136ad"
   title="`ch` usage example"
   :default-tab="['css','result']"
   :theme="dark"/>
@@ -314,7 +314,7 @@ There are still a lot more such values to explore: `revert`, `system-ui`, `curre
   "title": "5 Good Choices for HTML Containers",
   "desc": "Divs and spans are fine, but purposefully meaningless. Often the meaning actually matters, so let's look at some of those situations.",
   "link": "/blog.master.dev/5-good-choices-for-html-containers.md",
-  "logo": "https://master.dev/favicon.ico",
+  "logo": "https://blog.master.dev/favicon.ico",
   "background": "rgba(188,75,52,0.2)"
 }
 ```

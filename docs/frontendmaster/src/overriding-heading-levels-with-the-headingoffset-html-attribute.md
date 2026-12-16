@@ -246,7 +246,7 @@ Will Mendes has a bit of CSS to highlight accessibility issues on HTML elements.
   "title": "Overriding Heading Levels With the headingoffset HTML Attribute",
   "desc": "The new headingoffset HTML attribute lets you bump a heading’s level up by adding to it, which is handy when a component’s h1 needs to be an h2 somewhere else. Here’s how the math works, how to reset it, how to style the result with :heading(), and where aria-level fits in.",
   "link": "https://chanhi2000.github.io/bookshelf/master.dev/overriding-heading-levels-with-the-headingoffset-html-attribute.html",
-  "logo": "https://master.dev/favicon.ico",
+  "logo": "https://blog.master.dev/favicon.ico",
   "background": "rgba(188,75,52,0.2)"
 }
 ```

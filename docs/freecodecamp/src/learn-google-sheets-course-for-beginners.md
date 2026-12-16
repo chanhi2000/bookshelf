@@ -102,7 +102,7 @@ Whether you're entirely new to spreadsheets or looking to sharpen your skills, t
 
 Watch the full course on the [<VPIcon icon="fa-brands fa-youtube"/>freeCodeCamp.org YouTube channel](https://youtu.be/cWGQncQxaHI) (2-hour watch).
 
-<VidStack src="youtube/cWGQncQxaHI" />
+<YouTubeEmbed src="https://youtu.be/cWGQncQxaHI" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

@@ -49,7 +49,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_067.png
   name="Modular Monolith Data Isolation"
   desc="Modular monoliths are an architectural approach that's becoming very popular. They combine the benefits of modularity and monolithic design. Data isolation ensures that modules are independent and loosely coupled. Today, I will show you four data isolation approaches for modular monoliths"
   url="https://milanjovanovic.tech/blog/modular-monolith-data-isolation/"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_067.png"/>
 
 Modular monoliths are an architectural approach that's becoming very popular. They combine the benefits of modularity and monolithic design.

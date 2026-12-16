@@ -541,7 +541,7 @@ If you've found it helpful, please share it with your friends and colleagues! St
   logo="https://typeorm.io/img/favicon.ico"
   preview="https://typeorm.io/img/typeorm-social-card.jpg"/>
 
-<VidStack src="youtube/sFnAHC9lLaw" />
+<YouTubeEmbed src="https://youtu.be/sFnAHC9lLaw" />
 
 :::
 

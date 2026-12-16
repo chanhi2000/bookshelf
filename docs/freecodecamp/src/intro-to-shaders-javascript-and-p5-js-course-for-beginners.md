@@ -65,7 +65,7 @@ By following along using JavaScript and the p5.js library, you will apply these 
 
 You can watch the [<VPIcon icon="fa-brands fa-youtube"/>full course on the YouTube channel](https://youtu.be/YdhXnB5E-4s) (1-hour watch).
 
-<VidStack src="youtube/YdhXnB5E-4s" />
+<YouTubeEmbed src="https://youtu.be/YdhXnB5E-4s" />
 
 ::: info
 

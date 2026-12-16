@@ -2,7 +2,7 @@
 lang: en-US
 title: "What is Agentic AI? How AI Is Evolving From Chatbot to Co-Worker"
 description: "Article(s) > What is Agentic AI? How AI Is Evolving From Chatbot to Co-Worker"
-icon: fas fa-languague
+icon: fas fa-language
 category:
   - AI
   - LLM

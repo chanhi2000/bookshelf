@@ -83,7 +83,7 @@ This tutorial is designed for developers who have some experience with PHP and a
 
 Watch the full course now [<VPIcon icon="fa-brands fa-youtube"/>on the freeCodeCamp.org YouTube channel](https://youtu.be/UuknxVdqzb4) (1-hour watch).
 
-<VidStack src="youtube/UuknxVdqzb4" />
+<YouTubeEmbed src="https://youtu.be/UuknxVdqzb4" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

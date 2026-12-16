@@ -61,7 +61,7 @@ In this tutorial,  you'll learn what prop drilling is. I'll also teach you how t
 
 If you prefer a visual guide, here's a video version of this tutorial on my [<VPIcon icon="fa-brands fa-youtube"/>YouTube channel here](https://youtu.be/ELZZnqHJhlw) (approximately 15 minutes).
 
-<VidStack src="youtube/ELZZnqHJhlw" />
+<YouTubeEmbed src="https://youtu.be/ELZZnqHJhlw" />
 
 ---
 

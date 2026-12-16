@@ -121,7 +121,7 @@ This manual process of taking notes will help you better comprehend and retain t
 
 Check out our [<VPIcon icon="fa-brands fa-youtube"/>mathematics playlist](https://youtube.com/playlist?list=PLWKjhJtqVAbl5SlE6aBHzUVZ1e6q1Wz0v) if you want to brush up on the prerequisites such as Algebra, Precalculus, and Calculus 1. You can watch the [<VPIcon icon="fa-brands fa-youtube"/>full course on the freeCodeCamp.org YouTube channel](https://youtu.be/7gigNsz4Oe8) (7-hour watch).
 
-<VidStack src="youtube/7gigNsz4Oe8" />
+<YouTubeEmbed src="https://youtu.be/7gigNsz4Oe8" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

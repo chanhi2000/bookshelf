@@ -49,7 +49,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_062.png
   name="Vertical Slice Architecture"
   desc="Layered architectures are the foundation of many software systems. However, layered architectures organize the system around technical layers. And the cohesion between layers is low. What if you wanted to organize the system around features instead? This is where Vertical Slice Architecture comes in."
   url="https://milanjovanovic.tech/blog/vertical-slice-architecture/"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_062.png"/>
 
 Layered architectures are the foundation of many software systems. However, layered architectures organize the system around technical layers. And the cohesion between layers is low.
@@ -196,7 +196,7 @@ However, there's a lot of value in grouping by features in general. You don't ha
 
 I made a video about [<VPIcon icon="fa-brands fa-youtube"/>**Vertical Slice Architecture,**](https://youtu.be/msjnfdeDCmo) showing how to implement the concepts discussed in today's issue. Check it out [<VPIcon icon="fa-brands fa-youtube"/>**here.**](https://youtu.be/msjnfdeDCmo)
 
-<VidStack src="youtube/msjnfdeDCmo" />
+<YouTubeEmbed src="https://youtu.be/msjnfdeDCmo" />
 
 Thanks for reading, and stay awesome!
 

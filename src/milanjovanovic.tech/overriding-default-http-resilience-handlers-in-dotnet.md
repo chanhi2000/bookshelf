@@ -49,7 +49,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_127.png
   name="Overriding Default HTTP Resilience Handlers in .NET"
   desc="While .NET 8's standard resilience handlers provide excellent defaults for HTTP clients, they lack built-in support for overriding these handlers for specific endpoints that require different resilience strategies. This article demonstrates how to implement a custom solution for overriding default handlers and discusses upcoming improvements planned by the .NET team."
   url="https://milanjovanovic.tech/blog/overriding-default-http-resilience-handlers-in-dotnet"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_127.png"/>
 
 Introducing [**.NET 8 resilience packages**](/milanjovanovic.tech/building-resilient-cloud-applications-with-dotnet.md) built on top of [<VPIcon icon="iconfont icon-github"/>`App-vNext/Polly`](https://github.com/App-vNext/Polly) has made it much easier to build robust HTTP clients. These packages provide standard resilience handlers that you can easily attach to `HttpClient` instances. They implement common patterns like retry, circuit breaker, and timeout policies.
@@ -210,7 +210,7 @@ Good luck out there, and see you next week.
   "title": "Overriding Default HTTP Resilience Handlers in .NET",
   "desc": "While .NET 8's standard resilience handlers provide excellent defaults for HTTP clients, they lack built-in support for overriding these handlers for specific endpoints that require different resilience strategies. This article demonstrates how to implement a custom solution for overriding default handlers and discusses upcoming improvements planned by the .NET team.",
   "link": "https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/overriding-default-http-resilience-handlers-in-dotnet.html",
-  "logo": "https://milanjovanovic.tech/profile_favicon.png",
+  "logo": "/assets/image/milanjovanovic.tech/favicon.png",
   "background": "rgba(79,70,229,0.2)"
 }
 ```

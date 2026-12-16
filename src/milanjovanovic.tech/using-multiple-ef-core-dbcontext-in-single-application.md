@@ -49,7 +49,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_028.png
   name="Using Multiple EF Core DbContexts In a Single Application"
   desc="Entity Framework Core (EF Core) is a popular ORM in .NET that allows you to work with SQL databases. EF Core uses a DbContext, which represents a session with the database and is responsible for tracking changes, performing database operations, and managing database connections. It's common to have only one DbContext for the entire application. But what if you need to have multiple DbContexts?"
   url="https://milanjovanovic.tech/blog/using-multiple-ef-core-dbcontext-in-single-application/"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_028.png"/>
 
 **Entity Framework Core (EF Core)** is a popular ORM in .NET that allows you to work with SQL databases. EF Core uses a `DbContext`, which represents a session with the database and is responsible for tracking changes, performing database operations, and managing database connections.

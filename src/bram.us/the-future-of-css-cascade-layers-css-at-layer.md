@@ -89,7 +89,7 @@ These criteria are ranked from high to low priority, and are checked one after t
 
 For more in-depth info, please refer to [**my CSS Day 2022 talk on the subject**](/bram.us/the-css-cascade-a-deep-dive-2022-06-09-css-day.md). It also covers Cascade Layers, so you can watch the entire thing instead of continuing to read 😉
 
-<VidStack src="youtube/zEPXyqj7pEA" />
+<YouTubeEmbed src="https://youtu.be/zEPXyqj7pEA" />
 
 You can [**find the the slides here**](/bram.us/the-css-cascade-a-deep-dive-2022-06-09-css-day.md).
 

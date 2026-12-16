@@ -49,7 +49,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_068.png
   name="5 Serilog Best Practices For Better Structured Logging"
   desc="Serilog is a structured logging library for .NET. It's also my preferred logging library in the projects I'm developing. I want to share 5 practical tips for better structured logging with Serilog."
   url="https://milanjovanovic.tech/blog/5-serilog-best-practices-for-better-structured-logging/"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_068.png"/>
 
 .[<VPIcon icon="fas fa-globe"/>Serilog](https://serilog.net/) is a [structured logging](/milanjovanovic.tech/structured-logging-in-asp-net-core-with-serilog.md) library for .NET.
@@ -299,7 +299,7 @@ When you have structured logging set up, you'll want to search and analyze your 
 
 If you want to get started with Seq, check out my [<VPIcon icon="fa-brands fa-youtube"/>beginner Seq tutorial.](https://youtu.be/mT8ZkXafuZk)
 
-<VidStack src="youtube/mT8ZkXafuZk" />
+<YouTubeEmbed src="https://youtu.be/mT8ZkXafuZk" />
 
 Thanks for reading, and stay awesome!
 

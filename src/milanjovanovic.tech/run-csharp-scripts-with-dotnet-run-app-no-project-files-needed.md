@@ -49,7 +49,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_146.png
   name="Run C# Scripts With dotnet run app.cs (No Project Files Needed)"
   desc="With .NET 10, you can now run C# files directly. No project files, no Main method, just code. In this issue, I'll show you how to use the new `dotnet run app.cs` feature in practice: from quick one-liners to a real-world SQL seeding script."
   url="https://milanjovanovic.tech/blog/run-csharp-scripts-with-dotnet-run-app-no-project-files-needed"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_146.png"/>
 
 .NET 10 just got a whole lot more lightweight.
@@ -295,7 +295,7 @@ The ceremony is dead. Long live practical C#.
   "title": "Run C# Scripts With dotnet run app.cs (No Project Files Needed)",
   "desc": "With .NET 10, you can now run C# files directly. No project files, no Main method, just code. In this issue, I'll show you how to use the new `dotnet run app.cs` feature in practice: from quick one-liners to a real-world SQL seeding script.",
   "link": "https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/run-csharp-scripts-with-dotnet-run-app-no-project-files-needed.html",
-  "logo": "https://milanjovanovic.tech/profile_favicon.png",
+  "logo": "/assets/image/milanjovanovic.tech/favicon.png",
   "background": "rgba(79,70,229,0.2)"
 }
 ```

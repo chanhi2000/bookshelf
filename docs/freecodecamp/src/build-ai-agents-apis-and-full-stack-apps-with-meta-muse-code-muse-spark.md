@@ -74,7 +74,7 @@ This course explores everything from low-level API integrations to full-stack pr
 
 Watch the full course [on the freeCodeCamp.org YouTube channel](https://youtu.be/b-P5ZQ1NxxE) (3-hour watch).
 
-<VidStack src="youtube/b-P5ZQ1NxxE" />
+<YouTubeEmbed src="https://youtu.be/b-P5ZQ1NxxE" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

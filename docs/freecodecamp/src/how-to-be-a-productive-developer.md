@@ -94,5 +94,5 @@ By focusing on personal development alongside technical skills, you can unlock y
 
 Head over to the [<VPIcon icon="fa-brands fa-youtube"/>freeCodeCamp.org YouTube channel](https://youtu.be/C_jQahOnGUU) to watch the course (1.5-hour watch).
 
-<VidStack src="youtube/C_jQahOnGUU" />
+<YouTubeEmbed src="https://youtu.be/C_jQahOnGUU" />
 

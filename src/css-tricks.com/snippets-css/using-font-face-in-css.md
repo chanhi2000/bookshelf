@@ -428,7 +428,7 @@ It’s true, `@font-face` can load a font file full of icons that can be used fo
   name="How To Use The url Thingy In The @font-face Rule | DigitalOcean"
   desc="I become so very lost when I try to put my mind around what value to use when specifying the url attribute of the @font-face Rule. Please, I would like to kn… "
   url="https://digitalocean.com/community/questions/how-to-use-the-url-thingy-in-the-font-face-rule/"
-  logo="https://digitalocean.com/_next/static/media/favicon.594d6067.ico"
+  logo="https://digitalocean.com/_do-www-marketing/9de6d707/_next/static/media/favicon.91372345.svg"
   preview="https://digitalocean.com/_next/static/media/social-share-default.e8530e9e.jpeg"/>
 
 :::

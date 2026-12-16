@@ -100,5 +100,5 @@ The End-to-End Machine Learning course on freeCodeCamp.org is designed to provid
 
 Watch the full course on the freeCodeCamp.org YouTube channel (3-hour watch).
 
-<VidStack src="youtube/o6vbe5G7xNo" />
+<YouTubeEmbed src="https://youtu.be/o6vbe5G7xNo" />
 

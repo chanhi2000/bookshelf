@@ -51,7 +51,7 @@ cover: https://droidcon.com/wp-content/uploads/2024/11/1_3-hO6gU5ICeTlolbGhSQLQ-
   name="SwipeTo explore different implementations in Jetpack Compose"
   desc="Swipe gesturesprovide a natural way to interact with elements in an app, adding intuitive controls for actions like dismissing items or revealing options.Jetpack Composemakes it easy to implement in various ways. With recent updates of the Compose libraries, new APIs make swipe-based interactions simpler and more maintainable."
   url="https://droidcon.com/swipeto-explore-different-implementations-in-jetpack-compose"
-  logo="https://droidcon.com/wp-content/uploads/2021/07/favicon-300x300.png"
+  logo="https://static.wixstatic.com/media/6e1ab2_220825731a7346f4b70896647d64efda%7Emv2.png/v1/fill/w_192%2Ch_192%2Clg_1%2Cusm_0.66_1.00_0.01/6e1ab2_220825731a7346f4b70896647d64efda%7Emv2.png"
   preview="https://droidcon.com/wp-content/uploads/2024/11/1_3-hO6gU5ICeTlolbGhSQLQ-1024x577.webp"/>
 
 **Swipe gestures**provide a natural way to interact with elements in an app, adding intuitive controls for actions like dismissing items or revealing options.**Jetpack Compose**makes it easy to implement in various ways. With recent updates of the Compose libraries, new APIs make swipe-based interactions simpler and more maintainable.
@@ -115,7 +115,7 @@ In this implementation:
 
 This approach is straightforward, but it provides the flexibility to expand and customize as needed. If you want to dive deeper into this solution,[<VPIcon icon="fa-brands fa-youtube"/>Philipp Lackner’s video](https://youtu.be/-L_d-0Emmwc)provides an excellent walkthrough. Philipp shares various Compose techniques in his videos, so consider following him for more useful tips and tutorials.
 
-<VidStack src="youtube/-L_d-0Emmwc" />
+<YouTubeEmbed src="https://youtu.be/-L_d-0Emmwc" />
 
 ---
 
@@ -378,7 +378,7 @@ This article is previously published on [<VPIcon icon="fa-brands fa-medium"/>`pr
   "title": "SwipeTo explore different implementations in Jetpack Compose",
   "desc": "Swipe gesturesprovide a natural way to interact with elements in an app, adding intuitive controls for actions like dismissing items or revealing options.Jetpack Composemakes it easy to implement in various ways. With recent updates of the Compose libraries, new APIs make swipe-based interactions simpler and more maintainable.",
   "link": "https://chanhi2000.github.io/bookshelf/droidcon.com/swipeto-explore-different-implementations-in-jetpack-compose.html",
-  "logo": "https://droidcon.com/wp-content/uploads/2021/07/favicon-300x300.png",
+  "logo": "https://static.wixstatic.com/media/6e1ab2_220825731a7346f4b70896647d64efda%7Emv2.png/v1/fill/w_192%2Ch_192%2Clg_1%2Cusm_0.66_1.00_0.01/6e1ab2_220825731a7346f4b70896647d64efda%7Emv2.png",
   "background": "rgba(4,20,221,0.2)"
 }
 ```

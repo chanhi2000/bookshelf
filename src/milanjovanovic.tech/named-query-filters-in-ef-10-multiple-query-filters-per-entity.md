@@ -49,7 +49,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_152.png
   name="Named Query Filters in EF 10 (multiple query filters per entity)"
   desc="EF 10 introduces named query filters, allowing multiple filters on a single entity and letting you selectively disable specific filters without turning off all query filters. This article explains how the feature works, shows practical examples for combining soft deletion and multi-tenancy, highlights best practices like using constants for filter names, and explores where such fine-grained control is particularly useful."
   url="https://milanjovanovic.tech/blog/named-query-filters-in-ef-10-multiple-query-filters-per-entity"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_152.png"/>
 
 Entity Framework Core's global query filters have long been a convenient way to apply common conditions to all queries on an entity. They're especially handy in scenarios like [**soft deletion**](/milanjovanovic.tech/implementing-soft-delete-with-ef-core.md) and [**multi-tenancy**](/milanjovanovic.tech/multi-tenant-applications-with-ef-core.md), where you want the same `WHERE` clause added automatically to every query.
@@ -162,7 +162,7 @@ Give them a try in the preview and start thinking about how they can simplify yo
   "title": "Named Query Filters in EF 10 (multiple query filters per entity)",
   "desc": "EF 10 introduces named query filters, allowing multiple filters on a single entity and letting you selectively disable specific filters without turning off all query filters. This article explains how the feature works, shows practical examples for combining soft deletion and multi-tenancy, highlights best practices like using constants for filter names, and explores where such fine-grained control is particularly useful.",
   "link": "https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/named-query-filters-in-ef-10-multiple-query-filters-per-entity.html",
-  "logo": "https://milanjovanovic.tech/profile_favicon.png",
+  "logo": "/assets/image/milanjovanovic.tech/favicon.png",
   "background": "rgba(79,70,229,0.2)"
 }
 ```

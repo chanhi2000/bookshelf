@@ -63,7 +63,7 @@ Top-level await was originally planned to land in TypeScript 3.7 but was moved t
 
 The following video shows how to use top-level `await` in combination with Node.js v13:
 
-<VidStack src="youtube/hgbHbbpph5c" />
+<YouTubeEmbed src="https://youtu.be/hgbHbbpph5c" />
 
 ---
 
@@ -201,7 +201,7 @@ To use top-level await in TypeScript, you have to set "target" to `es2017` or hi
 }
 ```
 
-<VidStack src="youtube/EERzGWgkU2o" />
+<YouTubeEmbed src="https://youtu.be/EERzGWgkU2o" />
 
 :::
 

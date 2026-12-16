@@ -30,7 +30,7 @@ isOriginal: false
 author:
   - name: Sebastian Weber
     url: https://blog.logrocket.com/author/sebastianweber/
-cover: /assets/image/blog.logrocket.com/javascript-concepts-before-learning-react/banner.png
+cover: /assets/image/blog.logrocket.com/javascript-concepts-before-learning-react/banner.jpg
 ---
 
 # {{ $frontmatter.title }} 관련
@@ -54,11 +54,11 @@ cover: /assets/image/blog.logrocket.com/javascript-concepts-before-learning-reac
   desc="Before you dive into learning React, it makes good sense to master the common JavaScript patterns you'll see in virtually every React app."
   url="https://blog.logrocket.com/javascript-concepts-before-learning-react"
   logo="/assets/image/blog.logrocket.com/favicon.png"
-  preview="/assets/image/blog.logrocket.com/javascript-concepts-before-learning-react/banner.png"/>
+  preview="/assets/image/blog.logrocket.com/javascript-concepts-before-learning-react/banner.jpg"/>
 
 As you likely already know, React is a library to create UI components that can be used as the basis of web and mobile applications. What distinguishes React from some of its competitors is that its code is written entirely with JavaScript. Even the HTML-like templates are written in JS using [<VPIcon icon="fa-brands fa-youtube"/>JSX](https://facebook.github.io/jsx/), which is an extension of the JS language to structure UI components.
 
-![JavaScript Concepts To Master Before Learning React](/assets/image/blog.logrocket.com/javascript-concepts-before-learning-react/banner.png)
+![JavaScript Concepts To Master Before Learning React](/assets/image/blog.logrocket.com/javascript-concepts-before-learning-react/banner.jpg)
 
 The goal of this article is to help aspiring React developers get started by highlighting the JavaScript they ought to master before really diving into React. A complete introduction to JavaScript would go beyond the scope of this article, but React builds on the use of modern JavaScript features that were mainly introduced with [<VPIcon icon="fa-brands fa-wikipedia-w"/>ES2015](https://en.wikipedia.org/wiki/ECMAScript#6th_Edition_%E2%80%93_ECMAScript_2015).
 

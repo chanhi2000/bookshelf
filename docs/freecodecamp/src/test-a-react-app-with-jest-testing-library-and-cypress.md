@@ -76,7 +76,7 @@ Testing our code thoroughly improves our project's reliability, saves us later b
 
 [<VPIcon icon="fa-brands fa-youtube"/>Here's a nice short video by Fireship](https://youtu.be/u6QfIXgjwGQ&t=6s) introducing some of the concepts we'll talk about later.
 
-<VidStack src="youtube/u6QfIXgjwGQ" />
+<YouTubeEmbed src="https://youtu.be/u6QfIXgjwGQ" />
 
 ---
 
@@ -195,7 +195,7 @@ Some well known alternatives to Jest are [<VPIcon icon="iconfont icon-mocha"/>Mo
 
 Here's [<VPIcon icon="fa-brands fa-youtube"/>a nice little video](https://youtu.be/SyHzgcFefBk) explaining what Jest is.
 
-<VidStack src="youtube/SyHzgcFefBk" />
+<YouTubeEmbed src="https://youtu.be/SyHzgcFefBk" />
 
 ---
 
@@ -268,11 +268,11 @@ Some alternatives to Cypress are [<VPIcon icon="iconfont icon-selenium"/>Seleniu
 
 [<VPIcon icon="fa-brands fa-youtube"/>Here's a sweet video by Fireship explaining what Cypress is and how it works.](https://youtu.be/BQqzfHQkREo)
 
-<VidStack src="youtube/BQqzfHQkREo" />
+<YouTubeEmbed src="https://youtu.be/BQqzfHQkREo" />
 
 Side comment: ...and every time I talk about Cypress [<VPIcon icon="fa-brands fa-youtube"/>this plays in my mind](https://youtu.be/BV3CYz34ziE). 😎
 
-<VidStack src="youtube/BV3CYz34ziE" />
+<YouTubeEmbed src="https://youtu.be/BV3CYz34ziE" />
 
 ---
 

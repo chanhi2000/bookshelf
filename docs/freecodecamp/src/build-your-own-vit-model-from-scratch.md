@@ -106,7 +106,7 @@ As transformer architectures continue to dominate both natural language processi
 
 Ready to master one of the most important advances in modern computer vision? Watch the full course on [<VPIcon icon="fa-brands fa-youtube"/>the freeCodeCamp.org YouTube channel](https://youtu.be/7o1jpvapaT0) (2-hour watch).
 
-<VidStack src="youtube/7o1jpvapaT0" />
+<YouTubeEmbed src="https://youtu.be/7o1jpvapaT0" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

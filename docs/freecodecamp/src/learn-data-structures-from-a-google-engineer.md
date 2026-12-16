@@ -90,7 +90,7 @@ You will learn about these data structures:
 
 You can watch the [<VPIcon icon="fa-brands fa-youtube"/>full video on the freeCodeCamp.org YouTube channel](https://youtu.be/RBSGKlAvoiM) (8 hour watch). As always, it's free, and there are no ads to interrupt you.
 
-<VidStack src="youtube/RBSGKlAvoiM" />
+<YouTubeEmbed src="https://youtu.be/RBSGKlAvoiM" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

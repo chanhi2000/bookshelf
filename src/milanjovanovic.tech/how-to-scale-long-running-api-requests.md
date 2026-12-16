@@ -47,7 +47,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_195.png
   name="How to Scale Long-Running API Requests"
   desc="When a single API call takes minutes to finish, it punishes both your users and your server. Here's the progression I walk through to turn long-running endpoints into something responsive, scalable, and operable - and when to reach for managed cloud services instead."
   url="https://milanjovanovic.tech/blog/how-to-scale-long-running-api-requests"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_195.png"/>
 
 Every system I've worked on eventually grows an endpoint that takes minutes to finish (or longer). A report that aggregates years of data. A bulk import. A workflow that fans out to three external services and a database before it can answer.
@@ -148,7 +148,7 @@ This isn't a microservices argument. It's a separation between *accepting work* 
 
 If you want the full implementation walkthrough, the [<VPIcon icon="fa-brands fa-youtube"/>video version is here](https://youtu.be/U40HzU_KkDY).
 
-<VidStack src="youtube/U40HzU_KkDY" />
+<YouTubeEmbed src="https://youtu.be/U40HzU_KkDY" />
 
 ---
 
@@ -158,7 +158,7 @@ If you want the full implementation walkthrough, the [<VPIcon icon="fa-brands fa
   "title": "How to Scale Long-Running API Requests",
   "desc": "When a single API call takes minutes to finish, it punishes both your users and your server. Here's the progression I walk through to turn long-running endpoints into something responsive, scalable, and operable - and when to reach for managed cloud services instead.",
   "link": "https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/how-to-scale-long-running-api-requests.html",
-  "logo": "https://milanjovanovic.tech/profile_favicon.png",
+  "logo": "/assets/image/milanjovanovic.tech/favicon.png",
   "background": "rgba(79,70,229,0.2)"
 }
 ```

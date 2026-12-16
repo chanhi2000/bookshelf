@@ -56,7 +56,7 @@ I recreated the Google Antigravity website with Modern CSS.
 
 Recently, Google Antigravity was released along with [<VPIcon icon="fa-brands fa-google"/>a website](https://antigravity.google/) with info about it. The thing that caught my eye immediately when browsing that site, is that the scrolling felt uncanny. One DevTools session later and I found out that the site is using scroll-jacking and does not use any of the Modern CSS feature.
 
-<VidStack src="youtube/wsp5x4X3uI8" />
+<YouTubeEmbed src="https://youtu.be/wsp5x4X3uI8" />
 
 Being a CSS/UI DevRel for Chrome, I [<VPIcon icon="fas fa-globe"/>nerd sniped](https://xkcd.com/356/) myself into recreating the website using Modern CSS Features:
 
@@ -80,7 +80,7 @@ Not included in this list are things I consider basic nowadays: Responsive Desig
 
 The only bit of JavaScript used is the registration of the PaintWorklet, and a tad of JS to sync the cursor’s position to two custom properties for the CSS to use.
 
-<VidStack src="youtube/voeNnpv0ppg" />
+<YouTubeEmbed src="https://youtu.be/voeNnpv0ppg" />
 
 You can [check out the recreation on CodePen (<VPIcon icon="fa-brands fa-codepen"/>`bramus`)](https://codepen.io/bramus/pen/bNpoKmy). You must use Chrome Canary to see the latest niceties in action.
 

@@ -49,7 +49,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_030.png
   name="How To Publish MediatR Notifications In Parallel"
   desc="MediatR is a popular library with a simple mediator pattern implementation in .NET. Here's a definiton taken from MediatR's GitHub: 'In-process messaging with no dependencies.' With the rise in popularity of the CQRS pattern, MediatR became the go-to library to implement commands and queries. However, MediatR also has support for the publish-subscribe pattern using notifications. You can publish an INotification instance and have multiple subscribers handle the published message. Until recently, the handlers subscribing to an INotification message could only execute serially, one by one."
   url="https://milanjovanovic.tech/blog/how-to-publish-mediatr-notifications-in-parallel/"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_030.png"/>
 
 **MediatR** is a popular library with a simple **mediator pattern** implementation in .NET.

@@ -49,7 +49,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_196.png
   name="Union Types Are Finally Coming to C#"
   desc="For years we faked union types with marker interfaces, base classes, and the OneOf library. C# 15 finally bakes them into the language - and here's a quick tour of what they look like and why I think they're a big deal."
   url="https://milanjovanovic.tech/blog/union-types-are-finally-coming-to-csharp"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_196.png"/>
 
 Every backend developer eventually hits the same wall: a method that can return *one of several things*.
@@ -205,7 +205,7 @@ I'll explore this feature more in the future, but I wanted to share this quick t
   "title": "Union Types Are Finally Coming to C#",
   "desc": "For years we faked union types with marker interfaces, base classes, and the OneOf library. C# 15 finally bakes them into the language - and here's a quick tour of what they look like and why I think they're a big deal.",
   "link": "https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/union-types-are-finally-coming-to-csharp.html",
-  "logo": "https://milanjovanovic.tech/profile_favicon.png",
+  "logo": "/assets/image/milanjovanovic.tech/favicon.png",
   "background": "rgba(79,70,229,0.2)"
 }
 ```

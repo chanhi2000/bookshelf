@@ -49,12 +49,12 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_026.png
   name="Outbox Pattern For Reliable Microservices Messaging"
   desc="Working with Microservices, or any distributed system for that matter, is difficult. In a distributed system many things can go wrong, and there are even research papers about this. If you want to explore this topic futher, I suggest that you read about the fallacies of distributed computing. Reducing the surface area for things to go wrong should be one of your goals, as an engineer. In this week's newsletter, we'll try to achieve exactly that using the Outbox pattern. How can you implement reliable communication between components in a distributed system? The Outbox pattern is an elegant solution to this problem, allowing you to achieve transactional guarantees in a single service and at-least-once message delivery to external systems."
   url="https://milanjovanovic.tech/blog/outbox-pattern-for-reliable-microservices-messaging/"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_026.png"/>
 
 Working with **Microservices**, or any distributed system for that matter, is difficult. In a distributed system many things can go wrong, and there are even research papers about this. If you want to explore this topic further, I suggest that you read about the [<VPIcon icon="fas fa-file-pdf"/>fallacies of distributed computing](https://se.rit.edu/~se442/doc/fallacies.pdf).
 
-<PDF url="https://se.rit.edu/~se442/doc/fallacies.pdf" />
+<PDFViewer src="https://se.rit.edu/~se442/doc/fallacies.pdf" />
 
 Reducing the surface area for things to go wrong should be one of your goals, as an engineer. In this week's newsletter, we'll try to achieve exactly that using the **Outbox pattern**.
 
@@ -172,9 +172,9 @@ What's missing is more details about how to implement the **Outbox pattern**, so
 - [<VPIcon icon="fa-brands fa-youtube"/>How to implement the Outbox pattern](https://youtu.be/XALvnX7MPeo)
 - [<VPIcon icon="fa-brands fa-youtube"/>How to add retries to the Outbox with Polly](https://youtu.be/xajVttkZntU)
 
-<VidStack src="youtube/BimfDeDV4yU" />
-<VidStack src="youtube/XALvnX7MPeo" />
-<VidStack src="youtube/xajVttkZntU" />
+<YouTubeEmbed src="https://youtu.be/BimfDeDV4yU" />
+<YouTubeEmbed src="https://youtu.be/XALvnX7MPeo" />
+<YouTubeEmbed src="https://youtu.be/xajVttkZntU" />
 
 Thanks for reading, and have an amazing Saturday.
 

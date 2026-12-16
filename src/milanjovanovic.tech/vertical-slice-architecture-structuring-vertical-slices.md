@@ -49,7 +49,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_092.png
   name="Vertical Slice Architecture: Structuring Vertical Slices"
   desc="Are you tired of organizing your project across layers? Vertical Slice Architecture is a compelling alternative to traditional layered architectures."
   url="https://milanjovanovic.tech/blog/vertical-slice-architecture-structuring-vertical-slices/"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_092.png"/>
 
 Are you tired of organizing your project across layers?

@@ -64,7 +64,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_147.png
   name="Monitoring .NET Applications with OpenTelemetry and Grafana"
   desc="Instrumenting your .NET apps with OpenTelemetry is easy. But what about actually seeing those metrics and traces in action? Here's how to stream observability data from your .NET services into Grafana — in just a few lines of code."
   url="https://milanjovanovic.tech/blog/monitoring-dotnet-applications-with-opentelemetry-and-grafana"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_147.png"/>
 
 Your .NET application is running in production, but you're flying blind.
@@ -262,7 +262,7 @@ See you next Saturday.
   "title": "Monitoring .NET Applications with OpenTelemetry and Grafana",
   "desc": "Instrumenting your .NET apps with OpenTelemetry is easy. But what about actually seeing those metrics and traces in action? Here's how to stream observability data from your .NET services into Grafana — in just a few lines of code.",
   "link": "https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/monitoring-dotnet-applications-with-opentelemetry-and-grafana.html",
-  "logo": "https://milanjovanovic.tech/profile_favicon.png",
+  "logo": "/assets/image/milanjovanovic.tech/favicon.png",
   "background": "rgba(79,70,229,0.2)"
 }
 ```

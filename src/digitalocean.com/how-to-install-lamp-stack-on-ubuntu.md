@@ -80,7 +80,7 @@ cover: https://doimages.nyc3.cdn.digitaloceanspaces.com/007BlogBanners2024/wp-ho
   name="How To Install LAMP Stack (Apache, MySQL, PHP) on Ubuntu"
   desc="Learn how to deploy a production-grade LAMP stack on Ubuntu 20.04 or 22.04. This guide walks through the optimised installation of Apache, MySQL, and PHP. "
   url="https://digitalocean.com/community/tutorials/how-to-install-lamp-stack-on-ubuntu"
-  logo="https://digitalocean.com/_next/static/media/favicon.594d6067.ico"
+  logo="https://digitalocean.com/_do-www-marketing/9de6d707/_next/static/media/favicon.91372345.svg"
   preview="https://doimages.nyc3.cdn.digitaloceanspaces.com/007BlogBanners2024/wp-hosting-one-click-1(vivid-sky).png"/>
 
 A “LAMP” stack is a group of open source software that is typically installed together in order to enable a server to host dynamic websites and web apps written in PHP. This term is an acronym which represents the **L**inux operating system with the **A**pache web server. The site data is stored in a **M**ySQL database, and dynamic content is processed by **PHP**. While this guide focuses on Ubuntu, you can also [**Set up a LAMP stack on Debian 11**](/digitalocean.com/how-to-install-linux-apache-mariadb-php-lamp-stack-on-debian-11.md) using similar principles.
@@ -1060,7 +1060,7 @@ Now that you have a working LAMP stack, explore these guides to optimize and sec
   "title": "How To Install LAMP Stack (Apache, MySQL, PHP) on Ubuntu",
   "desc": "Learn how to deploy a production-grade LAMP stack on Ubuntu 20.04 or 22.04. This guide walks through the optimised installation of Apache, MySQL, and PHP. ",
   "link": "https://chanhi2000.github.io/bookshelf/digitalocean.com/how-to-install-lamp-stack-on-ubuntu.html",
-  "logo": "https://digitalocean.com/_next/static/media/favicon.594d6067.ico",
+  "logo": "https://digitalocean.com/_do-www-marketing/9de6d707/_next/static/media/favicon.91372345.svg",
   "background": "rgba(44,103,246,0.2)"
 }
 ```

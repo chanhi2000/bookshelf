@@ -56,7 +56,7 @@ cover: https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/5491b408
 
 ```component VPCard
 {
-  "title": Docker > Article(s)",
+  "title": "Docker > Article(s)",
   "desc": "Article(s)",
   "link": "/devops/docker/articles/README.md",
   "logo": "/images/ico-wind.svg",
@@ -66,7 +66,7 @@ cover: https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/5491b408
 
 ```component VPCard
 {
-  "title": Azure > Article(s)",
+  "title": "Azure > Article(s)",
   "desc": "Article(s)",
   "link": "/devops/azure/articles/README.md",
   "logo": "/images/ico-wind.svg",

@@ -22,11 +22,11 @@ projects:
   - icon: https://hackingwithswift.com/favicon.svg
     name: hackingwithswift.com
     desc: "Hacking with Swift - learn to code iPhone and iPad apps with free Swift tutorials"
-    link: /hackingwithswift.com/README.md
+    link: https://chanhi2000.github.io/bookshelf/hackingwithswift.com/
   - icon: https://cdn.freecodecamp.org/universal/favicons/favicon.ico
     name: freecodecamp.org
     desc: "freeCodeCamp Programming Tutorials: Python, JavaScript, Git & More"
-    link: /freecodecamp.org/README.md
+    link: https://chanhi2000.github.io/bookshelf/freecodecamp.org/
   - icon: https://kodeco.com/favicon.ico
     name: kodeco.com
     desc: "Kodeco | Learn iOS, Android & Flutter"
@@ -39,7 +39,7 @@ projects:
     name: kt.academy
     desc: "Kt. Academy"
     link: /kt.academy/README.md
-  - icon: https://droidcon.com/wp-content/uploads/2021/07/favicon-300x300.png
+  - icon: https://static.wixstatic.com/media/6e1ab2_220825731a7346f4b70896647d64efda%7Emv2.png/v1/fill/w_192%2Ch_192%2Clg_1%2Cusm_0.66_1.00_0.01/6e1ab2_220825731a7346f4b70896647d64efda%7Emv2.png
     name: droidcon.com
     desc: "Android Community on a Global Scale - droidcon"
     link: /droidcon.com/README.md
@@ -79,7 +79,7 @@ projects:
     name: realpython.com
     desc: "Learn Python online: Python tutorials for developers of all skill levels, Python books and courses, Python news, code examples, articles, and more."
     link: /realpython.com/README.md
-  - icon: https://digitalocean.com/_next/static/media/favicon.594d6067.ico
+  - icon: https://digitalocean.com/_do-www-marketing/9de6d707/_next/static/media/favicon.91372345.svg
     name: digitalocean.com
     desc: "DigitalOcean | Cloud Infrastructure for Developers"
     link: /digitalocean.com/README.md
@@ -111,7 +111,7 @@ projects:
     name: c-sharpcorner.com
     desc: "C# Corner: AI-Powered Upskilling and Growth Platform"
     link: /c-sharpcorner.com/README.md
-  - icon: 'https://milanjovanovic.tech/profile_favicon.png'
+  - icon: '/assets/image/milanjovanovic.tech/favicon.png'
     name: 'milanjovanovic.tech'
     desc: 'Milan Jovanović | Helping You Become a Better .NET Engineer'
     link: '/milanjovanovic.tech/README.md'
@@ -243,7 +243,7 @@ projects:
     desc: "코딩에브리바디는 HTML, CSS, JAVASCRIPT, PHP, PYTHON, SQL, C++ 등 모든 사람을 위한 코딩 학습서입니다."
     link: /codingeverybody.kr/README.md
 footerHtml: true
-footer: <i>0.2.43</i><br/><br/>MIT Licensed<br/>Copyright © 2022-present <a target="_blank" href="https://github.com/chanhi2000">Chan Hee Lee</a>
+footer: <i>0.3.0</i><br/><br/>MIT Licensed<br/>Copyright © 2022-present <a target="_blank" href="https://github.com/chanhi2000">Chan Hee Lee</a>
 
 copyright: false
 ---

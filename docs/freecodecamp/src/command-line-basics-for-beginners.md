@@ -2,7 +2,7 @@
 lang: en-US
 title: "Command Line Basics for Beginners"
 description: "Article(s) > Command Line Basics for Beginners"
-icon: 
+icon: iconfont icon-shell
 category:
   - Shell
   - Youtube
@@ -75,7 +75,7 @@ Here are some of the core commands and concepts you'll master:
 
 Watch the full course on [<VPIcon icon="fa-brands fa-youtube"/>the freeCodeCamp.org YouTube channel](https://youtu.be/mABpAI-pCw0) (1-hour watch).
 
-<VidStack src="youtube/mABpAI-pCw0" />
+<YouTubeEmbed src="https://youtu.be/mABpAI-pCw0" />
 
 ::: info
 

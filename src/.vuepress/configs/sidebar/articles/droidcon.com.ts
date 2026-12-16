@@ -67,7 +67,7 @@ const Y2024: SidebarYeargroupTemplate = {
 
 export const template: SidebarInfoTemplate = {
   name: 'droidcon.com',
-  faviconPath: 'https://droidcon.com/wp-content/uploads/2021/07/favicon-300x300.png',
+  faviconPath: 'https://static.wixstatic.com/media/6e1ab2_220825731a7346f4b70896647d64efda%7Emv2.png/v1/fill/w_192%2Ch_192%2Clg_1%2Cusm_0.66_1.00_0.01/6e1ab2_220825731a7346f4b70896647d64efda%7Emv2.png',
   linksMap: new Map([
     [
     "swift", [

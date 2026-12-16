@@ -63,7 +63,7 @@ cover: https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/cd12d552
 
 <SiteInfo
   name="The EKS Cost Optimization Handbook: Reduce Your AWS Bill by 60% Using Karpenter and Rightsizing"
-  desc="This handbook is a complete guide to the 7-step playbook that took one EKS bill from \(85,000/month to \)34,000/month — without touching a single line of product code. I've audited EKS clusters at mor"
+  desc="This handbook is a complete guide to the 7-step playbook that took one EKS bill from \\(85,000/month to \\)34,000/month — without touching a single line of product code. I've audited EKS clusters at mor"
   url="https://freecodecamp.org/news/eks-cost-optimization-reduce-your-aws-bill-using-karpenter-and-rightsizing"
   logo="https://cdn.freecodecamp.org/universal/favicons/favicon.ico"
   preview="https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/cd12d552-bcf2-466a-a98e-7674c436afaa.png"/>
@@ -914,7 +914,7 @@ Annual saving at this rate: **$597,588**. Engineering time required: one enginee
 ```component VPCard
 {
   "title": "Cost Optimization Framework - Amazon EKS",
-  "desc": "AWS Cloud Economics is a discipline that helps customers increase efficiency and reduce their costs through the adoption of modern compute technologies like Amazon EKS. The discipline recommends following a methodology called the "Cloud Financial Management (CFM) framework" which consists of 4 pillars:",
+  "desc": "AWS Cloud Economics is a discipline that helps customers increase efficiency and reduce their costs through the adoption of modern compute technologies like Amazon EKS. The discipline recommends following a methodology called the “Cloud Financial Management (CFM) framework” which consists of 4 pillars:",
   "link": "https://docs.aws.amazon.com/eks/latest/best-practices/cost-opt-framework.html/",
   "logo": "https://docs.aws.amazon.com/assets/images/favicon.ico",
   "background": "rgba(241,158,56,0.2)"
@@ -932,7 +932,7 @@ Annual saving at this rate: **$597,588**. Engineering time required: one enginee
 ```component VPCard
 {
   "title": "The EKS Cost Optimization Handbook: Reduce Your AWS Bill by 60% Using Karpenter and Rightsizing",
-  "desc": "This handbook is a complete guide to the 7-step playbook that took one EKS bill from \(85,000/month to \)34,000/month — without touching a single line of product code. I've audited EKS clusters at mor",
+  "desc": "This handbook is a complete guide to the 7-step playbook that took one EKS bill from \\(85,000/month to \\)34,000/month — without touching a single line of product code. I've audited EKS clusters at mor",
   "link": "https://chanhi2000.github.io/bookshelf/freecodecamp.org/eks-cost-optimization-reduce-your-aws-bill-using-karpenter-and-rightsizing.html",
   "logo": "https://cdn.freecodecamp.org/universal/favicons/favicon.ico",
   "background": "rgba(10,10,35,0.2)"

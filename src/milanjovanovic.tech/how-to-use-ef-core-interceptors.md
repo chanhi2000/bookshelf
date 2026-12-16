@@ -49,7 +49,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_064.png
   name="How To Use EF Core Interceptors"
   desc="EF Core is my favorite ORM for .NET applications. Yet, its many fantastic features sometimes go unnoticed. For example, query splitting, query filters, and interceptors. EF interceptors are interesting because you can do powerful things with them. For example, you can hook into materialization, handle optimistic concurrency errors, or add query hints. The most practical use case is adding behavior when saving changes to the database."
   url="https://milanjovanovic.tech/blog/how-to-use-ef-core-interceptors/"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_064.png"/>
 
 EF Core is my favorite ORM for .NET applications. Yet, its many fantastic features sometimes go unnoticed. For example, [**query splitting**](/milanjovanovic.tech/how-to-improve-performance-with-ef-core-query-splitting.md), [**query filters**](/milanjovanovic.tech/how-to-use-global-query-filters-in-ef-core.md), and interceptors.
@@ -342,9 +342,9 @@ But, if you want to see more examples, I have a few videos about:
 - [<VPIcon icon="fa-brands fa-youtube"/>**Publishing domain events**](https://youtu.be/AHzWJ_SMqLo)
 - [<VPIcon icon="fa-brands fa-youtube"/>**Implementing the Outbox pattern**](https://youtu.be/XALvnX7MPeo)
 
-<VidStack src="youtube/mAlO3OuoQvo" />
-<VidStack src="youtube/AHzWJ_SMqLo" />
-<VidStack src="youtube/XALvnX7MPeo" />
+<YouTubeEmbed src="https://youtu.be/mAlO3OuoQvo" />
+<YouTubeEmbed src="https://youtu.be/AHzWJ_SMqLo" />
+<YouTubeEmbed src="https://youtu.be/XALvnX7MPeo" />
 
 Thanks for reading, and stay awesome!
 

@@ -49,7 +49,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_072.png
   name="Extending HttpClient With Delegating Handlers in ASP.NET Core"
   desc="Delegating handlers are like ASP.NET Core middleware. Except they work with the HttpClient. I'll show you how to work with delegating handlers"
   url="https://milanjovanovic.tech/blog/extending-httpclient-with-delegating-handlers-in-aspnetcore/"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_072.png"/>
 
 [<VPIcon icon="fa-brands fa-microsoft"/>Delegating handlers](https://learn.microsoft.com/en-us/dotnet/api/system.net.http.delegatinghandler?view=net-8.0) are like [ASP.NET Core middleware](/milanjovanovic.tech/3-ways-to-create-middleware-in-asp-net-core.md). Except they work with the [`HttpClient`](/milanjovanovic.tech/the-right-way-to-use-httpclient-in-dotnet.md). The ASP.NET Core request pipeline allows you to introduce custom behavior with [middleware](/milanjovanovic.tech/3-ways-to-create-middleware-in-asp-net-core.md). You can solve many cross-cutting concerns using middleware — logging, tracing, validation, authentication, authorization, etc.
@@ -328,7 +328,7 @@ I'm sure you can come up with a few use cases yourself.
 
 I made a video showing how to [<VPIcon icon="fa-brands fa-youtube"/>implement delegating handlers](https://youtu.be/_u6v4D6qgDI), and you can [<VPIcon icon="fa-brands fa-youtube"/>watch it here.](https://youtu.be/_u6v4D6qgDI)
 
-<VidStack src="youtube/_u6v4D6qgDI" />
+<YouTubeEmbed src="https://youtu.be/_u6v4D6qgDI" />
 
 Thanks for reading, and stay awesome!
 

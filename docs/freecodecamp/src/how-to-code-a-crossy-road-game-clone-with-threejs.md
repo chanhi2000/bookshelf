@@ -58,7 +58,7 @@ There's a lot to cover in this tutorial: we will start with setting up the scene
 
 This article is a shortened version of the Crossy Road tutorial from my site [<VPIcon icon="fas fa-globe"/>JavaScriptGameTutorials.com](https://javascriptgametutorials.com/). The extended tutorial is also available as a video on [<VPIcon icon="fa-brands fa-youtube"/>YouTube](https://youtu.be/vNr3_hQ3Bws?ab_channel=HunorM%C3%A1rtonBorb%C3%A9ly).
 
-<VidStack src="youtube/vNr3_hQ3Bws" />
+<YouTubeEmbed src="https://youtu.be/vNr3_hQ3Bws" />
 
 ---
 

@@ -153,5 +153,5 @@ Our course is structured into several key sections, each providing a thorough un
 
 The course includes practical exercises and real-world scenarios to help reinforce your learning. Watch the full course on [<VPIcon icon="fa-brands fa-youtube"/>the freeCodeCamp.org YouTube channel](https://youtu.be/c3Cn4xYfxJY) (50-hour watch).
 
-<VidStack src="youtube/c3Cn4xYfxJY" />
+<YouTubeEmbed src="https://youtu.be/c3Cn4xYfxJY" />
 

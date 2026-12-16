@@ -49,7 +49,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_221.png
   name="Can C# 15 Union Types Replace the Result Pattern?"
   desc="C# 15 union types can replace the Result pattern. A generic union Result (T, Error) works like the Result class, and a generic validation decorator keeps…"
   url="https://milanjovanovic.tech/blog/csharp-union-types-vs-result-pattern"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_221.png"/>
 
 Yes, C# 15 **union types** can replace the **Result pattern**. A generic `union Result<T>(T, Error)` works like the `Result` class, and a validation decorator still works with it. To have the compiler catch a new failure, give each failure its own type in a union and wrap it in a generic `Outcome<T, TError>`.
@@ -481,7 +481,7 @@ A union declaration compiles to a struct, and its default value holds no case: t
   "title": "Can C# 15 Union Types Replace the Result Pattern?",
   "desc": "C# 15 union types can replace the Result pattern. A generic union Result (T, Error) works like the Result class, and a generic validation decorator keeps…",
   "link": "https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/csharp-union-types-vs-result-pattern.html",
-  "logo": "https://milanjovanovic.tech/profile_favicon.png",
+  "logo": "/assets/image/milanjovanovic.tech/favicon.png",
   "background": "rgba(79,70,229,0.2)"
 }
 ```

@@ -2,7 +2,7 @@
 lang: en-US
 title: "You Don't Need Embeddings for RAG"
 description: "Article(s) > You Don't Need Embeddings for RAG"
-icon: fa-brands fa-claude
+icon: iconfont icon-claude
 category:
   - TypeScript
   - DevOps

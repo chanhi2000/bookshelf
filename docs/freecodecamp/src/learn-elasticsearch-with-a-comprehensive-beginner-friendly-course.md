@@ -115,7 +115,7 @@ Elasticsearch is a powerful tool used by companies worldwide for search, logging
 
 You can watch the full course on [<VPIcon icon="fa-brands fa-youtube"/>the freeCodeCamp.org YouTube channel](https://youtu.be/a4HBKEda_F8) (5-hour watch).
 
-<VidStack src="youtube/a4HBKEda_F8" />
+<YouTubeEmbed src="https://youtu.be/a4HBKEda_F8" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

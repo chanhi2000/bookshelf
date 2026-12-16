@@ -49,7 +49,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_115.png
   name="Functional Programming in C#: The Practical Parts"
   desc="Functional programming patterns can make your C# code safer and more maintainable, without getting lost in academic theory. Learn practical patterns you can use today to write better code."
   url="https://milanjovanovic.tech/blog/functional-programming-in-csharp-the-practical-parts"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_115.png"/>
 
 Functional programming patterns can feel academic and abstract. Terms like "monads" and "functors" scare many developers away. But beneath the intimidating terminology are practical patterns that can make your code safer and more maintainable.
@@ -165,7 +165,7 @@ The problem?
 - Callers often forget to handle exceptions
 - The method signature lies - it claims to return a User but might throw
 
-<VidStack src="youtube/E3dU9Y1CsnI" />
+<YouTubeEmbed src="https://youtu.be/E3dU9Y1CsnI" />
 
 We can make errors explicit using the [<VPIcon icon="iconfont icon-github"/>`mcintyre321/OneOf`](https://github.com/mcintyre321/OneOf) library. It provides discriminated unions for C#, using a custom type `OneOf<T0, ... Tn>`.
 
@@ -371,7 +371,7 @@ Hope this was helpful. See you next week.
   "title": "Functional Programming in C#: The Practical Parts",
   "desc": "Functional programming patterns can make your C# code safer and more maintainable, without getting lost in academic theory. Learn practical patterns you can use today to write better code.",
   "link": "https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/functional-programming-in-csharp-the-practical-parts.html",
-  "logo": "https://milanjovanovic.tech/profile_favicon.png",
+  "logo": "/assets/image/milanjovanovic.tech/favicon.png",
   "background": "rgba(79,70,229,0.2)"
 }
 ```

@@ -2,9 +2,6 @@ import { defineUserConfig } from "vuepress";
 import { viteBundler } from "@vuepress/bundler-vite"
 import { addViteOptimizeDepsInclude } from "@vuepress/helper";
 import { getDirname, path } from 'vuepress/utils'
-// import { registerComponentsPlugin } from '@vuepress/plugin-register-components';
-// import MdDefinePlugin from 'vuepress-plugin-markdown-define2';
-/* plugins 3rd-party */
 
 import theme from "./theme";
 

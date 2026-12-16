@@ -47,7 +47,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_199.png
   name="The Modular Monolith Boundary I Couldn't Take Back"
   desc="We built the system exactly the way a modular monolith is supposed to be built, and that's how I ended up with two modules I couldn't pull apart a year later. Here's how a reasonable boundary decision turns into one you can't undo, and the early signals I walked right past."
   url="https://milanjovanovic.tech/blog/the-modular-monolith-boundary-i-couldnt-take-back"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_199.png"/>
 
 We built the system the way you're supposed to: a [**modular monolith**](/milanjovanovic.tech/what-is-a-modular-monolith.md), one module per business domain, modules talking to each other through events so nothing was tightly coupled.
@@ -145,7 +145,7 @@ If you want a structured way to design module boundaries, and the judgment for w
   "title": "The Modular Monolith Boundary I Couldn't Take Back",
   "desc": "We built the system exactly the way a modular monolith is supposed to be built, and that's how I ended up with two modules I couldn't pull apart a year later. Here's how a reasonable boundary decision turns into one you can't undo, and the early signals I walked right past.",
   "link": "https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/the-modular-monolith-boundary-i-couldnt-take-back.html",
-  "logo": "https://milanjovanovic.tech/profile_favicon.png",
+  "logo": "/assets/image/milanjovanovic.tech/favicon.png",
   "background": "rgba(79,70,229,0.2)"
 }
 ```

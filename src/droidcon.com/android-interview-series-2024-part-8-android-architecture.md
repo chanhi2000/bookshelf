@@ -49,7 +49,7 @@ cover: https://droidcon.com/wp-content/uploads/2024/11/0_ovGMYgU7aA9In-oV-1024x5
   name="Android Interview Series 2024 — Part 8 (Android architecture)"
   desc="This is Part 8 of the android interview question series. This part will focus on Android architecture. Part 1 — Android basics Part 2 — Android experts Part 3 — Java basics Part 4 — Kotlin basics Part 5 — Kotlin coroutines Part 6 — Kotlin Flows Part 7 — Jetpack Compose Part 8 — Android architecture & framework -> You are here"
   url="https://droidcon.com/android-interview-series-2024-part-8-android-architecture"
-  logo="https://droidcon.com/wp-content/uploads/2021/07/favicon-300x300.png"
+  logo="https://static.wixstatic.com/media/6e1ab2_220825731a7346f4b70896647d64efda%7Emv2.png/v1/fill/w_192%2Ch_192%2Clg_1%2Cusm_0.66_1.00_0.01/6e1ab2_220825731a7346f4b70896647d64efda%7Emv2.png"
   preview="https://droidcon.com/wp-content/uploads/2024/11/0_ovGMYgU7aA9In-oV-1024x576.webp"/>
 
 This is Part 8 of the android interview question series. This part will focus on Android architecture.
@@ -275,7 +275,7 @@ In this example:
   "title": "Android Interview Series 2024 — Part 8 (Android architecture)",
   "desc": "This is Part 8 of the android interview question series. This part will focus on Android architecture. Part 1 — Android basics Part 2 — Android experts Part 3 — Java basics Part 4 — Kotlin basics Part 5 — Kotlin coroutines Part 6 — Kotlin Flows Part 7 — Jetpack Compose Part 8 — Android architecture & framework -> You are here",
   "link": "https://chanhi2000.github.io/bookshelf/droidcon.com/android-interview-series-2024-part-8-android-architecture.html",
-  "logo": "https://droidcon.com/wp-content/uploads/2021/07/favicon-300x300.png",
+  "logo": "https://static.wixstatic.com/media/6e1ab2_220825731a7346f4b70896647d64efda%7Emv2.png/v1/fill/w_192%2Ch_192%2Clg_1%2Cusm_0.66_1.00_0.01/6e1ab2_220825731a7346f4b70896647d64efda%7Emv2.png",
   "background": "rgba(4,20,221,0.2)"
 }
 ```

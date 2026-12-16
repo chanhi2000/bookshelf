@@ -56,7 +56,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_163.png
   name="Building Fast Serverless APIs With Minimal APIs on AWS Lambda"
   desc="Learn how to deploy ASP.NET Core Minimal APIs to AWS Lambda with just one library and a single line of code. We'll explore the setup process, measure real-world performance including cold start times, and discuss when serverless makes sense for your APIs."
   url="https://milanjovanovic.tech/blog/building-fast-serverless-apis-with-minimal-apis-on-aws-lambda"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_163.png"/>
 
 Have you ever wondered if you could host a tiny .NET API without running servers 24/7? You can!
@@ -237,7 +237,7 @@ See you next week.
   "title": "Building Fast Serverless APIs With Minimal APIs on AWS Lambda",
   "desc": "Learn how to deploy ASP.NET Core Minimal APIs to AWS Lambda with just one library and a single line of code. We'll explore the setup process, measure real-world performance including cold start times, and discuss when serverless makes sense for your APIs.",
   "link": "https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/building-fast-serverless-apis-with-minimal-apis-on-aws-lambda.html",
-  "logo": "https://milanjovanovic.tech/profile_favicon.png",
+  "logo": "/assets/image/milanjovanovic.tech/favicon.png",
   "background": "rgba(79,70,229,0.2)"
 }
 ```

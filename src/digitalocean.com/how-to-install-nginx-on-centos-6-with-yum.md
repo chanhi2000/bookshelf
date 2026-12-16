@@ -61,7 +61,7 @@ cover: https://community-cdn-digitalocean-com.global.ssl.fastly.net/Ad4WRH3PXeWs
   name="How To Install nginx on CentOS 6 with yum"
   desc="This articles covers how to install nginx, a web server, on a CentOS virtual server. This can be done with the Centos package installer, yum. "
   url="https://digitalocean.com/how-to-install-nginx-on-centos-6-with-yum"
-  logo="https://digitalocean.com/_next/static/media/favicon.594d6067.ico"
+  logo="https://digitalocean.com/_do-www-marketing/9de6d707/_next/static/media/favicon.91372345.svg"
   preview="https://community-cdn-digitalocean-com.global.ssl.fastly.net/Ad4WRH3PXeWsdTApnbe1v4vB"/>
 
 ---
@@ -154,7 +154,7 @@ Once you have nginx installed on your cloud server, you can go on to [install th
   "title": "How To Install nginx on CentOS 6 with yum",
   "desc": "This articles covers how to install nginx, a web server, on a CentOS virtual server. This can be done with the Centos package installer, yum.",
   "link": "https://chanhi2000.github.io/bookshelf/digitalocean.com/how-to-install-nginx-on-centos-6-with-yum.html",
-  "logo": "https://digitalocean.com/_next/static/media/favicon.594d6067.ico",
+  "logo": "https://digitalocean.com/_do-www-marketing/9de6d707/_next/static/media/favicon.91372345.svg",
   "background": "rgba(44,103,246,0.2)"
 }
 ```

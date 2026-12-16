@@ -49,7 +49,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_095.png
   name="What You Need To Know About EF Core Bulk Updates"
   desc="EF Core 7 introduced two powerful new methods, ExecuteUpdate and ExecuteDelete. However, there's an important caveat: these bulk operations bypass the EF Core Change Tracker."
   url="https://milanjovanovic.tech/blog/what-you-need-to-know-about-ef-core-bulk-updates/"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_095.png"/>
 
 When you're dealing with thousands or even millions of records, efficiency is king. That's where [**EF Core bulk update**](/milanjovanovic.tech/how-to-use-the-new-bulk-update-feature-in-ef-core-7.md) capabilities come into play.

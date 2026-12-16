@@ -47,7 +47,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_210.png
   name="Four Years of Writing Every Week"
   desc="Four years ago this week, the first issue of this newsletter landed in a few hundred inboxes."
   url="https://milanjovanovic.tech/blog/four-years-of-writing-every-week"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_210.png"/>
 
 Four years and 210 weekly issues taught me more than the topics did. The four lessons I keep coming back to are the ones this issue walks through: consistency beats brilliance, teaching is the fastest way to learn, the fundamentals outlast the frameworks, and your audience is smarter than you think. I also want to talk about AI, because the next four years of this job will not look like the last four.
@@ -207,7 +207,7 @@ More than before. When an agent writes the code, your job shifts toward judging 
   "title": "Four Years of Writing Every Week",
   "desc": "Four years ago this week, the first issue of this newsletter landed in a few hundred inboxes.",
   "link": "https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/four-years-of-writing-every-week.html",
-  "logo": "https://milanjovanovic.tech/profile_favicon.png",
+  "logo": "/assets/image/milanjovanovic.tech/favicon.png",
   "background": "rgba(79,70,229,0.2)"
 }
 ```

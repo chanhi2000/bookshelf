@@ -126,7 +126,7 @@ There are many use cases for bind mounting. For example, you might
 
 Newcomers to Docker are sometimes surprised to discover that the performance overhead of containers is often [<VPIcon icon="fas fa-file-pdf"/>close to negligible](http://domino.research.ibm.com/library/cyberdig.nsf/papers/0929052195DD819C85257D2300681E7B/$File/rc25482.pdf) and in many cases, is significantly lower than other forms of virtualization.
 
-<PDF url="http://domino.research.ibm.com/library/cyberdig.nsf/papers/0929052195DD819C85257D2300681E7B/$File/rc25482.pdf"/>
+<PDFViewer src="http://domino.research.ibm.com/library/cyberdig.nsf/papers/0929052195DD819C85257D2300681E7B/$File/rc25482.pdf"/>
 
 On Linux, bind-mounting a directory, like many Docker features, simply selectively exposes host resources directly to a container. Consequently, access to bind mounts carries little-to-no overhead compared to filesystem access in a regular process.
 

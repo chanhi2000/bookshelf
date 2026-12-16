@@ -76,7 +76,7 @@ By the end of this video, you will have the knowledge and the basic code necessa
 
 Watch the full tutorial on [<VPIcon icon="fa-brands fa-youtube"/>the freeCodeCamp.org YouTube channel](https://youtu.be/j6hnjNhx_MM) (1 -hour watch).
 
-<VidStack src="youtube/j6hnjNhx_MM" />
+<YouTubeEmbed src="https://youtu.be/j6hnjNhx_MM" />
 
 ::: info
 

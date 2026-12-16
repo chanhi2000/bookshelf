@@ -65,4 +65,4 @@ In addition to these basics, the course takes a deeper dive into database relati
 
 By the end of this course, you'll have a strong foundation in [<VPIcon icon="fas fa-globe"/>ASP.NET](https://asp.net) Core MVC and Entity Framework Core and be ready to start building your own .NET applications. Watch the full course on [<VPIcon icon="fa-brands fa-youtube"/>the freeCodeCamp.org YouTube channel](https://youtu.be/RWXKysImabs) (2-hour watch).
 
-<VidStack src="youtube/RWXKysImabs" />
+<YouTubeEmbed src="https://youtu.be/RWXKysImabs" />

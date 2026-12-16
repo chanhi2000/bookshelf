@@ -63,7 +63,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_133.png
   name="Streamlining .NET 9 Deployment With GitHub Actions and Azure"
   desc="Build a robust, automated CI/CD pipeline for .NET 9 applications using GitHub Actions and Azure App Service to transform deployments from stressful events into reliable, repeatable processes."
   url="https://milanjovanovic.tech/blog/streamlining-dotnet-9-deployment-with-github-actions-and-azure"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_133.png"/>
 
 I remember the days of deploying .NET applications by hand: publishing locally, copying files to servers, running scripts, and crossing my fingers that nothing would break. It was stressful, time-consuming, and honestly, a bit scary.
@@ -331,7 +331,7 @@ What's your CI/CD setup like? I'd love to hear how you've customized your workfl
   "title": "Streamlining .NET 9 Deployment With GitHub Actions and Azure",
   "desc": "Build a robust, automated CI/CD pipeline for .NET 9 applications using GitHub Actions and Azure App Service to transform deployments from stressful events into reliable, repeatable processes.",
   "link": "https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/streamlining-dotnet-9-deployment-with-github-actions-and-azure.html",
-  "logo": "https://milanjovanovic.tech/profile_favicon.png",
+  "logo": "/assets/image/milanjovanovic.tech/favicon.png",
   "background": "rgba(79,70,229,0.2)"
 }
 ```

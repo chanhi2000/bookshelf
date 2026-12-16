@@ -49,7 +49,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_021.png
   name="C# Yield Return Statement"
   desc="In this week's newsletter I want to talk about the yield keyword in C#. I think it's a powerful C# feature and I wanted to highlight the benefits. The yield keyword tells the compiler that the method in which it appears is an iterator block. An iterator block, or method, returns an IEnumerable as the result. And the yield keyword is used to return the values for the IEnumerable. An interesting thing aboug IEnumerable is that it is lazily evaluted. Calling a method with an iterator block doesn't run any code. It's only when the IEnumerable is iterated over, or enumerated, that we get the actual values. I'll talk about this more later."
   url="https://milanjovanovic.tech/blog/csharp-yield-return-statement/"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_021.png"/>
 
 In this week's newsletter I want to talk about the `yield` keyword in **C#**. I think it's a powerful **C#** feature and I wanted to highlight the benefits.

@@ -63,7 +63,7 @@ cover: https://doimages.nyc3.cdn.digitaloceanspaces.com/007BlogBanners2024/dropl
   name="How to Install Docker on Ubuntu – Step-by-Step Guide"
   desc="Learn how to install Docker on Ubuntu with this step-by-step guide. Set up Docker, run containers, and troubleshoot common installation issues. "
   url="https://digitalocean.com/community/tutorials/how-to-install-and-use-docker-on-ubuntu-22-04"
-  logo="https://digitalocean.com/_next/static/media/favicon.594d6067.ico"
+  logo="https://digitalocean.com/_do-www-marketing/9de6d707/_next/static/media/favicon.91372345.svg"
   preview="https://doimages.nyc3.cdn.digitaloceanspaces.com/007BlogBanners2024/droplet-docker-1(spraytan).png"/>
 
 ## Introduction
@@ -855,7 +855,7 @@ These tutorials will help you further expand your Docker knowledge and explore d
   "title": "How to Install Docker on Ubuntu – Step-by-Step Guide",
   "desc": "Learn how to install Docker on Ubuntu with this step-by-step guide. Set up Docker, run containers, and troubleshoot common installation issues. ",
   "link": "https://chanhi2000.github.io/bookshelf/digitalocean.com/how-to-install-and-use-docker-on-ubuntu-22-04.html",
-  "logo": "https://digitalocean.com/_next/static/media/favicon.594d6067.ico",
+  "logo": "https://digitalocean.com/_do-www-marketing/9de6d707/_next/static/media/favicon.91372345.svg",
   "background": "rgba(44,103,246,0.2)"
 }
 ```

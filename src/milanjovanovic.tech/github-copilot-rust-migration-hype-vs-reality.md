@@ -68,7 +68,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_214.png
   name="What It Actually Took to Port the GitHub Copilot Runtime to Rust"
   desc="GitHub ported the Copilot agent runtime from TypeScript to more than 800,000 lines of Rust, and the headlines credited one engineer and $120,000 in tokens."
   url="https://milanjovanovic.tech/blog/github-copilot-rust-migration-hype-vs-reality"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_214.png"/>
 
 GitHub ported the Copilot agent runtime from TypeScript on Node.js to more than 800,000 lines of production Rust in about 14.5 weeks, most of it written by coding agents for roughly $120,000 in tokens. Stephen Toub drove the port, while teammates built the SDK bindings and reviewed the work. In GitHub's benchmarks, the Rust runtime ran 3x to 6x faster out-of-process and 6x to 21x faster in-process, which is still opt-in.
@@ -79,7 +79,7 @@ That's how [GitHub promoted it on X (<VPIcon icon="fa-brands fa-x-twitter"/>`git
 
 The headline is true in a narrow sense. But Stephen Toub's full write-up, [<VPIcon icon="iconfont icon-github"/>Migrating the GitHub Copilot runtime to Rust, using Copilot](https://github.blog/ai-and-ml/generative-ai/migrating-the-github-copilot-runtime-to-rust-using-copilot/), tells a more interesting story. In this issue, I want to unpack why they didn't choose .NET, how they ported it, what the performance numbers mean, and who did the work.
 
-<VidStack src="youtube/dN11EApmfkM" />
+<YouTubeEmbed src="https://youtu.be/dN11EApmfkM" />
 
 ---
 
@@ -259,7 +259,7 @@ Not line by line. Reviewer agents on three different models compared the old Typ
   "title": "What It Actually Took to Port the GitHub Copilot Runtime to Rust",
   "desc": "GitHub ported the Copilot agent runtime from TypeScript to more than 800,000 lines of Rust, and the headlines credited one engineer and $120,000 in tokens.",
   "link": "https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/github-copilot-rust-migration-hype-vs-reality.html",
-  "logo": "https://milanjovanovic.tech/profile_favicon.png",
+  "logo": "/assets/image/milanjovanovic.tech/favicon.png",
   "background": "rgba(79,70,229,0.2)"
 }
 ```

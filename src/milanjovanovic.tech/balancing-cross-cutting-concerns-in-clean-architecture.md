@@ -49,7 +49,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_073.png
   name="Balancing Cross-Cutting Concerns in Clean Architecture"
   desc="Cross-cutting concerns are software aspects that affect the entire application. These are your common application-level functionalities that span several layers and tiers. Cross-cutting concerns should be centralized in one location. This prevents code duplication and tight coupling between components. In today's newsletter, I'll show you how to integrate cross-cutting concerns in Clean Architecture."
   url="https://milanjovanovic.tech/blog/balancing-cross-cutting-concerns-in-clean-architecture/"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_073.png"/>
 
 Cross-cutting concerns are software aspects that affect the entire application. These are your common application-level functionalities that span several layers and tiers. Cross-cutting concerns should be centralized in one location. This prevents code duplication and tight coupling between components.
@@ -201,7 +201,7 @@ Caching is an essential cross-cutting concern in software development. It's prim
 
 The caching pipeline behavior, which you see below, implements the [<VPIcon icon="fa-brands fa-microsoft"/>Cache Aside pattern.](https://learn.microsoft.com/en-us/azure/architecture/patterns/cache-aside) This pattern involves checking the cache before processing the request and updating the cache with new data as needed. It's a popular caching strategy due to its simplicity and effectiveness. Here's a [<VPIcon icon="fa-brands fa-youtube"/>video tutorial](https://youtu.be/LOEYZRE72wE) if you want to see how I implemented this.
 
-<VidStack src="youtube/LOEYZRE72wE" />
+<YouTubeEmbed src="https://youtu.be/LOEYZRE72wE" />
 
 When implementing caching, it's crucial to consider:
 

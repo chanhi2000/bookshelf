@@ -50,7 +50,7 @@ cover: https://droidcon.com/wp-content/uploads/2023/05/droidcon_visuals_Flaechen
   name="Writing Swift-friendly Kotlin Multiplatform APIs — Part IX: Flow - droidcon"
   desc="I know you have been waiting long for the Great Season Finale of this series: Flow! Let us see if we can apply what we learned so far."
   url="https://droidcon.com/2023/09/14/writing-swift-friendly-kotlin-multiplatform-apis-part-ix-flow/"
-  logo="https://droidcon.com/wp-content/uploads/2021/07/favicon-300x300.png"
+  logo="https://static.wixstatic.com/media/6e1ab2_220825731a7346f4b70896647d64efda%7Emv2.png/v1/fill/w_192%2Ch_192%2Clg_1%2Cusm_0.66_1.00_0.01/6e1ab2_220825731a7346f4b70896647d64efda%7Emv2.png"
   preview="https://droidcon.com/wp-content/uploads/2023/05/droidcon_visuals_Flaechen_RGB_droidcon_visual_NEU_18-scaled.jpg"/>
 
 <!-- TODO: 작성 -->

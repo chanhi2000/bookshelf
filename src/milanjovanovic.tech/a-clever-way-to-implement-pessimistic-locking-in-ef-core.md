@@ -49,7 +49,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_085.png
   name="A Clever Way To Implement Pessimistic Locking in EF Core"
   desc="Sometimes, especially in high-traffic scenarios, you absolutely need to ensure that only one process can modify a piece of data at a time. Entity Framework Core is a fantastic tool, but it doesn't have a direct mechanism for pessimistic locking. In this article, I'll show you how we can solve that problem with raw SQL queries."
   url="https://milanjovanovic.tech/blog/a-clever-way-to-implement-pessimistic-locking-in-ef-core/"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_085.png"/>
 
 Sometimes, especially in high-traffic scenarios, you absolutely need to ensure that only one process can modify a piece of data at a time.

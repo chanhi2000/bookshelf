@@ -102,7 +102,7 @@ A foundational understanding of Linear Algebra and Modular Arithmetic will help 
 
 For a concise and relevant introduction to the Chinese Remainder Theorem (CRT) in the context of the handbook, you may find this resource helpful: [<VPIcon icon="fa-brands fa-youtube"/>CRT, RSA, and Low Exponent Attacks](https://youtu.be/Mt9v7-xBuaA).
 
-<VidStack src="youtube/Mt9v7-xBuaA" />
+<YouTubeEmbed src="https://youtu.be/Mt9v7-xBuaA" />
 
 **2. Patience (and a Sense of Adventure):**
 

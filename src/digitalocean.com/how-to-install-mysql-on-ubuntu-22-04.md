@@ -66,7 +66,7 @@ cover: https://community-cdn-digitalocean-com.global.ssl.fastly.net/M1bswVs7zkuT
   name="Step-by-Step MySQL Installation on Ubuntu"
   desc="Install and secure MySQL on Ubuntu with copy-paste commands, service management, firewall rules, and tests to get running fast. "
   url="https://digitalocean.com/community/tutorials/how-to-install-mysql-on-ubuntu-22-04"
-  logo="https://digitalocean.com/_next/static/media/favicon.594d6067.ico"
+  logo="https://digitalocean.com/_do-www-marketing/9de6d707/_next/static/media/favicon.91372345.svg"
   preview="https://community-cdn-digitalocean-com.global.ssl.fastly.net/M1bswVs7zkuTaBacgsKxDCB4"/>
 
 ## Introduction
@@ -1114,7 +1114,7 @@ Here are a few examples of next steps you can take:
   "title": "Step-by-Step MySQL Installation on Ubuntu",
   "desc": "Install and secure MySQL on Ubuntu with copy-paste commands, service management, firewall rules, and tests to get running fast. ",
   "link": "https://chanhi2000.github.io/bookshelf/digitalocean.com/how-to-install-mysql-on-ubuntu-22-04.html",
-  "logo": "https://digitalocean.com/_next/static/media/favicon.594d6067.ico",
+  "logo": "https://digitalocean.com/_do-www-marketing/9de6d707/_next/static/media/favicon.91372345.svg",
   "background": "rgba(44,103,246,0.2)"
 }
 ```

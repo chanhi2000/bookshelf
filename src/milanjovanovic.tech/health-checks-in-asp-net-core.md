@@ -49,7 +49,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_035.png
   name="Health Checks In ASP.NET Core For Monitoring Your Applications"
   desc="We all want to build robust and reliable applications that can scale indefinitely and handle any number of requests. But with distributed systems and microservices architectures growing in complexity, it's becoming increasingly harder to monitor the health of our applications. It's vital that you have a system in place to receive quick feedback of your application health. That's where health checks come in. Health checks provide a way to monitor and verify the health of various components of an application including: - Databases - APIs - Caches - External services"
   url="https://milanjovanovic.tech/blog/health-checks-in-asp-net-core/"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_035.png"/>
 
 We all want to build **robust** and **reliable** applications that can scale indefinitely and handle any number of requests.

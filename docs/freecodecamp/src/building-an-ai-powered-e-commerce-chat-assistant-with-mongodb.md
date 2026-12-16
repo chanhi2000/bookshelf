@@ -111,7 +111,7 @@ By the time you finish, you will have built a complete project with three parts:
 
 Watch the full course on [<VPIcon icon="fa-brands fa-youtube"/>the freeCodeCamp.org YouTube channel](https://youtu.be/9tANiA0LKn4) (2-hour watch).
 
-<VidStack src="youtube/9tANiA0LKn4" />
+<YouTubeEmbed src="https://youtu.be/9tANiA0LKn4" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

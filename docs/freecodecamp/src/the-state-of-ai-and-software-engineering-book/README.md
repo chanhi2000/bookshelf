@@ -83,7 +83,7 @@ cover: https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/dde99ac0
 
 ```component VPCard
 {
-  "title": LLM > Article(s)",
+  "title": "LLM > Article(s)",
   "desc": "Article(s)",
   "link": "/ai/llm/articles/README.md",
   "logo": "/images/ico-wind.svg",
@@ -116,7 +116,7 @@ Artificial intelligence has substantially reduced the cost of generating code wh
 
 A study of more than one hundred thousand developers found that a 180 percent increase in commits produced only a 30 percent increase in actual software releases and no measurable increase in end-user adoption ([<VPIcon icon="fas fa-globe"/>NBER](https://nber.org/papers/w35275)).
 
-An analysis of approximately four hundred thousand agent sessions found that the same model succeeded roughly twice as often when operated by an expert as when operated by a novice ([<VPIcon icon="fa-brands fa-claude"/>Anthropic](https://anthropic.com/research/claude-code-expertise)).
+An analysis of approximately four hundred thousand agent sessions found that the same model succeeded roughly twice as often when operated by an expert as when operated by a novice ([<VPIcon icon="iconfont icon-claude"/>Anthropic](https://anthropic.com/research/claude-code-expertise)).
 
 Employment projections show the narrow occupation of *computer programmer* declining by six percent over a decade while the broader occupation of *software developer* grows by nearly sixteen percent ([<VPIcon icon="fas fa-globe"/>Bureau of Labor Statistics](https://bls.gov/opub/ted/2026/artificial-intelligence-information-technology-and-employment-2024-34.htm)).
 
@@ -428,7 +428,7 @@ One qualification must travel with that figure wherever it's repeated, and it's 
 
 Read carelessly, the headline says agents will cost more than engineers. Read correctly, it says the ratio of tool cost to labour cost varies by an order of magnitude across the world's engineering labour markets, and that the economics of AI-assisted development are therefore geographically specific in a way the discourse hasn't absorbed.
 
-Published vendor figures give the current level. Enterprise deployments of one widely used coding agent run at approximately $13 per developer per active day and $150 to $250 per developer per month, with ninety percent of users remaining below $30 on any active day ([<VPIcon icon="fa-brands fa-claude"/>Anthropic](https://code.claude.com/docs/en/costs)).
+Published vendor figures give the current level. Enterprise deployments of one widely used coding agent run at approximately $13 per developer per active day and $150 to $250 per developer per month, with ninety percent of users remaining below $30 on any active day ([<VPIcon icon="iconfont icon-claude"/>Anthropic](https://code.claude.com/docs/en/costs)).
 
 Heavily automated workflows, in which agents run continuously rather than being invoked, are reported well above that range. Against a fully loaded engineering salary, these aren't yet large numbers. They're also not the rounding error that the phrase "cheap code" implies, and their trajectory is the more interesting quantity.
 
@@ -560,11 +560,11 @@ The experimental literature also contains findings of substantial, well-measured
 
 The clearest of these comes from a randomised controlled experiment involving ninety-five professional developers, all of whom were asked to build the same JavaScript HTTP server.
 
-Developers with access to GitHub Copilot completed the task in an average of one hour and eleven minutes, compared with two hours and forty-one minutes for the control group. This is an improvement in task completion speed of 55.8 percent, with a 95 percent confidence interval running from 21 percent to 89 percent. Completion rates also improved, with 78 percent of the treatment group finishing the task against 70 percent of the control group ([Microsoft](https://microsoft.com/en-us/research/publication/the-impact-of-ai-on-developer-productivity-evidence-from-github-copilot/)).
+Developers with access to GitHub Copilot completed the task in an average of one hour and eleven minutes, compared with two hours and forty-one minutes for the control group. This is an improvement in task completion speed of 55.8 percent, with a 95 percent confidence interval running from 21 percent to 89 percent. Completion rates also improved, with 78 percent of the treatment group finishing the task against 70 percent of the control group ([<VPIcon icon="fa-brands fa-microsoft"/>Microsoft](https://microsoft.com/en-us/research/publication/the-impact-of-ai-on-developer-productivity-evidence-from-github-copilot/)).
 
-::: *From Microsoft* (<VPIcon icon="fa-brands fa-microsoft"/><code>microsoft.com</code>)
+::: info *From Microsoft* (<VPIcon icon="fa-brands fa-microsoft"/><code>microsoft.com</code>)
 
-> In a randomised controlled experiment with 95 professional developers building the same JavaScript HTTP server, GitHub Copilot increased task completion speed by 55.8 percent, reducing average completion time from 2 hours 41 minutes to 1 hour 11 minutes, with completion rates of 78 percent versus 70 percent. ([Microsoft](https://microsoft.com/en-us/research/publication/the-impact-of-ai-on-developer-productivity-evidence-from-github-copilot/))
+> In a randomised controlled experiment with 95 professional developers building the same JavaScript HTTP server, GitHub Copilot increased task completion speed by 55.8 percent, reducing average completion time from 2 hours 41 minutes to 1 hour 11 minutes, with completion rates of 78 percent versus 70 percent. ([<VPIcon icon="fa-brands fa-microsoft"/>Microsoft](https://microsoft.com/en-us/research/publication/the-impact-of-ai-on-developer-productivity-evidence-from-github-copilot/))
 
 ```component VPCard
 {
@@ -889,6 +889,7 @@ Automated evaluation is already demonstrably cheaper than the human kind: in one
   "background": "rgba(40,38,35,0.2)"
 }
 ```
+
 :::
 
 Three things nonetheless stand between that result and the conclusion that verification capacity ceases to bind.
@@ -899,7 +900,7 @@ Google's DORA program measured the opposite. For every 25% increase in AI adopti
 
 That combination is the whole argument of this report compressed into a single finding. The individual experience improves. The organisation's ability to ship reliably degrades. Whatever verification the adopting organisations were performing, machine-assisted or otherwise, it wasn't keeping pace.
 
-::: *From Dora* (<VPIcon icon="fas fa-globe"/><code>dora.dev</code>)
+::: info *From Dora* (<VPIcon icon="fas fa-globe"/><code>dora.dev</code>)
 
 > For every 25 percent increase in AI adoption, DORA found an estimated 2.1 percent increase in individual productivity and 2.6 percent increase in job satisfaction, alongside an estimated 1.5 percent decrease in delivery throughput and a 7.2 percent decrease in delivery stability.
 
@@ -980,7 +981,7 @@ The foundational study prompted a code-generation model across 89 scenarios draw
 
 The result should be read carefully rather than sensationally: the scenarios were deliberately selected to be security-relevant, so the figure isn't a claim about the vulnerability rate of generated code in general. What it establishes is that when a model is asked to write code in a context where a security-critical decision is required, it makes the wrong decision at a rate that would be unacceptable from a human engineer, and it does so while producing output that looks entirely ordinary.
 
-::: "Asleep at the Keyboard? Assessing the Security of GitHub Copilot’s Code Contributions" *From arXiv* (<VPIcon icon="iconfont icon-arxiv"/><code>arxiv.org</code>)
+::: info "Asleep at the Keyboard? Assessing the Security of GitHub Copilot’s Code Contributions" *From arXiv* (<VPIcon icon="iconfont icon-arxiv"/><code>arxiv.org</code>)
 
 > Across 89 security-relevant scenarios drawn from the MITRE top-25 weakness list, generating 1,689 programs, approximately 40 percent contained vulnerabilities.
 
@@ -1171,7 +1172,7 @@ The results were unfavourable to the assisted group across every dimension the s
 
 On the subsequent knowledge assessment, AI-assisted participants scored approximately 50 percent against approximately 67 percent for those who had worked without assistance. The small time advantage observed among some assisted participants wasn't statistically significant, which means the trade the assisted group made wasn't a favourable one on any measure available to the researchers: they didn't clearly finish faster, and they clearly understood less.
 
-::: info "How AI Impacts Skill Formation" *From arXiv* (<VPIcon icon="iconfont icon-arxiv"/><code>arxiv.org</codde>)
+::: info "How AI Impacts Skill Formation" *From arXiv* (<VPIcon icon="iconfont icon-arxiv"/><code>arxiv.org</code>)
 
 > Developers learning an unfamiliar programming library with AI assistance scored approximately 50 percent on a subsequent knowledge assessment, compared with approximately 67 percent among those who worked without AI; the time advantage was not statistically significant.
 
@@ -1215,9 +1216,9 @@ The claim that operator capability determines AI output has, until recently, bee
 
 Anthropic's analysis of approximately 400,000 Claude Code sessions involving roughly 235,000 users examined how outcomes varied with the assessed expertise of the person directing the agent. The results quantify the amplification thesis with unusual precision.
 
-Sessions rated as novice achieved verified success approximately 15 percent of the time. Sessions rated as intermediate or expert achieved verified success between 28 and 33 percent of the time. The same underlying model, given to people at different levels of domain understanding, produced roughly twice the success rate in the hands of those who understood what they were asking for ([<VPIcon icon="fa-brands fa-claude"/>Anthropic](https://anthropic.com/research/claude-code-expertise)).
+Sessions rated as novice achieved verified success approximately 15 percent of the time. Sessions rated as intermediate or expert achieved verified success between 28 and 33 percent of the time. The same underlying model, given to people at different levels of domain understanding, produced roughly twice the success rate in the hands of those who understood what they were asking for ([<VPIcon icon="iconfont icon-claude"/>Anthropic](https://anthropic.com/research/claude-code-expertise)).
 
-::: info "Agentic coding and persistent returns to expertise" *From Anthropic* (<VPIcon icon="fa-brands fa-claude"/><code>anthropic.com</code>)
+::: info "Agentic coding and persistent returns to expertise" *From Anthropic* (<VPIcon icon="iconfont icon-claude"/><code>anthropic.com</code>)
 
 > Across approximately 400,000 Claude Code sessions involving about 235,000 users, novice-rated sessions achieved verified success 15 percent of the time compared with 28 to 33 percent for intermediate and expert users; when the agent encountered difficulty, experts recovered successfully in approximately 15 percent of cases against 4 percent for novices.
 
@@ -3738,7 +3739,7 @@ The following reproduces every quantitative finding cited in this report, groupe
 ![A blue and purple abstract background with lines](https://images.unsplash.com/photo-1687560466164-1eeddb3b119b?w=1600&q=80&fm=jpg&fit=crop)
 
 - Gartner projects that AI coding token costs will meet or exceed the average software engineer's monthly salary by 2028, against a productivity contribution from assistive development of up to 20 percent. The forecast is anchored on a global average salary of approximately $2,000 per month rather than a United States figure. ([<VPIcon icon="fas fa-globe"/>Gartner](https://gartner.com/en/newsroom/press-releases/2026-06-24-gartner-predicts-ai-coding-costs-will-surpass-average-developer-salary-by-2028-as-token-consumption-surges), <VPIcon icon="fas fa-globe"/>[CIO](https://cio.com/article/4189149/ai-coding-token-costs-are-on-track-to-rival-human-payroll.html))
-- Published enterprise figures for a widely used coding agent put spending at approximately $13 per developer per active day and $150 to $250 per developer per month, with 90 percent of users below $30 on any active day. ([<VPIcon icon="fa-brands fa-claude"/>Anthropic](https://code.claude.com/docs/en/costs))
+- Published enterprise figures for a widely used coding agent put spending at approximately $13 per developer per active day and $150 to $250 per developer per month, with 90 percent of users below $30 on any active day. ([<VPIcon icon="iconfont icon-claude"/>Anthropic](https://code.claude.com/docs/en/costs))
 - The same vendor more than doubled its own published cost estimate in April 2026 when a more capable frontier model became the default, indicating that capability improvement raised rather than lowered cost per developer. ([<VPIcon icon="fa-brands fa-yahoo"/>Yahoo Finance](https://finance.yahoo.com/sectors/technology/articles/anthropic-quietly-doubles-estimate-much-220101627.html))
 - Weekly token processing volume on a major routing platform rose from 0.4 trillion in December 2024 to 27.0 trillion by March 2026, approximately 68 times in fifteen months. Software-engineering agents consume over 1,000 times the tokens of single-turn reasoning at an input-to-output ratio exceeding 150 to 1. ([<VPIcon icon="iconfont icon-arxiv"/>arXiv](https://arxiv.org/html/2605.09104v1))
 - On a standard software-engineering benchmark, one agent configuration cost approximately $0.24 per instance attempted against approximately $32.50 per issue actually resolved, a ratio of roughly 135 times. ([<VPIcon icon="iconfont icon-arxiv"/>arXiv](https://arxiv.org/html/2410.06992))

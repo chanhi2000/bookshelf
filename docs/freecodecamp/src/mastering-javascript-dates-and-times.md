@@ -68,7 +68,7 @@ By breaking the topic down into logical parts, this course ensures you understan
 
 You can watch the full course on [<VPIcon icon="fa-brands fa-youtube"/>the freeCodeCamp.org YouTube channel](https://youtu.be/2WJ-ut_XEYQ) (2-hour watch).
 
-<VidStack src="youtube/2WJ-ut_XEYQ" />
+<YouTubeEmbed src="https://youtu.be/2WJ-ut_XEYQ" />
 
 ::: info
 

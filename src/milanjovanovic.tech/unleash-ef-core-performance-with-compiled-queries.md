@@ -49,7 +49,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_020.png
   name="Unleash EF Core Performance With Compiled Queries"
   desc="In this week's newsletter I want to introduce you to an interesting feature in EF Core called Compiled Queries. If you have queries that you execute frequently in your application with a different set of parameters, it can be helpful to explicitly compile the query and reuse it throughout the lifetime of your application. Compiled Queries are more performant than standard EF queries, because they can take advantage of some additional optimizations. Let me show you how to use Compiled Queries, and how much performance improvement to expect."
   url="https://milanjovanovic.tech/blog/unleash-ef-core-performance-with-compiled-queries/"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_020.png"/>
 
 In this week's newsletter I want to introduce you to an interesting feature in **EF Core** called **Compiled Queries**.

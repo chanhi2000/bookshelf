@@ -49,7 +49,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_081.png
   name="Implementing Soft Delete With EF Core"
   desc="A soft delete is a data persistence strategy that prevents the permanent deletion of records from your database. Today, we'll dive into the details of how to implement soft deletes using EF Core."
   url="https://milanjovanovic.tech/blog/implementing-soft-delete-with-ef-core/"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_081.png"/>
 
 To delete or not to delete, that is the question (pun intended).

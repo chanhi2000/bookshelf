@@ -51,7 +51,7 @@ cover: https://digitalocean.com/_next/static/media/intro-to-cloud.d49bc5f7.jpeg
   name="Getting to Grips with React.Memo"
   desc="Learn how to use React.Memo to improve the performance of your React applications. "
   url="https://digitalocean.com/community/tutorials/react-learning-react-memo"
-  logo="https://digitalocean.com/_next/static/media/favicon.594d6067.ico"
+  logo="https://digitalocean.com/_do-www-marketing/9de6d707/_next/static/media/favicon.91372345.svg"
   preview="https://digitalocean.com/_next/static/media/intro-to-cloud.d49bc5f7.jpeg"/>
 
 `React.memo` gives us the ability of pure components in React but for functional based components rather than class based ones.
@@ -167,7 +167,7 @@ This is a really nice addition to React, allowing us to use functional component
   "title": "Getting to Grips with React.Memo",
   "desc": "Learn how to use React.Memo to improve the performance of your React applications. ",
   "link": "https://chanhi2000.github.io/bookshelf/digitalocean.com/react-learning-react-memo.html",
-  "logo": "https://digitalocean.com/_next/static/media/favicon.594d6067.ico",
+  "logo": "https://digitalocean.com/_do-www-marketing/9de6d707/_next/static/media/favicon.91372345.svg",
   "background": "rgba(44,103,246,0.2)"
 }
 ```

@@ -57,7 +57,7 @@ Setting up a TypeScript project with Node.js takes only a few minutes. Here is h
 
 ::: info Tutorial
 
-<VidStack src="youtube/lML85tTsz4I" />
+<YouTubeEmbed src="https://youtu.be/lML85tTsz4I" />
 
 :::
 

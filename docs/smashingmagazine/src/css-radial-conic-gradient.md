@@ -484,6 +484,7 @@ I hope you find the article useful. Thanks a lot for reading!
   "logo": "https://smashingmagazine.com/images/favicon/favicon.svg",
   "background": "rgba(211,58,44,0.2)"
 }
+```
 
 - [**Overflow Issues In CSS**](/smashingmagazine.com/css-overflow-issues.md)
 

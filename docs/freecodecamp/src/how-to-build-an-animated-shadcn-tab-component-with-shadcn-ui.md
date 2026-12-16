@@ -75,13 +75,11 @@ By the end, you’ll have a reusable `<Tabs/>` component with:
 
 If you prefer to follow along visually, watch the full tutorial on YouTube:
 
-<VidStack src="youtube/n6dvjVxy02U" />
+<YouTubeEmbed src="https://youtu.be/n6dvjVxy02U" />
 
 :::
 
----
-
-## Prerequisites
+::: note Prerequisites
 
 Before you begin, make sure you have a working knowledge of:
 
@@ -93,6 +91,8 @@ You’ll also need a Next.js or Vite project with the following already set up:
 
 - Shadcn/ui installed and initialized
 - Framer Motion (also referred to as motion/react) installed
+
+:::
 
 ---
 
@@ -572,41 +572,25 @@ const tabs = [
 ];
 ```
 
----
-
-## Live Preview
+::: info Live Preview
 
 ![](https://cdn.hashnode.com/uploads/covers/68b53a3d851476bd2ce87f12/af4a2ba6-dd70-4e77-8c38-7d390060db0d.gif)
 
----
+:::
 
-## Key Concepts Recap
+::: important Key Concepts Recap
 
 Here’s a summary of the core Framer Motion techniques used in this component:
 
-Technique
+| Technique | What it does |
+| :--- | :--- |
+| **`layoutId` on `motion.div`** | Animates a shared element between DOM positions (the sliding pill) |
+| **`layoutId` on `motion.div` per tab** | Tracks card identity during re-ordering, so Framer Motion animates position changes |
+| **`animate={{ y: [0, 40, 0] }}`** | Keyframe animation for the bounce entrance on tab change |
+| **`style={{ scale, top, zIndex, opacity }}`** | Inline reactive styles that create the stacked-card depth effect |
+| **`transition={{ type: "spring" }}`** | Applies a physics-based spring curve instead of a CSS easing function |
 
-What it does
-
-### `layoutId` on `motion.div`
-
-Animates a shared element between DOM positions (the sliding pill)
-
-### `layoutId` on `motion.div` per tab
-
-Tracks card identity during re-ordering, so Framer Motion animates position changes
-
-### `animate={{ y: [0, 40, 0] }}`
-
-Keyframe animation for the bounce entrance on tab change
-
-### `style={{ scale, top, zIndex, opacity }}`
-
-Inline reactive styles that create the stacked-card depth effect
-
-### `transition={{ type: "spring" }}`
-
-Applies a physics-based spring curve instead of a CSS easing function
+:::
 
 ---
 
@@ -654,7 +638,7 @@ You can explore the full component and more animated UI blocks at Shadcn Space, 
   logo="https://ui.shadcn.com/favicon.ico"
   preview="https://ui.shadcn.com/og?title=The%20Foundation%20for%20your%20Design%20System&description=A%20set%20of%20beautifully%20designed%20components%20that%20you%20can%20customize%2C%20extend%2C%20and%20build%20on.%20Start%20here%20then%20make%20it%20your%20own.%20Open%20Source.%20Open%20Code."/>
 
-<VidStack src="youtube/n6dvjVxy02U" />
+<YouTubeEmbed src="https://youtu.be/n6dvjVxy02U" />
 
 :::
 

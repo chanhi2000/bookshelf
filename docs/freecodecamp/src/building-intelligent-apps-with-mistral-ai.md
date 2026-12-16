@@ -98,5 +98,5 @@ This course is perfect for anyone seeking a quick yet comprehensive introduction
 
 Watch the full course on the [<VPIcon icon="fa-brands fa-youtube"/>freeCodeCamp.org YouTube channel](https://youtu.be/mNMDd6D1om8) (1.5-hour watch).
 
-<VidStack src="youtube/mNMDd6D1om8" />
+<YouTubeEmbed src="https://youtu.be/mNMDd6D1om8" />
 

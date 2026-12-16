@@ -49,7 +49,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_016.png
   name="Fast Document Database In .NET With Marten"
   desc="Did you know you can turn PostgreSQL into a fully-fledged Document database? Marten is a .NET library that allows developers to use the PostgreSQL database as both a document database and a fully-featured event store. You don't need to install anything else to be able to use PostgreSQL as a document database, outside of the Nuget pacakge. Marten relies on the JSONB support available since PostgreSQL 9.4. In this week's newsletter, I want to introduce you to the basics of working with Marten and show you how easy it is to get started."
   url="https://milanjovanovic.tech/blog/fast-document-database-in-net-with-marten/"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_016.png"/>
 
 Did you know you can turn **PostgreSQL** into a fully-fledged **Document database**?

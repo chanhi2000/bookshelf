@@ -102,7 +102,7 @@ Unlike traditional tutorials that mix partial code snippets with partial explana
 
 To view a code playback, click on the comments in the left panel. Each comment updates the code in the editor and highlights the change. Read the explanation, study the code, and use the built-in AI tutor if you have questions. For more information about code playbacks, you can watch a short demo here.
 
-<VidStack src="youtube/uYbHqCNjVDM" />
+<YouTubeEmbed src="https://youtu.be/uYbHqCNjVDM" />
 
 You can access the free 'book' of code playbacks here:
 

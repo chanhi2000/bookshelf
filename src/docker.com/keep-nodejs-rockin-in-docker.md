@@ -68,7 +68,7 @@ We’ve all got our favorite languages and frameworks, and Node.js is tops for m
   
 There’s a ton of info out there on using Node.js with Docker, **but so much of it is years out of date**, and I’m here to help you optimize your setups for Node.js 10+ and Docker 18.09+. If you’d rather watch my DockerCon 2019 talk that covers these topics and more, [<VPIcon icon="fa-brands fa-youtube"/>check it out on YouTube](https://youtu.be/Zgx0o8QjJk4).
 
-<VidStack src="youtube/Zgx0o8QjJk4" />
+<YouTubeEmbed src="https://youtu.be/Zgx0o8QjJk4" />
   
 Let’s go through 4 steps for making your Node.js containers sing! **I’ll include some quick “Too Long; Didn’t Read” for those that need it.**  
 

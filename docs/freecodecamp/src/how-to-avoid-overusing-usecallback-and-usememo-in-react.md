@@ -1489,7 +1489,7 @@ Before going for any optimization, be it `useCallback`, `useMemo,` or restructur
 
 React DevTools has a Profiler tab that lets you record a session and see exactly which components are re-rendering, how often, and how long each render takes. You should read [**How to Use React Developer Tools – Explained With Examples**](/freecodecamp.org/how-to-use-react-devtools.md). If you are a video person, you can watch how Ben shows [<VPIcon icon="fa-brands fa-youtube"/>how to use the React Profiler to find and fix performance problems](https://youtu.be/00RoZflFE34).
 
-<VidStack src="youtube/00RoZflFE34" />
+<YouTubeEmbed src="https://youtu.be/00RoZflFE34" />
 
 ### Stabilize References for `React.memo` Children
 

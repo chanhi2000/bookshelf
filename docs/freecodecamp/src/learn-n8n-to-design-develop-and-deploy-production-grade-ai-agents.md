@@ -74,7 +74,7 @@ Here are the projects you will build:
 
 Watch the full course on [<VPIcon icon="fa-brands fa-youtube"/>the freeCodeCamp.org YouTube channel](https://youtu.be/UIf-SlmMays) (4-hour watch).
 
-<VidStack src="youtube/UIf-SlmMays" />
+<YouTubeEmbed src="https://youtu.be/UIf-SlmMays" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

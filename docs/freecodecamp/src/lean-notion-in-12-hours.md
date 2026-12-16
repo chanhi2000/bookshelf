@@ -87,7 +87,7 @@ The course is broken down into six clear phases:
 
 Watch the full course [<VPIcon icon="fa-brands fa-youtube"/>on the freeCodeCamp.org YouTube channel](https://youtu.be/bB5eA7vU9W8) (12-hour watch).
 
-<VidStack src="youtube/bB5eA7vU9W8" />
+<YouTubeEmbed src="https://youtu.be/bB5eA7vU9W8" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

@@ -77,7 +77,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_160.png
   name="Distributed Locking in .NET: Coordinating Work Across Multiple Instances"
   desc="Learn how to coordinate work across multiple application instances using distributed locking in .NET, preventing race conditions and ensuring data consistency in scaled-out systems. Explore implementation approaches from PostgreSQL advisory locks to the DistributedLock library for production-ready solutions."
   url="https://milanjovanovic.tech/blog/distributed-locking-in-dotnet-coordinating-work-across-multiple-instances"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_160.png"/>
 
 When you build applications that run across multiple servers or processes, you eventually run into the problem of concurrent access. Multiple workers try to update the same resource at the same time, and you end up with race conditions, duplicated work, or corrupted data.
@@ -259,7 +259,7 @@ The right lock at the right time ensures your system stays consistent, reliable,
   "title": "Distributed Locking in .NET: Coordinating Work Across Multiple Instances",
   "desc": "Learn how to coordinate work across multiple application instances using distributed locking in .NET, preventing race conditions and ensuring data consistency in scaled-out systems. Explore implementation approaches from PostgreSQL advisory locks to the DistributedLock library for production-ready solutions.",
   "link": "https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/distributed-locking-in-dotnet-coordinating-work-across-multiple-instances.html",
-  "logo": "https://milanjovanovic.tech/profile_favicon.png",
+  "logo": "/assets/image/milanjovanovic.tech/favicon.png",
   "background": "rgba(79,70,229,0.2)"
 }
 ```

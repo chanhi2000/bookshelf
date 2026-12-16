@@ -52,7 +52,7 @@ cover: https://droidcon.com/wp-content/uploads/2021/09/droidcon-illustration-195
   name="AndroidX Lifecycle’s Path to Multiplatform"
   desc="We’ve recently converted the AndroidX Lifecycle libraries (ViewModel, Lifecycle Runtime, and Compose support) to Kotlin multi-platform (KMP). Join this session to learn more about how this process went, what the real-world challenges of maintaining API backward compatibility are, what lessons we learned from working around KMP limitations, and insights to guide you in migrating your own libraries to KMP."
   url="https://droidcon.com/2024/11/22/androidx-lifecycles-path-to-multiplatform-2"
-  logo="https://droidcon.com/wp-content/uploads/2021/07/favicon-300x300.png"
+  logo="https://static.wixstatic.com/media/6e1ab2_220825731a7346f4b70896647d64efda%7Emv2.png/v1/fill/w_192%2Ch_192%2Clg_1%2Cusm_0.66_1.00_0.01/6e1ab2_220825731a7346f4b70896647d64efda%7Emv2.png"
   preview="https://droidcon.com/wp-content/uploads/2021/09/droidcon-illustration-1956.svg"/>
 
 <VidStack src="vimeo/1029275710" />
@@ -65,7 +65,7 @@ We’ve recently converted the AndroidX Lifecycle libraries (ViewModel, Lifecycl
   "title": "AndroidX Lifecycle’s Path to Multiplatform",
   "desc": "We’ve recently converted the AndroidX Lifecycle libraries (ViewModel, Lifecycle Runtime, and Compose support) to Kotlin multi-platform (KMP). Join this session to learn more about how this process went, what the real-world challenges of maintaining API backward compatibility are, what lessons we learned from working around KMP limitations, and insights to guide you in migrating your own libraries to KMP.",
   "link": "https://chanhi2000.github.io/bookshelf/droidcon.com/androidx-lifecycles-path-to-multiplatform-2.html",
-  "logo": "https://droidcon.com/wp-content/uploads/2021/07/favicon-300x300.png",
+  "logo": "https://static.wixstatic.com/media/6e1ab2_220825731a7346f4b70896647d64efda%7Emv2.png/v1/fill/w_192%2Ch_192%2Clg_1%2Cusm_0.66_1.00_0.01/6e1ab2_220825731a7346f4b70896647d64efda%7Emv2.png",
   "background": "rgba(4,20,221,0.2)"
 }
 ```

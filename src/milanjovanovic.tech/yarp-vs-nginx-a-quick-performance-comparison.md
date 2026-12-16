@@ -92,7 +92,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_144.png
   name="YARP vs Nginx - A Quick Performance Comparison"
   desc="In this article, we will compare the performance of YARP and Nginx, two popular reverse proxy solutions."
   url="https://milanjovanovic.tech/blog/yarp-vs-nginx-a-quick-performance-comparison"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_144.png"/>
 
 When you're building .NET applications, choosing the right **reverse proxy** can make a huge difference. Two popular options keep coming up: Microsoft's [**YARP**](/milanjovanovic.tech/implementing-an-api-gateway-for-microservices-with-yarp.md) (Yet Another Reverse Proxy) and the tried-and-true [<VPIcon icon="iconfont icon-nginx"/>Nginx](https://nginx.org/).
@@ -425,7 +425,7 @@ The choice isn't as clear-cut as I initially thought. Nginx wins on pure perform
   "title": "YARP vs Nginx - A Quick Performance Comparison",
   "desc": "In this article, we will compare the performance of YARP and Nginx, two popular reverse proxy solutions.",
   "link": "https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/yarp-vs-nginx-a-quick-performance-comparison.html",
-  "logo": "https://milanjovanovic.tech/profile_favicon.png",
+  "logo": "/assets/image/milanjovanovic.tech/favicon.png",
   "background": "rgba(79,70,229,0.2)"
 }
 ```

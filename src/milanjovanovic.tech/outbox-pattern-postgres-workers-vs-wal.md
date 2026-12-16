@@ -81,7 +81,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_219.png
   name="Outbox Pattern in Postgres: Concurrent Workers vs Reading the WAL"
   desc="An API can save an order and crash before publishing the message that tells other services about it."
   url="https://milanjovanovic.tech/blog/outbox-pattern-postgres-workers-vs-wal"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_219.png"/>
 
 The **outbox pattern** saves a message in the same database transaction as the data change it describes, then uses a background worker to send it. Concurrent workers can drain the outbox table with `FOR UPDATE SKIP LOCKED`, but new messages wait for the next poll. Reading the Postgres write-ahead log with logical replication delivers them in about a millisecond at low load, at the cost of a replication slot and a cleanup job.
@@ -270,7 +270,7 @@ Read the write-ahead log when you need new messages right away and you can run a
   "title": "Outbox Pattern in Postgres: Concurrent Workers vs Reading the WAL",
   "desc": "An API can save an order and crash before publishing the message that tells other services about it.",
   "link": "https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/outbox-pattern-postgres-workers-vs-wal.html",
-  "logo": "https://milanjovanovic.tech/profile_favicon.png",
+  "logo": "/assets/image/milanjovanovic.tech/favicon.png",
   "background": "rgba(79,70,229,0.2)"
 }
 ```

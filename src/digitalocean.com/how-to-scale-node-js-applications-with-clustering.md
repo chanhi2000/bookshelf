@@ -46,7 +46,7 @@ cover: https://assets.digitalocean.com/articles/68408/node_green_tutorial.png
   name="How To Scale Node.js Applications with Clustering | DigitalOcean"
   desc="In this tutorial, you will scale a Node.js application using the cluster module on a machine with four or more CPUs. You’ll create an application that does n…"
   url="https://digitalocean.com/community/tutorials/how-to-scale-node-js-applications-with-clustering"
-  logo="https://digitalocean.com/_next/static/media/favicon.594d6067.ico"
+  logo="https://digitalocean.com/_do-www-marketing/9de6d707/_next/static/media/favicon.91372345.svg"
   preview="https://assets.digitalocean.com/articles/68408/node_green_tutorial.png"/>
 
 <!-- TODO: 작성 -->

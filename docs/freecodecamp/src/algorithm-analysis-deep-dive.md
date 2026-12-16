@@ -79,7 +79,7 @@ This course is designed to connect the dots between the code you write and the t
 
 Watch the [<VPIcon icon="fa-brands fa-youtube"/>full course on the freeCodeCamp.org YouTube channel](https://youtu.be/ku6HZ_k9qgY) (6-hour watch).
 
-<VidStack src="youtube/ku6HZ_k9qgY" />
+<YouTubeEmbed src="https://youtu.be/ku6HZ_k9qgY" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

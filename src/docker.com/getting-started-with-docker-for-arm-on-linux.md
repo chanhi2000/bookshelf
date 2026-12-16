@@ -359,7 +359,7 @@ As we have seen, building multi-architecture containers can be created with buil
 
 ::: info Further Reading
 
-<VidStack src="youtube/zmV5WUmvyz0" />
+<YouTubeEmbed src="https://youtu.be/zmV5WUmvyz0" />
 
 <SiteInfo
   name="Arm and Docker: Better Together"

@@ -64,11 +64,11 @@ Server actions are a great way to handle form submissions by executing the actio
 
 If you are interested in learning Next.js Server Actions with design patterns and project building, I have created a crash course for you that you can find [<VPIcon icon="fa-brands fa-youtube"/>here](https://youtu.be/gQ2bVQPFS4U).
 
-<VidStack src="youtube/gQ2bVQPFS4U" />
+<YouTubeEmbed src="https://youtu.be/gQ2bVQPFS4U" />
 
 Also, this article is also available as a video tutorial here:
 
-<VidStack src="youtube/9PBtj0sUc7Q" />
+<YouTubeEmbed src="https://youtu.be/9PBtj0sUc7Q" />
 
 ---
 

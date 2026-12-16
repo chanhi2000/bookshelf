@@ -72,7 +72,7 @@ Here are the topics covered in this course:
 
 Once you master the logic and trade-offs introduced in this course, implementing them in any language becomes easier. Watch the full course [<VPIcon icon="fa-brands fa-youtube"/>on the freeCodeCamp.org YouTube channel](https://youtu.be/RpLnQnurpLY) (1-hour watch).
 
-<VidStack src="youtube/RpLnQnurpLY" />
+<YouTubeEmbed src="https://youtu.be/RpLnQnurpLY" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

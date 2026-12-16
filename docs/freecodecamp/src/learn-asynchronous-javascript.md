@@ -70,6 +70,6 @@ By the end of the course, you’ll be equipped with the knowledge and skills to 
 
 Watch the full course on [<VPIcon icon="fa-brands fa-youtube"/>the freeCodeCamp.org YouTube channel](https://youtu.be/OFpqvaJ3QYg) (2-hour watch).
 
-<VidStack src="youtube/OFpqvaJ3QYg" />
+<YouTubeEmbed src="https://youtu.be/OFpqvaJ3QYg" />
 
 

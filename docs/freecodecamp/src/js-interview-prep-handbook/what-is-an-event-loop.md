@@ -55,4 +55,4 @@ Instead of providing a brief explanation, I think you should learn it in detail 
 
 If you prefer videos, you can also watch the following video by Philip Roberts
 
-<VidStack src="youtube/8aGhZQkoFbQ" />
+<YouTubeEmbed src="https://youtu.be/8aGhZQkoFbQ" />

@@ -328,7 +328,7 @@ If you're serious about Django, here are some free and paid resources I recommen
   logo="https://learndjango.com/static/images/social/favicon-16x16.6e7768535ab5.png"
   preview="https://learndjango.com/static/images/social/social-default-image.21fdd402ba97.png"/>
 
-<VidStack src="youtube/F5mRW0jo-U4" />
+<YouTubeEmbed src="https://youtu.be/F5mRW0jo-U4" />
 
 <SiteInfo
   name="CS50's Web Programming with Python and JavaScript"

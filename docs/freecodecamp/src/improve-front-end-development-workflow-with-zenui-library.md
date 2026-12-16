@@ -475,7 +475,7 @@ After opening the project in your code editor, you need to do just 2 things:
 
 You can [<VPIcon icon="fa-brands fa-youtube"/>watch this video](https://youtu.be/wPopdyqpxHQ?si=p-12ygf5LiXCLAQ7) on how to use the ZenUI Library template and how to customize it. Or you can play around with:
 
-<VidStack src="youtube/wPopdyqpxHQ" />
+<YouTubeEmbed src="https://youtu.be/wPopdyqpxHQ" />
 
 - **Modifying Content**: Change text, images, or links in the HTML file.
 - **Changing Colors**: Update Tailwind CSS utility classes (for example, `bg-blue-500` to `bg-red-500`) to apply your custom branding.

@@ -49,7 +49,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_167.png
   name="The Idempotent Consumer Pattern in .NET (And Why You Need It)"
   desc="Distributed systems don't fail cleanly: they retry, duplicate, and occasionally fail. This article shows how to design resilient message handlers in .NET using broker-level idempotency and the Idempotent Consumer pattern, so your system stays consistent no matter how many times a message is delivered."
   url="https://milanjovanovic.tech/blog/the-idempotent-consumer-pattern-in-dotnet-and-why-you-need-it"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_167.png"/>
 
 Distributed systems are unreliable by nature.
@@ -332,7 +332,7 @@ Hope this was helpful.
   "title": "The Idempotent Consumer Pattern in .NET (And Why You Need It)",
   "desc": "Distributed systems don't fail cleanly: they retry, duplicate, and occasionally fail. This article shows how to design resilient message handlers in .NET using broker-level idempotency and the Idempotent Consumer pattern, so your system stays consistent no matter how many times a message is delivered.",
   "link": "https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/the-idempotent-consumer-pattern-in-dotnet-and-why-you-need-it.html",
-  "logo": "https://milanjovanovic.tech/profile_favicon.png",
+  "logo": "/assets/image/milanjovanovic.tech/favicon.png",
   "background": "rgba(79,70,229,0.2)"
 }
 ```

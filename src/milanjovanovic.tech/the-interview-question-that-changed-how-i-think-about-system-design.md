@@ -47,7 +47,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_165.png
   name="The Interview Question That Changed How I Think About System Design"
   desc="Discover how a simple interview question about report generation reveals the difference between optimizing code and designing scalable systems, and why the best solution isn't making it faster, but making it asynchronous."
   url="https://milanjovanovic.tech/blog/the-interview-question-that-changed-how-i-think-about-system-design"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_165.png"/>
 
 About six or seven years ago, I went through an interview for a mid-level .NET role.
@@ -126,7 +126,7 @@ If you want to go deeper into building systems that scale, my [**Clean Architect
   "title": "The Interview Question That Changed How I Think About System Design",
   "desc": "Discover how a simple interview question about report generation reveals the difference between optimizing code and designing scalable systems, and why the best solution isn't making it faster, but making it asynchronous.",
   "link": "https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/the-interview-question-that-changed-how-i-think-about-system-design.html",
-  "logo": "https://milanjovanovic.tech/profile_favicon.png",
+  "logo": "/assets/image/milanjovanovic.tech/favicon.png",
   "background": "rgba(79,70,229,0.2)"
 }
 ```

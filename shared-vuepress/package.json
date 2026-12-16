@@ -1,6 +1,6 @@
 {
   "name": "@bookshelf/shared-vuepress",
-  "version": "0.2.37",
+  "version": "0.3.0",
   "private": true,
   "description": "Common stuff required from Vuepress",
   "license": "MIT",
@@ -49,7 +49,6 @@
     "@vuepress/plugin-register-components": "catalog:vuepress",
     "axios": "catalog:",
     "rollup-plugin-visualizer": "5.12.0",
-    "sandpack-vue3": "3.1.12",
     "vue": "catalog:",
     "vuepress": "catalog:vuepress",
     "vuepress-plugin-markdown-define2": "catalog:vuepress",
@@ -59,22 +58,31 @@
     "cpx2": "catalog:"
   },
   "dependencies": {
+    "@bookshelf/shared": "workspace:*",
+    "@vue/repl": "catalog:range",
+    "sandpack-vue3": "catalog:range",
+    "kotlin-playground": "catalog:range",
+    "sass": "catalog:range",
+    "sass-embedded": "catalog:range",
+    "sass-loader": "catalog:range",
     "@vuepress/plugin-photo-swipe": "catalog:vuepress",
     "@vuepress/plugin-prismjs": "catalog:vuepress",
+    "@vuepress/plugin-icon": "catalog:vuepress",
+    "@vuepress/plugin-media": "catalog:vuepress",
+    "artplayer": "catalog:range",
+    "dashjs": "catalog:range",
+    "hls.js": "catalog:range",
+    "mpegts.js": "catalog:range",
+    "@videojs/html": "catalog:range",
+    "@videojs/dash-video": "catalog:range",
+    "@videojs/vimeo-video": "catalog:range",
+    "@videojs/youtube-video": "catalog:range",
+    "@embedpdf/vue-pdf-viewer": "catalog:range",
     "baseline-status": "catalog:range",
     "chart.js": "catalog:range",
     "cross-env": "catalog:range",
-    "dashjs": "catalog:range",
     "echarts": "catalog:range",
     "flowchart.ts": "catalog:range",
-    "hls.js": "catalog:range",
-    "kotlin-playground": "catalog:range",
-    "mermaid": "catalog:range",
-    "sass-loader": "catalog:range",
-    "sass-embedded": "catalog:range",
-    "vidstack": "catalog:range"
-  },
-  "peerDependencies": {
-    "vue": "^3.0.0"
+    "mermaid": "catalog:range"
   }
 }

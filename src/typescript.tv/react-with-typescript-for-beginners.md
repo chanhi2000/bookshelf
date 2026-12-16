@@ -66,7 +66,7 @@ It's 2021 and TypeScript's support for React apps improved by a lot. If you are 
 
 React has been created by Facebook and Facebook's development team created an app to bootstrap new React applications. This app is called "[<VPIcon icon="fa-brands fa-react"/>Create React App](https://create-react-app.dev/)". The "Create React App" project supports TypeScript out of the box. You just have to use its TypeScript template to get started. No previous experience with Babel or Webpack is required.
 
-<VidStack src="youtube/-6B2OV_UE8Y" />
+<YouTubeEmbed src="https://youtu.be/-6B2OV_UE8Y" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

@@ -49,7 +49,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_215.png
   name="Test Time-Dependent Code Without Waiting"
   desc="I have time-dependent code in my application that I need to test. An invitation that expires after five minutes is a good example: I want to check the deadline…"
   url="https://milanjovanovic.tech/blog/test-time-dependent-code-without-waiting"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_215.png"/>
 
 To test time-dependent code in .NET, inject `TimeProvider` and use `FakeTimeProvider` to advance time in your tests. This lets you check exact expiry boundaries and complete delays without waiting. Delays and timed cancellation must use the same provider; direct calls to `DateTime.UtcNow` still read the real clock.
@@ -231,7 +231,7 @@ Microsoft.Extensions.TimeProvider.Testing provides FakeTimeProvider in the Micro
   "title": "Test Time-Dependent Code Without Waiting",
   "desc": "I have time-dependent code in my application that I need to test. An invitation that expires after five minutes is a good example: I want to check the deadline…",
   "link": "https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/test-time-dependent-code-without-waiting.html",
-  "logo": "https://milanjovanovic.tech/profile_favicon.png",
+  "logo": "/assets/image/milanjovanovic.tech/favicon.png",
   "background": "rgba(79,70,229,0.2)"
 }
 ```

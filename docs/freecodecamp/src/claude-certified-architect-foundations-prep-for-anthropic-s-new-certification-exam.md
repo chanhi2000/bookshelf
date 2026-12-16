@@ -2,7 +2,7 @@
 lang: en-US
 title: "Claude Certified Architect – Foundations: Prep for Anthropic's New Certification Exam"
 description: "Article(s) > Claude Certified Architect – Foundations: Prep for Anthropic's New Certification Exam"
-icon: fa-brands fa-claude
+icon: iconfont icon-claude
 category:
   - AI
   - LLM
@@ -89,7 +89,7 @@ Whether you are looking to adopt Claude as a primary AI driver within your organ
 
 Watch the full course on [<VPIcon icon="fa-brands fa-youtube"/>the freeCodeCamp.org YouTube channel](https://youtu.be/reDRM0tqhNs) (13-hour watch).
 
-<VidStack src="youtube/reDRM0tqhNs" />
+<YouTubeEmbed src="https://youtu.be/reDRM0tqhNs" />
 
 ::: info
 

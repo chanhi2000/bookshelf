@@ -202,7 +202,7 @@ There are some downsides to implementing SPAs. The big one is that it relies on 
 
 > ![Single Page Application React Flow.<br/>([<VPIcon icon="fa-brands fa-youtube"/>Source: How NextJS REALLY Works](https://youtu.be/d2yNsZd5PMs?si=RmnywZJEAuurseQm))](https://cdn.hashnode.com/res/hashnode/image/upload/v1725392287290/04dba828-9903-4ca6-bf8e-0c0d875d587b.png?auto=compress,format&format=webp)
 
-<VidStack src="youtube/d2yNsZd5PMs" />
+<YouTubeEmbed src="https://youtu.be/d2yNsZd5PMs" />
 
 Several steps are needed for the users to finally see the HTML page.
 
@@ -403,7 +403,7 @@ But the client loads HTML that says "This p tag will appear".
 
 This demo was inspired by [Deeecode The Web (<VPIcon icon="fa-brands fa-youtube"/>`@deeecode`)](https://youtube.com/@deeecode) in [<VPIcon icon="fa-brands fa-youtube"/>Why Do HYDRATION ERRORS Exist? And how to solve them](https://youtu.be/7UOyuEHYmSE?si=Ql8z5D_pAryvTyFf). He gives a great explanation of why Hydration Errors occur. I recommend watching it!
 
-<VidStack src="youtube/7UOyuEHYmSE" />
+<YouTubeEmbed src="https://youtu.be/7UOyuEHYmSE" />
 ---
 
 ## How Does it Relate to Frameworks like Gatsby.js, Next.js, and Remix?

@@ -49,7 +49,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_099.png
   name="Testing Modular Monoliths: System Integration Testing"
   desc="System integration testing is the perfect testing approach for modular monoliths. It's an approach to testing the interactions between various modules within a single system."
   url="https://milanjovanovic.tech/blog/testing-modular-monoliths-system-integration-testing/"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_099.png"/>
 
 Modular monoliths strike a balance between the simplicity of monolithic architecture and the flexibility of microservices. By breaking down applications into cohesive modules, modular monoliths enable easier development and maintenance. However, they still have a single codebase and deployment unit.

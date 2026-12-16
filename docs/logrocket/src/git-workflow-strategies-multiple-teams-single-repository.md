@@ -24,7 +24,7 @@ isOriginal: false
 author:
   - name: Fernando Doglio
     url: https://blog.logrocket.com/author/fernandodoglio/
-cover: /assets/image/blog.logrocket.com/git-workflow-strategies-multiple-teams-single-repository/banner.png
+cover: /assets/image/blog.logrocket.com/git-workflow-strategies-multiple-teams-single-repository/banner.jpeg
 ---
 
 # {{ $frontmatter.title }} 관련
@@ -48,7 +48,7 @@ cover: /assets/image/blog.logrocket.com/git-workflow-strategies-multiple-teams-s
   desc="Get practical Git workflow strategies designed to enable multiple teams to successfully work in a single repository."
   url="https://blog.logrocket.com/git-workflow-strategies-multiple-teams-single-repository"
   logo="/assets/image/blog.logrocket.com/favicon.png"
-  preview="/assets/image/blog.logrocket.com/git-workflow-strategies-multiple-teams-single-repository/banner.png"/>
+  preview="/assets/image/blog.logrocket.com/git-workflow-strategies-multiple-teams-single-repository/banner.jpeg"/>
 
 ::: note Editor’s note
 
@@ -56,7 +56,7 @@ This article was updated on 12 May 2022 to include information on using Git work
 
 :::
 
-![Git Workflow](/assets/image/blog.logrocket.com/git-workflow-strategies-multiple-teams-single-repository/banner.png)
+![Git Workflow](/assets/image/blog.logrocket.com/git-workflow-strategies-multiple-teams-single-repository/banner.jpeg)
 
 Stop me if you’ve lived it before: you’re either a part of or are currently [managing a big team of developers](https://blog.logrocket.com/product-management/what-does-a-product-manager-do-role-responsibilities/) who don’t all work using the same tech stack. Why? Well, your team is probably comprised of backend developers working on Java or Node.js, frontend devs working on Angular, React, or Vue.js, and you may even have a couple of data scientists working in Python.
 <!-- TODO: /blog.logrocket.com/what-does-a-product-manager-do-role-responsibilities.md -->
@@ -116,7 +116,7 @@ Once this is all said and done, they’ve uploaded their code, yes, but in the p
 
 Let’s look at it using a very simple diagram:
 
-![Git Workflow Diagram Showing Chaining Branches](/assets/image/blog.logrocket.com/git-workflow-strategies-multiple-teams-single-repository/1*olclSesYiEh1Ew80hlBoRQ.png)
+![Git Workflow Diagram Showing Chaining Branches](/assets/image/blog.logrocket.com/git-workflow-strategies-multiple-teams-single-repository/1_olclSesYiEh1Ew80hlBoRQ.png)
 
 In the end, the code that gets merged from branch F2 had the unfinished code from F1. And because all teams share the same repository, F1 could have been a frontend-specific branch and the F2 could be for the backend team. Can you imagine the chaos that comes from having someone from backend messing up the code for the frontend? It’s not pretty, I can tell you.
 
@@ -128,7 +128,7 @@ The next developer that comes and creates a brand new branch from the base one, 
 
 Check out the next flow diagram showing this exact case:
 
-![Git Workflow Diagram Showing Premature Merges](/assets/image/blog.logrocket.com/git-workflow-strategies-multiple-teams-single-repository/1*dBhtQJ9jUYf-WFPe6_PZjQ.png)
+![Git Workflow Diagram Showing Premature Merges](/assets/image/blog.logrocket.com/git-workflow-strategies-multiple-teams-single-repository/1_dBhtQJ9jUYf-WFPe6_PZjQ.png)
 
 In the end, the results are the same as before, you’re affecting other people’s work without even realizing it. In fact, these problems can remain unseen until they hit production, so you need to be extra careful with the way you handle code.
 
@@ -146,7 +146,7 @@ Problems are impossible to avoid, the key here is to not let them spread into ot
 
 Let’s now look at how this flow would look for a two-team composition; you can easily extrapolate to any number of sub-teams inside your project:
 
-![Git Workflow Diagram Showing New Approach](/assets/image/blog.logrocket.com/git-workflow-strategies-multiple-teams-single-repository/1*itpxDlI13ocyw5n1dRkAWQ.png)
+![Git Workflow Diagram Showing New Approach](/assets/image/blog.logrocket.com/git-workflow-strategies-multiple-teams-single-repository/1_itpxDlI13ocyw5n1dRkAWQ.png)
 
 That’s a lot of lines, I know, but bear with me for a second.
 

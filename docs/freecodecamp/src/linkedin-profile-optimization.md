@@ -444,19 +444,19 @@ To get an idea of what taking these tests are like, you can watch Kyle Cook's (W
 
 **LinkedIn HTML Quiz**
 
-<VidStack src="youtube/R5KH_vwcQ48" />
+<YouTubeEmbed src="https://youtu.be/R5KH_vwcQ48" />
 
 **LinkedIn CSS Quiz**
 
-<VidStack src="youtube/4iXKlZCYd2s" />
+<YouTubeEmbed src="https://youtu.be/4iXKlZCYd2s" />
 
 **LinkedIn JavaScript Quiz**
 
-<VidStack src="youtube/V__irponAuA" />
+<YouTubeEmbed src="https://youtu.be/V__irponAuA" />
 
 **LinkedIn React Quiz**
 
-<VidStack src="youtube/0va5IF2xu0s" />
+<YouTubeEmbed src="https://youtu.be/0va5IF2xu0s" />
 
 :::
 

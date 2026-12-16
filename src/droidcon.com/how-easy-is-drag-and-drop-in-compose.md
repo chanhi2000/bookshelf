@@ -49,7 +49,7 @@ cover: https://droidcon.com/wp-content/uploads/2024/12/1_zexRkeCe48fsa66RhC-zcQ-
   name="How easy is drag-and-drop in Compose?"
   desc="In Android, whenever you have a drag-and-drop feature, we usually expect that it will be a complex task. To be honest, I agree. However, the drag-and-drop feature is now easier in Compose."
   url="https://droidcon.com/how-easy-is-drag-and-drop-in-compose"
-  logo="https://droidcon.com/wp-content/uploads/2021/07/favicon-300x300.png"
+  logo="https://static.wixstatic.com/media/6e1ab2_220825731a7346f4b70896647d64efda%7Emv2.png/v1/fill/w_192%2Ch_192%2Clg_1%2Cusm_0.66_1.00_0.01/6e1ab2_220825731a7346f4b70896647d64efda%7Emv2.png"
   preview="https://droidcon.com/wp-content/uploads/2024/12/1_zexRkeCe48fsa66RhC-zcQ-1024x659.webp"/>
 
 ![](https://droidcon.com/wp-content/uploads/2024/12/1_zexRkeCe48fsa66RhC-zcQ-1024x659.webp)
@@ -836,7 +836,7 @@ This article is previously published on [<VPIcon icon="fa-brands fa-medium"/>`pr
   "title": "How easy is drag-and-drop in Compose?",
   "desc": "In Android, whenever you have a drag-and-drop feature, we usually expect that it will be a complex task. To be honest, I agree. However, the drag-and-drop feature is now easier in Compose.",
   "link": "https://chanhi2000.github.io/bookshelf/droidcon.com/how-easy-is-drag-and-drop-in-compose.html",
-  "logo": "https://droidcon.com/wp-content/uploads/2021/07/favicon-300x300.png",
+  "logo": "https://static.wixstatic.com/media/6e1ab2_220825731a7346f4b70896647d64efda%7Emv2.png/v1/fill/w_192%2Ch_192%2Clg_1%2Cusm_0.66_1.00_0.01/6e1ab2_220825731a7346f4b70896647d64efda%7Emv2.png",
   "background": "rgba(4,20,221,0.2)"
 }
 ```

@@ -140,7 +140,7 @@ And, of course, we don’t have to go all the way up to the `:root` element. If 
 
 Watch a short video tutorial I made on using CSS to create 3D animated stars
 
-<VidStack src="youtube/33Q3CnBm0UU" />
+<YouTubeEmbed src="https://youtu.be/33Q3CnBm0UU" />
 
 :::
 

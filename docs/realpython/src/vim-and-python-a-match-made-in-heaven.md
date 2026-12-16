@@ -561,7 +561,7 @@ Plugin 'kien/ctrlp.vim'
 
 As you might expect, pressing <kbd>Ctrl</kbd>+<kbd>P</kbd> will enable the search, so you can just start typing. If your search matches anything close to the file you’re looking for, it will find it. Oh, and it’s not just files: it will find tags as well! For more, check out this [<VPIcon icon="fa-brands fa-youtube"/>YouTube video](http://youtu.be/9XrHk3xjYsw).
 
-<VidStack src="youtube/9XrHk3xjYsw" />
+<YouTubeEmbed src="https://youtu.be/9XrHk3xjYsw" />
 
 ### Line Numbering
 

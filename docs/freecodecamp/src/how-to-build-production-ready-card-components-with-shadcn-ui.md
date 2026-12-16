@@ -199,7 +199,7 @@ Your full <VPIcon icon="iconfont icon-json"/>`components.json` should look somet
 
 For a full walkthrough of how the CLI works with third-party registries, visit the [<VPIcon icon="iconfont icon-shadcn"/>getting started guide](https://shadcnspace.com/docs/getting-started/how-to-use-shadcn-cli). You can also watch the video walkthrough if you prefer to follow along visually.
 
-<VidStack src="youtube/n6dvjVxy02U" />
+<YouTubeEmbed src="https://youtu.be/n6dvjVxy02U" />
 
 ---
 
@@ -979,7 +979,7 @@ The patterns covered here, from named group hover scopes to typed props with def
   logo="https://shadcnspace.com/favicon.ico?favicon.02i7p3n~ow-tn.ico"
   preview="https://shadcnspace.com/images/OG-Figma.webp"/>
 
-<VidStack src="youtube/n6dvjVxy02U" />
+<YouTubeEmbed src="https://youtu.be/n6dvjVxy02U" />
 
 <SiteInfo
   name="@iconify/react"

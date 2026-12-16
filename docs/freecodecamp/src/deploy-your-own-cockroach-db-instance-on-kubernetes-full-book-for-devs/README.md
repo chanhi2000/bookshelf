@@ -3262,7 +3262,7 @@ At that point, both sides trust each other.
 
 If this still feels abstract, [<VPIcon icon="fa-brands fa-youtube"/>watch this video](https://youtu.be/EnY6fSng3Ew). It explains TLS beautifully.
 
-<VidStack src="youtube/EnY6fSng3Ew" />
+<YouTubeEmbed src="https://youtu.be/EnY6fSng3Ew" />
 
 ### Let’s Explore Our Cluster’s Certificate
 

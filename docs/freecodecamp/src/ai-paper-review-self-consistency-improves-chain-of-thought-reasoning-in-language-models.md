@@ -2,7 +2,7 @@
 lang: en-US
 title: "AI Paper Review: Self-Consistency Improves Chain of Thought Reasoning in Language Models"
 description: "Article(s) > AI Paper Review: Self-Consistency Improves Chain of Thought Reasoning in Language Models"
-icon: fa-brands fa-openai
+icon: iconfont icon-openai
 category:
   - AI
   - LLM
@@ -426,45 +426,45 @@ Collectively, these contributions show how research shifted from simply promptin
   logo="https://github.githubassets.com/favicons/favicon-dark.svg"
   preview="https://opengraph.githubassets.com/dc16081bc9266556bee20b595bb778f9e26e760b5bf5dd8e8ddd4192535e1cb7/MOHAMMEDFAHD/Pytorch-Collections"/>
 
-<PDF url="https://arxiv.org/abs/1706.03762" />
+<PDFViewer src="https://arxiv.org/abs/1706.03762" />
 
-<PDF url="https://cdn.openai.com/research-covers/language-unsupervised/language_understanding_paper.pdf" />
+<PDFViewer src="https://cdn.openai.com/research-covers/language-unsupervised/language_understanding_paper.pdf" />
 
-<PDF url="https://cdn.openai.com/better-language-models/language_models_are_unsupervised_multitask_learners.pdf" />
+<PDFViewer src="https://cdn.openai.com/better-language-models/language_models_are_unsupervised_multitask_learners.pdf" />
 
-<PDF url="https://arxiv.org/abs/2005.14165" />
+<PDFViewer src="https://arxiv.org/abs/2005.14165" />
 
-<PDF url="https://arxiv.org/pdf/2001.08361" />
+<PDFViewer src="https://arxiv.org/pdf/2001.08361" />
 
-<PDF url="https://arxiv.org/pdf/2203.02155" />
+<PDFViewer src="https://arxiv.org/pdf/2203.02155" />
 
-<PDF url="https://arxiv.org/pdf/2109.01652" />
+<PDFViewer src="https://arxiv.org/pdf/2109.01652" />
 
-<PDF url="https://arxiv.org/pdf/2205.05131" />
+<PDFViewer src="https://arxiv.org/pdf/2205.05131" />
 
-<PDF url="https://arxiv.org/pdf/2201.08239" />
+<PDFViewer src="https://arxiv.org/pdf/2201.08239" />
 
-<PDF url="https://arxiv.org/pdf/2204.02311" />
+<PDFViewer src="https://arxiv.org/pdf/2204.02311" />
 
-<PDF url="https://arxiv.org/pdf/2201.11903" />
+<PDFViewer src="https://arxiv.org/pdf/2201.11903" />
 
-<PDF url="https://arxiv.org/pdf/2205.11916" />
+<PDFViewer src="https://arxiv.org/pdf/2205.11916" />
 
-<PDF url="https://arxiv.org/pdf/1705.04146" />
+<PDFViewer src="https://arxiv.org/pdf/1705.04146" />
 
-<PDF url="https://arxiv.org/pdf/2112.00114" />
+<PDFViewer src="https://arxiv.org/pdf/2112.00114" />
 
-<PDF url="https://arxiv.org/pdf/2110.14168" />
+<PDFViewer src="https://arxiv.org/pdf/2110.14168" />
 
-<PDF url="https://arxiv.org/pdf/2203.11171" />
+<PDFViewer src="https://arxiv.org/pdf/2203.11171" />
 
-<PDF url="https://arxiv.org/pdf/2203.14465" />
+<PDFViewer src="https://arxiv.org/pdf/2203.14465" />
 
-<PDF url="https://arxiv.org/pdf/2210.03629" />
+<PDFViewer src="https://arxiv.org/pdf/2210.03629" />
 
-<PDF url="https://arxiv.org/pdf/2305.10601" />
+<PDFViewer src="https://arxiv.org/pdf/2305.10601" />
 
-<PDF url="https://arxiv.org/pdf/2305.20050" />
+<PDFViewer src="https://arxiv.org/pdf/2305.20050" />
 
 <SiteInfo
   name="LLM으로 추론하는 법 배우기"
@@ -473,11 +473,11 @@ Collectively, these contributions show how research shifted from simply promptin
   logo="https://openai.com/favicon.ico?favicon.0w1tl_z9koc07.ico"
   preview="https://images.ctfassets.net/kftzwdyauwt9/2kBoFqTQzE2GOAbiToWamN/7f8e59ba0dc0248baf39b14d6d36ed88/o1_1.1.png?w=1600&h=900&fit=fill"/>
 
-<PDF url="https://arxiv.org/pdf/2206.07682" />
+<PDFViewer src="https://arxiv.org/pdf/2206.07682" />
 
-<PDF url="https://arxiv.org/pdf/2303.12712" />
+<PDFViewer src="https://arxiv.org/pdf/2303.12712" />
 
-<PDF url="https://arxiv.org/pdf/2303.08774" />
+<PDFViewer src="https://arxiv.org/pdf/2303.08774" />
 
 :::
 

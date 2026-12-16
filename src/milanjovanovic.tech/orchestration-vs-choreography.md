@@ -47,7 +47,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_052.png
   name="Orchestration vs Choreography"
   desc="More than 63%+ of organizations said in a Dzone survey that they are adopting Microservices for some or all of their applications. As more businesses adopt the use of Microservice architectures, we as developers have to become more skilled with Microservices communication. Working with distributed systems is both fun and challenging at the same time. One of those challenges is designing effective communication between services. More centralization or less centralization? More coupling or less coupling? More control or less control? These are only a few questions you need to answer."
   url="https://milanjovanovic.tech/blog/orchestration-vs-choreography/"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_052.png?imwidth=1920"/>
 
 More than 63%+ of organizations said in a [<VPIcon icon="fas fa-globe"/>Dzone survey](https://dzone.com/articles/new-research-shows-63-percent-of-enterprises-are-a) that they are adopting **Microservices** for some or all of their applications.

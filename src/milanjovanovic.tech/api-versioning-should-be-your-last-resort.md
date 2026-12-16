@@ -47,7 +47,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_193.png
   name="API Versioning Should Be Your Last Resort"
   desc="Most teams reach for v2 too early because they don't have a contract evolution strategy. Here's the API change management approach I prefer: evolve contracts safely, deprecate deliberately, and version only when the old and new worlds can't coexist."
   url="https://milanjovanovic.tech/blog/api-versioning-should-be-your-last-resort"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_193.png"/>
 
 I've written before about implementing [**API versioning**](/milanjovanovic.tech/api-versioning-in-aspnetcore.md) in ASP.NET Core.
@@ -408,7 +408,7 @@ And stay awesome!
   "title": "API Versioning Should Be Your Last Resort",
   "desc": "Most teams reach for v2 too early because they don't have a contract evolution strategy. Here's the API change management approach I prefer: evolve contracts safely, deprecate deliberately, and version only when the old and new worlds can't coexist.",
   "link": "https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/api-versioning-should-be-your-last-resort.html",
-  "logo": "https://milanjovanovic.tech/profile_favicon.png",
+  "logo": "/assets/image/milanjovanovic.tech/favicon.png",
   "background": "rgba(79,70,229,0.2)"
 }
 ```

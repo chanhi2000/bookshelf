@@ -75,7 +75,7 @@ This course is perfect for beginners, though some prior experience with Unity or
 
 If you've ever wanted to create your own online game, this course is a great starting point. Check it out now on the [<VPIcon icon="fa-brands fa-youtube"/>freeCodeCamp.org YouTube channel](https://youtu.be/msVwc0IwYl0).
 
-<VidStack src="youtube/msVwc0IwYl0" />
+<YouTubeEmbed src="https://youtu.be/msVwc0IwYl0" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

@@ -72,7 +72,7 @@ cover: https://www.digitalocean.com/_next/static/media/intro-to-cloud.d49bc5f7.j
   name="How To Use SQLite with Node.js on Ubuntu 22.04 | DigitalOcean"
   desc="In this tutorial, readers will use node-sqlite3 to create a connection with an SQLite database. Next, they’ll create a Node.js app that creates a table and i… "
   url="https://digitalocean.com/community/tutorials/how-to-use-sqlite-with-node-js-on-ubuntu-22-04"
-  logo="https://digitalocean.com/_next/static/media/favicon.594d6067.ico"
+  logo="https://digitalocean.com/_do-www-marketing/9de6d707/_next/static/media/favicon.91372345.svg"
   preview="https://www.digitalocean.com/_next/static/media/intro-to-cloud.d49bc5f7.jpeg"/>
 
 <!-- TODO: 작성 -->

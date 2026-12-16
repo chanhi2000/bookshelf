@@ -2,7 +2,7 @@
 lang: en-US
 title: "How to Build an AI File Analysis Agent with Python"
 description: "Article(s) > How to Build an AI File Analysis Agent with Python"
-icon: fa-brands fa-openai
+icon: iconfont icon-openai
 category:
   - Python
   - AI

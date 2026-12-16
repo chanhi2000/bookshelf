@@ -48,7 +48,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_134.png
   name="Options Pattern Validation in ASP.NET Core With FluentValidation"
   desc="Elevate your ASP.NET Core configuration with FluentValidation integration that catches configuration errors at startup, preventing silent failures and runtime exceptions with more expressive validation rules than Data Annotations."
   url="https://milanjovanovic.tech/blog/options-pattern-validation-in-aspnetcore-with-fluentvalidation"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_134.png"/>
 
 If you've worked with the [**Options Pattern**](/milanjovanovic.tech/how-to-use-the-options-pattern-in-asp-net-core-7.md) in ASP.NET Core, you're likely familiar with the built-in validation using [<VPIcon icon="iconfont icon-csharp"/>Data Annotations](https://learn.microsoft.com/en-us/aspnet/core/mvc/models/validation?view=aspnetcore-9.0#validation-attributes). While functional, Data Annotations can be limiting for complex validation scenarios.
@@ -385,7 +385,7 @@ Remember to register your validators appropriately and use `.ValidateOnStart()` 
   "title": "Options Pattern Validation in ASP.NET Core With FluentValidation",
   "desc": "Elevate your ASP.NET Core configuration with FluentValidation integration that catches configuration errors at startup, preventing silent failures and runtime exceptions with more expressive validation rules than Data Annotations.",
   "link": "https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/options-pattern-validation-in-aspnetcore-with-fluentvalidation.html",
-  "logo": "https://milanjovanovic.tech/profile_favicon.png",
+  "logo": "/assets/image/milanjovanovic.tech/favicon.png",
   "background": "rgba(79,70,229,0.2)"
 }
 ```

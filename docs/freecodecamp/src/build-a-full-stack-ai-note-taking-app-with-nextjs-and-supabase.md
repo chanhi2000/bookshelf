@@ -87,7 +87,7 @@ By following along, you will not only build a feature-rich application but also 
 
 Start learning today by watching the full course for free on [<VPIcon icon="fa-brands fa-youtube"/>the freeCodeCamp.org YouTube channel](https://youtu.be/6ChzCaljcaI) (3-hour watch).
 
-<VidStack src="youtube/6ChzCaljcaI" />
+<YouTubeEmbed src="https://youtu.be/6ChzCaljcaI" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

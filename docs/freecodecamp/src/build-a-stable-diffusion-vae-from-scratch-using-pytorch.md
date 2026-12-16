@@ -99,7 +99,7 @@ You’ll also gain insights into advanced techniques like **self-attention layer
 
 Ready to start your journey into generative modeling? Watch the course now on [<VPIcon icon="fa-brands fa-youtube"/>freeCodeCamp.org's YouTube channel](https://youtu.be/kG9l41Dtuyo) and get hands-on with Variational Autoencoders!
 
-<VidStack src="youtube/kG9l41Dtuyo" />
+<YouTubeEmbed src="https://youtu.be/kG9l41Dtuyo" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

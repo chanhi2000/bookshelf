@@ -86,7 +86,7 @@ Except for the drag feature, everything else is controlled using CSS. The positi
   "title": "Mastering CSS Shapes with border-shape for Dynamic Designs",
   "desc": "Explore dynamic CSS connections with border-shape in this tutorial, enhancing your designs with stylish curves and interactive shapes.",
   "link": "/blog.master.dev/two-circles-one-connection-and-border-shape.md",
-  "logo": "https://master.dev/favicon.ico",
+  "logo": "https://blog.master.dev/favicon.ico",
   "background": "rgba(188,75,52,0.2)"
 }
 ```
@@ -629,7 +629,7 @@ It was too much for CSS, right? I agree, and again, the main goal was not to cre
   "title": "Mastering CSS Shapes with border-shape for Dynamic Designs",
   "desc": "Explore dynamic CSS connections with border-shape in this tutorial, enhancing your designs with stylish curves and interactive shapes.",
   "link": "/blog.master.dev/two-circles-one-connection-and-border-shape.md",
-  "logo": "https://master.dev/favicon.ico",
+  "logo": "https://blog.master.dev/favicon.ico",
   "background": "rgba(188,75,52,0.2)"
 }
 ```

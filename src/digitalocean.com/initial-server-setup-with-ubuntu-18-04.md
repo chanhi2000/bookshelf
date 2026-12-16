@@ -53,7 +53,7 @@ cover: https://digitalocean.com/_next/static/media/intro-to-cloud.d49bc5f7.jpeg
   name="Initial Server Setup with Ubuntu 18.04"
   desc="This guide will walk you through a few procedures that you should take early on in order to create a solid foundation for your new Ubuntu 18.04 server, befor… "
   url="https://digitalocean.com/community/tutorials/initial-server-setup-with-ubuntu-18-04"
-  logo="https://digitalocean.com/_next/static/media/favicon.594d6067.ico"
+  logo="https://digitalocean.com/_do-www-marketing/9de6d707/_next/static/media/favicon.91372345.svg"
   preview="https://digitalocean.com/_next/static/media/intro-to-cloud.d49bc5f7.jpeg"/>
 
 After creating a new Ubuntu 18.04 server, you should take some configuration steps as part of an initial server setup in order to increase security and facilitate management later.
@@ -248,7 +248,7 @@ If you’d like to get more familiar with Linux commands, you can check our [**L
   "title": "Initial Server Setup with Ubuntu 18.04",
   "desc": "This guide will walk you through a few procedures that you should take early on in order to create a solid foundation for your new Ubuntu 18.04 server, befor… ",
   "link": "https://chanhi2000.github.io/bookshelf/digitalocean.com/initial-server-setup-with-ubuntu-18-04.html",
-  "logo": "https://digitalocean.com/_next/static/media/favicon.594d6067.ico",
+  "logo": "https://digitalocean.com/_do-www-marketing/9de6d707/_next/static/media/favicon.91372345.svg",
   "background": "rgba(44,103,246,0.2)"
 }
 ```

@@ -87,5 +87,5 @@ Here are the sections covered in this course.
 
 Check out the full course on the [<VPIcon icon="fa-brands fa-youtube"/>freeCodeCamp.org YouTube channel](https://youtu.be/y4SLh1cpap4) and start your journey into the fascinating realm of generative AI (90-minute watch).
 
-<VidStack src="youtube/y4SLh1cpap4" />
+<YouTubeEmbed src="https://youtu.be/y4SLh1cpap4" />
 

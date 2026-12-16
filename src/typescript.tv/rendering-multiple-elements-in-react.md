@@ -83,7 +83,7 @@ In the following React video tutorial, you will learn how to:
 
 ::: info Video Tutorial
 
-<VidStack src="youtube/PocpAw3OlcU" />
+<YouTubeEmbed src="https://youtu.be/PocpAw3OlcU" />
 
 :::
 

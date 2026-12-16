@@ -72,7 +72,7 @@ This course covers the entire lifecycle of additive manufacturing, taking you fr
 You can watch the full course directly on the [<VPIcon icon="fa-brands fa-google"/>freeCodeCamp.org YouTube Channel](https://youtu.be/XMnRj4ooYz8) for free (7-hour watch).
 <!-- TODO: find correct link -->
 
-<VidStack src="youtube/XMnRj4ooYz8" />
+<YouTubeEmbed src="https://youtu.be/XMnRj4ooYz8" />
 
 ::: info
 

@@ -81,7 +81,7 @@ The course breaks down the complete anatomy of an AI factory, teaching you:
 
 Head over to the freeCodeCamp.org YouTube channel to watch [<VPIcon icon="fa-brands fa-youtube"/>the full course today](https://youtu.be/QKNsHZatiWU) (8-hour watch).
 
-<VidStack src="youtube/QKNsHZatiWU" />
+<YouTubeEmbed src="https://youtu.be/QKNsHZatiWU" />
 
 ::: info
 

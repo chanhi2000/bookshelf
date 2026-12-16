@@ -83,7 +83,7 @@ As Robert says, "Security must be a foundational layer in AI development, not an
 
 [<VPIcon icon="fa-brands fa-youtube"/>Watch the full course now on the freeCodeCamp YouTube channel (1-hour watch).](https://youtu.be/0xah5jMflcI)
 
-<VidStack src="youtube/0xah5jMflcI" />
+<YouTubeEmbed src="https://youtu.be/0xah5jMflcI" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

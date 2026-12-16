@@ -438,7 +438,7 @@ For the casual developer, this will manifest as a simple change in <VPIcon icon=
   logo="https://docs.flutter.dev/assets/images/branding/flutter/icon/64.png"
   preview="https://docs.flutter.dev/assets/images/flutter-logo-sharing.png"/>
 
-<VidStack src="youtube/W4olXg91iX8" />
+<YouTubeEmbed src="https://youtu.be/W4olXg91iX8" />
 
 :::
 

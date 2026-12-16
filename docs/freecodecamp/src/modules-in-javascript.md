@@ -380,7 +380,7 @@ We should always try to reduce the requests to the minimun to increase the perfo
 
 Side comment: if you'd like a video explanation, [<VPIcon icon="fas fa-globe"/>Kent C Dodds has a great one](https://egghead.io/lessons/javascript-use-javascript-modules-in-the-browser). I really recommend that you follow him, he's one of the best JS teachers out there. And [<VPIcon icon="fa-brands fa-youtube"/>here's another cool video](https://youtu.be/qgRUr-YUk1Q) by Fireship.
 
-<VidStack src="youtube/qgRUr-YUk1Q" />
+<YouTubeEmbed src="https://youtu.be/qgRUr-YUk1Q" />
 
 ---
 
@@ -401,7 +401,7 @@ There're many options to use for this (like [<VPIcon icon="fas fa-globe"/>Browse
 - Side comment 1: If you want to dig deeper into module bundlers and how they work, [<VPIcon icon="fa-brands fa-youtube"/>this awesome video by Fireship](https://youtu.be/5IG4UmULyoA&t=382s) might be a good place to start.
 - Side comment 2: Webpack is a very robust and sophisticated tool that can do many things besides bundling JS files. Check out [<VPIcon icon="fas fa-globe"/>their docs](https://webpack.js.org/) if you want to learn more.
 
-<VidStack src="youtube/5IG4UmULyoA" />
+<YouTubeEmbed src="https://youtu.be/5IG4UmULyoA" />
 
 Great, so now we can start off by creating a Node app (if you haven't already) by running `npm init -y`. Then we'll need to install Webpack and the Webpack CLI by running `npm i --save-dev webpack webpack-cli`.
 

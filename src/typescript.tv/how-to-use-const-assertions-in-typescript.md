@@ -192,7 +192,7 @@ array.pop();
 
 ::: info Video Tutorial
 
-<VidStack src="youtube/-jZy8SYUfkE" />
+<YouTubeEmbed src="https://youtu.be/-jZy8SYUfkE" />
 
 :::
 

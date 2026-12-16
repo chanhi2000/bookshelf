@@ -49,7 +49,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_034.png
   name="Idempotent Consumer - Handling Duplicate Messages"
   desc="What happens when a message is retried in an event-driven system? It happens more often than you think. The worst case scenario is that the message is processed twice, and the side effects can also be applied more than once. Do you want your bank account to be double charged? I'll assume the answer is no, of course. You can use the Idempotent Consumer pattern to solve this problem."
   url="https://milanjovanovic.tech/blog/idempotent-consumer-handling-duplicate-messages/"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_034.png"/>
 What happens when a **message is retried** in an event-driven system?
 

@@ -79,7 +79,7 @@ One of the standout segments of this course is the deep dive into what makes Vit
 
 Watch the full course on [<VPIcon icon="fa-brands fa-youtube"/>the freeCodeCamp.org YouTube channel](https://youtu.be/do62-z3z6FM) (1-hour watch).
 
-<VidStack src="youtube/do62-z3z6FM" />
+<YouTubeEmbed src="https://youtu.be/do62-z3z6FM" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

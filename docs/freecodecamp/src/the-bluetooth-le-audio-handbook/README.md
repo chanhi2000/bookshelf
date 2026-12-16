@@ -1158,11 +1158,10 @@ Happy coding, and may your packets always be isochronous!
   logo="https://iis.fraunhofer.de/static/css/fraunhofer/resources/img/favicons/favicon.svg"
   preview="https://iis.fraunhofer.de/en/ff/amm/communication/lc3/jcr:content/socialMediaImage.img.4col.large.jpg/1584626201598/LC3-web.jpg"/>
 
-
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard
 {
-  "title": "The Bluetooth LE Audio Handbook: From "Why Does My Call Sound Like a Tin Can?" to AOSP Implementation",
+  "title": "The Bluetooth LE Audio Handbook: From “Why Does My Call Sound Like a Tin Can?” to AOSP Implementation",
   "desc": "Since the early 2000s, Bluetooth has been the dominant way we listen to wireless audio, powering everything from the first mono headsets to today's true wireless earbuds. But the underlying technology",
   "link": "https://chanhi2000.github.io/bookshelf/freecodecamp.org/the-bluetooth-le-audio-handbook/",
   "logo": "https://cdn.freecodecamp.org/universal/favicons/favicon.ico",

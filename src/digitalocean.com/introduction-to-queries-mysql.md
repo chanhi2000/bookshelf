@@ -50,7 +50,7 @@ cover: https://community-cdn-digitalocean-com.global.ssl.fastly.net/A1yh18RjS3ZA
   name="An Introduction to Queries in MySQL"
   desc="In this guide, we will discuss the basic syntax of SQL queries as well as some of the more commonly-employed functions and operators. We will also practice m… "
   url="https://digitalocean.com/community/tutorials/introduction-to-queries-mysql"
-  logo="https://digitalocean.com/_next/static/media/favicon.594d6067.ico"
+  logo="https://digitalocean.com/_do-www-marketing/9de6d707/_next/static/media/favicon.91372345.svg"
   preview="https://community-cdn-digitalocean-com.global.ssl.fastly.net/A1yh18RjS3ZAndXgXZ3ao3J5"/>
 
 Databases are a key component of many websites and applications, and are at the core of how data is stored and exchanged across the internet. One of the most important aspects of database management is the practice of retrieving data from a database, whether it’s on an ad hoc basis or part of a process that’s been coded into an application. There are several ways to retrieve information from a database, but one of the most commonly-used methods is performed through submitting *queries* through the command line.
@@ -757,7 +757,7 @@ If you’re new to working with SQL, we encourage you to use our [SQL Cheat Shee
   "title": "An Introduction to Queries in MySQL",
   "desc": "In this guide, we will discuss the basic syntax of SQL queries as well as some of the more commonly-employed functions and operators. We will also practice m… ",
   "link": "https://chanhi2000.github.io/bookshelf/digitalocean.com/introduction-to-queries-mysql.html",
-  "logo": "https://digitalocean.com/_next/static/media/favicon.594d6067.ico",
+  "logo": "https://digitalocean.com/_do-www-marketing/9de6d707/_next/static/media/favicon.91372345.svg",
   "background": "rgba(44,103,246,0.2)"
 }
 ```

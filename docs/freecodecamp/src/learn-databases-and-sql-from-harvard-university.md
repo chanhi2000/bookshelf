@@ -113,7 +113,7 @@ The CS50 SQL course offers an extensive range of hands-on opportunities for prac
 
 Watch the full course on [<VPIcon icon="fa-brands fa-youtube"/>the freeCodeCamp.org YouTube channel](https://youtu.be/WXk7yDqsKxs) (11-hour watch).
 
-<VidStack src="youtube/WXk7yDqsKxs" />
+<YouTubeEmbed src="https://youtu.be/WXk7yDqsKxs" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

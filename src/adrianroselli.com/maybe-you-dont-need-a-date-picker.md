@@ -227,7 +227,7 @@ The author describes their workarounds.
 
 This post was mentioned at Ruby Australia.
 
-<VidStack src="youtube/Qv8hjid6WDI" />
+<YouTubeEmbed src="https://youtu.be/Qv8hjid6WDI" />
 
 :::
 

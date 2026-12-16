@@ -49,7 +49,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_091.png
   name="Shift Left With Architecture Testing in .NET"
   desc="In this newsletter, we'll explore how architecture testing can safeguard our project's architecture. Architecture tests can help us shift left and detect architectural issues faster."
   url="https://milanjovanovic.tech/blog/shift-left-with-architecture-testing-in-dotnet/"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_091.png"/>
 
 Picture this: You're part of a team building a shiny new .NET application. You've carefully chosen your software architecture. It could be microservices, a [**modular monolith**](/milanjovanovic.tech/modular-monolith-architecture/README.md), or something else entirely. You've decided which database you will use and all the other tools you need. Everyone's excited, the code is flowing, and features are getting shipped.

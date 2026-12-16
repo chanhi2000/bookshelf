@@ -76,7 +76,7 @@ Before we start, make sure you have:
 - Understanding of Python classes and methods
 - Familiarity with [<VPIcon icon="fa-brands fa-youtube"/>object-oriented programming](https://youtu.be/Ej_02ICOIgs) (OOP) concepts
 
-<VidStack src="youtube/Ej_02ICOIgs" />
+<YouTubeEmbed src="https://youtu.be/Ej_02ICOIgs" />
 
 :::
 

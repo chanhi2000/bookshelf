@@ -80,7 +80,7 @@ For cybersecurity, this means understanding fundamental concepts like security b
 
 Next, it would be good to understand the various career paths in cybersecurity. Research each career path, perhaps watch '[<VPIcon icon="fa-brands fa-youtube"/>a day in the life videos](https://youtu.be/PNcqD52hs7Y)' to learn what it's like to work in each field and what skills are needed, then choose whichever appeals you the most.
 
-<VidStack src="youtube/PNcqD52hs7Y" />
+<YouTubeEmbed src="https://youtu.be/PNcqD52hs7Y" />
 
 To aid your decision, explore technical fields like threat intelligence, penetration testing, cloud security, as well as non technical fields like GRC (Governance, Risk and Compliance), or security education.
 

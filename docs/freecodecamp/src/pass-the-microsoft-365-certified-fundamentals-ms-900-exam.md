@@ -140,5 +140,5 @@ This course is designed to provide you with a thorough understanding of Microsof
 
 Watch the full course on [<VPIcon icon="fa-brands fa-youtube"/>the freeCodeCamp.org YouTube channel](https://youtu.be/1n4B5ewretY) (4-hour watch).
 
-<VidStack src="youtube/1n4B5ewretY" />
+<YouTubeEmbed src="https://youtu.be/1n4B5ewretY" />
 

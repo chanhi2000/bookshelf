@@ -837,7 +837,7 @@ Wikipedia describes it like this:
 ```component VPCard
 {
   "title": "Bridge pattern - Wikipedia",
-  "desc": "The bridge pattern is a design pattern used in software engineering that is meant to "decouple an abstraction from its implementation so that the two can vary independently", introduced by the Gang of Four. The bridge uses encapsulation, aggregation, and can use inheritance to separate responsibilities into different classes.",
+  "desc": "The bridge pattern is a design pattern used in software engineering that is meant to “decouple an abstraction from its implementation so that the two can vary independently”, introduced by the Gang of Four. The bridge uses encapsulation, aggregation, and can use inheritance to separate responsibilities into different classes.",
   "link": "https://en.wikipedia.org/wiki/Bridge_pattern",
   "logo": "https://en.wikipedia.org/static/favicon/wikipedia.ico",
   "background": "rgba(244,245,255,0.2)"
@@ -1015,7 +1015,7 @@ Wikipedia describes it like this:
 ```component VPCard
 {
   "title": "Composite pattern - Wikipedia",
-  "desc": "In software engineering, the composite pattern is a partitioning design pattern. The composite pattern describes a group of objects that are treated the same way as a single instance of the same type of object. The intent of a composite is to "compose" objects into tree structures to represent part-whole hierarchies. Implementing the composite pattern lets clients treat individual objects and compositions uniformly.",
+  "desc": "In software engineering, the composite pattern is a partitioning design pattern. The composite pattern describes a group of objects that are treated the same way as a single instance of the same type of object. The intent of a composite is to “compose” objects into tree structures to represent part-whole hierarchies. Implementing the composite pattern lets clients treat individual objects and compositions uniformly.",
   "link": "https://en.wikipedia.org/wiki/Composite_pattern",
   "logo": "https://en.wikipedia.org/static/favicon/wikipedia.ico",
   "background": "rgba(244,245,255,0.2)"

@@ -177,11 +177,83 @@ If you only wanted it along the top, you’d randomize up to 25%.
 
 I was kind of mesmerized that this worked and detoured myself making other examples. For instance, we could put the circle in a track by building the “borders” with `outline` and `box-shadow` instead. Then make the circle impossibly glowy.
 
-<CodePen
+::: normal-demo Random Position for Element on Path
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="./style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pen</title>
+  </head>
+  <body>
+    <div class="box">
+      <div class="circle"></div>
+    </div>
+  </body>
+</html>
+```
+
+```css
+body {
+  --bg: #455A64;
+  
+  height: 100vh;
+  margin: 0;
+  display: grid;
+  place-items: center;
+  background: var(--bg);
+}
+
+.box {
+  --border-color: #546E7A;
+  
+  width: 200px;
+  height: 200px;
+  position: relative;
+  outline: 2px solid var(--border-color);
+  outline-offset: 4px;
+  box-shadow: inset 0 0 0 4px var(--bg), inset 0 0 0 6px var(--border-color);
+}
+
+.circle {
+  --h: 200; /* hue */
+  width: 6px;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: white; /* hot core */
+  box-shadow:
+    0 0 2px 2px white,
+    0 0 6px 4px white,
+    0 0 12px 6px oklch(0.92 0.14 var(--h)),
+    0 0 24px 12px oklch(0.82 0.19 var(--h) / 0.9),
+    0 0 50px 24px oklch(0.75 0.19 var(--h) / 0.6),
+    0 0 90px 40px oklch(0.7 0.18 var(--h) / 0.35);
+  mix-blend-mode: plus-lighter; /* additive light over the track */
+  pointer-events: none;
+  position: absolute;
+  offset-path: border-box;
+  offset-distance: 0%;
+  animation: moveCircle 25s infinite alternate ease-in-out;
+}
+
+@keyframes moveCircle {
+  0% { offset-distance: random(--k1, 0%, 200%); }
+  25% { offset-distance: random(--k2, 0%, 200%); }
+  50% { offset-distance: random(--k3, 0%, 200%); }
+  75% { offset-distance: random(--k4, 0%, 200%); }
+  100% { offset-distance: random(--k5, 0%, 200%); }
+}
+```
+
+:::
+<!-- <CodePen
   user="https://codepen.io/editor/chriscoyier/pen/01a0d0f4-78a1-7241-8bca-d38af6de18e4"
   title="Random Position for Element on Path"
   :default-tab="['css','result']"
-  :theme="dark"/>
+  :theme="dark"/> -->
 
 But otherwise the same movement applies here. I figure someone could make this glowing orb go through a maze or something cool.
 

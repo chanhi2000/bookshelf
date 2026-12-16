@@ -61,7 +61,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_220.png
   name="EF 11 Drops a Redundant Join From Split Queries"
   desc="EF 11 stops joining reference navigations in the collection statements of a split query, and it drops their keys from ORDER BY."
   url="https://milanjovanovic.tech/blog/ef-core-11-split-query-redundant-join"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_220.png"/>
 
 EF 11 stops joining reference navigations in the collection statements of a split query and drops their keys from `ORDER BY`. The database can't remove those joins on its own, and EF 11 still keeps one for a required reference that isn't included first. In my PostgreSQL benchmark, a query with one reference got 7 to 11 percent faster, and one with four got 21 to 24 percent faster.
@@ -313,7 +313,7 @@ When the query includes one collection and a handful of references, a single que
   "title": "EF 11 Drops a Redundant Join From Split Queries",
   "desc": "EF 11 stops joining reference navigations in the collection statements of a split query, and it drops their keys from ORDER BY.",
   "link": "https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/ef-core-11-split-query-redundant-join.html",
-  "logo": "https://milanjovanovic.tech/profile_favicon.png",
+  "logo": "/assets/image/milanjovanovic.tech/favicon.png",
   "background": "rgba(79,70,229,0.2)"
 }
 ```

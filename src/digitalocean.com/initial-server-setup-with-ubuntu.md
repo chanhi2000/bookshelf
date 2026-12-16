@@ -53,7 +53,7 @@ cover: https://digitalocean.com/_next/static/media/intro-to-cloud.d49bc5f7.jpeg
   name="Initial Server Setup with Ubuntu"
   desc="Learn how to securely set up a new Ubuntu server with user accounts, SSH keys, firewall rules, and basic hardening steps. "
   url="https://digitalocean.com/community/tutorials/initial-server-setup-with-ubuntu"
-  logo="https://digitalocean.com/_next/static/media/favicon.594d6067.ico"
+  logo="https://digitalocean.com/_do-www-marketing/9de6d707/_next/static/media/favicon.91372345.svg"
   preview="https://digitalocean.com/_next/static/media/intro-to-cloud.d49bc5f7.jpeg"/>
 
 When you first create a new [<VPIcon icon="fa-brands fa-digital-ocean" />Ubuntu server](https://digitalocean.com/products/linux-distribution/ubuntu), you should perform some important configuration steps as part of the initial setup. These steps will increase the security and usability of your server and will give you a solid foundation for subsequent actions.
@@ -433,7 +433,7 @@ Create a [<VPIcon icon="fa-brands fa-digital-ocean" />DigitalOcean Droplet](http
   "title": "Initial Server Setup with Ubuntu",
   "desc": "Learn how to securely set up a new Ubuntu server with user accounts, SSH keys, firewall rules, and basic hardening steps. ",
   "link": "https://chanhi2000.github.io/bookshelf/digitalocean.com/initial-server-setup-with-ubuntu.html",
-  "logo": "https://digitalocean.com/_next/static/media/favicon.594d6067.ico",
+  "logo": "https://digitalocean.com/_do-www-marketing/9de6d707/_next/static/media/favicon.91372345.svg",
   "background": "rgba(44,103,246,0.2)"
 }
 ```

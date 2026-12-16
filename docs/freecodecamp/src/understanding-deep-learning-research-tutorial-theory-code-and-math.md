@@ -142,7 +142,7 @@ Whether you're a beginner curious about deep learning or an experienced develope
 
 Check out the [<VPIcon icon="fa-brands fa-youtube"/>Deep Learning Research Tutorial](https://youtu.be/onU5Hbb3qao) now on the freeCodeCamp.org YouTube channel (2-hour course).
 
-<VidStack src="youtube/onU5Hbb3qao" />
+<YouTubeEmbed src="https://youtu.be/onU5Hbb3qao" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

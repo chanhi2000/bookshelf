@@ -2,7 +2,7 @@
 lang: en-US
 title: "Unlock the Power of AI Agents with the New Claude Certified Developer Foundations Course"
 description: "Article(s) > Unlock the Power of AI Agents with the New Claude Certified Developer Foundations Course"
-icon: fa-brands fa-claude
+icon: iconfont icon-claude
 category:
   - AI
   - LLM
@@ -79,7 +79,7 @@ This in-depth course walks you through everything required to confidently build 
 
 Watch the full course on the [<VPIcon icon="fa-brands fa-youtube"/>freeCodeCamp.org YouTube channel](https://youtu.be/C_1QKZAcJjk) (8-hour watch).
 
-<VidStack src="youtube/C_1QKZAcJjk" />
+<YouTubeEmbed src="https://youtu.be/C_1QKZAcJjk" />
 
 ::: info
 

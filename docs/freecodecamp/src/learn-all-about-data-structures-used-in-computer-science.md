@@ -123,7 +123,7 @@ Data structures provide the backbone for many of the programs you’ll end up wr
 
 ? Watch the [<VPIcon icon="fa-brands fa-youtube"/>full course on the freeCodeCamp.org YouTube channel](https://youtu.be/zg9ih6SVACc) (3 hour watch).
 
-<VidStack src="youtube/zg9ih6SVACc" />
+<YouTubeEmbed src="https://youtu.be/zg9ih6SVACc" />
 
 ?️ And if you want to practice building some of these data structures, freeCodeCamp has an entire interactive data structures curriculum that's part of our Coding Interview Prep section. You can [<VPIcon icon="fa-brands fa-free-code-camp"/>build these data structures in JavaScript here](https://freecodecamp.org/learn/coding-interview-prep/data-structures/).
 

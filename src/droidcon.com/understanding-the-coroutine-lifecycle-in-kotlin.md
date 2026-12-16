@@ -47,7 +47,7 @@ cover: https://droidcon.com/wp-content/uploads/2024/10/1_sdb3Y6ckQGLcuekR8RD4Ew-
   name="Understanding the Coroutine Lifecycle in Kotlin"
   desc="Kotlin’s coroutines offer a powerful way to manage concurrency and asynchronous programming. However, to use them effectively, it’s crucial to understand the lifecycle of a coroutine. In this blog post, we’ll explore the coroutine lifecycle, focusing on the states of a coroutine’s Job, how they transition between states, and practical examples to illustrate each state, including the effects of launching nested coroutines. Additionally, we’ll discuss best practices and modifications."
   url="https://droidcon.com/understanding-the-coroutine-lifecycle-in-kotlin"
-  logo="https://droidcon.com/wp-content/uploads/2021/07/favicon-300x300.png"
+  logo="https://static.wixstatic.com/media/6e1ab2_220825731a7346f4b70896647d64efda%7Emv2.png/v1/fill/w_192%2Ch_192%2Clg_1%2Cusm_0.66_1.00_0.01/6e1ab2_220825731a7346f4b70896647d64efda%7Emv2.png"
   preview="https://droidcon.com/wp-content/uploads/2024/10/1_sdb3Y6ckQGLcuekR8RD4Ew-600x300.webp"/>
 
 ![Diagram from <VPIcon icon="fas fa-globe"/>`kotlinlang.org`](https://droidcon.com/wp-content/uploads/2024/10/1_sdb3Y6ckQGLcuekR8RD4Ew-600x300.webp)
@@ -811,7 +811,7 @@ This article is previously published on [<VPIcon icon="fa-brands fa-medium"/>pro
   "title": "Understanding the Coroutine Lifecycle in Kotlin",
   "desc": "Kotlin’s coroutines offer a powerful way to manage concurrency and asynchronous programming. However, to use them effectively, it’s crucial to understand the lifecycle of a coroutine. In this blog post, we’ll explore the coroutine lifecycle, focusing on the states of a coroutine’s Job, how they transition between states, and practical examples to illustrate each state, including the effects of launching nested coroutines. Additionally, we’ll discuss best practices and modifications.",
   "link": "https://chanhi2000.github.io/bookshelf/droidcon.com/understanding-the-coroutine-lifecycle-in-kotlin.html",
-  "logo": "https://droidcon.com/wp-content/uploads/2021/07/favicon-300x300.png",
+  "logo": "https://static.wixstatic.com/media/6e1ab2_220825731a7346f4b70896647d64efda%7Emv2.png/v1/fill/w_192%2Ch_192%2Clg_1%2Cusm_0.66_1.00_0.01/6e1ab2_220825731a7346f4b70896647d64efda%7Emv2.png",
   "background": "rgba(4,20,221,0.2)"
 }
 ```

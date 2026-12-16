@@ -48,7 +48,7 @@ cover: https://doimages.nyc3.cdn.digitaloceanspaces.com/007BlogBanners2024/GenAi
   name="GPU Memory Bandwidth and Its Impact on Performance"
   desc="Explore how GPU memory bandwidth impacts deep learning and high-performance computing. Learn key factors, bottlenecks, and techniques to optimize performance. "
   url="https://digitalocean.com/community/tutorials/gpu-memory-bandwidth"
-  logo="https://digitalocean.com/_next/static/media/favicon.594d6067.ico"
+  logo="https://digitalocean.com/_do-www-marketing/9de6d707/_next/static/media/favicon.91372345.svg"
   preview="https://doimages.nyc3.cdn.digitaloceanspaces.com/007BlogBanners2024/GenAi(kiwi).png"/>
 
 Memory bandwidth is often overlooked when evaluating GPUs for [**machine learning**](/digitalocean.com/an-introduction-to-machine-learning.md), yet it plays a crucial role in model performance. This blog will explain GPU memory bandwidth, why it matters, and how it impacts deep learning workloads. Understanding memory bandwidth can help ML experts make informed decisions when choosing a machine-learning platform. One great option for scalable and high-performance computing is [<VPIcon icon="fa-brands fa-digial-ocean"/>DigitalOcean’s GPU Droplets](https://digitalocean.com/blog/announcing-gpu-droplets). Cloud-based GPU instances are known to provide high-bandwidth memory, enabling efficient handling of large datasets. They are optimized for AI and machine learning workloads, significantly reducing training time and accelerating performance. Additionally, they offer scalable computing power that grows with your needs, all without the upfront investment in physical hardware.
@@ -299,7 +299,7 @@ Whether you’re working on small-scale ML projects or large-scale AI applicatio
   "title": "GPU Memory Bandwidth and Its Impact on Performance",
   "desc": "Explore how GPU memory bandwidth impacts deep learning and high-performance computing. Learn key factors, bottlenecks, and techniques to optimize performance. ",
   "link": "https://chanhi2000.github.io/bookshelf/digitalocean.com/gpu-memory-bandwidth.html",
-  "logo": "https://digitalocean.com/_next/static/media/favicon.594d6067.ico",
+  "logo": "https://digitalocean.com/_do-www-marketing/9de6d707/_next/static/media/favicon.91372345.svg",
   "background": "rgba(44,103,246,0.2)"
 }
 ```

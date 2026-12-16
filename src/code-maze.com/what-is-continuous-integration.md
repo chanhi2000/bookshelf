@@ -214,7 +214,7 @@ Agile practices and Continuous Integration go hand in hand. You can’t consider
 
 Infrequent software releases are a thing of the past and most of the leading and successful companies are already actively using these techniques with good results, Amazon being one of the leaders by [<VPIcon icon="fa-brands fa-youtube"/>making changes to production every 11.6 seconds](https://youtu.be/dxk8b9rSKOo?t=9m59s) (May 2011).
 
-<VidStack src="youtube/dxk8b9rSKOo" />
+<YouTubeEmbed src="https://youtu.be/dxk8b9rSKOo" />
 
 Setting up the continuous integration system for your project could be a potentially costly and time-consuming task. But technical debt caused by not using CI can be multiple times bigger.
 

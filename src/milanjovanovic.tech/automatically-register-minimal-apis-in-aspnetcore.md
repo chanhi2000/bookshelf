@@ -49,7 +49,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_078.png
   name="Automatically Register Minimal APIs in ASP.NET Core"
   desc="In ASP.NET Core applications using Minimal APIs, registering each API endpoint with app.MapGet, app.MapPost, etc. can introduce repetitive code. Today, I'll show you how to automatically register your Minimal APIs with a simple abstraction."
   url="https://milanjovanovic.tech/blog/automatically-register-minimal-apis-in-aspnetcore/"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_078.png"/>
 
 In ASP.NET Core applications using [<VPIcon icon="fa-brands fa-microsoft"/>Minimal APIs](https://learn.microsoft.com/en-us/aspnet/core/fundamentals/minimal-apis/overview?view=aspnetcore-8.0), registering each API endpoint with `app.MapGet`, `app.MapPost`, etc., can introduce repetitive code. As projects grow, this manual process becomes increasingly time-consuming and prone to maintenance headaches.

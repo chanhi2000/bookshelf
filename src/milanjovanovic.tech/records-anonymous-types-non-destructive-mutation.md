@@ -48,7 +48,7 @@ cover: https://www.milanjovanovic.tech/blog-covers/mnw_002.png
   name="Records, Anonymous Types, and Non-Destructive Mutation"
   desc="Today, I'm going to share some fascinating things you can do with records and anonymous types. I will introduce you to the concept of non-destructive mutation. And I will talk about when and why we might want to use this C# language feature."
   url="https://milanjovanovic.tech/blog/records-anonymous-types-non-destructive-mutation/"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://www.milanjovanovic.tech/blog-covers/mnw_002.png"/>
 
 Today, I'm going to share some fascinating things you can do with records and anonymous types. I will introduce you to the concept of non-destructive mutation. And I will talk about when and why we might want to use this C# language feature.

@@ -86,7 +86,7 @@ Whether you're in school, self-studying for a test like the MCAT, or just curiou
 
 You can watch the entire course for free on the [<VPIcon icon="fa-brands fa-youtube"/>freeCodeCamp.org YouTube channel](https://youtu.be/6OV3tmt9uhs) (34-hour watch).
 
-<VidStack src="youtube/6OV3tmt9uhs" />
+<YouTubeEmbed src="https://youtu.be/6OV3tmt9uhs" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

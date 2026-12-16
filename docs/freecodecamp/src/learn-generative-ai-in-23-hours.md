@@ -115,7 +115,7 @@ With its hands-on approach and in-depth coverage, this course will equip you to 
 
 Watch the full course on [<VPIcon icon="fa-brands fa-youtube"/>the freeCodeCamp.org YouTube channel](https://youtu.be/nJ25yl34Uqw) (23-hour watch).
 
-<VidStack src="youtube/nJ25yl34Uqw" />
+<YouTubeEmbed src="https://youtu.be/nJ25yl34Uqw" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

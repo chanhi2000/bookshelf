@@ -79,11 +79,11 @@ The tutorial is available on GitHub in our [Docker Labs repository (<VPIcon icon
 
 You can go to the tutorials, or follow along in these videos:
 
-<VidStack src="youtube/Gnmhd9f0GDI" />
+<YouTubeEmbed src="https://youtu.be/Gnmhd9f0GDI" />
 
-<VidStack src="youtube/sz5Zv5QQ5ek" />
+<YouTubeEmbed src="https://youtu.be/sz5Zv5QQ5ek" />
 
-<VidStack src="youtube/L-o6wx8JwRA" />
+<YouTubeEmbed src="https://youtu.be/L-o6wx8JwRA" />
 
 The tutorial uses common stack components, but the Docker enables you to build development environments using components from different technology stacks. For most use cases, Docker provides a way to quickly create and deploy a consistent development environment in Java.
 

@@ -152,7 +152,7 @@ getShortenedText('Benjamin');
 
 ::: info Video Tutorial
 
-<VidStack src="youtube/aGUdSogECGw" />
+<YouTubeEmbed src="https://youtu.be/aGUdSogECGw" />
 
 :::
 

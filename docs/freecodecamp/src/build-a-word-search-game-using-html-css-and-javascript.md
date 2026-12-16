@@ -95,7 +95,7 @@ To share how I built Word Zearch, I created "[<VPIcon icon="fas fa-globe"/>How I
 
 To view a code playback, click on the comments in the left panel. Each comment updates the code in the editor and highlights the change. Read the explanation, study the code, and use the built-in AI assistant if you have questions. For more information about code playbacks, you can watch a short demo here.
 
-<VidStack src="youtube/uYbHqCNjVDM" />
+<YouTubeEmbed src="https://youtu.be/uYbHqCNjVDM" />
 
 ::: note Prerequisites
 

@@ -47,7 +47,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_011.png
   name="What's New In .NET 7?"
   desc="In this week's newsletter I want to highlight a few interesting things that are now available with the release of C# 11 and .NET 7. In case you missed it, .NET 7 was released November 8th."
   url="https://milanjovanovic.tech/blog/whats-new-in-dotnet-7/"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_011.png"/>
 
 In this week's newsletter I want to highlight a few interesting things that are now available with the release of **C# 11** and **.NET 7**.

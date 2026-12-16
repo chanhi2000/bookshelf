@@ -87,7 +87,7 @@ Whether you're an aspiring developer looking to level up your skills or someone 
 
 Watch the full course on [the freeCodeCamp.org YouTube channel](https://youtu.be/zMJSyzg63o0) (8.5-hour watch).
 
-<VidStack src="youtube/zMJSyzg63o0" />
+<YouTubeEmbed src="https://youtu.be/zMJSyzg63o0" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

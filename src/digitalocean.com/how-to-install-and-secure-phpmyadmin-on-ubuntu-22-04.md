@@ -80,7 +80,7 @@ cover: https://digitalocean.com/_next/static/media/intro-to-cloud.d49bc5f7.jpeg
   name="How To Install and Secure phpMyAdmin on Ubuntu"
   desc="Install and secure phpMyAdmin on Ubuntu with step-by-step instructions. Secure MySQL databases with SSL/TLS and Apache authentication. "
   url="https://digitalocean.com/community/tutorials/how-to-install-and-secure-phpmyadmin-on-ubuntu"
-  logo="https://digitalocean.com/_next/static/media/favicon.594d6067.ico"
+  logo="https://digitalocean.com/_do-www-marketing/9de6d707/_next/static/media/favicon.91372345.svg"
   preview="https://digitalocean.com/_next/static/media/intro-to-cloud.d49bc5f7.jpeg"/>
 
 ## Introduction
@@ -494,7 +494,7 @@ For production environments, consider using [<VPIcon icon="fa-brands fa-digital-
   "title": "How To Install and Secure phpMyAdmin on Ubuntu",
   "desc": "Install and secure phpMyAdmin on Ubuntu with step-by-step instructions. Secure MySQL databases with SSL/TLS and Apache authentication. ",
   "link": "https://chanhi2000.github.io/bookshelf/digitalocean.com/how-to-install-and-secure-phpmyadmin-on-ubuntu.html",
-  "logo": "https://digitalocean.com/_next/static/media/favicon.594d6067.ico",
+  "logo": "https://digitalocean.com/_do-www-marketing/9de6d707/_next/static/media/favicon.91372345.svg",
   "background": "rgba(44,103,246,0.2)"
 }
 ```

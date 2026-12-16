@@ -103,7 +103,7 @@ It's important to note that the void operator exists in both TypeScript and plai
 
 ::: info Video Tutorial
 
-<VidStack src="youtube/-vI8-PytY9E" />
+<YouTubeEmbed src="https://youtu.be/-vI8-PytY9E" />
 
 :::
 

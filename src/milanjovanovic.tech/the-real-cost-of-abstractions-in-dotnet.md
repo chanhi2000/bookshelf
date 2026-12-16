@@ -49,7 +49,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_156.png
   name="The Real Cost of Abstractions in .NET"
   desc="Not all abstractions are created equal. Some isolate real volatility and protect your system from change. Others quietly pile up complexity and hide performance problems. Learn when to embrace abstractions versus when they become technical debt that slows down your team."
   url="https://milanjovanovic.tech/blog/the-real-cost-of-abstractions-in-dotnet"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_156.png"/>
 
 As developers, we love abstractions. Repositories, services, mappers, wrappers. They make our code look "clean," they promise testability, and they give us the sense that we're building something flexible.
@@ -307,7 +307,7 @@ The goal is to use abstractions intentionally, where they solve real problems an
   "title": "The Real Cost of Abstractions in .NET",
   "desc": "Not all abstractions are created equal. Some isolate real volatility and protect your system from change. Others quietly pile up complexity and hide performance problems. Learn when to embrace abstractions versus when they become technical debt that slows down your team.",
   "link": "https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/the-real-cost-of-abstractions-in-dotnet.html",
-  "logo": "https://milanjovanovic.tech/profile_favicon.png",
+  "logo": "/assets/image/milanjovanovic.tech/favicon.png",
   "background": "rgba(79,70,229,0.2)"
 }
 ```

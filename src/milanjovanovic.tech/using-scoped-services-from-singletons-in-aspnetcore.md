@@ -49,7 +49,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_077.png
   name="Using Scoped Services From Singletons in ASP.NET Core"
   desc="Did you ever need to inject a scoped service into a singleton service? I'll explain how you can solve this problem and safely use scoped services from within singletons in ASP.NET Core."
   url="https://milanjovanovic.tech/blog/using-scoped-services-from-singletons-in-aspnetcore/"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_077.png"/>
 
 Did you ever need to inject a scoped service into a singleton service?

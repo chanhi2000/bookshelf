@@ -49,7 +49,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_043.png
   name="Adding Real-Time Functionality To .NET Applications With SignalR"
   desc="Today's modern applications must deliver the latest information without refreshing the user interface. If you need to introduce real-time functionality to your application in .NET, there's one library you will most likely reach for - SignalR. SignalR allows you to push content from your server-side code to any connected clients as changes happen in real-time."
   url="https://milanjovanovic.tech/blog/adding-real-time-functionality-to-dotnet-applications-with-signalr/"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_043.png"/>
 
 Today's modern applications must deliver the latest information without refreshing the user interface.

@@ -53,7 +53,7 @@ cover: https://digitalocean.com/_next/static/media/intro-to-cloud.d49bc5f7.jpeg
   name="How To Secure Apache with Let's Encrypt on Ubuntu"
   desc="Let’s Encrypt is a Certificate Authority (CA) that facilitates obtaining and installing free TLS/SSL certificates, thereby enabling encrypted HTTPS on web se… "
   url="https://digitalocean.com/community/tutorials/how-to-secure-apache-with-let-s-encrypt-on-ubuntu"
-  logo="https://digitalocean.com/_next/static/media/favicon.594d6067.ico"
+  logo="https://digitalocean.com/_do-www-marketing/9de6d707/_next/static/media/favicon.91372345.svg"
   preview="https://digitalocean.com/_next/static/media/intro-to-cloud.d49bc5f7.jpeg"/>
 
 Let’s Encrypt is a Certificate Authority (CA) that facilitates obtaining and installing free [**TLS/SSL certificates**](/digitalocean.com/openssl-essentials-working-with-ssl-certificates-private-keys-and-csrs.md), thereby enabling encrypted HTTPS on web servers. It streamlines the process by providing a software client, Certbot, that attempts to automate most (if not all) of the required steps. Currently, the entire process of obtaining and installing a certificate is fully automated on both Apache and Nginx.
@@ -325,7 +325,7 @@ In this tutorial, you installed the Let’s Encrypt client `certbot`, configured
   "title": "How To Secure Apache with Let's Encrypt on Ubuntu",
   "desc": "Let’s Encrypt is a Certificate Authority (CA) that facilitates obtaining and installing free TLS/SSL certificates, thereby enabling encrypted HTTPS on web se… ",
   "link": "https://chanhi2000.github.io/bookshelf/digitalocean.com/how-to-secure-apache-with-let-s-encrypt-on-ubuntu.html",
-  "logo": "https://digitalocean.com/_next/static/media/favicon.594d6067.ico",
+  "logo": "https://digitalocean.com/_do-www-marketing/9de6d707/_next/static/media/favicon.91372345.svg",
   "background": "rgba(44,103,246,0.2)"
 }
 ```

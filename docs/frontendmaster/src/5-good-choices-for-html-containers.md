@@ -86,7 +86,7 @@ But sometimes, generic containers like these make us miss out on the benefits we
   "title": "5 Good Choices for HTML Containers",
   "desc": "Divs and spans are fine, but purposefully meaningless. Often the meaning actually matters, so let's look at some of those situations.",
   "link": "/blog.master.dev/5-good-choices-for-html-containers.md",
-  "logo": "https://master.dev/favicon.ico",
+  "logo": "https://blog.master.dev/favicon.ico",
   "background": "rgba(188,75,52,0.2)"
 }
 ```
@@ -350,7 +350,7 @@ Wrapping up, I hope that through this article, we were able to see that, from ag
   "title": "5 Good Choices for HTML Containers",
   "desc": "Divs and spans are fine, but purposefully meaningless. Often the meaning actually matters, so let's look at some of those situations.",
   "link": "/blog.master.dev/5-good-choices-for-html-containers.md",
-  "logo": "https://master.dev/favicon.ico",
+  "logo": "https://blog.master.dev/favicon.ico",
   "background": "rgba(188,75,52,0.2)"
 }
 ```
@@ -403,7 +403,7 @@ Wrapping up, I hope that through this article, we were able to see that, from ag
   "title": "5 Good Choices for HTML Containers",
   "desc": "Divs and spans are fine, but purposefully meaningless. Often the meaning actually matters, so let's look at some of those situations.",
   "link": "https://chanhi2000.github.io/bookshelf/blog.master.dev/5-good-choices-for-html-containers.html",
-  "logo": "https://master.dev/favicon.ico",
+  "logo": "https://blog.master.dev/favicon.ico",
   "background": "rgba(188,75,52,0.2)"
 }
 ```

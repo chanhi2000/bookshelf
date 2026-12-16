@@ -71,7 +71,7 @@ Here are just a few reasons why you should consider learning C++ audio plugin de
 
 Ready to take the plunge into the world of audio plugin development and create your own signature sound? Check out the full tutorial on [<VPIcon icon="fa-brands fa-youtbe"/>the freeCodeCamp.org YouTube channel](https://youtu.be/G4A5T3y5bJM) (8-hour watch).
 
-<VidStack src="youtube/G4A5T3y5bJM" />
+<YouTubeEmbed src="https://youtu.be/G4A5T3y5bJM" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

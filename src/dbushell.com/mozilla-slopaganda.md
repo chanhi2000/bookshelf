@@ -84,7 +84,7 @@ If I may direct you to Mozilla’s financial report PDF:
 
 > Approximately 86% and 85% of Mozilla’s revenues from customers with contracts were derived from one customer for the years ended December 31, 2024 and 2023, respectively.
 
-<PDF url="https://stateof.mozilla.org/pdf/Mozilla%20Fdn%202024%20-%20AuditedFinancials.pdf"/>
+<PDFViewer src="https://stateof.mozilla.org/pdf/Mozilla%20Fdn%202024%20-%20AuditedFinancials.pdf"/>
 
 :::
 

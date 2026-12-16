@@ -51,7 +51,7 @@ cover: https://community-cdn-digitalocean-com.global.ssl.fastly.net/jZSgSpiNS3CG
   name="How To Use Doctl, the Official DigitalOcean Command-Line Client"
   desc="DigitalOcean’s web based control panel provides a convenient, point-and-click interface for managing Droplets. There are many times, however, when a command-… "
   url="https://digitalocean.com/community/tutorials/how-to-use-doctl-the-official-digitalocean-command-line-client"
-  logo="https://digitalocean.com/_next/static/media/favicon.594d6067.ico"
+  logo="https://digitalocean.com/_do-www-marketing/9de6d707/_next/static/media/favicon.91372345.svg"
   preview="https://community-cdn-digitalocean-com.global.ssl.fastly.net/jZSgSpiNS3CG5J25sfCSTdxW"/>
 
 ::: note
@@ -562,7 +562,7 @@ In addition to learning about [**the underlying API**](/digitalocean.com/how-to-
   "title": "How To Use Doctl, the Official DigitalOcean Command-Line Client",
   "desc": "DigitalOcean’s web based control panel provides a convenient, point-and-click interface for managing Droplets. There are many times, however, when a command-… ",
   "link": "https://chanhi2000.github.io/bookshelf/digitalocean.com/how-to-use-doctl-the-official-digitalocean-command-line-client.html",
-  "logo": "https://digitalocean.com/_next/static/media/favicon.594d6067.ico",
+  "logo": "https://digitalocean.com/_do-www-marketing/9de6d707/_next/static/media/favicon.91372345.svg",
   "background": "rgba(44,103,246,0.2)"
 }
 ```

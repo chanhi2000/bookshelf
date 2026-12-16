@@ -83,7 +83,7 @@ This is a perfect project to level up your Python and AI development skills.
 
 Watch the full course on [<VPIcon icon="fa-brands fa-youtube"/>the freeCodeCamp.org YouTube channel](https://youtu.be/YtHdaXuOAks) (2-hour watch).
 
-<VidStack src="youtube/YtHdaXuOAks" />
+<YouTubeEmbed src="https://youtu.be/YtHdaXuOAks" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

@@ -49,7 +49,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_190.png
   name="Why I Switched to Primary Constructors for DI in C#"
   desc="I resisted primary constructors for a while. They felt like a shortcut that would cost me later. But after using them across several projects, I'm sold, with one important caveat. Here's what convinced me to switch, and the one pitfall you need to watch out for."
   url="https://milanjovanovic.tech/blog/why-i-switched-to-primary-constructors-for-di-in-csharp"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_190.png"/>
 
 I'll be honest. I resisted primary constructors for a while.
@@ -304,7 +304,7 @@ That's all for today. See you next week.
   "title": "Why I Switched to Primary Constructors for DI in C#",
   "desc": "I resisted primary constructors for a while. They felt like a shortcut that would cost me later. But after using them across several projects, I'm sold, with one important caveat. Here's what convinced me to switch, and the one pitfall you need to watch out for.",
   "link": "https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/why-i-switched-to-primary-constructors-for-di-in-csharp.html",
-  "logo": "https://milanjovanovic.tech/profile_favicon.png",
+  "logo": "/assets/image/milanjovanovic.tech/favicon.png",
   "background": "rgba(79,70,229,0.2)"
 }
 ```

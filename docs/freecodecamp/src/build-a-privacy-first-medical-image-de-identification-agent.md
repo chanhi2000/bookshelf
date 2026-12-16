@@ -2,7 +2,7 @@
 lang: en-US
 title: "How to Build a Privacy-First Medical Image De-Identification Agent with Claude and MCP"
 description: "Article(s) > How to Build a Privacy-First Medical Image De-Identification Agent with Claude and MCP"
-icon: 
+icon: iconfont icon-mcp
 category:
   - Python
   - AI
@@ -32,7 +32,7 @@ head:
       content: "How to Build a Privacy-First Medical Image De-Identification Agent with Claude and MCP"
     - property: og:url
       content: https://chanhi2000.github.io/bookshelf/freecodecamp.org/build-a-privacy-first-medical-image-de-identification-agent.html
-prev: /programming/py/articles/README.md
+prev: /ai/mcp/articles/README.md
 date: 2026-08-06
 isOriginal: false
 author:

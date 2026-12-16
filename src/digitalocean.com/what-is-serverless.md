@@ -2,14 +2,14 @@
 lang: en-US
 title: "What is Serverless?"
 description: "Article(s) > What is Serverless?"
-icon: 
+icon: fas fa-
 category:
-  - 
+  - DevOps
   - Article(s)
 tag:
   - blog
   - digitalocean.com
-  - 
+  - devops
 head:
   - - meta:
     - property: og:title
@@ -18,7 +18,7 @@ head:
       content: "What is Serverless?"
     - property: og:url
       content: https://chanhi2000.github.io/bookshelf/digitalocean.com/what-is-serverless.html
-prev: /articles/README.md
+prev: /devops/articles/README.md
 date: 2022-05-24
 isOriginal: false
 author: Alex Garnett
@@ -29,9 +29,9 @@ cover: https://digitalocean.com/_next/static/media/intro-to-cloud.d49bc5f7.jpeg
 
 ```component VPCard
 {
-  "title": " > Article(s)",
+  "title": "DevOps > Article(s)",
   "desc": "Article(s)",
-  "link": "/articles/README.md",
+  "link": "/devops/articles/README.md",
   "logo": "/images/ico-wind.svg",
   "background": "rgba(10,10,10,0.2)"
 }
@@ -45,7 +45,7 @@ cover: https://digitalocean.com/_next/static/media/intro-to-cloud.d49bc5f7.jpeg
   name="What is Serverless?"
   desc="This DigitalOcean Community Glossary entry provides a short introduction to serverless computing and links to related resources. "
   url="https://digitalocean.com/community/tutorials/what-is-serverless"
-  logo="https://digitalocean.com/_next/static/media/favicon.594d6067.ico"
+  logo="https://digitalocean.com/_do-www-marketing/9de6d707/_next/static/media/favicon.91372345.svg"
   preview="https://digitalocean.com/_next/static/media/intro-to-cloud.d49bc5f7.jpeg"/>
 
 *Serverless* architecture allows backend web services to be implemented on an as-needed basis. Rather than needing to maintain your own server configuration, architecting your software for serverless providers can minimize the overhead involved. Serverless applications are typically deployed from a Git repository into an environment that can scale up or down as needed.
@@ -68,7 +68,7 @@ To learn more about Serverless functions, you can refer to the following resourc
   "title": "What is Serverless?",
   "desc": "This DigitalOcean Community Glossary entry provides a short introduction to serverless computing and links to related resources. ",
   "link": "https://chanhi2000.github.io/bookshelf/digitalocean.com/what-is-serverless.html",
-  "logo": "https://digitalocean.com/_next/static/media/favicon.594d6067.ico",
+  "logo": "https://digitalocean.com/_do-www-marketing/9de6d707/_next/static/media/favicon.91372345.svg",
   "background": "rgba(44,103,246,0.2)"
 }
 ```

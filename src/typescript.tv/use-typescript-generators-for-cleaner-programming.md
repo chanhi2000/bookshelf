@@ -238,7 +238,7 @@ for await (const result of dataGenerator) {
 
 ::: info Video Tutorial
 
-<VidStack src="youtube/DwRS6f-UzaA" />
+<YouTubeEmbed src="https://youtu.be/DwRS6f-UzaA" />
 
 :::
 

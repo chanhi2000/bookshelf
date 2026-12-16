@@ -65,7 +65,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_158.png
   name="Building Semantic Search with Amazon S3 Vectors"
   desc="Learn how to add semantic search to your website using Amazon S3 Vectors - a new vector database service that's 90% cheaper than alternatives. Complete implementation guide using Semantic Kernel and .NET, from generating embeddings to querying vector indexes."
   url="https://milanjovanovic.tech/blog/building-semantic-search-with-amazon-s3-vectors"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_158.png"/>
 
 I implemented [**full-text search**](/milanjovanovic.tech/how-i-implemented-full-text-search-on-my-website.md) on my static website using Lunr.js. It works great for exact matches or phrases, but it doesn't understand meaning. Someone searches for [<VPIcon icon="fas fa-globe"/>"modular monolith"](https://milanjovanovic.tech/search?q=modular%20monolith) and finds posts that contain these phrases. But when they search for "database performance issues," they might miss my articles about query optimization and index tuning, even though that's exactly what they need.
@@ -266,7 +266,7 @@ Here's what I'm planning to do next:
   "title": "Building Semantic Search with Amazon S3 Vectors",
   "desc": "Learn how to add semantic search to your website using Amazon S3 Vectors - a new vector database service that's 90% cheaper than alternatives. Complete implementation guide using Semantic Kernel and .NET, from generating embeddings to querying vector indexes.",
   "link": "https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/building-semantic-search-with-amazon-s3-vectors.html",
-  "logo": "https://milanjovanovic.tech/profile_favicon.png",
+  "logo": "/assets/image/milanjovanovic.tech/favicon.png",
   "background": "rgba(79,70,229,0.2)"
 }
 ```

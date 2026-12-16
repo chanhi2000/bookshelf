@@ -49,7 +49,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_009.png
   name="How To Use Global Query Filters in EF Core"
   desc="In this week's newsletter, I'll show you how you can remove repetitive conditions in EF Core database queries. An example would be when you implement soft-delete, and have to check if a record was soft-deleted or not in every query. Also, it is practical if you're working in a multi-tenant system and need to specify a tenantId on every query. EF Core has a powerful feature called Query Filters that can help you remove repetitive conditions from your code."
   url="https://milanjovanovic.tech/blog/how-to-use-global-query-filters-in-ef-core/"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_009.png"/>
 
 In this week's newsletter, I'll show you how you can remove repetitive conditions in **EF Core** database queries.

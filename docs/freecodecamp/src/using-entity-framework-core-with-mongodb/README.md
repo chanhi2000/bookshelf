@@ -76,7 +76,7 @@ The article starts with a brief introduction to MongoDB as well as an introducti
 
 There is also a video version of this article that you can [<VPIcon icon="fa-brands fa-youtube"/>watch on the freeCodeCamp.org YouTube channel](https://youtu.be/fv2-A5e-KHA).
 
-<VidStack src="youtube/fv2-A5e-KHA" />
+<YouTubeEmbed src="https://youtu.be/fv2-A5e-KHA" />
 
 ---
 

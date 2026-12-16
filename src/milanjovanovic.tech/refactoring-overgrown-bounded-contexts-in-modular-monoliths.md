@@ -63,7 +63,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_139.png
   name="Refactoring Overgrown Bounded Contexts in Modular Monoliths"
   desc="Learn how to untangle bloated services and split them into clean, modular bounded contexts in a .NET modular monolith - one practical refactor at a time."
   url="https://milanjovanovic.tech/blog/refactoring-overgrown-bounded-contexts-in-modular-monoliths"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_139.png"/>
 
 When you're building a [**modular monolith**](/milanjovanovic.tech/what-is-a-modular-monolith.md), it's easy to let bounded contexts grow too large over time. What started as a clean domain boundary slowly turns into a dumping ground for unrelated logic. Before you know it, you have a massive context responsible for users, payments, notifications, and reporting - all tangled together.
@@ -301,7 +301,7 @@ Want to go deeper into modular monolith design? My full video course, [**Modular
   "title": "Refactoring Overgrown Bounded Contexts in Modular Monoliths",
   "desc": "Learn how to untangle bloated services and split them into clean, modular bounded contexts in a .NET modular monolith - one practical refactor at a time.",
   "link": "https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/refactoring-overgrown-bounded-contexts-in-modular-monoliths.html",
-  "logo": "https://milanjovanovic.tech/profile_favicon.png",
+  "logo": "/assets/image/milanjovanovic.tech/favicon.png",
   "background": "rgba(79,70,229,0.2)"
 }
 ```

@@ -13,6 +13,7 @@ export const sidebarEn = sidebar({
   '/css-tricks.com/':             [asb.cssTricks()],
   '/smashingmagazine.com/':       [asb.smashingmagazine()],
   '/oddbird.net/':                [asb.oddBird()],
+  '/zeroheight/':                 [asb.zeroheight()],
   '/typescript.tv/':              [asb.typescripttv()],
   '/blog.logrocket.com/':         [asb.logrocket()],
   '/realpython.com/':             [asb.realpython()],

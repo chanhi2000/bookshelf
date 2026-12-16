@@ -61,7 +61,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_216.png
   name="Self-Hosting at Home With Cloudflare Tunnel"
   desc="My Linux mini PC can run web apps, but CGNAT stops me from sharing them with a router port forward."
   url="https://milanjovanovic.tech/blog/cloudflare-tunnel-hide-backend-ip"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_216.png"/>
 
 [<VPIcno icon="fa-brands fa-cloudflare"/>Cloudflare Tunnel](https://developers.cloudflare.com/tunnel/) lets you share a web app from home, even behind CGNAT. Your server opens encrypted connections to Cloudflare, so you don't need your own public IP or router port forwarding. The app stays on your server, and its URL is public unless you add access rules.
@@ -212,7 +212,7 @@ HTTPS ends at Cloudflare, which can read the web traffic. The tunnel to your ser
   "title": "Self-Hosting at Home With Cloudflare Tunnel",
   "desc": "My Linux mini PC can run web apps, but CGNAT stops me from sharing them with a router port forward.",
   "link": "https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/cloudflare-tunnel-hide-backend-ip.html",
-  "logo": "https://milanjovanovic.tech/profile_favicon.png",
+  "logo": "/assets/image/milanjovanovic.tech/favicon.png",
   "background": "rgba(79,70,229,0.2)"
 }
 ```

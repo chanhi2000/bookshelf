@@ -49,7 +49,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_098.png
   name="Building Your First Use Case With Clean Architecture"
   desc="This is a question I often hear: how do I design my use case with Clean Architecture? In this article, we'll explore a practical example of how to apply Clean Architecture principles by building a user registration feature."
   url="https://milanjovanovic.tech/blog/building-your-first-use-case-with-clean-architecture/"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_098.png"/>
 
 This is a question I often hear: how do I design my use case with Clean Architecture?

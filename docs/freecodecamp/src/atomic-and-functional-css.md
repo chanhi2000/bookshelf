@@ -82,9 +82,9 @@ That's the question I'll try to answer in this article. First, I'll describe the
 
 When preparing the materials for this article, I relied a lot on [<VPIcon icon="fa-brands fa-youtube"/>this tutorial](https://youtu.be/7g0BHu0kWXo) on FP and [<VPIcon icon="fa-brands fa-youtube"/>this one](https://youtu.be/uHVqbCPnOwU) on Functional CSS.
 
-<VidStack src="youtube/7g0BHu0kWXo" />
+<YouTubeEmbed src="https://youtu.be/7g0BHu0kWXo" />
 
-<VidStack src="youtube/uHVqbCPnOwU" />
+<YouTubeEmbed src="https://youtu.be/uHVqbCPnOwU" />
 
 Well, let's get started!
 

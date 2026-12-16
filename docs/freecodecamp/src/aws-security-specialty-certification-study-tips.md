@@ -181,9 +181,9 @@ Learn how conditions work in AWS KMS policy. Refer to the [<VPIcon icon="fa-bran
 - Get to know important IAM policy conditions. The [<VPIcon icon="fa-brands fa-aws"/>AWS IAM User Guide](https://docs.aws.amazon.com/IAM/latest/UserGuide/reference_policies_elements_condition_operators.html#Conditions_String) offers detailed information.
 - I strongly suggest watching these two videos to understand IAM policy conditions with examples:
 
-<VidStack src="youtube/qsF6Kauh2J4" />
+<YouTubeEmbed src="https://youtu.be/qsF6Kauh2J4" />
 
-<VidStack src="youtube/4PJienr4gZI" />
+<YouTubeEmbed src="https://youtu.be/4PJienr4gZI" />
 
 ### Lambda Function Assuming IAM Role in Another AWS Account
 
@@ -344,7 +344,7 @@ Learn about the different use cases for S3 encryption options.
 
 For more information, watch this [<VPIcon icon="fa-brands fa-youtube"/>video](https://youtu.be/2uaeFDlVPlY).
 
-<VidStack src="youtube/2uaeFDlVPlY" />
+<YouTubeEmbed src="https://youtu.be/2uaeFDlVPlY" />
 
 ### CloudFormation and Secrets
 

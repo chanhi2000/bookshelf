@@ -49,7 +49,7 @@ cover: https://droidcon.com/wp-content/uploads/2024/12/1_V1-JTPCSJ2rYG-En0wxasQ-
   name="Screenshot testing in Jetpack Compose"
   desc="In this article, I’ll introduce a useful tool for screenshot testing in Jetpack Compose. This tool was officially announced at the last Google I/O as part of a new library. Although it’s still in the early stages (version 0.0.1-alpha08), it can already be integrated into your projects with minimal configuration and code, allowing you to start testing your UI efficiently."
   url="https://droidcon.com/screenshot-testing-in-jetpack-compose"
-  logo="https://droidcon.com/wp-content/uploads/2021/07/favicon-300x300.png"
+  logo="https://static.wixstatic.com/media/6e1ab2_220825731a7346f4b70896647d64efda%7Emv2.png/v1/fill/w_192%2Ch_192%2Clg_1%2Cusm_0.66_1.00_0.01/6e1ab2_220825731a7346f4b70896647d64efda%7Emv2.png"
   preview="https://droidcon.com/wp-content/uploads/2024/12/1_V1-JTPCSJ2rYG-En0wxasQ-1024x1024.webp"/>
 
 ![Designed by [<VPIcon icon="fas fa-globe"/>Freepik](http://freepik.com/)](https://droidcon.com/wp-content/uploads/2024/12/1_V1-JTPCSJ2rYG-En0wxasQ-1024x1024.webp)
@@ -565,7 +565,7 @@ This article is previously published on [<VPIcon icon="fa-brands fa-medium"/>`pr
   "title": "Screenshot testing in Jetpack Compose",
   "desc": "In this article, I’ll introduce a useful tool for screenshot testing in Jetpack Compose. This tool was officially announced at the last Google I/O as part of a new library. Although it’s still in the early stages (version 0.0.1-alpha08), it can already be integrated into your projects with minimal configuration and code, allowing you to start testing your UI efficiently.",
   "link": "https://chanhi2000.github.io/bookshelf/droidcon.com/screenshot-testing-in-jetpack-compose.html",
-  "logo": "https://droidcon.com/wp-content/uploads/2021/07/favicon-300x300.png",
+  "logo": "https://static.wixstatic.com/media/6e1ab2_220825731a7346f4b70896647d64efda%7Emv2.png/v1/fill/w_192%2Ch_192%2Clg_1%2Cusm_0.66_1.00_0.01/6e1ab2_220825731a7346f4b70896647d64efda%7Emv2.png",
   "background": "rgba(4,20,221,0.2)"
 }
 ```

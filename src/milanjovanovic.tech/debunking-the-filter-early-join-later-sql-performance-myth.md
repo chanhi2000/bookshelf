@@ -45,7 +45,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_145.png
   name="Debunking the “Filter Early, JOIN Later” SQL Performance Myth"
   desc="That viral SQL performance tip about filtering before joining? It is complete nonsense. Here is why query optimizers make it irrelevant."
   url="https://milanjovanovic.tech/blog/debunking-the-filter-early-join-later-sql-performance-myth"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_145.png"/>
 
 I came across a Medium article with 700+ claps promoting this "SQL performance trick":
@@ -231,7 +231,7 @@ Write clear, readable SQL. Let the optimizer do its job.
   "title": "Debunking the “Filter Early, JOIN Later” SQL Performance Myth",
   "desc": "That viral SQL performance tip about filtering before joining? It is complete nonsense. Here is why query optimizers make it irrelevant.",
   "link": "https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/debunking-the-filter-early-join-later-sql-performance-myth.html",
-  "logo": "https://milanjovanovic.tech/profile_favicon.png",
+  "logo": "/assets/image/milanjovanovic.tech/favicon.png",
   "background": "rgba(79,70,229,0.2)"
 }
 ```

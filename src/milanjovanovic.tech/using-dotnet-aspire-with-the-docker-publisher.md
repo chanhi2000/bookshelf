@@ -63,7 +63,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_149.png
   name="Using .NET Aspire With the Docker Publisher"
   desc="A practical walkthrough of using .NET Aspire's Docker publisher to generate Docker Compose files from C# code. Learn how to set up an API with Postgres and Redis, publish to Docker Compose, and deploy to a VPS with minimal configuration."
   url="https://milanjovanovic.tech/blog/using-dotnet-aspire-with-the-docker-publisher"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_149.png"/>
 
 [**.NET Aspire**](/milanjovanovic.tech/dotnet-aspire-a-game-changer-for-cloud-native-development.md) is one of the most exciting additions to the .NET ecosystem in years.
@@ -261,7 +261,7 @@ Thanks for reading and stay awesome!
   "title": "Using .NET Aspire With the Docker Publisher",
   "desc": "A practical walkthrough of using .NET Aspire's Docker publisher to generate Docker Compose files from C# code. Learn how to set up an API with Postgres and Redis, publish to Docker Compose, and deploy to a VPS with minimal configuration.",
   "link": "https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/using-dotnet-aspire-with-the-docker-publisher.html",
-  "logo": "https://milanjovanovic.tech/profile_favicon.png",
+  "logo": "/assets/image/milanjovanovic.tech/favicon.png",
   "background": "rgba(79,70,229,0.2)"
 }
 ```

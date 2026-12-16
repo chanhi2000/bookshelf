@@ -49,7 +49,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_194.png
   name="When Your Use Case Half-Succeeds: Designing for Partial Failure in .NET"
   desc="A use case isn't a transaction. The moment it touches more than one system, you are dealing with partial failure. Here's how I classify side effects and design use cases that fail loudly and recover safely."
   url="https://milanjovanovic.tech/blog/when-your-use-case-half-succeeds-designing-for-partial-failure-in-dotnet"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_194.png"/>
 
 One of the recurring bugs I've chased over the years is the "duplicate charge" support ticket.
@@ -275,7 +275,7 @@ If you want to see this kind of thinking applied across a full system, that's ex
   "title": "When Your Use Case Half-Succeeds: Designing for Partial Failure in .NET",
   "desc": "A use case isn't a transaction. The moment it touches more than one system, you are dealing with partial failure. Here's how I classify side effects and design use cases that fail loudly and recover safely.",
   "link": "https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/when-your-use-case-half-succeeds-designing-for-partial-failure-in-dotnet.html",
-  "logo": "https://milanjovanovic.tech/profile_favicon.png",
+  "logo": "/assets/image/milanjovanovic.tech/favicon.png",
   "background": "rgba(79,70,229,0.2)"
 }
 ```

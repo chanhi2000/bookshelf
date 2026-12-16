@@ -176,7 +176,7 @@ In the past, directories and file names were often poorly designed navigational 
 
 ### Relevant Talks
 
-<VidStack src="youtube/nWdPM2S3Pco" />
+<YouTubeEmbed src="https://youtu.be/nWdPM2S3Pco" />
 
 <VidStack src="vimeo/67476280" />
 

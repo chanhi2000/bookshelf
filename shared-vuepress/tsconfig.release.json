@@ -10,6 +10,7 @@
     "types": ["vuepress/client-types", "vite/client"/* , "webpack-env" */],
     "noUnusedLocals": false,
     "noUnusedParameters": false,
+    "ignoreDeprecations": "6.0"
     // "typeRoots": ["./node_modules/@types/", "./types"],
   },
   "include": [

@@ -49,7 +49,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_106.png
   name="Refit in .NET: Building Robust API Clients in C#"
   desc="Discover how Refit simplifies API consumption in .NET applications, turning your HTTP API into a seamless, strongly-typed interface. This comprehensive guide covers everything from basic setup to advanced features, helping you build robust, maintainable API clients in C# with minimal boilerplate code."
   url="https://milanjovanovic.tech/blog/refit-in-dotnet-building-robust-api-clients-in-csharp/"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_106.png"/>
 
 <!-- TODO: 작성 -->

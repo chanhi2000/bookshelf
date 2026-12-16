@@ -372,7 +372,7 @@ Here are some helpful resources:
 }
 ```
 
-<VidStack src="youtube/Yl8hg2FG20Q" />
+<YouTubeEmbed src="https://youtu.be/Yl8hg2FG20Q" />
 
 <!-- START: ARTICLE CARD -->
 ```component VPCard

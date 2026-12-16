@@ -223,7 +223,7 @@ Note that it is not the use of `@property` but that it’s the use of custom pro
 
 What also is interesting here, is what happens when you disable the `rotate` and `translate` properties using DevTools. When doing so, repaint correctly stops from triggering but style invalidation still happens by simply having the animation run, even though `--angle` is not used anywhere.
 
-<VidStack src="youtube/b-vIqvIkAwM" />
+<YouTubeEmbed src="https://youtu.be/b-vIqvIkAwM" />
 
 :::
 

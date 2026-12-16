@@ -83,7 +83,7 @@ This in-depth PyTorch guide walks you through building blazing-fast, decision-or
 
 You can watch the full [<VPIcon icon="fa-brands fa-youtube"/>Jev Course: Prefill-Only Inference and Decision Models from Scratch](https://youtu.be/aZglGvBPQGs) video on YouTube to start optimizing your custom language model inference workflows (2-hour watch).
 
-<VidStack src="youtube/aZglGvBPQGs" />
+<YouTubeEmbed src="https://youtu.be/aZglGvBPQGs" />
 
 ::: info
 

@@ -82,7 +82,7 @@ This React Hooks cheat sheet includes a lot of code snippets and assumes some Ho
 
 Check out this React `useState` video tutorial:
 
-<VidStack src="youtube/4qVNaohzDWU" />
+<YouTubeEmbed src="https://youtu.be/4qVNaohzDWU" />
 
 ### Declare statevariable
 

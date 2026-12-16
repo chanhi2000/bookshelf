@@ -100,7 +100,7 @@ This is one of the most in-depth courses available for learning smart contract d
 
 Watch the full course now on the [<VPIcon icon="fa-brands fa-youtube"/>freeCodeCamp.org YouTube channel](https://youtu.be/nWsLw_1OpE0) and begin your journey into blockchain development.
 
-<VidStack src="youtube/nWsLw_1OpE0" />
+<YouTubeEmbed src="https://youtu.be/nWsLw_1OpE0" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

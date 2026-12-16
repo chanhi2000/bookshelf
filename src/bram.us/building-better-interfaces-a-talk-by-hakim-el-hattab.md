@@ -55,7 +55,7 @@ cover: https://bram.us/wordpress/wp-content/uploads/2019/10/hakim-poster.jpg
 
 At [<VPIcon icon="fa-brands fa-youtube"/>CSS Day 2019](https://cssday.nl/2019), I was fortunate to see Hakim El Hattab bring his talk Building Better Interfaces. A recording of his talk – [<VPIcon icon="fa-brands fa-youtube"/>and all other talks](https://youtu.be/MpxxdcJQRMc&list=PLjnstNlepBvNTimR5FhD5tdbbQr57o1Oh) – are available on YouTube:
 
-<VidStack src="youtube/o0NtjY17v5w" />
+<YouTubeEmbed src="https://youtu.be/o0NtjY17v5w" />
 
 > This session is a deep-dive into the areas of interface design that Hakim has specialized in for over a decade—interactivity and animation. He’s going to take an in-depth look at a few different UI components to highlight common pitfalls and present concrete solutions. He’ll talk about the correlation between having fun at work and building interfaces that are fun to work with. Most of all, he’s going to share practical tips for building better and more enjoyable user interfaces on the web.
 

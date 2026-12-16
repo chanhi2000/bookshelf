@@ -114,7 +114,7 @@ Here is the full list of topics covered.
 
 Ready to bring math to life with code? Check out this comprehensive Calculus with Python course on the [<VPIcon icon="fa-brands fa-youtube"/>freeCodeCamp.org YouTube channel](https://youtu.be/VDFRpjQVaME).
 
-<VidStack src="youtube/VDFRpjQVaME" />
+<YouTubeEmbed src="https://youtu.be/VDFRpjQVaME" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

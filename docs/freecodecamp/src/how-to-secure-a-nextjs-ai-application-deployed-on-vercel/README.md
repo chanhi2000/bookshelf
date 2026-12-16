@@ -114,7 +114,7 @@ Before you begin this tutorial, here are some of the things you need to have:
 - A code editor (like VSCode) for writing and editing the project’s source code.
 - [<VPIcon icon="iconfont icon-git"/>Git](https://git-scm.com) and [<VPIcon icon="iconfont icon-github"/>GitHub](https://github.com) account for version control, continuous integration, and authentication.
 - A [<VPIcon icon="iconfont icon-vercel"/>Vercel](https://vercel.com) account to host the project.
-- An [<VPIcon icon="fa-brands fa-openai"/>OpenAI Developer](https://platform.openai.com) account to get your API key.
+- An [<VPIcon icon="iconfont icon-openai"/>OpenAI Developer](https://platform.openai.com) account to get your API key.
 
 :::
 
@@ -172,7 +172,7 @@ But don’t worry about that for now. Let’s have a look at the project files.
 
 Here is the video for this section:
 
-<VidStack src="youtube/ataC9zP6aL0" />
+<YouTubeEmbed src="https://youtu.be/ataC9zP6aL0" />
 
 ---
 
@@ -511,7 +511,7 @@ The development dependencies will only be used while developing the project. The
 
 To make the project work as intended, you need to add the OpenAI secret key to the project. This key will allow the app to successfully integrate with the OpenAI API, allowing users to send prompt requests from the client side and receive AI responses.
 
-To get your OpenAI secret keys, you first need to sign up (or sign in) on the [<VPIcon icon="fa-brands fa-openai"/>platforms.openai.com](https://platforms.openai.com) site. Next, you must set up your payment card details if you haven’t. Without them, the API won’t work.
+To get your OpenAI secret keys, you first need to sign up (or sign in) on the [<VPIcon icon="iconfont icon-openai"/>platforms.openai.com](https://platforms.openai.com) site. Next, you must set up your payment card details if you haven’t. Without them, the API won’t work.
 
 After that, go to the API keys section to create your API key. Make sure you copy it immediately.
 
@@ -537,13 +537,13 @@ Once the site loads, try interacting with it, ask some questions, and wait for y
 
 If you followed everything correctly, this is what your interaction should be like:
 
-<VidStack src="youtube/5cQWdwxeZpc" />
+<YouTubeEmbed src="https://youtu.be/5cQWdwxeZpc" />
 
 The styling might not look good but it works. You can work on the styling later.
 
 This is the video for this section:
 
-<VidStack src="youtube/kv-oS77w394" />
+<YouTubeEmbed src="https://youtu.be/kv-oS77w394" />
 
 ---
 
@@ -588,11 +588,11 @@ After a few seconds, your app will be deployed, and you’ll be shown the public
 
 When you visit the deployed link, the site should behave like this:
 
-<VidStack src="youtube/xDsBqgBTsB0" />
+<YouTubeEmbed src="https://youtu.be/xDsBqgBTsB0" />
 
 Although the app does what it should, it’s filled with security vulnerabilities that can cost you a lot of money due to cyberattacks. So we'll pause before getting a domain name so we can fix these issues.
 
-<VidStack src="youtube/eVai4j47rmM" />
+<YouTubeEmbed src="https://youtu.be/eVai4j47rmM" />
 
 ---
 
@@ -614,7 +614,7 @@ Then when I clicked on the headers tab and navigated to the request headers, I w
 
 The video below shows a demonstration:
 
-<VidStack src="youtube/ul5kmGYvgDw" />
+<YouTubeEmbed src="https://youtu.be/ul5kmGYvgDw" />
 
 ### How to fix vulnerability 1:
 
@@ -730,7 +730,7 @@ If you test the site and everything goes well, it means it’s ok.
 
 Now let’s check if you can get the API keys in the Developer tools:
 
-<VidStack src="youtube/psjSXJnkJLY" />
+<YouTubeEmbed src="https://youtu.be/psjSXJnkJLY" />
 
 From the video above, you can see that no API keys were exposed in the request headers.
 
@@ -762,7 +762,7 @@ Congratulations! Now, on to the next part...
 
 But first, here is the video for this section:
 
-<VidStack src="youtube/V7Cm6kTyCQE" />
+<YouTubeEmbed src="https://youtu.be/V7Cm6kTyCQE" />
 
 ---
 
@@ -848,7 +848,7 @@ After that, you pasted the last commands that’ll run the `attackServer` functi
 
 Here is how mine went:
 
-<VidStack src="youtube/qh0WgB6Ovy8" />
+<YouTubeEmbed src="https://youtu.be/qh0WgB6Ovy8" />
 
 Although this simple attack involved sending 50 requests to the third-party API route, it actually cost me nearly $0.02 in my OpenAI API usage. If the attack involved 50,000 requests, it’d have cost me $20 dollars. If the attack involved 50,000,000 requests, it’d have cost me nearly $20,000. Different strategies can be implemented in Next.js and Vercel to protect your site against these attacks. They include rate limiting, firewalls, Vercel/Cloudflare DDOS protection, attack challenge mode, spend management, and website monitoring.
 
@@ -976,13 +976,13 @@ attackServer().then((results) => {
 
 Here is how mine went:
 
-<VidStack src="youtube/pBkJiNsR7A0" />
+<YouTubeEmbed src="https://youtu.be/pBkJiNsR7A0" />
 
 From the video above, you can see that most of the responses were error messages. This means the rate-limiting algorithm is working. If any user tries to send more than 1 request every 30 seconds, they’ll get an error message.
 
 Here’s the video for this section:
 
-<VidStack src="youtube/iDhAxDEoqHo" />
+<YouTubeEmbed src="https://youtu.be/iDhAxDEoqHo" />
 
 ### Vercel and Cloudflare DDOS protection
 
@@ -1036,7 +1036,7 @@ To get this, you must create a GitHub OAuth app (**Settings** > **Developer sett
 
 You can check the video below to learn how to do this:
 
-<VidStack src="youtube/_TZUYH6hDNI" />
+<YouTubeEmbed src="https://youtu.be/_TZUYH6hDNI" />
 
 In your <VPIcon icon="iconfont icon-dotenv"/>`.env.local` file, the keys should be `GITHUB_CLIENT_SECRET` and `GITHUB_SECRET_ID.`
 
@@ -1338,7 +1338,7 @@ If it all works as explained, that means that authentication and authorization h
 
 You can watch the video for this section below:
 
-<VidStack src="youtube/YhXuTtHkY3A" />
+<YouTubeEmbed src="https://youtu.be/YhXuTtHkY3A" />
 
 ---
 

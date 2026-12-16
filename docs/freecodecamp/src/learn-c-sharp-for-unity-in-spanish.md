@@ -121,7 +121,7 @@ By the end of the course, you will know the fundamentals of C# for Unity and you
 
 If you are ready to start learning C# for Unity, check out the course on the [<VPIcon icon="fa-brands fa-youtube"/>freeCodeCamp.org Spanish YouTube channel](https://youtu.be/Wa5Wcb2AW28):
 
-<VidStack src="youtube/Wa5Wcb2AW28" />
+<YouTubeEmbed src="https://youtu.be/Wa5Wcb2AW28" />
 
 ---
 

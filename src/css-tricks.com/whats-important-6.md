@@ -184,7 +184,7 @@ It’s time to start using all of that modern CSS, and that’s exactly what [<V
 
 And the commenters? They have some too!
 
-<VidStack src="youtube/dQ8_F4LPCs8" />
+<YouTubeEmbed src="https://youtu.be/dQ8_F4LPCs8" />
 
 Honestly, [Kevin (<VPIcon icon="fa-brands fa-youtube"/>`@KevinPowell`)](https://youtube.com/@KevinPowell) is the only web dev talker that I actually follow on YouTube, and [he’s *so* close to a million followers (<VPIcon icon="fa-brands fa-bluesky"/>`kevinpowell.co`)](https://bsky.app/profile/kevinpowell.co/post/3meo3mlzyfc2y) right now, so make sure to hit ‘ol K-Po’s “Subscribe” button.
 

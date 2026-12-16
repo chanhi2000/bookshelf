@@ -49,7 +49,7 @@ cover: https://digitalocean.com/api/static-content/v1/images?src=%2F_next%2Fstat
   name="How to Integrate Existing Systems with Kafka Connect | DigitalOcean"
   desc="In this tutorial, you’ll learn how to ingest data into Kafka topics using Kafka Connect - a tool used for reliably transferring data between Kafka and other …"
   url="https://digitalocean.com/community/tutorials/how-to-integrate-existing-systems-with-kafka-connect"
-  logo="https://digitalocean.com/_next/static/media/favicon.594d6067.ico"
+  logo="https://digitalocean.com/_do-www-marketing/9de6d707/_next/static/media/favicon.91372345.svg"
   preview="https://digitalocean.com/api/static-content/v1/images?src=%2F_next%2Fstatic%2Fmedia%2Fintro-to-cloud.d49bc5f7.jpeg&width=828"/>
 
 <!-- TODO: 작성 -->

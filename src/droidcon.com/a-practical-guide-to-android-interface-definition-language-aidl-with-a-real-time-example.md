@@ -47,7 +47,7 @@ cover: https://droidcon.com/wp-content/uploads/2024/12/1_bqXiu9b178PqdrckQOM31Q.
   name="A Practical Guide to Android Interface Definition Language (AIDL) with a Real-Time Example"
   desc="Android Interface Definition Language (AIDL) is a powerful tool for enabling interprocess communication (IPC) in Android applications. While theoretical explanations are helpful, understanding AIDL becomes much easier when explored through a real-world use case. In this article, we’ll dive into AIDL by creating a simple Currency Conversion Service that processes conversion rates and provides results to multiple clients."
   url="https://droidcon.com/2024/12/03/a-practical-guide-to-android-interface-definition-language-aidl-with-a-real-time-example"
-  logo="https://droidcon.com/wp-content/uploads/2021/07/favicon-300x300.png"
+  logo="https://static.wixstatic.com/media/6e1ab2_220825731a7346f4b70896647d64efda%7Emv2.png/v1/fill/w_192%2Ch_192%2Clg_1%2Cusm_0.66_1.00_0.01/6e1ab2_220825731a7346f4b70896647d64efda%7Emv2.png"
   preview="https://droidcon.com/wp-content/uploads/2024/12/1_bqXiu9b178PqdrckQOM31Q.webp"/>
 
 Android Interface Definition Language (AIDL) is a powerful tool for enabling interprocess communication (IPC) in Android applications. While theoretical explanations are helpful, understanding AIDL becomes much easier when explored through a real-world use case. In this article, we’ll dive into AIDL by creating a simple**Currency Conversion Service** that processes conversion rates and provides results to multiple clients.
@@ -212,7 +212,7 @@ This article is previously published on [<VPIcon icon="fa-brands fa-medium"/>`pr
   "title": "A Practical Guide to Android Interface Definition Language (AIDL) with a Real-Time Example",
   "desc": "Android Interface Definition Language (AIDL) is a powerful tool for enabling interprocess communication (IPC) in Android applications. While theoretical explanations are helpful, understanding AIDL becomes much easier when explored through a real-world use case. In this article, we’ll dive into AIDL by creating a simple Currency Conversion Service that processes conversion rates and provides results to multiple clients.",
   "link": "https://chanhi2000.github.io/bookshelf/droidcon.com/a-practical-guide-to-android-interface-definition-language-aidl-with-a-real-time-example.html",
-  "logo": "https://droidcon.com/wp-content/uploads/2021/07/favicon-300x300.png",
+  "logo": "https://static.wixstatic.com/media/6e1ab2_220825731a7346f4b70896647d64efda%7Emv2.png/v1/fill/w_192%2Ch_192%2Clg_1%2Cusm_0.66_1.00_0.01/6e1ab2_220825731a7346f4b70896647d64efda%7Emv2.png",
   "background": "rgba(4,20,221,0.2)"
 }
 ```

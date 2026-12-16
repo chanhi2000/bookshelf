@@ -47,7 +47,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_154.png
   name="The 5 Most Common REST API Design Mistakes (and How to Avoid Them)"
   desc="Five REST API design mistakes I see all the time, with practical fixes. Use consistent resource naming, evolve contracts instead of bumping versions, add envelopes, pagination and filtering, return Problem Details, and bake in auth, authz, and rate limits from day one."
   url="https://milanjovanovic.tech/blog/the-5-most-common-rest-api-design-mistakes-and-how-to-avoid-them"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_154.png"/>
 
 Bad APIs create friction for developers, increase maintenance costs, and make change risky. Good API design doesn't mean following every "best practice" blindly. It means choosing the right trade-offs for your context and sticking to them.
@@ -315,7 +315,7 @@ Want to dive deeper? Check out my [**Pragmatic REST APIs**](/milanjovanovic.tech
   "title": "The 5 Most Common REST API Design Mistakes (and How to Avoid Them)",
   "desc": "Five REST API design mistakes I see all the time, with practical fixes. Use consistent resource naming, evolve contracts instead of bumping versions, add envelopes, pagination and filtering, return Problem Details, and bake in auth, authz, and rate limits from day one.",
   "link": "https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/the-5-most-common-rest-api-design-mistakes-and-how-to-avoid-them.html",
-  "logo": "https://milanjovanovic.tech/profile_favicon.png",
+  "logo": "/assets/image/milanjovanovic.tech/favicon.png",
   "background": "rgba(79,70,229,0.2)"
 }
 ```

@@ -49,7 +49,7 @@ cover: https://www.milanjovanovic.tech/blog-covers/mnw_005.png
   name="3 Ways To Create Middleware In ASP.NET Core"
   desc="In this newsletter, we'll be covering three ways to create middleware in ASP.NET Core applications. Middleware allows us to introduce additional logic before or after executing an HTTP request. You are already using many of the built-in middleware available in the framework. I'm going to show you three approaches to how you can define custom middleware: With Request Delegates, By Convention, and Factory-Based."
   url="https://milanjovanovic.tech/blog/3-ways-to-create-middleware-in-asp-net-core/"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://www.milanjovanovic.tech/blog-covers/mnw_005.png"/>
 
 In this newsletter, we'll be covering three ways to create middleware in **ASP.NET Core** applications.

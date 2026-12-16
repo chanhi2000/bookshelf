@@ -40,7 +40,7 @@ cover: https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/e4c2ef53
 
 ```component VPCard
 {
-  "title": Azure > Article(s)",
+  "title": "Azure > Article(s)",
   "desc": "Article(s)",
   "link": "/devops/azure/articles/README.md",
   "logo": "/images/ico-wind.svg",

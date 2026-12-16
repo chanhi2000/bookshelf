@@ -25,7 +25,7 @@ isOriginal: false
 author:
   - name: James James
     url: https://blog.logrocket.com/author/jamesjames/
-cover: /asset/image/blog.logrocket.com/custom-events-in-javascript-a-complete-guide/banner.png
+cover: /assets/image/blog.logrocket.com/custom-events-in-javascript-a-complete-guide/banner.png
 ---
 
 # {{ $frontmatter.title }} 관련
@@ -49,11 +49,11 @@ cover: /asset/image/blog.logrocket.com/custom-events-in-javascript-a-complete-gu
   desc="In this tutorial, you can learn how to create custom events in JavaScript for your application to enhance the user experience."
   url="https://blog.logrocket.com/custom-events-in-javascript-a-complete-guide"
   logo="/assets/image/blog.logrocket.com/favicon.png"
-  preview="/asset/image/blog.logrocket.com/custom-events-in-javascript-a-complete-guide/banner.png"/>
+  preview="/assets/image/blog.logrocket.com/custom-events-in-javascript-a-complete-guide/banner.png"/>
 
 Events are everywhere in a web application. From the `DOMContentLoaded` event, which is triggered immediately when the browser is done loading and parsing HTML, to the `unload` event, which is triggered just before the user leaves your site, the experience of using a web app is essentially just a series of events. For developers, these events help us determine what just happened in an application, what a user’s state was at a specific time, and more.
 
-![JavaScript Logo](/asset/image/blog.logrocket.com/custom-events-in-javascript-a-complete-guide/banner.png)
+![JavaScript Logo](/assets/image/blog.logrocket.com/custom-events-in-javascript-a-complete-guide/banner.png)
 
 Sometimes, the available JavaScript events don’t adequately or correctly describe the state of an application. For example, when a user login fails and you want the parent component or element to know about the failure, there is no login-failed event or anything similar available to be dispatched.
 
@@ -169,7 +169,7 @@ To show how to use custom events in a JavaScript application, we’ll build a si
 
 Here is what the page will look like when we’re done:
 
-![Profile Card](/asset/image/blog.logrocket.com/custom-events-in-javascript-a-complete-guide/profile-card.png)
+![Profile Card](/assets/image/blog.logrocket.com/custom-events-in-javascript-a-complete-guide/profile-card.png)
 
 ### Building the UI
 

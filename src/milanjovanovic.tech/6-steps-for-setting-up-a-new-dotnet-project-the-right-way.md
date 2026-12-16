@@ -53,7 +53,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_164.png
   name="6 Steps for Setting Up a New .NET Project the Right Way"
   desc="Learn how to properly set up a new .NET project with EditorConfig for code consistency, Directory.Build.props for centralized configuration, central package management, static code analysis, Docker Compose or .NET Aspire for local orchestration, and GitHub Actions for CI/CD."
   url="https://milanjovanovic.tech/blog/6-steps-for-setting-up-a-new-dotnet-project-the-right-way"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_164.png"/>
 
 Starting a new .NET project is always exciting. But it's also easy to skip the groundwork that makes a project scalable and maintainable.
@@ -288,7 +288,7 @@ Once your project setup is solid, the next step is designing scalable boundaries
 
 If you're looking for a practical walkthrough of these steps, check out [<VPIcon icon="fa-brands fa-youtube"/>this video](https://youtu.be/QRgtcbxJlo0).
 
-<VidStack src="youtube/QRgtcbxJlo0" />
+<YouTubeEmbed src="https://youtu.be/QRgtcbxJlo0" />
 
 ---
 
@@ -298,7 +298,7 @@ If you're looking for a practical walkthrough of these steps, check out [<VPIcon
   "title": "6 Steps for Setting Up a New .NET Project the Right Way",
   "desc": "Learn how to properly set up a new .NET project with EditorConfig for code consistency, Directory.Build.props for centralized configuration, central package management, static code analysis, Docker Compose or .NET Aspire for local orchestration, and GitHub Actions for CI/CD.",
   "link": "https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/6-steps-for-setting-up-a-new-dotnet-project-the-right-way.html",
-  "logo": "https://milanjovanovic.tech/profile_favicon.png",
+  "logo": "/assets/image/milanjovanovic.tech/favicon.png",
   "background": "rgba(79,70,229,0.2)"
 }
 ```

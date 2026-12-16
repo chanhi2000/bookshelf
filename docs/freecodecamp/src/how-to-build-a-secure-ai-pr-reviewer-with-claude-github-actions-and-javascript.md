@@ -118,7 +118,7 @@ To follow along and get the most out of this guide, you should have:
 
 I've also created a video to go along with this article. If you're the type who likes to learn from video as well as text, you can check it out here:
 
-<VidStack src="youtube/XgAZBRZ7yy0" />
+<YouTubeEmbed src="https://youtu.be/XgAZBRZ7yy0" />
 
 :::
 
@@ -300,7 +300,7 @@ if (!apiKey) {
 const client = new Anthropic({ apiKey });
 ```
 
-You can collect the Anthropic API Key from [<VPIcon icon="fa-brands fa-claude"/>Claude Console](https://platform.claude.com/).
+You can collect the Anthropic API Key from [<VPIcon icon="iconfont icon-claude"/>Claude Console](https://platform.claude.com/).
 
 Now create the review function:
 

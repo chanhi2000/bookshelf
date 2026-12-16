@@ -66,7 +66,7 @@ If you've ever doubted the usefulness of math in programming, this course will d
 
 Watch the full course on [the freeCodeCamp.org YouTube channel (1-hour watch)](https://youtu.be/eX-ODcr3XJg).
 
-<VidStack src="youtube/eX-ODcr3XJg" />
+<YouTubeEmbed src="https://youtu.be/eX-ODcr3XJg" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

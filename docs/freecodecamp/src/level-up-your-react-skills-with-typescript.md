@@ -84,7 +84,7 @@ By the end, you’ll have a foundational understanding of how TypeScript fits in
 
 Watch the full course [<VPIcon icon="fa-brands fa-youtube"/>on the freeCodeCamp.org YouTube channel](https://youtu.be/aJP1AbZSqz8) (1-hour watch).
 
-<VidStack src="youtube/aJP1AbZSqz8" />
+<YouTubeEmbed src="https://youtu.be/aJP1AbZSqz8" />
 
 ::: info
 

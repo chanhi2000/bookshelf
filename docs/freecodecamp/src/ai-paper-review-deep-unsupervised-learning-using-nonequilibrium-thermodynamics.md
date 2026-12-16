@@ -431,25 +431,41 @@ Finally, to place this paper in context, the timeline below traces the key miles
   logo="https://github.githubassets.com/favicons/favicon-dark.svg"
   preview="https://opengraph.githubassets.com/5eafd40e26a1244ccee42b2634368760d23faf9c869d113e5c6a92ac719cd528/MOHAMMEDFAHD/Pytorch-Collections"/>
 
-<PDF url="https://arxiv.org/pdf/1312.6114" />
+<PDFViewer src="https://arxiv.org/pdf/1312.6114" />
 
-<PDF url="https://arxiv.org/pdf/1406.2661" />
+<PDFViewer src="https://arxiv.org/pdf/1406.2661" />
 
-<PDF url="https://arxiv.org/pdf/physics/9803008" />
+```component VPCard
+{
+  "title": "Annealed Importance Sampling",
+  "desc": "Simulated annealing — moving from a tractable distribution to a distribution of interest via a sequence of intermediate distributions — has traditionally been used as an inexact method of handling isolated modes in Markov chain samplers. Here, it is shown how one can use the Markov chain transitions for such an annealing sequence to define an importance sampler. The Markov chain aspect allows this method to perform acceptably even for high-dimensional problems, where finding good importance sampling distributions would otherwise be very difficult, while the use of importance weights ensures that the estimates found converge to the correct values as the number of annealing runs increases. This annealed importance sampling procedure resembles the second half of the previously-studied tempered transitions, and can be seen as a generalization of a recently-proposed variant of sequential importance sampling. It is also related to thermodynamic integration methods for estimating ratios of normalizing constants. Annealed importance sampling is most attractive when isolated modes are present, or when estimates of normalizing constants are required, but it may also be more generally useful, since its independent sampling allows one to bypass some of the problems of assessing convergence and autocorrelation in Markov chain samplers.",
+  "link": "https://arxiv.org/html/physics/9803008",
+  "logo": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-16x16.png",
+  "background": "rgba(40,38,35,0.2)"
+}
+```
 
 ```component VPCard
 {
   "title": "Estimation of Non-Normalized Statistical Models by Score Matching",
   "desc": "One often wants to estimate statistical models where the probability density function is known only up to a multiplicative normalization constant. Typically, one then has to resort to Markov Chain Monte Carlo methods, or approximations of the normalization ...",
-  "link": "https://jmlr.org/papers/v6/hyvarinen05a.html/",
+  "link": "https://jmlr.org/papers/v6/hyvarinen05a.html",
   "logo": "https://jmlr.org/img/favicon-32x32.png",
   "background": "rgba(48,48,160,0.2)"
 }
 ```
 
-<PDF url="https://arxiv.org/abs/1306.1091" />
+```component VPCard
+{
+  "title": "Deep Generative Stochastic Networks Trainable by Backprop",
+  "desc": "We introduce a novel training principle for probabilistic models that is an alternative to maximum likelihood. The proposed Generative Stochastic Networks (GSN) framework is based on learning the transition operator of a Markov chain whose stationary distribution estimates the data distribution. The transition distribution of the Markov chain is conditional on the previous state, generally involving a small move, so this conditional distribution has fewer dominant modes, being unimodal in the limit of small moves. Thus, it is easier to learn because it is easier to approximate its partition function, more like learning to perform supervised function approximation, with gradients that can be obtained by backprop. We provide theorems that generalize recent work on the probabilistic interpretation of denoising autoencoders and obtain along the way an interesting justification for dependency networks and generalized pseudolikelihood, along with a definition of an appropriate joint distribution and sampling mechanism even when the conditionals are not consistent. GSNs can be used with missing inputs and can be used to sample subsets of variables given the rest. We validate these theoretical results with experiments on two image datasets using an architecture that mimics the Deep Boltzmann Machine Gibbs sampler but allows training to proceed with simple backprop, without the need for layerwise pretraining.",
+  "link": "https://arxiv.org/html/1306.1091",
+  "logo": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-16x16.png",
+  "background": "rgba(40,38,35,0.2)"
+}
+```
 
-<PDF url="https://arxiv.org/abs/1410.8516" />
+<PDFViewer src="https://arxiv.org/pdf/1410.8516" />
 
 <SiteInfo
   name="The “Wake-Sleep” Algorithm for Unsupervised Neural Networks"
@@ -458,11 +474,11 @@ Finally, to place this paper in context, the timeline below traces the key miles
   logo="https://science.org/products/aaas/releasedAssets/images/favicon/favicon-32x32-da7530e24672f255e6c1269e845c61a0.png"
   preview="https://science.org/pb-assets/images/logos/Science-1626713665517.png"/>
 
-<PDF url="https://journals.aps.org/pre/pdf/10.1103/PhysRevE.56.5018" />
+<PDFViewer src="https://journals.aps.org/pre/pdf/10.1103/PhysRevE.56.5018" />
 
-<PDF url="https://arxiv.org/abs/1401.4082" />
+<PDFViewer src="https://arxiv.org/pdf/1401.4082" />
 
-<PDF url="https://cs.toronto.edu/~hinton/absps/tr00-004.pdf" />
+<PDFViewer src="https://cs.toronto.edu/~hinton/absps/tr00-004.pdf" />
 
 :::
 

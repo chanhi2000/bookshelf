@@ -49,7 +49,7 @@ cover: https://droidcon.com/wp-content/uploads/2024/11/1_khPFw1H7giplcH42MXQfFw-
   name="Collapsing Toolbar in Compose— PART 2"
   desc="Introduction Creating smooth, responsive user experiences in modern UI development often involves complex scrolling interactions. One common requirement is nested scrolling, where a scrollable component is embedded within another. Jetpack Compose, with its declarative approach, provides an elegant way to handle such interactions."
   url="https://droidcon.com/collapsing-toolbar-in-compose-part-2"
-  logo="https://droidcon.com/wp-content/uploads/2021/07/favicon-300x300.png"
+  logo="https://static.wixstatic.com/media/6e1ab2_220825731a7346f4b70896647d64efda%7Emv2.png/v1/fill/w_192%2Ch_192%2Clg_1%2Cusm_0.66_1.00_0.01/6e1ab2_220825731a7346f4b70896647d64efda%7Emv2.png"
   preview="https://droidcon.com/wp-content/uploads/2024/11/1_khPFw1H7giplcH42MXQfFw-1024x256.webp"/>
 
 ---
@@ -456,7 +456,7 @@ I hope it was pretty clean till now.
   "title": "Collapsing Toolbar in Compose— PART 2",
   "desc": "Introduction Creating smooth, responsive user experiences in modern UI development often involves complex scrolling interactions. One common requirement is nested scrolling, where a scrollable component is embedded within another. Jetpack Compose, with its declarative approach, provides an elegant way to handle such interactions.",
   "link": "https://chanhi2000.github.io/bookshelf/droidcon.com/collapsing-toolbar-in-compose-part-2.html",
-  "logo": "https://droidcon.com/wp-content/uploads/2021/07/favicon-300x300.png",
+  "logo": "https://static.wixstatic.com/media/6e1ab2_220825731a7346f4b70896647d64efda%7Emv2.png/v1/fill/w_192%2Ch_192%2Clg_1%2Cusm_0.66_1.00_0.01/6e1ab2_220825731a7346f4b70896647d64efda%7Emv2.png",
   "background": "rgba(4,20,221,0.2)"
 }
 ```

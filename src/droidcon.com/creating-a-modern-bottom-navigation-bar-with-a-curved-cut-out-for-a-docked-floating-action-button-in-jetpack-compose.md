@@ -49,7 +49,7 @@ cover: https://miro.medium.com/v2/resize:fit:1400/format:webp/1*IZoZYJI3YRqe97Hc
   name="Creating a Modern Bottom Navigation Bar with a Curved Cut-Out for a Docked/Floating Action Button in Jetpack Compose"
   desc="A Step-by-Step Guide to Designing Custom Navigation Panels with Smooth Curves and Docked Action Buttons"
   url="https://droidcon.com/2025/02/13/creating-a-modern-bottom-navigation-bar-with-a-curved-cut-out-for-a-docked-floating-action-button-in-jetpack-compose"
-  logo="https://droidcon.com/wp-content/uploads/2021/07/favicon-300x300.png"
+  logo="https://static.wixstatic.com/media/6e1ab2_220825731a7346f4b70896647d64efda%7Emv2.png/v1/fill/w_192%2Ch_192%2Clg_1%2Cusm_0.66_1.00_0.01/6e1ab2_220825731a7346f4b70896647d64efda%7Emv2.png"
   preview="https://miro.medium.com/v2/resize:fit:1400/format:webp/1*IZoZYJI3YRqe97HcpN4Spw.png"/>
 
 ###### A Step-by-Step Guide to Designing Custom Navigation Panels with Smooth Curves and Docked Action Buttons
@@ -582,7 +582,7 @@ This article is previously published on [proandroiddev.com.](https://proandroidd
   "title": "Creating a Modern Bottom Navigation Bar with a Curved Cut-Out for a Docked/Floating Action Button in Jetpack Compose",
   "desc": "A Step-by-Step Guide to Designing Custom Navigation Panels with Smooth Curves and Docked Action Buttons",
   "link": "https://chanhi2000.github.io/bookshelf/droidcon.com/creating-a-modern-bottom-navigation-bar-with-a-curved-cut-out-for-a-docked-floating-action-button-in-jetpack-compose.html",
-  "logo": "https://droidcon.com/wp-content/uploads/2021/07/favicon-300x300.png",
+  "logo": "https://static.wixstatic.com/media/6e1ab2_220825731a7346f4b70896647d64efda%7Emv2.png/v1/fill/w_192%2Ch_192%2Clg_1%2Cusm_0.66_1.00_0.01/6e1ab2_220825731a7346f4b70896647d64efda%7Emv2.png",
   "background": "rgba(4,20,221,0.2)"
 }
 ```

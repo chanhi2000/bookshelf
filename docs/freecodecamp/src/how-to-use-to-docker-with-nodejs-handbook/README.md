@@ -189,7 +189,7 @@ Docker works on Windows, macOS, and Linux, but each system has slightly differen
 
 If you are more of a visual learner, this YouTube video walks you through installing Docker on Windows and Linux step by step: [<VPIcon icon="fa-brands fa-youtube"/>Watch here](https://youtu.be/BuGEGM_elXY).
 
-<VidStack src="youtube/BuGEGM_elXY" />
+<YouTubeEmbed src="https://youtu.be/BuGEGM_elXY" />
 
 Here is a simple roadmap:
 

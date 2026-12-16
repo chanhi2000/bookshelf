@@ -2,7 +2,7 @@
 lang: en-US
 title: "Discover Solo: The Ultimate AI-Integrated Control Panel"
 description: "Article(s) > Discover Solo: The Ultimate AI-Integrated Control Panel"
-icon: fa-brands fa-claude
+icon: iconfont icon-claude
 category:
   - AI
   - LLM
@@ -231,7 +231,7 @@ I'm no expert here, but I understand an "MCP server" as a way to make an AI syst
   "title": "Discover Solo: The Ultimate AI-Integrated Control Panel",
   "desc": "Discover Solo: the ultimate tool for streamlining coding projects with AI integration, terminal management, and powerful debugging features.",
   "link": "https://chanhi2000.github.io/bookshelf/blog.master.dev/introducing-solo.html",
-  "logo": "https://master.dev/favicon.ico",
+  "logo": "https://blog.master.dev/favicon.ico",
   "background": "rgba(188,75,52,0.2)"
 }
 ```

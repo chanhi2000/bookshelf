@@ -49,7 +49,7 @@ cover: https://miro.medium.com/v2/resize:fit:1400/format:webp/0*PwVzAjyhIPGIgrT0
   name="Designing Effective UI Components in Jetpack Compose"
   desc="Since Google announced the Jetpack Compose 1.0 stable release, many companies have adopted Jetpack Compose to leverage its numerous advantages. With Compose’s widespread adoption across the Android ecosystem, libraries and SDKs have also begun integrating support for Compose."
   url="https://droidcon.com/2025/02/13/designing-effective-ui-components-in-jetpack-compose"
-  logo="https://droidcon.com/wp-content/uploads/2021/07/favicon-300x300.png"
+  logo="https://static.wixstatic.com/media/6e1ab2_220825731a7346f4b70896647d64efda%7Emv2.png/v1/fill/w_192%2Ch_192%2Clg_1%2Cusm_0.66_1.00_0.01/6e1ab2_220825731a7346f4b70896647d64efda%7Emv2.png"
   preview="https://miro.medium.com/v2/resize:fit:1400/format:webp/0*PwVzAjyhIPGIgrT0"/>
 
 ![](https://miro.medium.com/v2/resize:fit:1400/format:webp/0*PwVzAjyhIPGIgrT0)
@@ -302,7 +302,7 @@ This article is previously published on [proandroiddev.com.](https://proandroidd
   "title": "Designing Effective UI Components in Jetpack Compose",
   "desc": "Since Google announced the Jetpack Compose 1.0 stable release, many companies have adopted Jetpack Compose to leverage its numerous advantages. With Compose’s widespread adoption across the Android ecosystem, libraries and SDKs have also begun integrating support for Compose.",
   "link": "https://chanhi2000.github.io/bookshelf/droidcon.com/designing-effective-ui-components-in-jetpack-compose.html",
-  "logo": "https://droidcon.com/wp-content/uploads/2021/07/favicon-300x300.png",
+  "logo": "https://static.wixstatic.com/media/6e1ab2_220825731a7346f4b70896647d64efda%7Emv2.png/v1/fill/w_192%2Ch_192%2Clg_1%2Cusm_0.66_1.00_0.01/6e1ab2_220825731a7346f4b70896647d64efda%7Emv2.png",
   "background": "rgba(4,20,221,0.2)"
 }
 ```

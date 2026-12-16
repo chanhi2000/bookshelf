@@ -49,7 +49,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_161.png
   name="Building Secure APIs with Role-Based Access Control in ASP.NET Core"
   desc="Learn how to implement Role-Based Access Control (RBAC) in ASP.NET Core with custom authorization handlers, permission-based policies, and clean extension methods for both Minimal APIs and MVC controllers."
   url="https://milanjovanovic.tech/blog/building-secure-apis-with-role-based-access-control-in-aspnetcore"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_161.png"/>
 
 Authentication tells you **who** the user is. Authorization tells you **what** they can do.
@@ -338,7 +338,7 @@ The result? Authorization logic that's easy to understand, test, and modify as y
   "title": "Building Secure APIs with Role-Based Access Control in ASP.NET Core",
   "desc": "Learn how to implement Role-Based Access Control (RBAC) in ASP.NET Core with custom authorization handlers, permission-based policies, and clean extension methods for both Minimal APIs and MVC controllers.",
   "link": "https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/building-secure-apis-with-role-based-access-control-in-aspnetcore.html",
-  "logo": "https://milanjovanovic.tech/profile_favicon.png",
+  "logo": "/assets/image/milanjovanovic.tech/favicon.png",
   "background": "rgba(79,70,229,0.2)"
 }
 ```

@@ -68,7 +68,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_181.png
   name="How to Extract Structured Data From Images Using Ollama in .NET"
   desc="Vision models can do more than describe images. I used Ollama and Microsoft.Extensions.AI to extract structured receipt data into strongly typed C# objects, all running locally."
   url="https://milanjovanovic.tech/blog/how-to-extract-structured-data-from-images-using-ollama-in-dotnet"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_181.png"/>
 
 I wanted to see how well a **vision model** (LLM) could parse grocery receipts into structured data.
@@ -432,7 +432,7 @@ Hope this was useful. See you next week.
   "title": "How to Extract Structured Data From Images Using Ollama in .NET",
   "desc": "Vision models can do more than describe images. I used Ollama and Microsoft.Extensions.AI to extract structured receipt data into strongly typed C# objects, all running locally.",
   "link": "https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/how-to-extract-structured-data-from-images-using-ollama-in-dotnet.html",
-  "logo": "https://milanjovanovic.tech/profile_favicon.png",
+  "logo": "/assets/image/milanjovanovic.tech/favicon.png",
   "background": "rgba(79,70,229,0.2)"
 }
 ```

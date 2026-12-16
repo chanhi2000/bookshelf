@@ -167,7 +167,7 @@ I hope I was able to convince you that `git rebase` is powerful - but also that 
   logo="https://swimm.io/wp-content/uploads/2023/03/cropped-favicon-192x192.png"
   preview="https://swimm.io/wp-content/uploads/2024/01/HP-featured.png"/>
 
-<PDF url="https://data.cyber.org.il/networks/networks.pdf" />
+<PDFViewer src="https://data.cyber.org.il/networks/networks.pdf" />
 
 :::
 

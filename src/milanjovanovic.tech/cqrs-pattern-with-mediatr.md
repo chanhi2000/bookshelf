@@ -49,7 +49,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_060.png
   name="CQRS Pattern With MediatR"
   desc="Today I want to show you how to use the CQRS pattern to build fast and scalable applications. The CQRS pattern separates the writes and reads in the application. This separation can be logical or physical and has many benefits. I'm also going to show you how to implement CQRS in your application using MediatR."
   url="https://milanjovanovic.tech/blog/cqrs-pattern-with-mediatr/"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_060.png"/>
 
 Today I want to show you how to use the **CQRS** pattern to build fast and scalable applications.
@@ -142,7 +142,7 @@ Implementing CQRS with MediatR has two components:
 
 I made an in-depth video explaining this process, and you can [<VPIcon icon="fa-brands fa-youtube"/>watch it here.](https://youtu.be/vdi-p9StmG0)
 
-<VidStack src="youtube/vdi-p9StmG0" />
+<YouTubeEmbed src="https://youtu.be/vdi-p9StmG0" />
 
 You use the `ISender` interface to `Send` the command or query. MediatR takes care of routing the command or query to the respective handler.
 

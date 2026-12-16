@@ -47,7 +47,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_176.png
   name="Solving Message Ordering from First Principles"
   desc="Per-aggregate ordering is what we really want. But queues with competing consumers make it surprisingly easy to break. This article shows how the “fix” naturally evolves into a saga."
   url="https://milanjovanovic.tech/blog/solving-message-ordering-from-first-principles"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_176.png"/>
 
 Most systems don't need *global* message ordering.
@@ -317,7 +317,7 @@ You design the workflow the business actually needs.
   "title": "Solving Message Ordering from First Principles",
   "desc": "Per-aggregate ordering is what we really want. But queues with competing consumers make it surprisingly easy to break. This article shows how the “fix” naturally evolves into a saga.",
   "link": "https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/solving-message-ordering-from-first-principles.html",
-  "logo": "https://milanjovanovic.tech/profile_favicon.png",
+  "logo": "/assets/image/milanjovanovic.tech/favicon.png",
   "background": "rgba(79,70,229,0.2)"
 }
 ```

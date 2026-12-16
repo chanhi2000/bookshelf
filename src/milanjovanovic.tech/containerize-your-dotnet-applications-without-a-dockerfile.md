@@ -59,7 +59,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_179.png
   name="Containerize Your .NET Applications Without a Dockerfile"
   desc="Learn how to containerize .NET applications without writing a single line of Dockerfile. The .NET SDK has built-in support for publishing directly to container images."
   url="https://milanjovanovic.tech/blog/containerize-your-dotnet-applications-without-a-dockerfile"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_179.png"/>
 
 Containers have become the standard for deploying modern applications. But if you've ever written a [<VPIcon icon="fa-brands fa-docker"/>Dockerfile](https://docs.docker.com/reference/dockerfile/), you know it can be tedious. You need to understand multi-stage builds, pick the right base images, configure the right ports, and remember to copy files in the correct order.
@@ -313,7 +313,7 @@ Just enable the feature, customize what you need, and publish.
   "title": "Containerize Your .NET Applications Without a Dockerfile",
   "desc": "Learn how to containerize .NET applications without writing a single line of Dockerfile. The .NET SDK has built-in support for publishing directly to container images.",
   "link": "https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/containerize-your-dotnet-applications-without-a-dockerfile.html",
-  "logo": "https://milanjovanovic.tech/profile_favicon.png",
+  "logo": "/assets/image/milanjovanovic.tech/favicon.png",
   "background": "rgba(79,70,229,0.2)"
 }
 ```

@@ -79,7 +79,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_153.png
   name="How to Keep Your Data Boundaries Intact in a Modular Monolith"
   desc="Want real boundaries in your modular monolith? This article shows how to enforce them at the database level using Postgres schemas, roles, and EF Core — so your modules can't step on each other's data, even by accident."
   url="https://milanjovanovic.tech/blog/how-to-keep-your-data-boundaries-intact-in-a-modular-monolith"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_153.png"/>
 
 [**Modular monoliths**](/milanjovanovic.tech/what-is-a-modular-monolith.md) promise the productivity of a monolith and the clear boundaries of microservices. They work because each module is self-contained: its domain model, behavior and data live behind a boundary. But one of the hardest places to maintain those boundaries is in the database.
@@ -274,7 +274,7 @@ If you found this article valuable, check out my previous posts on modular monol
   "title": "What Is a Modular Monolith?",
   "desc": "Modular monoliths blend the simplicity and robustness of traditional monolithic applications with the flexibility and scalability of microservices. Today, I'll introduce you to the modular monolith architecture and why you should know about it.",
   "link": "/milanjovanovic.tech/what-is-a-modular-monolith.md",
-  "logo": "https://milanjovanovic.tech/profile_favicon.png",
+  "logo": "/assets/image/milanjovanovic.tech/favicon.png",
   "background": "rgba(79,70,229,0.2)"
 }
 ```
@@ -284,7 +284,7 @@ If you found this article valuable, check out my previous posts on modular monol
   "title": "Modular Monolith Data Isolation",
   "desc": "Modular monoliths are an architectural approach that's becoming very popular. They combine the benefits of modularity and monolithic design. Data isolation ensures that modules are independent and loosely coupled. Today, I will show you four data isolation approaches for modular monoliths",
   "link": "/milanjovanovic.tech/modular-monolith-data-isolation.md",
-  "logo": "https://milanjovanovic.tech/profile_favicon.png",
+  "logo": "/assets/image/milanjovanovic.tech/favicon.png",
   "background": "rgba(79,70,229,0.2)"
 }
 ```
@@ -294,7 +294,7 @@ If you found this article valuable, check out my previous posts on modular monol
   "title": "Internal vs. Public APIs in Modular Monoliths",
   "desc": "Every article about modular monoliths tells you to use public APIs between modules, but they rarely explain why these APIs exist or how to design them properly. After building several large-scale modular monoliths, I've learned that public APIs are not just about clean code - they're about controlling chaos.",
   "link": "/milanjovanovic.tech/internal-vs-public-apis-in-modular-monoliths.md",
-  "logo": "https://milanjovanovic.tech/profile_favicon.png",
+  "logo": "/assets/image/milanjovanovic.tech/favicon.png",
   "background": "rgba(79,70,229,0.2)"
 }
 ```
@@ -309,7 +309,7 @@ If you want a structured, hands-on approach to building modular systems, from de
   "title": "How to Keep Your Data Boundaries Intact in a Modular Monolith",
   "desc": "Want real boundaries in your modular monolith? This article shows how to enforce them at the database level using Postgres schemas, roles, and EF Core — so your modules can't step on each other's data, even by accident.",
   "link": "https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/how-to-keep-your-data-boundaries-intact-in-a-modular-monolith.html",
-  "logo": "https://milanjovanovic.tech/profile_favicon.png",
+  "logo": "/assets/image/milanjovanovic.tech/favicon.png",
   "background": "rgba(79,70,229,0.2)"
 }
 ```

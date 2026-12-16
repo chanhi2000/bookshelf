@@ -45,7 +45,7 @@ cover: https://www.milanjovanovic.tech/blog-covers/mnw_004.png
   name="How To Approach Clean Architecture Folder Structure"
   desc="Clean Architecture is a popular approach to structuring your .NET application. It's a layered architecture and splits into four layers: Domain, Application, Infrastructure, and Presentation. Each of the layers is typically one project in your solution. How do we create this in our .NET solutions?"
   url="https://milanjovanovic.tech/blog/clean-architecture-folder-structure/"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://www.milanjovanovic.tech/blog-covers/mnw_004.png"/>
 
 **Clean Architecture** is a popular approach to structuring your application.

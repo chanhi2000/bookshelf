@@ -47,7 +47,7 @@ cover: https://droidcon.com/wp-content/uploads/2024/11/1_yA3E5J_8MJOqw7Ng2ZCBOQ-
   name="Java and Kotlin: A Comprehensive Guide to New and Key Features Across Versions"
   desc="In the previous article, I explored which version of Java and Kotlin you can or cannot use depending on your AGP, Android Studio etc.. Lets continue that journey by specifying which features you have in each version of Java and Kotlin. It never hurts to refresh our memory from time to time right?"
   url="https://droidcon.com/java-and-kotlin-a-comprehensive-guide-to-new-and-key-features-across-versions"
-  logo="https://droidcon.com/wp-content/uploads/2021/07/favicon-300x300.png"
+  logo="https://static.wixstatic.com/media/6e1ab2_220825731a7346f4b70896647d64efda%7Emv2.png/v1/fill/w_192%2Ch_192%2Clg_1%2Cusm_0.66_1.00_0.01/6e1ab2_220825731a7346f4b70896647d64efda%7Emv2.png"
   preview="https://droidcon.com/wp-content/uploads/2024/11/1_yA3E5J_8MJOqw7Ng2ZCBOQ-600x600.webp"/>
 
 ![This image was generated with the assistance of AI](https://droidcon.com/wp-content/uploads/2024/11/1_yA3E5J_8MJOqw7Ng2ZCBOQ-600x600.webp)
@@ -320,7 +320,7 @@ This article is previously published on [proandroiddev.com (<VPIcon icon="fa-bra
   "title": "Java and Kotlin: A Comprehensive Guide to New and Key Features Across Versions",
   "desc": "In the previous article, I explored which version of Java and Kotlin you can or cannot use depending on your AGP, Android Studio etc.. Lets continue that journey by specifying which features you have in each version of Java and Kotlin. It never hurts to refresh our memory from time to time right?",
   "link": "https://chanhi2000.github.io/bookshelf/droidcon.com/java-and-kotlin-a-comprehensive-guide-to-new-and-key-features-across-versions.html",
-  "logo": "https://droidcon.com/wp-content/uploads/2021/07/favicon-300x300.png",
+  "logo": "https://static.wixstatic.com/media/6e1ab2_220825731a7346f4b70896647d64efda%7Emv2.png/v1/fill/w_192%2Ch_192%2Clg_1%2Cusm_0.66_1.00_0.01/6e1ab2_220825731a7346f4b70896647d64efda%7Emv2.png",
   "background": "rgba(4,20,221,0.2)"
 }
 ```

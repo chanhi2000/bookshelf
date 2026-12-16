@@ -49,7 +49,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_208.png
   name="From 17ms to 0.04ms: How to Design the Right SQL Index"
   desc="What does a good SQL index look like? I seeded Postgres with 1 million comments and measured every indexing decision with EXPLAIN ANALYZE: a 17ms sequential…"
   url="https://milanjovanovic.tech/blog/how-to-design-the-right-sql-index"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_208.png"/>
 
 A good SQL index comes from the queries your application runs, not from the table schema. Composite indexes need the right column order: equality columns first, then the column you sort or range on. `EXPLAIN ANALYZE` is how you verify it: a sequential scan over 1 million comments takes 17ms, and the right composite index answers in 0.04ms.
@@ -286,7 +286,7 @@ Yes. Every insert, update, and delete maintains every index on the table, so eac
   "title": "From 17ms to 0.04ms: How to Design the Right SQL Index",
   "desc": "What does a good SQL index look like? I seeded Postgres with 1 million comments and measured every indexing decision with EXPLAIN ANALYZE: a 17ms sequential…",
   "link": "https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/how-to-design-the-right-sql-index.html",
-  "logo": "https://milanjovanovic.tech/profile_favicon.png",
+  "logo": "/assets/image/milanjovanovic.tech/favicon.png",
   "background": "rgba(79,70,229,0.2)"
 }
 ```

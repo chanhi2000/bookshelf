@@ -65,7 +65,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_187.png
   name="Getting Started With PgVector in .NET for Simple Vector Search"
   desc="Vector search doesn't require a dedicated vector database. PostgreSQL with pgvector gives you similarity search right next to your relational data. Here's how to set it up in .NET with Aspire, Dapper, and Ollama."
   url="https://milanjovanovic.tech/blog/getting-started-with-pgvector-in-dotnet-for-simple-vector-search"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_187.png"/>
 
 Not every AI feature needs a dedicated vector database.
@@ -340,7 +340,7 @@ If you want to explore more advanced scenarios like [**building semantic search 
   "title": "Getting Started With PgVector in .NET for Simple Vector Search",
   "desc": "Vector search doesn't require a dedicated vector database. PostgreSQL with pgvector gives you similarity search right next to your relational data. Here's how to set it up in .NET with Aspire, Dapper, and Ollama.",
   "link": "https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/getting-started-with-pgvector-in-dotnet-for-simple-vector-search.html",
-  "logo": "https://milanjovanovic.tech/profile_favicon.png",
+  "logo": "/assets/image/milanjovanovic.tech/favicon.png",
   "background": "rgba(79,70,229,0.2)"
 }
 ```

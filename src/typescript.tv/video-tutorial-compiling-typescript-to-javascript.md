@@ -57,7 +57,7 @@ In this TypeScript tutorial we explore the significance of platform consideratio
 
 ::: info Video Tutorial
 
-<VidStack src="youtube/O6JNTocH0y0" />
+<YouTubeEmbed src="https://youtu.be/O6JNTocH0y0" />
 
 :::
 

@@ -49,7 +49,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_112.png
   name="Problem Details for ASP.NET Core APIs"
   desc="Discover how to leverage Problem Details in ASP.NET Core to create consistent, informative API error responses that enhance developer experience and comply with RFC 9457. This comprehensive guide explores the latest features in .NET 8 and 9, demonstrating how to implement custom exception handlers, utilize IProblemDetailsService, and apply best practices for robust error handling in your APIs."
   url="https://milanjovanovic.tech/blog/problem-details-for-aspnetcore-apis"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_112.png"/>
 
 When developing HTTP APIs, providing consistent and informative error responses is crucial for a smooth developer experience. **Problem Details** in ASP.NET Core offers a standardized solution to this challenge, ensuring your APIs communicate errors effectively and uniformly.
@@ -315,7 +315,7 @@ Good luck out there, and I'll see you next week.
   "title": "Problem Details for ASP.NET Core APIs",
   "desc": "Discover how to leverage Problem Details in ASP.NET Core to create consistent, informative API error responses that enhance developer experience and comply with RFC 9457. This comprehensive guide explores the latest features in .NET 8 and 9, demonstrating how to implement custom exception handlers, utilize IProblemDetailsService, and apply best practices for robust error handling in your APIs.",
   "link": "https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/problem-details-for-aspnetcore-apis.html",
-  "logo": "https://milanjovanovic.tech/profile_favicon.png",
+  "logo": "/assets/image/milanjovanovic.tech/favicon.png",
   "background": "rgba(79,70,229,0.2)"
 }
 ```

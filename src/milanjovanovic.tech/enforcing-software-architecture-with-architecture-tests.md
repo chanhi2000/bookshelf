@@ -49,7 +49,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_036.png
   name="Enforcing Software Architecture With Architecture Tests"
   desc="Software architecture is a blueprint for how you should structure your system. You can follow this blueprint strictly, or you can give yourself varying levels of freedom. But when deadlines are tight, and you start cutting corners, that beautiful software architecture you built crumbles like a house of cards. How can you enforce your software architecture? By writing architecture tests. Architecture tests are automated tests that verify the structure and design of your code. You can use them to enforce your software architecture and the direction of dependencies of your projects."
   url="https://milanjovanovic.tech/blog/enforcing-software-architecture-with-architecture-tests/"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_036.png"/>
 
 **Software architecture** is a blueprint for how you should structure your system. You can follow this blueprint strictly, or you can give yourself varying levels of freedom.

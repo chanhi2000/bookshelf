@@ -130,6 +130,8 @@ Glue database names can't contain hyphens, so use underscores there, for example
 
 Pick any region you like, but stay in the same one for every step.
 
+:::
+
 ---
 
 ## How to Create Three S3 Buckets

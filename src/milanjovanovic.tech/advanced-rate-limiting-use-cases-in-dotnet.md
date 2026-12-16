@@ -49,7 +49,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_051.png
   name="Advanced Rate Limiting Use Cases In .NET"
   desc="Rate limiting is about restricting the number of requests to your application. It's usually applied within a specific time window or based on some other criteria. Rate limiting is practical for a few reasons: - Improves security - Guards against DDoS attacks - Prevents overloading of application servers - Reduces costs by preventing unnecessary resource consumption But you need to know how to implement it correctly, or you could grind your system to a halt."
   url="https://milanjovanovic.tech/blog/advanced-rate-limiting-use-cases-in-dotnet/"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_051.png"/>
 
 **Rate limiting** is about restricting the number of requests to your application. It's usually applied within a specific time window or based on other criteria.

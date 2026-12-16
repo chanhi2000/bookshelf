@@ -49,7 +49,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_040.png
   name="Scheduling Background Jobs With Quartz.NET"
   desc="If you're building a scalable application, it's a common requirement to offload some work in your application to a background job. A few examples of that are: - Publishing email notifications - Generating reports - Updating a cache - Image processing How can you create a recurring background job in .NET? Quartz.NET is a full-featured, open source job scheduling system that can be used from smallest apps to large scale enterprise systems."
   url="https://milanjovanovic.tech/blog/scheduling-background-jobs-with-quartz-net/"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_040.png"/>
 
 If you're building a scalable application, it's a common requirement to offload some work in your application to a **background job**.
@@ -231,7 +231,7 @@ There's some room for improvement to make scheduling jobs easier and reduce boil
 
 If you want to see a tutorial on using **Quartz.NET**, I made an in-depth video about [<VPIcon icon="fa-brands fa-youtube"/>**using Quartz for processing Outbox messages**](https://youtu.be/XALvnX7MPeo).
 
-<VidStack src="youtube/XALvnX7MPeo" />
+<YouTubeEmbed src="https://youtu.be/XALvnX7MPeo" />
 
 That's all for this week.
 

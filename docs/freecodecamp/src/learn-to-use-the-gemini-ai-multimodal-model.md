@@ -98,5 +98,5 @@ By integrating Gemini into your projects, you can enhance user experiences, stre
 
 Head over to the [<VPIcon icon="fa-brands fa-youtube"/>freeCodeCamp.org YouTube channel](https://youtu.be/vXjOywyMBN8) and start your journey with the Gemini AI MultiModal Model Course (1-hour watch).
 
-<VidStack src="youtube/vXjOywyMBN8" />
+<YouTubeEmbed src="https://youtu.be/vXjOywyMBN8" />
 

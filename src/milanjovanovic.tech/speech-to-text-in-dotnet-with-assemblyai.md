@@ -69,7 +69,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_213.png
   name="I Replaced a $120/Year SaaS With My Own App"
   desc="I paid $120 a year for a transcription tool until a coding agent helped me get my own version running in under an hour."
   url="https://milanjovanovic.tech/blog/speech-to-text-in-dotnet-with-assemblyai"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_213.png"/>
 
 I replaced a $120-a-year transcription subscription with a .NET app that uses AssemblyAI to turn recordings into text and SRT subtitles. A coding agent helped build the first version in under an hour. The app processes recordings in the background and stops uncertain submissions for review to avoid duplicate charges.
@@ -194,7 +194,7 @@ I deploy it with [<VPIcon icon="fas fa-globe"/>Dokploy](https://dokploy.com) on 
 
 Maintenance is harder to price. If the API changes or a deployment fails, that's my time to spend. A stable API helps, but backups, dependency updates, and deployment problems still need attention.
 
-My [<VPIcon icon="fa-brands fa-claude"/>Claude Max 20x plan](https://support.claude.com/en/articles/11049741-what-is-the-max-plan), which I use for Claude Code, costs $200 a month. Avoiding the next $120 annual TurboScribe renewal covers **60% of the Claude bill for the month I built this**, before the app's running costs. After a year's estimated base transcription costs, that's still about **56% of one month's Claude subscription**, before hosting, maintenance, and other usage.
+My [<VPIcon icon="iconfont icon-claude"/>Claude Max 20x plan](https://support.claude.com/en/articles/11049741-what-is-the-max-plan), which I use for Claude Code, costs $200 a month. Avoiding the next $120 annual TurboScribe renewal covers **60% of the Claude bill for the month I built this**, before the app's running costs. After a year's estimated base transcription costs, that's still about **56% of one month's Claude subscription**, before hosting, maintenance, and other usage.
 
 ---
 
@@ -250,7 +250,7 @@ At the time of writing, Universal-3.5 Pro costs $0.21 per audio hour. An estimat
   "title": "I Replaced a $120/Year SaaS With My Own App",
   "desc": "I paid $120 a year for a transcription tool until a coding agent helped me get my own version running in under an hour.",
   "link": "https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/speech-to-text-in-dotnet-with-assemblyai.html",
-  "logo": "https://milanjovanovic.tech/profile_favicon.png",
+  "logo": "/assets/image/milanjovanovic.tech/favicon.png",
   "background": "rgba(79,70,229,0.2)"
 }
 ```

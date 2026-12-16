@@ -47,7 +47,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_037.png
   name="Visualize Your Software Architecture With The C4 Model"
   desc="Software architecture diagrams are a great way to communicate how you are planning to build a software system or how an existing software system works. However, the majority of software architecture diagrams I've seen are a total mess. If only there was a standard way to visualize your software architecture... Enter the C4 model, which stands for context, containers, components, and code. The C4 model is a lightweight approach to describing your software architecture."
   url="https://milanjovanovic.tech/blog/visualize-your-software-architecture-with-the-c4-model/"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_037.png"/>
 
 **Software architecture** diagrams are a great way to communicate how you are planning to build a software system or how an existing software system works.

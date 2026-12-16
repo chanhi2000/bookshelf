@@ -63,7 +63,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_186.png
   name="Scaling SignalR With a Redis Backplane"
   desc=".NET • ASP.NET Core • Software Architecture"
   url="https://milanjovanovic.tech/blog/scaling-signalr-with-redis-backplane"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_186.png"/>
 
 I ran into this one the hard way.
@@ -214,7 +214,7 @@ Hope this was useful. See you next week.
   "title": "Scaling SignalR With a Redis Backplane",
   "desc": ".NET • ASP.NET Core • Software Architecture",
   "link": "https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/scaling-signalr-with-redis-backplane.html",
-  "logo": "https://milanjovanovic.tech/profile_favicon.png",
+  "logo": "/assets/image/milanjovanovic.tech/favicon.png",
   "background": "rgba(79,70,229,0.2)"
 }
 ```

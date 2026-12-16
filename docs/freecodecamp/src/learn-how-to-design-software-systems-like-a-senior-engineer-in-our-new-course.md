@@ -88,7 +88,7 @@ You'll also learn the five dimensions you are actually evaluated on during syste
 
 Watch the full course now on [<VPIcon icon="fa-brands fa-youtube"/>the freeCodeCamp.org YouTube channel](https://youtu.be/soTfFFIQQ8U) (3-hour watch).
 
-<VidStack src="youtube/soTfFFIQQ8U" />
+<YouTubeEmbed src="https://youtu.be/soTfFFIQQ8U" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

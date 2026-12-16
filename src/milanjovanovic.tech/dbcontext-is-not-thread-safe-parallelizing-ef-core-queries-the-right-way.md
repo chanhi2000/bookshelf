@@ -49,7 +49,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_171.png
   name="DbContext is Not Thread-Safe: Parallelizing EF Core Queries the Right Way"
   desc="Learn how to safely parallelize EF Core queries to improve performance by using IDbContextFactory to create isolated contexts, avoiding the thread-safety exceptions caused by sharing a single DbContext instance."
   url="https://milanjovanovic.tech/blog/dbcontext-is-not-thread-safe-parallelizing-ef-core-queries-the-right-way"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_171.png"/>
 
 We have all built *that* endpoint.
@@ -260,7 +260,7 @@ Next time you are staring at a slow dashboard, don't reach for raw SQL immediate
   "title": "DbContext is Not Thread-Safe: Parallelizing EF Core Queries the Right Way",
   "desc": "Learn how to safely parallelize EF Core queries to improve performance by using IDbContextFactory to create isolated contexts, avoiding the thread-safety exceptions caused by sharing a single DbContext instance.",
   "link": "https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/dbcontext-is-not-thread-safe-parallelizing-ef-core-queries-the-right-way.html",
-  "logo": "https://milanjovanovic.tech/profile_favicon.png",
+  "logo": "/assets/image/milanjovanovic.tech/favicon.png",
   "background": "rgba(79,70,229,0.2)"
 }
 ```

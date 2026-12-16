@@ -65,7 +65,7 @@ Writing reinforcement learning algorithms in C strips away high-level abstractio
 
 This course provides a practical, step-by-step guide in building AI systems from first principles. Watch the full course [<VPIcon icon="fa-brands fa-youtube"/>on the freeCodeCamp.org YouTube](https://youtu.be/R5fPn6W8m6k) channel (2-hour watch).
 
-<VidStack src="youtube/R5fPn6W8m6k" />
+<YouTubeEmbed src="https://youtu.be/R5fPn6W8m6k" />
 
 ::: info
 

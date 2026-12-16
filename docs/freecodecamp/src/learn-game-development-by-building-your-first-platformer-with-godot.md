@@ -76,7 +76,7 @@ Another unique thing about this course is the creators, Sarah and Reem. They are
 
 Watch the full course [<VPIcon icon="fa-brands fa-youtube"/>on the freeCodeCamp.org YouTube channel](https://youtu.be/MiPkcTaRbfQ) (1-hour watch).
 
-<VidStack src="youtube/MiPkcTaRbfQ" />
+<YouTubeEmbed src="https://youtu.be/MiPkcTaRbfQ" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

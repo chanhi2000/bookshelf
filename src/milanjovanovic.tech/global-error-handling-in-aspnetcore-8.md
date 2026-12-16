@@ -314,7 +314,7 @@ Exceptions are also [extremely expensive (<VPIcon icon="iconfont icon-github"/>`
 
 If you want to get rid of exceptions in your code, [<VPIcon icon="fa-brands fa-youtube"/>**check out this video.**](https://youtu.be/WCCkEe_Hy2Y)
 
-<VidStack src="youtube/WCCkEe_Hy2Y" />
+<YouTubeEmbed src="https://youtu.be/WCCkEe_Hy2Y" />
 
 Thanks for reading, and stay awesome!
 

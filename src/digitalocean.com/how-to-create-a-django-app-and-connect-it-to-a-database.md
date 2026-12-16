@@ -82,7 +82,7 @@ cover: https://community-cdn-digitalocean-com.global.ssl.fastly.net/JN8RModxvJL6
   name="How To Create a Django App and Connect it to a Database"
   desc="In this tutorial, you will learn how to set up the initial foundation for a blog website with connections to a MySQL database. This will involve creating the… "
   url="https://digitalocean.com/community/tutorials/how-to-create-a-django-app-and-connect-it-to-a-database"
-  logo="https://digitalocean.com/_next/static/media/favicon.594d6067.ico"
+  logo="https://digitalocean.com/_do-www-marketing/9de6d707/_next/static/media/favicon.91372345.svg"
   preview="https://community-cdn-digitalocean-com.global.ssl.fastly.net/JN8RModxvJL6bTWzF4pA3ZGP"/>
 
 ## Introduction
@@ -525,7 +525,7 @@ Now that these basic settings and configurations are complete, you can begin dev
   "title": "How To Create a Django App and Connect it to a Database",
   "desc": "In this tutorial, you will learn how to set up the initial foundation for a blog website with connections to a MySQL database. This will involve creating the… ",
   "link": "https://chanhi2000.github.io/bookshelf/digitalocean.com/how-to-create-a-django-app-and-connect-it-to-a-database.html",
-  "logo": "https://digitalocean.com/_next/static/media/favicon.594d6067.ico",
+  "logo": "https://digitalocean.com/_do-www-marketing/9de6d707/_next/static/media/favicon.91372345.svg",
   "background": "rgba(44,103,246,0.2)"
 }
 ```

@@ -49,7 +49,7 @@ cover: https://digitalocean.com/api/static-content/v1/images?src=%2F_next%2Fstat
   name="How To Set Up a Multi-Node Kafka Cluster using KRaft | DigitalOcean"
   desc="Learn to create a Kafka cluster with KRaft for scalable, fault-tolerant real-time data processing in this step-by-step tutorial…"
   url="https://digitalocean.com/community/tutorials/how-to-set-up-a-multi-node-kafka-cluster-using-kraft"
-  logo="https://digitalocean.com/_next/static/media/favicon.594d6067.ico"
+  logo="https://digitalocean.com/_do-www-marketing/9de6d707/_next/static/media/favicon.91372345.svg"
   preview="https://digitalocean.com/api/static-content/v1/images?src=%2F_next%2Fstatic%2Fmedia%2Fintro-to-cloud.d49bc5f7.jpeg&width=828"/>
 
 <!-- TODO: 작성 -->

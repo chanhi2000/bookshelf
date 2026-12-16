@@ -2,7 +2,7 @@
 lang: en-US
 title: "AI Paper Review: Improving Language Understanding by Generative Pre-Training (GPT-1)"
 description: "Article(s) > AI Paper Review: Improving Language Understanding by Generative Pre-Training (GPT-1)"
-icon: fa-brands fa-openai
+icon: iconfont icon-openai
 category:
   - AI
   - LLM
@@ -70,7 +70,7 @@ In each article, you’ll get a simple breakdown of the paper, how it works, and
 
 The first paper I'll be reviewing is "Improving Language Understanding by Generative Pre-Training", by Alec Radford, Karthik Narasimhan, Tim Salimans, and Ilya Sutskever.
 
-Here's the actual paper if you want to read it yourself: [<VPIcon icon="fa-brands fa-openai"/>Read the paper](https://cdn.openai.com/research-covers/language-unsupervised/language_understanding_paper.pdf).
+Here's the actual paper if you want to read it yourself: [<VPIcon icon="iconfont icon-openai"/>Read the paper](https://cdn.openai.com/research-covers/language-unsupervised/language_understanding_paper.pdf).
 
 And here's a little infographic of what we'll cover here:
 
@@ -262,21 +262,21 @@ In my view, this is the moment where things really changed. What started here wi
   logo="https://github.githubassets.com/favicons/favicon-dark.svg"
   preview="https://opengraph.githubassets.com/fdfc1f620539855c2fb8ffb3c0a6cf9a996caac23110da9035eeb5ff4bfa22dc/MOHAMMEDFAHD/Pytorch-Collections"/>
 
-<PDF url="https://arxiv.org/pdf/1301.3781"/>
+<PDFViewer src="https://arxiv.org/pdf/1301.3781"/>
 
-<PDF url="https://aclanthology.org/D14-1162.pdf"/>
+<PDFViewer src="https://aclanthology.org/D14-1162.pdf"/>
 
-<PDF url="https://arxiv.org/pdf/1706.03762"/>
+<PDFViewer src="https://arxiv.org/pdf/1706.03762"/>
 
-<PDF url="https://arxiv.org/pdf/1511.01432"/>
+<PDFViewer src="https://arxiv.org/pdf/1511.01432"/>
 
-<PDF url="https://arxiv.org/pdf/1801.06146"/>
+<PDFViewer src="https://arxiv.org/pdf/1801.06146"/>
 
-<PDF url="https://aclanthology.org/P17-1194.pdf"/>
+<PDFViewer src="https://aclanthology.org/P17-1194.pdf"/>
 
-<PDF url="https://arxiv.org/pdf/1506.06726"/>
+<PDFViewer src="https://arxiv.org/pdf/1506.06726"/>
 
-<PDF url="https://arxiv.org/pdf/1705.02364"/>
+<PDFViewer src="https://arxiv.org/pdf/1705.02364"/>
 
 :::
 

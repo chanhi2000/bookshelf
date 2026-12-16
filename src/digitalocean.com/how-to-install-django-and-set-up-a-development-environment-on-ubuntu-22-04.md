@@ -71,7 +71,7 @@ cover: https://community-cdn-digitalocean-com.global.ssl.fastly.net/gSWNVTLXhtRM
   name="How To Install Django and Set Up a Development Environment on Ubuntu 22.04"
   desc="Django is a free and open-source web framework written in Python with its core principles being scalability, re-usability and rapid development. In this tuto… "
   url="https://digitalocean.com/community/tutorials/how-to-install-django-and-set-up-a-development-environment-on-ubuntu-22-04"
-  logo="https://digitalocean.com/_next/static/media/favicon.594d6067.ico"
+  logo="https://digitalocean.com/_do-www-marketing/9de6d707/_next/static/media/favicon.91372345.svg"
   preview="https://community-cdn-digitalocean-com.global.ssl.fastly.net/gSWNVTLXhtRMLSJ4bk37bF3w"/>
 
 ## Introduction
@@ -330,7 +330,7 @@ You now have the foundation needed to get started building Django web applicatio
   "title": "How To Install Django and Set Up a Development Environment on Ubuntu 22.04",
   "desc": "Django is a free and open-source web framework written in Python with its core principles being scalability, re-usability and rapid development. In this tuto… ",
   "link": "https://chanhi2000.github.io/bookshelf/digitalocean.com/how-to-install-django-and-set-up-a-development-environment-on-ubuntu-22-04.html",
-  "logo": "https://digitalocean.com/_next/static/media/favicon.594d6067.ico",
+  "logo": "https://digitalocean.com/_do-www-marketing/9de6d707/_next/static/media/favicon.91372345.svg",
   "background": "rgba(44,103,246,0.2)"
 }
 ```

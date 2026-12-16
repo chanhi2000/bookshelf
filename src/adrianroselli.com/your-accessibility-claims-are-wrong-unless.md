@@ -239,7 +239,7 @@ Centre for Accessibility Australia has a nifty resource for using the [<VPIcon i
   logo="https://tetralogical.com/_images/favicons/icon.svg"
   preview="https://tetralogical.com/_images/screenshots/blog-2021-11-15-browsing-with-speech-recognition.png"/>
 
-<VidStack src="youtube/1OBoXqM3B4A" />
+<YouTubeEmbed src="https://youtu.be/1OBoXqM3B4A" />
 
 #### Best Practices
 

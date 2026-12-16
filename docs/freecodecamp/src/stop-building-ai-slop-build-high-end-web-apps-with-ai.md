@@ -2,7 +2,7 @@
 lang: en-US
 title: "Stop Building AI Slop: Build High-End Web Apps with AI"
 description: "Article(s) > Stop Building AI Slop: Build High-End Web Apps with AI"
-icon: fa-brands fa-claude
+icon: iconfont icon-claude
 category:
   - AI
   - LLM
@@ -75,7 +75,7 @@ financial influencer tracker with interactive dashboards, detailed charts, and r
 
 Watch the video on [<VPIcon icon="fa-brands fa-youtube"/>the freeCodeCamp.org YouTube channel](https://youtu.be/g3X8JauSWTM) (1-hour watch).
 
-<VidStack src="youtube/g3X8JauSWTM" />
+<YouTubeEmbed src="https://youtu.be/g3X8JauSWTM" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

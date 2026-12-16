@@ -46,7 +46,7 @@ cover: https://digitalocean.com/_next/static/media/intro-to-cloud.d49bc5f7.jpeg
   name="Eliminate Render-Blocking JavaScript with Async and Defer"
   desc="Async and defer are two HTML5 attributes that allow delaying execution of scripts, eliminating blocking JavaScript. A must for performance! "
   url="https://digitalocean.com/community/tutorials/html-defer-async"
-  logo="https://digitalocean.com/_next/static/media/favicon.594d6067.ico"
+  logo="https://digitalocean.com/_do-www-marketing/9de6d707/_next/static/media/favicon.91372345.svg"
   preview="https://digitalocean.com/_next/static/media/intro-to-cloud.d49bc5f7.jpeg"/>
 
 With HTML5, we get two new boolean attributes for the `<script>` tag: async and defer. Async allows execution of scripts asynchronously and defer allows execution only after the whole document has been parsed.
@@ -84,7 +84,7 @@ Note that both attributes don’t have any effect on inline scripts.
   "title": "Eliminate Render-Blocking JavaScript with Async and Defer",
   "desc": "Async and defer are two HTML5 attributes that allow delaying execution of scripts, eliminating blocking JavaScript. A must for performance! ",
   "link": "https://chanhi2000.github.io/bookshelf/digitalocean.com/html-defer-async.html",
-  "logo": "https://digitalocean.com/_next/static/media/favicon.594d6067.ico",
+  "logo": "https://digitalocean.com/_do-www-marketing/9de6d707/_next/static/media/favicon.91372345.svg",
   "background": "rgba(44,103,246,0.2)"
 }
 ```

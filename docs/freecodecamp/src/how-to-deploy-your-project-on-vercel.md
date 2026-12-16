@@ -149,7 +149,7 @@ Congratulations! At this point, you have deployed your first project.
 
 Before you continue with the process of configuring a custom domain, you must have gotten your domain ready. If not, I have added a quick video that will guide you.
 
-<VidStack src="youtube/JRRXTR7PUug" />
+<YouTubeEmbed src="https://youtu.be/JRRXTR7PUug" />
 
 For this article, I will be making use of Namecheap, because that is where I got the domain I am using. Feel free to use any domain provider of your choice.
 

@@ -65,7 +65,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_188.png
   name="Implementing the Inbox Pattern for Reliable Message Consumption"
   desc="The Outbox pattern guarantees reliable publishing. But what about the consumer side? The Inbox pattern ensures each incoming message is processed exactly once, even when the broker retries or delivers duplicates. Here's how to implement it in .NET with MassTransit and PostgreSQL."
   url="https://milanjovanovic.tech/blog/implementing-the-inbox-pattern-for-reliable-message-consumption"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_188.png"/>
 
 The [**Outbox pattern**](/milanjovanovic.tech/implementing-the-outbox-pattern.md) gets a lot of attention, and rightly so. But what about the consumer side?
@@ -316,7 +316,7 @@ If you want to see how I build [**event-driven systems**](/milanjovanovic.tech/e
   "title": "Implementing the Inbox Pattern for Reliable Message Consumption",
   "desc": "The Outbox pattern guarantees reliable publishing. But what about the consumer side? The Inbox pattern ensures each incoming message is processed exactly once, even when the broker retries or delivers duplicates. Here's how to implement it in .NET with MassTransit and PostgreSQL.",
   "link": "https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/implementing-the-inbox-pattern-for-reliable-message-consumption.html",
-  "logo": "https://milanjovanovic.tech/profile_favicon.png",
+  "logo": "/assets/image/milanjovanovic.tech/favicon.png",
   "background": "rgba(79,70,229,0.2)"
 }
 ```

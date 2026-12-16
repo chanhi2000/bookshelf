@@ -59,7 +59,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_204.png
   name="The System Design Behind My New SaaS"
   desc="I just shipped Katabench, and it's the most fun system I've ever built: it takes C# from strangers and runs it safely on servers I own."
   url="https://milanjovanovic.tech/blog/the-system-design-behind-my-new-saas"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_204.png"/>
 
 For the past few months, I've been building the most fun system of my career: one that takes C# code from strangers, compiles it, and runs it on my own servers.
@@ -221,7 +221,7 @@ And if you're curious how all of this feels from the other side of the sandbox, 
   "title": "The System Design Behind My New SaaS",
   "desc": "I just shipped Katabench, and it's the most fun system I've ever built: it takes C# from strangers and runs it safely on servers I own.",
   "link": "https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/the-system-design-behind-my-new-saas.html",
-  "logo": "https://milanjovanovic.tech/profile_favicon.png",
+  "logo": "/assets/image/milanjovanovic.tech/favicon.png",
   "background": "rgba(79,70,229,0.2)"
 }
 ```

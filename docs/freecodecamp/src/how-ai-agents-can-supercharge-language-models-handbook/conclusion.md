@@ -77,7 +77,7 @@ We provide a comprehensive program that offers an in-depth understanding of the 
 
 You can check out our [<VPIcon icon="fas fa-globe"/>Ultimate Data Science Bootcamp](https://lunartech.ai/course-overview/) and join [<VPIcon icon="fas fa-globe"/>a free trial](https://lunartech.ai/pricing/) to try the content first hand. This has earned the recognition of being one of the [<VPIcon icon="fas fa-globe"/>Best Data Science Bootcamps of 2023](https://itpro.com/business-strategy/careers-training/358100/best-data-science-boot-camps), and has been featured in esteemed publications like [<VPIcon icon="fas fa-globe"/>Forbes](https://forbes.com.au/brand-voice/uncategorized/not-just-for-tech-giants-heres-how-lunartech-revolutionizes-data-science-and-ai-learning/), [<VPIcon icon="fas fa-globe"/>Yahoo](https://finance.yahoo.com/news/lunartech-launches-game-changing-data-115200373.html?guccounter=1&guce_referrer=aHR0cHM6Ly93d3cuZ29vZ2xlLmNvbS8&guce_referrer_sig=AQAAAAM3JyjdXmhpYs1lerU37d64maNoXftMA6BYjYC1lJM8nVa_8ZwTzh43oyA6Iz0DfqLtjVHnknO0Zb8QTLIiHuwKzQZoodeM85hkI39fta3SX8qauBUsNw97AeiBDR09BUDAkeVQh6eyvmNLAGblVj3GSf1iCo81bwHQxknmhgng#), [<VPIcon icon="fas fa-globe"/>Entrepreneur](https://entrepreneur.com/ka/business-news/outpacing-competition-how-lunartech-is-redefining-the/463038) and more. This is your chance to be a part of a community that thrives on innovation and knowledge. Here is the Welcome message!
 
-<VidStack src="youtube/c-SXFXegVTw" />
+<YouTubeEmbed src="https://youtu.be/c-SXFXegVTw" />
 
 ---
 

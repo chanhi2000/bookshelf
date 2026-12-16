@@ -821,7 +821,7 @@ https://paperlined.org/
   name="DigitalOcean | Cloud Infrastructure for Developers"
   desc="An ocean of simple, scalable cloud solutions."
   url="https://digitalocean.com/community/tutorials?sort_by=oldest"
-  logo="https://digitalocean.com/_next/static/media/favicon.594d6067.ico"
+  logo="https://digitalocean.com/_do-www-marketing/9de6d707/_next/static/media/favicon.91372345.svg"
   preview="https://www.digitalocean.com/_next/static/media/social-share-default.e8530e9e.jpeg"/>
 
 <SiteInfo
@@ -842,7 +842,7 @@ https://paperlined.org/
   name="Android Community on a Global Scale - droidcon"
   desc="droidcon Community on a Global Scaledroidcon is your source for daily tech blogs, videos, events, jobs and more all around Android development."
   url="https://droidcon.com/"
-  logo="https://droidcon.com/wp-content/uploads/2021/07/favicon-300x300.png"
+  logo="https://static.wixstatic.com/media/6e1ab2_220825731a7346f4b70896647d64efda%7Emv2.png/v1/fill/w_192%2Ch_192%2Clg_1%2Cusm_0.66_1.00_0.01/6e1ab2_220825731a7346f4b70896647d64efda%7Emv2.png"
   preview="https://droidcon.com/wp-content/uploads/2021/09/droidcon_visuals_Flaechen_RGB_droidcon-visual-23-scaled.jpg"/>
 
 <SiteInfo
@@ -890,7 +890,7 @@ https://paperlined.org/
   name="Milan Jovanović | Helping You Become a Better .NET Engineer"
   desc="The .NET Weekly is a newsletter that delivers 1 practical tip on .NET & sofwtare architecture that you can easily implement."
   url="https://milanjovanovic.tech/blog"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/og_image.png"/>
 
 <SiteInfo

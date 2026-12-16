@@ -64,7 +64,7 @@ cover: https://miro.medium.com/v2/resize:fit:1400/format:webp/0*AqbaidgCIsZmKZM8
   name="Room setup in Kotlin Multiplatform (KMP) with Koin"
   desc="In this article, we’ll explore the recommended approach for implementing Room in Kotlin Multiplatform (KMP) with Koin for dependency injection and the motivations behind each decision."
   url="https://droidcon.com/2025/02/14/room-setup-in-kotlin-multiplatform-kmp-with-koin"
-  logo="https://droidcon.com/wp-content/uploads/2021/07/favicon-300x300.png"
+  logo="https://static.wixstatic.com/media/6e1ab2_220825731a7346f4b70896647d64efda%7Emv2.png/v1/fill/w_192%2Ch_192%2Clg_1%2Cusm_0.66_1.00_0.01/6e1ab2_220825731a7346f4b70896647d64efda%7Emv2.png"
   preview="https://miro.medium.com/v2/resize:fit:1400/format:webp/0*AqbaidgCIsZmKZM8"/>
 
 ![Photo by[<VPIcon icon="fas fa-globe"/>Andreas Gücklhorn](https://unsplash.com/@draufsicht)on[<VPIcon icon="fas fa-globe"/>Unsplash](https://unsplash.com/)](https://miro.medium.com/v2/resize:fit:1400/format:webp/0*AqbaidgCIsZmKZM8)
@@ -664,7 +664,7 @@ This article is previously published on [proandroiddev.com (<VPIcon icon="fa-bra
   "title": "Room setup in Kotlin Multiplatform (KMP) with Koin",
   "desc": "In this article, we’ll explore the recommended approach for implementing Room in Kotlin Multiplatform (KMP) with Koin for dependency injection and the motivations behind each decision.",
   "link": "https://chanhi2000.github.io/bookshelf/droidcon.com/room-setup-in-kotlin-multiplatform-kmp-with-koin.html",
-  "logo": "https://droidcon.com/wp-content/uploads/2021/07/favicon-300x300.png",
+  "logo": "https://static.wixstatic.com/media/6e1ab2_220825731a7346f4b70896647d64efda%7Emv2.png/v1/fill/w_192%2Ch_192%2Clg_1%2Cusm_0.66_1.00_0.01/6e1ab2_220825731a7346f4b70896647d64efda%7Emv2.png",
   "background": "rgba(4,20,221,0.2)"
 }
 ```

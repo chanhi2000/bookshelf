@@ -5,63 +5,130 @@ on:
   push:
     tags:
       - v*
-concurrency:
-  group: ${{ github.workflow }}-${{ github.ref }}
-  cancel-in-progress: true
 
 permissions:
-  contents: write
+  contents: write # gh-pages 강제 푸시 때 필요
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
 
 jobs:
-  deploy-gh-pages:
+  build-site: 
     runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        site: [freecodecamp, hackingwithswift, css-tricks, smashingmagazine, realpython, logrocket, yozm]
     steps:
-      - name: Checkout
-        uses: actions/checkout@v6
+      - uses: actions/checkout@v7
         with:
           fetch-depth: 0
-          # if your docs needs submodules, uncomment the following line
-          # submodules: true
-
-      # - name: Restore Build Result
-      #   uses: actions/download-artifact@v7
-      #   with:
-      #     name: build-result
-
-      - name: Setup pnpm
-        uses: pnpm/action-setup@v4
+      - id: cache
+        uses: actions/cache@v6
         with:
-          version: 9 # Use a recent version of pnpm
-
-      - name: Setup Node.js
-        uses: actions/setup-node@v6
+          path: docs/${{ matrix.site }}/dist   # adjust to your real output dir
+          key: dist-${{ matrix.site }}-${{ hashFiles(format('docs/{0}/**', matrix.site), 'shared-vuepress/**', 'shared/**', 'pnpm-lock.yaml') }}
+      - if: steps.cache.outputs.cache-hit != 'true'
+        uses: pnpm/action-setup@v6
         with:
-          node-version: 24
+          version: 9
+      - if: steps.cache.outputs.cache-hit != 'true'
+        uses: actions/setup-node@v7
+        with: 
+          node-version: 22
           cache: pnpm
-
-      - name: Install Deps
+      - if: steps.cache.outputs.cache-hit != 'true'
         run: |
           pnpm install --no-frozen-lockfile
-        
-      - name: Build Docs
-        env:
-          NODE_OPTIONS: --max_old_space_size=16384
-        run: |-
-          pnpm run build:shared-vuepress
-          pnpm run build
-        
-#      - name: Combine output
-#        run: |
-#          pnpm cpx "src/.vuepress/dist/**" dist
-#          pnpm cpx "docs/freecodecamp-org/dist/**" dist/freecodecamp.org
-#          pnpm cpx "docs/hackingwithswfit-com/dist/**" dist/hackingwithswfit.com
-
-      - name: Deploy Docs
-        uses: JamesIves/github-pages-deploy-action@v4
+          pnpm --filter ./shared build
+          pnpm --filter ./shared-vuepress build
+          pnpm --filter ./docs/${{ matrix.site }} docs:build
+        # pnpm build
+        env: 
+          NODE_OPTIONS: --max-old-space-size=8192
+      - uses: actions/upload-artifact@v7
         with:
-          # Deploy Docs
-          branch: gh-pages
-          # folder: dist
-          folder: dist
-          token: ${{ secrets.ACCESS_TOKEN }}
-          single-commit: true
+          name: dist-${{ matrix.site }}
+          path: docs/${{ matrix.site }}/dist
+
+  combine-and-deploy:
+    needs: build-site
+    runs-on: ubuntu-latest
+    environment: 
+      name: github-pages
+      url: "${{ steps.deploy.outputs.page_url }}"
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+      - uses: pnpm/action-setup@v6
+        with:
+          version: 9
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: pnpm
+      - run: |
+          pnpm install --no-frozen-lockfile
+          pnpm --filter ./shared build
+          pnpm --filter ./shared-vuepress build
+          pnpm build
+        env:
+          NODE_OPTIONS: --max-old-space-size=8192
+      - uses: actions/download-artifact@v8
+        with: 
+          path: _site-parts                  # one folder per dist-<site>
+
+      - run: pnpm exec tsx scripts/combine-dists.js --strict   # hub (./dist) + parts -> _site/, _site/<path>/
+      - if: steps.cache.outputs.cache-hit != 'true'
+        run: npx pagefind --site _site                 # optional global search
+        continue-on-error: true
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: _site
+
+      - id: deploy
+        uses: actions/deploy-pages@v5
+
+  # deploy-gh-pages:
+  #   runs-on: ubuntu-latest
+  #   steps:
+  #     - name: Checkout
+  #       uses: actions/checkout@v7
+  #       with:
+  #         fetch-depth: 0
+  #     - name: Setup pnpm
+  #       uses: pnpm/action-setup@v6
+  #       with:
+  #         version: 9 # Use a recent version of pnpm
+  #     - name: Setup Node.js
+  #       uses: actions/setup-node@v7
+  #       with:
+  #         node-version: 22
+  #         cache: pnpm
+  #     - name: Install Deps
+  #       run: |
+  #         pnpm install --no-frozen-lockfile
+  #         pnpm --filter ./shared build
+  #         pnpm --filter ./shared-vuepress build
+  #     - name: Build Docs
+  #       env:
+  #         NODE_OPTIONS: --max_old_space_size=16384
+  #       run: |-
+  #         pnpm run build
+          
+  #     - name: Check token
+  #       run: |
+  #         if [ -z "${{ secrets.ACCESS_TOKEN }}" ]; then echo "ACCESS_TOKEN is EMPTY"; else echo "ACCESS_TOKEN is set"; fi
+  #     - name: Deploy Docs
+  #       uses: JamesIves/github-pages-deploy-action@v4
+  #       with:
+  #         # Deploy Docs
+  #         branch: gh-pages
+  #         # folder: dist
+  #         folder: dist
+  #         token: ${{ secrets.ACCESS_TOKEN }}
+  #         single-commit: true

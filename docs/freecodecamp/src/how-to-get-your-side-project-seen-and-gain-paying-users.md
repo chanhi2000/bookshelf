@@ -146,11 +146,11 @@ You can find a guide to follow on how to setup Unami and OpenReplay [**here**](/
 
 If you're someone who prefers a visual guide, then I recommend these Youtube Videos:
 
-<VidStack src="youtube/Z4KPslyoxyM" />
+<YouTubeEmbed src="https://youtu.be/Z4KPslyoxyM" />
 
 And for OpenReplay...
 
-<VidStack src="youtube/ngtXwsy1d_I" />
+<YouTubeEmbed src="https://youtu.be/ngtXwsy1d_I" />
 
 ### What to Measure on Your Product
 
@@ -502,7 +502,7 @@ Focus on creating 4-6 high quality blog posts per month that you can link back t
 
 To get started with understanding SEO, this [<VPIcon icon="fa-brands fa-youtube"/>video guide](https://youtu.be/7DRO4rEIHDk) is helpful:
 
-<VidStack src="youtube/7DRO4rEIHDk" />
+<YouTubeEmbed src="https://youtu.be/7DRO4rEIHDk" />
 
 So, now that we've discussed the main distribution options on offer, it's time for us to figure out which option is best for you.
 

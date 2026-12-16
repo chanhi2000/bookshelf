@@ -49,7 +49,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_087.png
   name="Request-Response Messaging Pattern With MassTransit"
   desc="When building distributed systems with .NET, direct calls between services can create tight coupling. The request-response messaging pattern can allow distributed services to communicate in a loosely coupled way."
   url="https://milanjovanovic.tech/blog/request-response-messaging-pattern-with-masstransit/"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_087.png"/>
 
 Building distributed applications might seem simple at first. It's just servers talking to each other. Right?
@@ -191,7 +191,7 @@ By embracing messaging patterns with MassTransit, you're building on a much stur
 
 The [<VPIcon icon="fa-brands fa-youtube"/>request-response pattern](https://youtu.be/NjsoykEOkrk) is a powerful tool in your messaging arsenal. MassTransit makes it remarkably easy to implement, ensuring that requests and responses are delivered reliably.
 
-<VidStack src="youtube/NjsoykEOkrk" />
+<YouTubeEmbed src="https://youtu.be/NjsoykEOkrk" />
 
 We can use request-response to implement communication between modules in a [**modular monolith**](/milanjovanovic.tech/modular-monolith-architecture/README.md). However, don't take this to the extreme, or your system might suffer from increased latency.
 

@@ -75,7 +75,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_223.png
   name="How to Tell If Two Modules Should Be One"
   desc="When two modules need shared transactions, constant live reads, or changes that keep touching both sides, they're probably one module."
   url="https://milanjovanovic.tech/blog/where-to-draw-module-boundaries"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_223.png"/>
 
 Two modules should be one when a use case must write to both in one transaction, one keeps reading the other's current data, or most changes touch both. In .NET, an ArchUnitNET test and a Postgres role per module catch code that crosses the boundary. The architecture test misses raw SQL, and the database role misses code that uses the other module's `DbContext`. That is why you need both.
@@ -306,7 +306,7 @@ Both sets of tables move into one database schema, one DbContext, and one databa
   "title": "How to Tell If Two Modules Should Be One",
   "desc": "When two modules need shared transactions, constant live reads, or changes that keep touching both sides, they're probably one module.",
   "link": "https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/where-to-draw-module-boundaries.html",
-  "logo": "https://milanjovanovic.tech/profile_favicon.png",
+  "logo": "/assets/image/milanjovanovic.tech/favicon.png",
   "background": "rgba(79,70,229,0.2)"
 }
 ```

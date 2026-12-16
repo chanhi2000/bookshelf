@@ -90,7 +90,15 @@ LLMs have demonstrated a wide range of capabilities, including:
 
 ## Levels of AI Agents
 
-<PDF url="https://arxiv.org/pdf/2404.02831" />
+```component VPCard
+{
+  "title": "Empowering Biomedical Discovery with AI Agents",
+  "desc": "We envision “AI scientists” as systems capable of skeptical learning and reasoning that empower biomedical research through collaborative agents that integrate AI models and biomedical tools with experimental platforms. Rather than taking humans out of the discovery process, biomedical AI agents combine human creativity and expertise with AI’s ability to analyze large datasets, navigate hypothesis spaces, and execute repetitive tasks. AI agents are poised to be proficient in various tasks, planning discovery workflows and performing self-assessment to identify and mitigate gaps in their knowledge. These agents use large language models and generative models to feature structured memory for continual learning and use machine learning tools to incorporate scientific knowledge, biological principles, and theories. AI agents can impact areas ranging from virtual cell simulation, programmable control of phenotypes, and the design of cellular circuits to developing new therapies.",
+  "link": "https://arxiv.org/html/2404.02831/",
+  "logo": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-16x16.png",
+  "background": "rgba(40,38,35,0.2)"
+}
+```
 
 AI agents can be classified into different levels based on their capabilities and complexity. According to a paper on arXiv, AI agents are categorized into five levels:
 

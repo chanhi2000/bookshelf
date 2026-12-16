@@ -5,8 +5,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](http://keepachangelog.com)
 and this project adheres to [Semantic Versioning](http://semver.org).
 
+- [v0.3.0: 2026-12-21][v0.3.0]:
+  - 컨텐츠 추가
+  - vuepress-theme-hope: 버전 bump (2.0.0-rc.112)
+  - 복구중: `freecodecamp.org`, `hackingwithswift.com`
 - [v0.2.43: 2026-12-16][v0.2.43]: 컨텐츠 추가
-- [v0.2.43: 2026-11-18][v0.2.43]: 컨텐츠 추가
+- [v0.2.42: 2026-11-18][v0.2.42]: 컨텐츠 추가
 - [v0.2.41: 2026-10-25][v0.2.41]: 컨텐츠 추가
 - [v0.2.40: 2026-10-11][v0.2.40]: 컨텐츠 추가
 - [v0.2.39: 2026-10-06][v0.2.39]: 컨텐츠 추가
@@ -48,7 +52,7 @@ and this project adheres to [Semantic Versioning](http://semver.org).
 - [v0.2.3: 2025-10-26][v0.2.3]: 컨텐츠 추가
 - [v0.2.2: 2025-10-19][v0.2.2]: 컨텐츠 추가
 - [v0.2.1: 2025-10-11][v0.2.1]: 컨텐츠 추가
-- [v0.2.0: 2025-09-25][v0.2.0]
+- [v0.2.0: 2025-09-25][v0.2.0]:
   - 컨텐츠 추가
   - vuepress-theme-hope: 버전 bump (2.0.0-rc.112)
   - rollup을 위한 컨텐츠 분리 (임시): `freecodecamp.org`, `hackingwithswift.com`
@@ -189,5 +193,6 @@ and this project adheres to [Semantic Versioning](http://semver.org).
 [v0.2.39]: https://github.com/chanhi2000/bookshelf/compare/v0.2.38...v0.2.39
 [v0.2.40]: https://github.com/chanhi2000/bookshelf/compare/v0.2.39...v0.2.40
 [v0.2.41]: https://github.com/chanhi2000/bookshelf/compare/v0.2.40...v0.2.41
-[v0.2.43]: https://github.com/chanhi2000/bookshelf/compare/v0.2.41...v0.2.43
-[v0.2.43]: https://github.com/chanhi2000/bookshelf/compare/v0.2.43...v0.2.43
+[v0.2.42]: https://github.com/chanhi2000/bookshelf/compare/v0.2.41...v0.2.42
+[v0.2.43]: https://github.com/chanhi2000/bookshelf/compare/v0.2.42...v0.2.43
+[v0.3.0]: https://github.com/chanhi2000/bookshelf/compare/v0.2.43...v0.3.0

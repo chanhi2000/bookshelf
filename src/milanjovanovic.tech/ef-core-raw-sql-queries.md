@@ -49,7 +49,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_033.png
   name="EF Core Raw SQL Queries"
   desc="EF Core is getting many new and exciting features in the upcoming version. EF7 introduced support for returning scalar types using SQL queries. And now we're getting support for querying unmapped types with raw SQL queries in EF8. This is exactly what Dapper offers out of the box, and it's good to see EF Core catching up."
   url="https://milanjovanovic.tech/blog/ef-core-raw-sql-queries/"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_033.png"/>
 
 **EF Core** is getting many new and exciting features in the upcoming version.

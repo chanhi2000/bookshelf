@@ -49,7 +49,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_169.png
   name="The False Comfort of the “Happy Path”: Decoupling Your Services"
   desc="Coupling isn't just about code structure; it's about failure boundaries. Discover how to ensure your critical business logic survives when external dependencies like email or analytics go down."
   url="https://milanjovanovic.tech/blog/the-false-comfort-of-the-happy-path-decoupling-your-services"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_169.png"/>
 
 **Let's be honest: We've all written this code.**
@@ -286,7 +286,7 @@ Coupling isn't just about code structure. It's about understanding and managing 
   "title": "The False Comfort of the “Happy Path”: Decoupling Your Services",
   "desc": "Coupling isn't just about code structure; it's about failure boundaries. Discover how to ensure your critical business logic survives when external dependencies like email or analytics go down.",
   "link": "https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/the-false-comfort-of-the-happy-path-decoupling-your-services.html",
-  "logo": "https://milanjovanovic.tech/profile_favicon.png",
+  "logo": "/assets/image/milanjovanovic.tech/favicon.png",
   "background": "rgba(79,70,229,0.2)"
 }
 ```

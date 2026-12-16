@@ -302,7 +302,7 @@ So for the “non-main” elements, they just move up and down over 1s. But for 
 
 I’m playing with streaming and this idea started as a loose idea for a stream, then I lightly edited it for a regular YouTube video, so maybe you’d enjoy that:
 
-<VidStack src="youtube/8vFRqReS-TE" />
+<YouTubeEmbed src="https://youtu.be/8vFRqReS-TE" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

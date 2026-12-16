@@ -47,7 +47,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_119.png
   name="Central Package Management in .NET - Simplify NuGet Dependencies"
   desc="Managing NuGet packages across multiple .NET projects used to be a nightmare of version mismatches and maintenance headaches, but Central Package Management (CPM) offers a powerful solution by letting you control all package versions from a single source of truth. Learn how CPM can simplify your dependency management, prevent version conflicts, and make your .NET development workflow smoother."
   url="https://milanjovanovic.tech/blog/central-package-management-in-net-simplify-nuget-dependencies"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_119.png"/>
 
 I remember the days when managing NuGet packages across multiple projects was a real pain. You know what I mean - you open a large solution and find out every project uses a different version of the same package. Not fun!
@@ -230,7 +230,7 @@ Hope this was helpful. See you next week.
   "title": "Central Package Management in .NET - Simplify NuGet Dependencies",
   "desc": "Managing NuGet packages across multiple .NET projects used to be a nightmare of version mismatches and maintenance headaches, but Central Package Management (CPM) offers a powerful solution by letting you control all package versions from a single source of truth. Learn how CPM can simplify your dependency management, prevent version conflicts, and make your .NET development workflow smoother.",
   "link": "https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/central-package-management-in-net-simplify-nuget-dependencies.html",
-  "logo": "https://milanjovanovic.tech/profile_favicon.png",
+  "logo": "/assets/image/milanjovanovic.tech/favicon.png",
   "background": "rgba(79,70,229,0.2)"
 }
 ```

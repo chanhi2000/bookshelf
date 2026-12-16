@@ -62,7 +62,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_118.png
   name="Implementing the Saga Pattern With MassTransit"
   desc="Long-running business processes often require multiple services working together, but traditional distributed transactions can be problematic at scale. Learn how to implement the Saga pattern using MassTransit to break complex workflows into manageable steps with proper error handling and state management."
   url="https://milanjovanovic.tech/blog/implementing-the-saga-pattern-with-masstransit"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_118.png"/>
 
 Long-running business processes often involve multiple services working together. Think about an e-commerce order: you need to process the payment, update inventory, and notify shipping. Traditional distributed transactions using two-phase commit (2PC) seem like a solution, but they come with significant drawbacks.
@@ -395,7 +395,7 @@ You can find the code for the saga pattern implementation with MassTransit in [t
   "title": "Implementing the Saga Pattern With MassTransit",
   "desc": "Long-running business processes often require multiple services working together, but traditional distributed transactions can be problematic at scale. Learn how to implement the Saga pattern using MassTransit to break complex workflows into manageable steps with proper error handling and state management.",
   "link": "https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/implementing-the-saga-pattern-with-masstransit.html",
-  "logo": "https://milanjovanovic.tech/profile_favicon.png",
+  "logo": "/assets/image/milanjovanovic.tech/favicon.png",
   "background": "rgba(79,70,229,0.2)"
 }
 ```

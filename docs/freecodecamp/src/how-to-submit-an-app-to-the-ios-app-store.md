@@ -78,7 +78,7 @@ The course then introduces the powerful concepts of Continuous Integration and C
 
 Watch the full course on [<VPIcon icon="fa-brands fa-youtube"/>the freeCodeCamp.org YouTube channel](https://youtu.be/9vkkJ4tC4SQ) (2-hour watch).
 
-<VidStack src="youtube/9vkkJ4tC4SQ" />
+<YouTubeEmbed src="https://youtu.be/9vkkJ4tC4SQ" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

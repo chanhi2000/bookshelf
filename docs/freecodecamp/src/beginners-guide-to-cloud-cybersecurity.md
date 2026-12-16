@@ -121,7 +121,7 @@ These labs give you a chance to practice in a real cloud environment, reinforcin
 
 Watch the [<VPIcon icon="fa-brands fa-youtube"/>full course on the freeCodeCamp.org YouTube channel](https://youtu.be/DrAZf4ZHqaM) and begin your journey into cybersecurity (10-hour watch).
 
-<VidStack src="youtube/DrAZf4ZHqaM" />
+<YouTubeEmbed src="https://youtu.be/DrAZf4ZHqaM" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

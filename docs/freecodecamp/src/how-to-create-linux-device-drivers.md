@@ -76,4 +76,4 @@ We just published a course on the [<VPIcon icon="fa-brands fa-free-code-camp"/>f
 
 This course is perfect for anyone who wants to gain a deeper understanding of how Linux device drivers work and how to develop them from scratch. Watch the full course on [<VPIcon icon="fa-brands fa-youtube"/>the freeCodeCamp.org YouTube channel](https://youtu.be/iSiyDHobXHA) (5-hour watch).
 
-<VidStack src="youtube/iSiyDHobXHA" />
+<YouTubeEmbed src="https://youtu.be/iSiyDHobXHA" />

@@ -49,7 +49,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_071.png
   name="Using MassTransit with RabbitMQ and Azure Service Bus"
   desc="MassTransit is an open-source distributed application framework for .NET. It provides a messaging abstraction on top of the supported message transports. In this week's issue, I'll show you how to use MassTransit."
   url="https://milanjovanovic.tech/blog/using-masstransit-with-rabbitmq-and-azure-service-bus/"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_071.png"/>
 
 [<VPIcon icon="fas fa-globe"/>MassTransit](https://masstransit.io/) is an open-source distributed application framework for .NET. It provides a messaging abstraction on top of the supported message transports. MassTransit lets you focus on adding business value instead of worrying about messaging complexity.
@@ -270,16 +270,16 @@ If you aren't already using it, I highly recommend adding MassTransit to your to
 
 Here are some more practical **MassTransit learning resources**:
 
-<VidStack src="youtube/NjsoykEOkrk" />
-<VidStack src="youtube/CTKWFMZVIWA" />
-<VidStack src="youtube/MzC0PgYocmk" />
+<YouTubeEmbed src="https://youtu.be/NjsoykEOkrk" />
+<YouTubeEmbed src="https://youtu.be/CTKWFMZVIWA" />
+<YouTubeEmbed src="https://youtu.be/MzC0PgYocmk" />
 
 ```component VPCard
 {
   "title": "Implementing The Saga Pattern With Rebus And RabbitMQ",
   "desc": "Designing long-lived processes in a distributed environment is an interesting engineering challenge. And a well known pattern for solving this problem is a Saga. A Saga is a sequence of local transactions, where each local transaction updates the Saga state and publishes a message triggering the next step in the Saga. Sagas come in two forms: Orchestrated Choreographed With an orchestrated Saga, there's a central component responsible for orchestrating the individual steps. In a choreographed Saga, processes work independently but coordinate with each other using events.",
   "link": "/milanjovanovic.tech/implementing-the-saga-pattern-with-rebus-and-rabbitmq.md",
-  "logo": "https://milanjovanovic.tech/profile_favicon.png",
+  "logo": "/assets/image/milanjovanovic.tech/favicon.png",
   "background": "rgba(79,70,229,0,2)"
 }
 ```
@@ -289,7 +289,7 @@ Here are some more practical **MassTransit learning resources**:
   "title": "Orchestration vs Choreography",
   "desc": "More than 63%+ of organizations said in a Dzone survey that they are adopting Microservices for some or all of their applications. As more businesses adopt the use of Microservice architectures, we as developers have to become more skilled with Microservices communication. Working with distributed systems is both fun and challenging at the same time. One of those challenges is designing effective communication between services. More centralization or less centralization? More coupling or less coupling? More control or less control? These are only a few questions you need to answer.",
   "link": "/milanjovanovic.tech/orchestration-vs-choreography.md",
-  "logo": "https://milanjovanovic.tech/profile_favicon.png",
+  "logo": "/assets/image/milanjovanovic.tech/favicon.png",
   "background": "rgba(79,70,229,0,2)"
 }
 ```
@@ -299,7 +299,7 @@ Here are some more practical **MassTransit learning resources**:
   "title": "Messaging Made Easy With Azure Service Bus",
   "desc": "If you're working in a distributed system, you need to be able to communicate between multiple services. There are a few ways that you can implement this. Depending on your chosen approach, you can either introduce tight coupling between your services or stay loosely coupled. Loose coupling is an important quality in a distributed system. It will allow you to evolve your services independently. So how do you implement loosely coupled communication between services?",
   "link": "/milanjovanovic.tech/messaging-made-easy-with-azure-service-bus.md",
-  "logo": "https://milanjovanovic.tech/profile_favicon.png",
+  "logo": "/assets/image/milanjovanovic.tech/favicon.png",
   "background": "rgba(79,70,229,0,2)"
 }
 ```

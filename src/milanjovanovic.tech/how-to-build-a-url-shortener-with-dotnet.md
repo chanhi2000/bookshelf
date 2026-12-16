@@ -49,7 +49,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_074.png
   name="How to Build a URL Shortener With .NET"
   desc="A URL shortener is a simple yet powerful tool that converts long URLs into more manageable, shorter versions. Today, I'll guide you through the design, implementation, and considerations for creating your URL shortener in .NET"
   url="https://milanjovanovic.tech/blog/how-to-build-a-url-shortener-with-dotnet/"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_074.png"/>
 
 A **URL shortener** is a simple yet powerful tool that converts long URLs into more manageable, shorter versions. This is particularly useful for sharing links on platforms with character limits or improving user experience by reducing clutter. Two popular URL shorteners are [<VPIcon icon="fas fa-globe"/>Bitly](https://bitly.com/) and [<VPIcon icon="fas fa-globe"/>TinyURL](https://tinyurl.com/app). Designing a URL shortener is an interesting challenge with fun problems to solve.

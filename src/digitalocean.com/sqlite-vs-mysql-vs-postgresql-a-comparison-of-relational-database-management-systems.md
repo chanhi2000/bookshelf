@@ -85,7 +85,7 @@ cover: https://digitalocean.com/_next/static/media/intro-to-cloud.d49bc5f7.jpeg
   name="SQLite vs MySQL vs PostgreSQL: A Comparison Of Relational Database Management Systems"
   desc="This article compares and contrasts three of the most widely implemented open-source RDBMSs: SQLite, MySQL, and PostgreSQL. Specifically, it explores the dat… "
   url="https://digitalocean.com/community/tutorials/sqlite-vs-mysql-vs-postgresql-a-comparison-of-relational-database-management-systems"
-  logo="https://digitalocean.com/_next/static/media/favicon.594d6067.ico"
+  logo="https://digitalocean.com/_do-www-marketing/9de6d707/_next/static/media/favicon.91372345.svg"
   preview="https://digitalocean.com/_next/static/media/intro-to-cloud.d49bc5f7.jpeg"/>
 
 The *relational data model*, which organizes data in tables of rows and columns, predominates in database management tools. Today there are other data models, including [<VPIcon icon="fa-brands fa-wikipedia-w"/>NoSQL](https://en.wikipedia.org/wiki/NoSQL) and [<VPIcon icon="fa-brands fa-wikipedia-w"/>NewSQL](https://en.wikipedia.org/wiki/NewSQL), but relational database management systems (RDBMSs) [<VPIcon icon="fas fa-globe"/>remain dominant](https://db-engines.com/en/ranking_categories) for storing and managing data worldwide.
@@ -432,7 +432,7 @@ If you’d like to learn more about SQL and how to use it to manage a relational
   "title": "SQLite vs MySQL vs PostgreSQL: A Comparison Of Relational Database Management Systems",
   "desc": "This article compares and contrasts three of the most widely implemented open-source RDBMSs: SQLite, MySQL, and PostgreSQL. Specifically, it explores the dat… ",
   "link": "https://chanhi2000.github.io/bookshelf/digitalocean.com/sqlite-vs-mysql-vs-postgresql-a-comparison-of-relational-database-management-systems.html",
-  "logo": "https://digitalocean.com/_next/static/media/favicon.594d6067.ico",
+  "logo": "https://digitalocean.com/_do-www-marketing/9de6d707/_next/static/media/favicon.91372345.svg",
   "background": "rgba(44,103,246,0.2)"
 }
 ```

@@ -117,7 +117,7 @@ git clone git@github.com:chrisblakely01/react-node-recipe-app-starter.git
 
 If you'd like to learn from the video version as well, here it is:
 
-<VidStack src="youtube/5wwaQ4GiSNU" />
+<YouTubeEmbed src="https://youtu.be/5wwaQ4GiSNU" />
 
 :::
 

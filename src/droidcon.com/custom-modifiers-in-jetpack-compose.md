@@ -51,7 +51,7 @@ cover: https://droidcon.com/wp-content/uploads/2024/11/1_Oe-DGannPg34NnFtp02TjA.
   name="Custom modifiers in Jetpack Compose"
   desc="Modifiers in Jetpack Compose are a powerful tool for customising and enhancing UI components. They allow developers to modify the appearance, behaviour, and layout of composable functions without changing their core implementation."
   url="https://droidcon.com/custom-modifiers-in-jetpack-compose"
-  logo="https://droidcon.com/wp-content/uploads/2021/07/favicon-300x300.png"
+  logo="https://static.wixstatic.com/media/6e1ab2_220825731a7346f4b70896647d64efda%7Emv2.png/v1/fill/w_192%2Ch_192%2Clg_1%2Cusm_0.66_1.00_0.01/6e1ab2_220825731a7346f4b70896647d64efda%7Emv2.png"
   preview="https://droidcon.com/wp-content/uploads/2024/11/1_Oe-DGannPg34NnFtp02TjA.webp"/>
 
 Modifiers in Jetpack Compose are a powerful tool for customising and enhancing UI components. They allow developers to modify the appearance, behaviour, and layout of composable functions without changing their core implementation.
@@ -206,7 +206,7 @@ But here’s the catch, the **composed** way has few performance issues and the 
 
 Compose 1.3 introduced the Modifier.Node API where the team has migrated all the pre-defined modifiers to this new API. I would highly recommend to watch [<VPIcon icon="fa-brands fa-youtube"/>this](https://youtu.be/BjGX2RftXsU) *youtube video of Android Dev Summit which explains why this change has been done.
 
-<VidStack src="youtube/BjGX2RftXsU" />
+<YouTubeEmbed src="https://youtu.be/BjGX2RftXsU" />
 
 :::
 
@@ -293,7 +293,7 @@ fun Modifier.circle(color: Color) = this then CircleElement(color)
   "title": "Custom modifiers in Jetpack Compose",
   "desc": "Modifiers in Jetpack Compose are a powerful tool for customising and enhancing UI components. They allow developers to modify the appearance, behaviour, and layout of composable functions without changing their core implementation.",
   "link": "https://chanhi2000.github.io/bookshelf/droidcon.com/custom-modifiers-in-jetpack-compose.html",
-  "logo": "https://droidcon.com/wp-content/uploads/2021/07/favicon-300x300.png",
+  "logo": "https://static.wixstatic.com/media/6e1ab2_220825731a7346f4b70896647d64efda%7Emv2.png/v1/fill/w_192%2Ch_192%2Clg_1%2Cusm_0.66_1.00_0.01/6e1ab2_220825731a7346f4b70896647d64efda%7Emv2.png",
   "background": "rgba(4,20,221,0.2)"
 }
 ```

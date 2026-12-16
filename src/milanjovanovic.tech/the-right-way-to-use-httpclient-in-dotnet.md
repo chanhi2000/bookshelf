@@ -49,7 +49,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_041.png
   name="The Right Way To Use HttpClient In .NET"
   desc="If you're building a .NET application, chances are high that you'll need to call an external API over HTTP. The easy way to make HTTP requests in .NET is to use the HttpClient to send those requests. And it's a great abstraction to work with, especially with the methods supporting JSON payloads and responses. Unfortunately, it's easy to misuse the HttpClient. Port exhaustion and DNS behavior are some of the most common problems."
   url="https://milanjovanovic.tech/blog/the-right-way-to-use-httpclient-in-dotnet/"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_041.png"/>
 
 If you're building a **.NET** application, chances are high that you'll need to call an **external API** over **HTTP**.

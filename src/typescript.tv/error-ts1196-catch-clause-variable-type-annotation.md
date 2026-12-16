@@ -114,7 +114,7 @@ try {
 
 The following video shows how to use a type guard with an error object. This tip can be very useful when you want to work with the properties of an error:
 
-<VidStack src="youtube/0GLYiJUBz6k" />
+<YouTubeEmbed src="https://youtu.be/0GLYiJUBz6k" />
 
 :::
 

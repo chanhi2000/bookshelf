@@ -47,7 +47,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_122.png
   name="What Rewriting a 40-Year-Old Project Taught Me About Software Development"
   desc="When tasked with modernizing a 40-year-old manufacturing system written in APL, I faced both technical complexity and organizational challenges that shaped my understanding of successful software development. This article shares key lessons learned during a four-year journey of rewriting critical legacy code while keeping a $10M business running smoothly."
   url="https://milanjovanovic.tech/blog/what-rewriting-a-40-year-old-project-taught-me-about-software-development"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_122.png"/>
 
 "Your task is to rewrite this system. It powers our entire operation. Oh, and it's written in APL."
@@ -188,7 +188,7 @@ And stay awesome!
   "title": "What Rewriting a 40-Year-Old Project Taught Me About Software Development",
   "desc": "When tasked with modernizing a 40-year-old manufacturing system written in APL, I faced both technical complexity and organizational challenges that shaped my understanding of successful software development. This article shares key lessons learned during a four-year journey of rewriting critical legacy code while keeping a $10M business running smoothly.",
   "link": "https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/what-rewriting-a-40-year-old-project-taught-me-about-software-development.html",
-  "logo": "https://milanjovanovic.tech/profile_favicon.png",
+  "logo": "/assets/image/milanjovanovic.tech/favicon.png",
   "background": "rgba(79,70,229,0.2)"
 }
 ```

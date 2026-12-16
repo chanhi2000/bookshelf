@@ -64,7 +64,7 @@ Web animations come in many flavors, and it’s advisable to avoid bulky GIFs an
 
 In this article, we’ll explore the creation of simple and scalable animations using SVG and CSS. The only requirements are a basic understanding of CSS and some knowledge of SVGs. Access [this GitHub repository (<VPIcon icon="iconfont icon-github"/>`c99rahul/svg-css-animations`)](https://github.com/c99rahul/svg-css-animations) for the complete source code, including HTML/SVG and CSS.
 
-<VidStack src="youtube/eZT-OrhxiMY" />
+<YouTubeEmbed src="https://youtu.be/eZT-OrhxiMY" />
 
 ---
 

@@ -49,7 +49,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_079.png
   name="Lightweight In-Memory Message Bus Using .NET Channels"
   desc="Suppose you're building a modular monolith, a type of software architecture where different components are organized into loosely coupled modules. Or you might need to process data asynchronously. You'll need a tool or service that allows you to implement this."
   url="https://milanjovanovic.tech/blog/lightweight-in-memory-message-bus-using-dotnet-channels/"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_079.png"/>
 
 Suppose you're building a modular monolith, a type of software architecture where different components are organized into loosely coupled modules. Or you might need to process data asynchronously. You'll need a tool or service that allows you to implement this.

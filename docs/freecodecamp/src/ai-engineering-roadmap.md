@@ -91,7 +91,7 @@ This roadmap is perfect for beginners looking to enter AI Engineering, as well a
 
 You can watch the full course now on the [<VPIcon icon="fas fa-youtube"/>freeCodeCamp.org YouTube channel](https://youtu.be/nYXVvK-Wmn0) (1 hour watch).
 
-<VidStack src="youtube/nYXVvK-Wmn0" />
+<YouTubeEmbed src="https://youtu.be/nYXVvK-Wmn0" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

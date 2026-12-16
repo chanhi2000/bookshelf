@@ -241,7 +241,7 @@ This also raises questions related to AI.
   logo="https://trendmicro.com/content/dam/trendmicro/favicon.ico"
   preview="https://trendmicro.com/content/dam/trendmicro/global/en/research/thumbnails/23/sc-codebase-cover.png"/>
 
-<PDF url="https://cisa.gov/sites/default/files/publications/ESF_SECURING_THE_SOFTWARE_SUPPLY_CHAIN_DEVELOPERS.PDF"/>
+<PDFViewer src="https://cisa.gov/sites/default/files/publications/ESF_SECURING_THE_SOFTWARE_SUPPLY_CHAIN_DEVELOPERS.PDF"/>
 
 :::
 

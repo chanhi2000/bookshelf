@@ -63,7 +63,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_182.png
   name="Where Vertical Slices Fit Inside the Modular Monolith Architecture"
   desc="Modular Monolith tells you how to split the system into modules. But it says nothing about how to organize code inside each module. Vertical Slice Architecture fills that gap, and the combination is incredibly powerful."
   url="https://milanjovanovic.tech/blog/where-vertical-slices-fit-inside-the-modular-monolith-architecture"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_182.png"/>
 
 Most teams get the macro architecture right. They build a [**modular monolith**](/milanjovanovic.tech/what-is-a-modular-monolith.md) with clear module boundaries, [**public APIs**](/milanjovanovic.tech/internal-vs-public-apis-in-modular-monoliths.md), and proper [**data isolation**](/milanjovanovic.tech/modular-monolith-data-isolation.md).
@@ -262,7 +262,7 @@ See you next week.
   "title": "Where Vertical Slices Fit Inside the Modular Monolith Architecture",
   "desc": "Modular Monolith tells you how to split the system into modules. But it says nothing about how to organize code inside each module. Vertical Slice Architecture fills that gap, and the combination is incredibly powerful.",
   "link": "https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/where-vertical-slices-fit-inside-the-modular-monolith-architecture.html",
-  "logo": "https://milanjovanovic.tech/profile_favicon.png",
+  "logo": "/assets/image/milanjovanovic.tech/favicon.png",
   "background": "rgba(79,70,229,0.2)"
 }
 ```

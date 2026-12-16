@@ -49,7 +49,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_050.png
   name="Mastering Dapper Relationship Mappings"
   desc="Dapper is a lightweight object-relational mapper in .NET. It's popular because it's easy to use and fast at the same time. Dapper extends the IDbConnection interface with methods for sending SQL queries to the database. But, because of the nature of SQL, mapping the result into an object model can be tricky."
   url="https://milanjovanovic.tech/blog/mastering-dapper-relationship-mappings/"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_050.png"/>
 
 **Dapper** is a lightweight **object-relational mapper** in .NET. It's popular because it's easy to use and fast at the same time.

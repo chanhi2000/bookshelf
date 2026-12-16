@@ -68,7 +68,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_124.png
   name="Working with LLMs in .NET using Microsoft.Extensions.AI"
   desc="Microsoft.Extensions.AI provides a unified interface for integrating LLMs into .NET applications, allowing developers to switch between providers like Ollama, Azure, or OpenAI without changing application code. Through practical examples of chat completion, article summarization, and smart categorization, this article demonstrates how to leverage the library's features while running LLMs locally using Ollama."
   url="https://milanjovanovic.tech/blog/working-with-llms-in-dotnet-using-microsoft-extensions-ai"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_124.png"/>
 
 I've been experimenting with different approaches to integrating LLMs into .NET apps, and I want to share what I've learned about using `Microsoft.Extensions.AI`.
@@ -320,7 +320,7 @@ Good luck out there, and see you next week.
   "title": "Working with LLMs in .NET using Microsoft.Extensions.AI",
   "desc": "Microsoft.Extensions.AI provides a unified interface for integrating LLMs into .NET applications, allowing developers to switch between providers like Ollama, Azure, or OpenAI without changing application code. Through practical examples of chat completion, article summarization, and smart categorization, this article demonstrates how to leverage the library's features while running LLMs locally using Ollama.",
   "link": "https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/working-with-llms-in-dotnet-using-microsoft-extensions-ai.html",
-  "logo": "https://milanjovanovic.tech/profile_favicon.png",
+  "logo": "/assets/image/milanjovanovic.tech/favicon.png",
   "background": "rgba(79,70,229,0.2)"
 }
 ```

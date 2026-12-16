@@ -68,7 +68,7 @@ This comprehensive course spans over 41 hours and is broken into six clear, prac
 
 Head over to the [<VPIcon icon="fa-brands fa-youtube"/>freeCodeCamp channel](https://youtu.be/4lKbesI5eLI) and learn how to write documents like a programmer (41-hour watch).
 
-<VidStack src="youtube/4lKbesI5eLI" />
+<YouTubeEmbed src="https://youtu.be/4lKbesI5eLI" />
 
 ::: info
 

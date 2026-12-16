@@ -52,7 +52,7 @@ cover: https://droidcon.com/wp-content/uploads/2021/09/droidcon-illustration-170
   name="Securing the Unseen: Advanced Threats, Best Practices & Challenges in Mobile App Security"
   desc="In today's app-driven world, securing mobile applications is not just an afterthought—it's a critical component of the development process."
   url="https://droidcon.com/level-up-your-sdks-with-kmp-no-rewrite-required"
-  logo="https://droidcon.com/wp-content/uploads/2021/07/favicon-300x300.png"
+  logo="https://static.wixstatic.com/media/6e1ab2_220825731a7346f4b70896647d64efda%7Emv2.png/v1/fill/w_192%2Ch_192%2Clg_1%2Cusm_0.66_1.00_0.01/6e1ab2_220825731a7346f4b70896647d64efda%7Emv2.png"
   preview="https://droidcon.com/wp-content/uploads/2021/09/droidcon-illustration-1708.svg"/>
 
 <VidStack src="vimeo/1029717715" />
@@ -65,7 +65,7 @@ In today's app-driven world, securing mobile applications is not just an afterth
   "title": "Securing the Unseen: Advanced Threats, Best Practices & Challenges in Mobile App Security",
   "desc": "In today's app-driven world, securing mobile applications is not just an afterthought—it's a critical component of the development process.",
   "link": "https://chanhi2000.github.io/bookshelf/droidcon.com/level-up-your-sdks-with-kmp-no-rewrite-required.html",
-  "logo": "https://droidcon.com/wp-content/uploads/2021/07/favicon-300x300.png",
+  "logo": "https://static.wixstatic.com/media/6e1ab2_220825731a7346f4b70896647d64efda%7Emv2.png/v1/fill/w_192%2Ch_192%2Clg_1%2Cusm_0.66_1.00_0.01/6e1ab2_220825731a7346f4b70896647d64efda%7Emv2.png",
   "background": "rgba(4,20,221,0.2)"
 }
 ```

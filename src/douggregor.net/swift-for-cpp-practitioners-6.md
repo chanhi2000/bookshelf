@@ -68,7 +68,7 @@ Swift takes some of the syntax of C++ exceptions (`throw` and `catch`), but the 
 
 Herb Sutter did quite an excellent job of laying out the issues with C++ exceptions in [<VPIcon icon="fas fa-file-pdf"/>P0709](https://open-std.org/jtc1/sc22/wg21/docs/papers/2019/p0709r4.pdf). Rather than come up with my own formulation from scratch, I'll quote directly from his abstract and refine from there:
 
-<PDF url="https://open-std.org/jtc1/sc22/wg21/docs/papers/2019/p0709r4.pdf" />
+<PDFViewer src="https://open-std.org/jtc1/sc22/wg21/docs/papers/2019/p0709r4.pdf" />
 
 - §4.1: C++ projects commonly ban exceptions, because today’s dynamic exception types violate the zero- overhead principle, and do not have statically boundable space and time costs. In particular, throw requires dynamic allocation and catch of a type requires RTTI.
 - §4.2: Programs bugs are not recoverable run-time errors and so should not be reported as exceptions or error codes.

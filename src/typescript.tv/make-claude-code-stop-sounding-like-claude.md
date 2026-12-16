@@ -2,7 +2,7 @@
 lang: en-US
 title: "Make Claude Code Stop Sounding Claudish"
 description: "Article(s) > Make Claude Code Stop Sounding Claudish"
-icon: fa-brands fa-claude
+icon: iconfont icon-claude
 category:
   - AI
   - LLM
@@ -60,7 +60,7 @@ cover: https://typescript.tv/_astro/default.1vUQK0zJ_Z1JxPnr.webp
 
 Claude Code writes in a recognizable voice full of flourishes and filler. Here are four places to put your own writing rules so every session drops the AI tone, from a global CLAUDE.md to a SessionStart hook.
 
-After a few weeks with [<VPIcon icon="fa-brands fa-claude"/>Claude Code](https://docs.anthropic.com/en/docs/claude-code/overview) I could spot its writing from across the room. Commit messages opened with "This change ensures...", pull request descriptions listed exactly three benefits, and every other sentence had an em dash in it. The code was fine. The prose around it sounded like a press release.
+After a few weeks with [<VPIcon icon="iconfont icon-claude"/>Claude Code](https://docs.anthropic.com/en/docs/claude-code/overview) I could spot its writing from across the room. Commit messages opened with "This change ensures...", pull request descriptions listed exactly three benefits, and every other sentence had an em dash in it. The code was fine. The prose around it sounded like a press release.
 
 Stripping that house style out of a model's writing is often called **De-Flavoring**, and you can do it once instead of correcting it in every chat. Claude Code reads instructions from several places, and each one has a different reach. Here are the four I tried, ordered from the simplest to the most invasive.
 
@@ -76,7 +76,7 @@ Vague instructions like "write naturally" barely move the needle. Concrete bans 
 
 ## Writing Density and Mannered Prose
 
-Anthropic covers this problem in its prompting guide for Claude Fable 5.1 under the heading [<VPIcon icon="fa-brands fa-claude"/>writing density](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-fable-5-1#writing-density). According to the guide, the model uses few stock phrases, but its prose can get dense, with longer sentences and fewer paragraph breaks. The recommended fix is to name the anti-pattern, which the guide calls **mannered prose**, and add a definition of it to a user message (preferred) or the system prompt:
+Anthropic covers this problem in its prompting guide for Claude Fable 5.1 under the heading [<VPIcon icon="iconfont icon-claude"/>writing density](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-fable-5-1#writing-density). According to the guide, the model uses few stock phrases, but its prose can get dense, with longer sentences and fewer paragraph breaks. The recommended fix is to name the anti-pattern, which the guide calls **mannered prose**, and add a definition of it to a user message (preferred) or the system prompt:
 
 > Mannered prose substitutes metaphor and flourish for direct statement. Instead of "a parameter worth varying," the mannered writer produces "a dial worth turning." Instead of "this point still matters," they write "this point earns its keep." The phrases exist to display the writer, not to convey the idea, and readers can tell. That is why mannered prose irritates: it makes the reader work harder so the writer can perform. It is also imprecise. Metaphors drag in connotations the writer did not choose and cannot control. The fix is to say what you mean. When a literal phrase is available, use it.
 
@@ -112,7 +112,7 @@ The catch is that <VPIcon icon="fa-brands fa-markdown"/>`CLAUDE.md` arrives as c
 
 ## Option 2: A Custom Output Style
 
-[<VPIcon icon="fa-brands fa-claude"/>Output styles](https://docs.anthropic.com/en/docs/claude-code/output-styles) change the actual system prompt. Claude Code ships with a few built-in ones, and you can switch between them with the `/output-style` command:
+[<VPIcon icon="iconfont icon-claude"/>Output styles](https://docs.anthropic.com/en/docs/claude-code/output-styles) change the actual system prompt. Claude Code ships with a few built-in ones, and you can switch between them with the `/output-style` command:
 
 ```sh
 /output-style concise
@@ -158,7 +158,7 @@ The alias only applies when you start Claude Code from your own shell. IDE integ
 
 ## Option 4: A SessionStart Hook
 
-[<VPIcon icon="fa-brands fa-claude"/>Hooks](https://docs.anthropic.com/en/docs/claude-code/hooks) run shell commands at fixed points in a session. For a `SessionStart` hook, whatever the command prints to stdout gets added to Claude's context when a session starts, resumes, or is cleared:
+[<VPIcon icon="iconfont icon-claude"/>Hooks](https://docs.anthropic.com/en/docs/claude-code/hooks) run shell commands at fixed points in a session. For a `SessionStart` hook, whatever the command prints to stdout gets added to Claude's context when a session starts, resumes, or is cleared:
 
 ```json title="~/.claude/settings.json"
 {

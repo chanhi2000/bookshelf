@@ -49,7 +49,7 @@ cover: https://droidcon.com/wp-content/uploads/2024/11/1_JWq02DlSaAFqgXWWtUWTBg-
   name="Mastering Scroll in Jetpack Compose — PART 1"
   desc="Scrolling is a fundamental element of any mobile app, and Jetpack Compose provides powerful tools to create smooth and efficient scrolling experiences. This article dives into the world of scroll in Compose, starting with the foundational concepts and gradually progressing towards more complex scenarios."
   url="https://droidcon.com/mastering-scroll-in-jetpack-compose-part-1"
-  logo="https://droidcon.com/wp-content/uploads/2021/07/favicon-300x300.png"
+  logo="https://static.wixstatic.com/media/6e1ab2_220825731a7346f4b70896647d64efda%7Emv2.png/v1/fill/w_192%2Ch_192%2Clg_1%2Cusm_0.66_1.00_0.01/6e1ab2_220825731a7346f4b70896647d64efda%7Emv2.png"
   preview="https://droidcon.com/wp-content/uploads/2024/11/1_JWq02DlSaAFqgXWWtUWTBg-1024x682.webp"/>
 
 Scrolling is a fundamental element of any mobile app, and Jetpack Compose provides powerful tools to create smooth and efficient scrolling experiences. This article dives into the world of scroll in Compose, starting with the foundational concepts and gradually progressing towards more complex scenarios.
@@ -445,7 +445,7 @@ Now PART 2 is available
 
 ## References
 
-<VidStack src="youtube/JfYBCKRjFA0" />
+<YouTubeEmbed src="https://youtu.be/JfYBCKRjFA0" />
 
 <SiteInfo
   name="Scroll | Jetpack Compose | Android Developers"
@@ -488,7 +488,7 @@ This article is previously published on [<VPIcon icon="fa-brands fa-medium"/>`pr
   "title": "Mastering Scroll in Jetpack Compose — PART 1",
   "desc": "Scrolling is a fundamental element of any mobile app, and Jetpack Compose provides powerful tools to create smooth and efficient scrolling experiences. This article dives into the world of scroll in Compose, starting with the foundational concepts and gradually progressing towards more complex scenarios.",
   "link": "https://chanhi2000.github.io/bookshelf/droidcon.com/mastering-scroll-in-jetpack-compose-part-1.html",
-  "logo": "https://droidcon.com/wp-content/uploads/2021/07/favicon-300x300.png",
+  "logo": "https://static.wixstatic.com/media/6e1ab2_220825731a7346f4b70896647d64efda%7Emv2.png/v1/fill/w_192%2Ch_192%2Clg_1%2Cusm_0.66_1.00_0.01/6e1ab2_220825731a7346f4b70896647d64efda%7Emv2.png",
   "background": "rgba(4,20,221,0.2)"
 }
 ```

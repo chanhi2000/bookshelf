@@ -76,7 +76,7 @@ You don't need a computer science background or prior coding exposure to jump in
 
 Head over to the [<VPIcon icon="fa-brands fa-youtube"/>freeCodeCamp.org YouTube channel](https://youtu.be/kLZgQWjnUz0) to start learning Python today (4-hour course).
 
-<VidStack src="youtube/kLZgQWjnUz0" />
+<YouTubeEmbed src="https://youtu.be/kLZgQWjnUz0" />
 
 ::: info
 

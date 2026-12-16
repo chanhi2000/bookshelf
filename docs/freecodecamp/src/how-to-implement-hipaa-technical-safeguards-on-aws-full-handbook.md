@@ -1243,7 +1243,7 @@ ls "$EVIDENCE_DIR/"
 
 > The current, definitive list of BAA-covered services
 
-<PDF url="https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-111.pdf">
+<PDFViewer src="https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-111.pdf" />
 
 >  NIST guidance on storage encryption that informs HIPAA implementation best practices
 

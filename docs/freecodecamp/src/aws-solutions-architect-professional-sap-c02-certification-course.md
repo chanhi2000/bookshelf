@@ -124,7 +124,7 @@ By the end of this course, you will be confident in your ability to design solut
 
 Head over to the [<VPIcon icon="fa-brands fa-youtube"/>freeCodeCamp.org YouTube channel](https://youtu.be/hyEw7dQ9-JE) and start your journey toward becoming an **AWS Certified Solutions Architect - Professional** today (70-hour watch)!
 
-<VidStack src="youtube/hyEw7dQ9-JE" />
+<YouTubeEmbed src="https://youtu.be/hyEw7dQ9-JE" />
 
 ::: info
 

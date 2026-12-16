@@ -350,7 +350,7 @@ There is a pleasing recursion in reading about this on a blog, because the demo 
   "title": "Testing an iframe’s postMessage Handler",
   "desc": "There are some real complexities using iframes and the postMessage API for communication between a widget and its parent. Security vulnerabilities like cross-origin scripting risks being one.",
   "link": "https://chanhi2000.github.io/bookshelf/blog.master.dev/testing-an-iframes-postmessage-handler.html",
-  "logo": "https://master.dev/favicon.ico",
+  "logo": "https://blog.master.dev/favicon.ico",
   "background": "rgba(188,75,52,0.2)"
 }
 ```

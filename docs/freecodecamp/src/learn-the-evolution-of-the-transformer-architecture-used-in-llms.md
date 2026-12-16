@@ -103,7 +103,7 @@ You don’t need deep math knowledge or prior experience building models from sc
 
 You can watch the full course for free on the [<VPIcon icon="fa-brands fa-youtube"/>freeCodeCamp.org YouTube channel](https://youtu.be/8WBS0dT0h2I) (3-hour watch).
 
-<VidStack src="youtube/8WBS0dT0h2I" />
+<YouTubeEmbed src="https://youtu.be/8WBS0dT0h2I" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

@@ -19,7 +19,10 @@ tag:
   - py-pandas
   - numpy
   - py-numpy
-  - 
+  - ai
+  - artificial-intelligence
+  - llm
+  - large-language-models
 head:
   - - meta:
     - property: og:title

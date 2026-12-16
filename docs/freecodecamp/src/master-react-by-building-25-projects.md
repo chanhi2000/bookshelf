@@ -101,7 +101,7 @@ Whether you're a beginner to React or an intermediate developer looking to deepe
 
 By the end of this journey, you'll have a portfolio brimming with projects that demonstrate your skills and a deep understanding of React's principles and best practices. Watch the full course [<VPIcon icon="fa-brands fa-youtube"/>on the freeCodeCamp.org YouTube channel](https://youtu.be/5ZdHfJVAY-s) (10-hour watch).
 
-<VidStack src="youtube/5ZdHfJVAY-s" />
+<YouTubeEmbed src="https://youtu.be/5ZdHfJVAY-s" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

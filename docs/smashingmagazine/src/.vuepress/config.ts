@@ -3,12 +3,7 @@ import { getDirname, path } from 'vuepress/utils'
 const __dirname = getDirname(import.meta.url)
 
 import { registerComponentsPlugin } from '@vuepress/plugin-register-components';
-import MdDefinePlugin from 'vuepress-plugin-markdown-define2';
 import { description, version } from '../../package.json';
-// const { description, version } = require('../../package.json')
-const CONSTS = {
-  __VERSION__: version
-}
 
 import theme from "./theme";
 
@@ -22,7 +17,6 @@ export default config("smashingmagazine.com", {
     registerComponentsPlugin({
       componentsDir: path.resolve(__dirname, '../../shared/src/components'),
     }),
-    MdDefinePlugin(CONSTS),
   ],
   theme,
 });

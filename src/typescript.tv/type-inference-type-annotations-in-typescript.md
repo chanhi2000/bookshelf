@@ -189,7 +189,7 @@ callbackFunction.call({ counter: 1000 }, 1);
 
 ::: info Video Tutorial
 
-<VidStack src="youtube/nVd8jvjK4Y0" />
+<YouTubeEmbed src="https://youtu.be/nVd8jvjK4Y0" />
 
 :::
 

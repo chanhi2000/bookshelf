@@ -74,7 +74,7 @@ At some point, if a company has a high burn rate, it has to reduce structural co
 
 [<VPIcon icon="fa-brands fa-youtube"/>Watch this video](https://youtu.be/BpS3shZI35A) to understand more about Burn Rate.
 
-<VidStack src="youtube/BpS3shZI35A" />
+<YouTubeEmbed src="https://youtu.be/BpS3shZI35A" />
 
 ---
 
@@ -96,7 +96,7 @@ Investors ask “If we don’t fund you, how long do you survive?” If you don�
 
 [<VPIcon icon="fa-brands fa-youtube"/>Here is a video](https://youtu.be/vtaMwtQgFGE) that explains cash runway with real world examples and the thought process behind it.
 
-<VidStack src="youtube/vtaMwtQgFGE" />
+<YouTubeEmbed src="https://youtu.be/vtaMwtQgFGE" />
 
 And [<VPIcon icon="fas fa-globe"/>here’s an article](https://jpmorgan.com/insights/business-planning/does-your-startup-have-enough-runway-to-survive) from JP Morgan breaking down cash runway, its importance, and what can you to to maximize it.
 
@@ -163,7 +163,7 @@ A healthy CAC is one that pays itself back quickly and can be improved over time
 
 [<VPIcon icon="fa-brands fa-youtube"/>Here is a video](https://youtu.be/KFJ3ip30QPM) that breaks down CAC for you.
 
-<VidStack src="youtube/KFJ3ip30QPM" />
+<YouTubeEmbed src="https://youtu.be/KFJ3ip30QPM" />
 
 ---
 
@@ -185,11 +185,11 @@ If you don’t know your LTV or can’t defend it with data, it becomes hard to 
 
 If you want to know more, [<VPIcon icon="fa-brands fa-youtube"/>this video](https://youtu.be/vA1YX8963ts) walks you through the basics.
 
-<VidStack src="youtube/vA1YX8963ts" />
+<YouTubeEmbed src="https://youtu.be/vA1YX8963ts" />
 
 And [<VPIcon icon="fa-brands fa-youtube"/>here’s a video](https://youtu.be/773zBQVPx_Q) that beautifully explains the CAC and LTV relationship.
 
-<VidStack src="youtube/773zBQVPx_Q" />
+<YouTubeEmbed src="https://youtu.be/773zBQVPx_Q" />
 
 ---
 
@@ -208,7 +208,7 @@ If you sell a subscription for $50/month and it costs you $10/month to host, mai
 
 Want to know the conceptual math behind this metric and how it differs from Profit Margin? [<VPIcon icon="fa-brands fa-youtube"/>Here is a fantastic video](https://youtu.be/9xAMe0QBFhU&t=45s) that easily breaks it down.
 
-<VidStack src="youtube/9xAMe0QBFhU" />
+<YouTubeEmbed src="https://youtu.be/9xAMe0QBFhU" />
 
 ---
 
@@ -264,7 +264,7 @@ Make sure you fix this before you fundraise. Or at least explain why churn’s h
 
 [<VPIcon icon="fa-brands fa-youtube"/>Here is a video](https://youtu.be/Jlg5J_Mpq7g) that beautifully explains Churn Rate.
 
-<VidStack src="youtube/Jlg5J_Mpq7g" />
+<YouTubeEmbed src="https://youtu.be/Jlg5J_Mpq7g" />
 
 ---
 
@@ -287,7 +287,7 @@ If you want a target, aim for 6 months for customer-level payback. Closer to 3-6
 
 [<VPIcon icon="fa-brands fa-youtube"/>Here’s a video](https://youtu.be/KbtTk2azIjY) where you can learn more.
 
-<VidStack src="youtube/KbtTk2azIjY" />
+<YouTubeEmbed src="https://youtu.be/KbtTk2azIjY" />
 
 ---
 
@@ -303,11 +303,11 @@ A negative EBITDA for an early stage company isn't going to raise any eyebrows. 
 
 [<VPIcon icon="fa-brands fa-youtube"/>Here’s a video](https://youtu.be/DH901SrBv9Q) that explains the basics of EBITDA.
 
-<VidStack src="youtube/DH901SrBv9Q" />
+<YouTubeEmbed src="https://youtu.be/DH901SrBv9Q" />
 
 And [<VPIcon icon="fa-brands fa-youtube"/>here’s another video](https://youtu.be/D58oCe_7BBM) that explains how investors look at EBITDA and its value in determining your business’s worth.
 
-<VidStack src="youtube/D58oCe_7BBM" />
+<YouTubeEmbed src="https://youtu.be/D58oCe_7BBM" />
 
 ---
 
@@ -367,7 +367,7 @@ There are numerous books written on valuation and each technique could be its ow
 
 Here’s a [<VPIcon icon="fa-brands fa-youtube"/>basic video on valuation](https://youtu.be/T3Ud5WQCrzQ) if you’re interested in a deeper dive.
 
-<VidStack src="youtube/T3Ud5WQCrzQ" />
+<YouTubeEmbed src="https://youtu.be/T3Ud5WQCrzQ" />
 
 And [<VPIcon icon="fa-brands fa-youtube"/>here’s a more detailed video course](https://youtu.be/znmQ7oMiQrM&list=PLUkh9m2BorqnKWu0g5ZUps_CbQ-JGtbI9) outlining different forms of valuation. Professor Damodaran from New York University is considered to be one of the aces and thought leaders when it comes to valuation. In this video course he explains stepwise and beautifully so you can understand and explore the fascinating world of valuations.
 

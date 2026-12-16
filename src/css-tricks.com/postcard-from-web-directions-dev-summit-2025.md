@@ -134,7 +134,7 @@ In *Adaptation*, when Cage’s character is running out of time to finish his sc
 
 I let the bad guy kill the hero first. I make the antagonist seem unbeatable. Then I refresh, scroll in the opposite direction, climb a ladder, collect a lightsaber, and kill the bad guy.
 
-<VidStack src="youtube/cseY_nbKHaw" />
+<YouTubeEmbed src="https://youtu.be/cseY_nbKHaw" />
 
 McKee warned Cage’s writer character not to cheat at the end with a [<VPIcon icon="fa-brands fa-wikipedia-w"/>*deus ex machina*](https://en.wikipedia.org/wiki/Deus_ex_machina). A magic lightsaber to save the day feels like one for sure, but by a stroke of [<VPIcon icon="fa-brands fa-wikipedia-w"/>synchronicity](https://en.wikipedia.org/wiki/Synchronicity), *Star Wars* imagery has been appearing in talks all day. John Allsopp even joked that it’s a theme he didn’t get the memo about. I reference this overarching theme, and the lightsaber feels earned. The pixel art guy kills the bad guy with one blow. The applause is loud enough to be heard on the livestream, even though the audience isn’t miked.
 

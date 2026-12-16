@@ -64,7 +64,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_031.png
   name="Implementing The Saga Pattern With Rebus And RabbitMQ"
   desc="Designing long-lived processes in a distributed environment is an interesting engineering challenge. And a well known pattern for solving this problem is a Saga. A Saga is a sequence of local transactions, where each local transaction updates the Saga state and publishes a message triggering the next step in the Saga. Sagas come in two forms: Orchestrated Choreographed With an orchestrated Saga, there's a central component responsible for orchestrating the individual steps. In a choreographed Saga, processes work independently but coordinate with each other using events."
   url="https://milanjovanovic.tech/blog/implementing-the-saga-pattern-with-rebus-and-rabbitmq/"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_031.png"/>
 
 Designing long-lived processes in a distributed environment is an interesting engineering challenge.

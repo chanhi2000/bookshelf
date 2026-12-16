@@ -49,7 +49,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_172.png
   name="The New .slnx Solution Format (migration guide)"
   desc="See what changes in .slnx, how to convert your existing .sln, and what to watch out for in CI."
   url="https://milanjovanovic.tech/blog/the-new-slnx-solution-format-migration-guide"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_172.png"/>
 
 **Solution files** have always been *that one file* nobody wants to touch during a **merge conflict**. I still remember the pain of resolving conflicts in large monorepo solutions with hundreds of projects. Can I just say this was not fun?
@@ -257,7 +257,7 @@ Try it on a side project or a branch first. If your CI pipeline passes, you are 
   "title": "The New .slnx Solution Format (migration guide)",
   "desc": "See what changes in .slnx, how to convert your existing .sln, and what to watch out for in CI.",
   "link": "https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/the-new-slnx-solution-format-migration-guide.html",
-  "logo": "https://milanjovanovic.tech/profile_favicon.png",
+  "logo": "/assets/image/milanjovanovic.tech/favicon.png",
   "background": "rgba(79,70,229,0.2)"
 }
 ```

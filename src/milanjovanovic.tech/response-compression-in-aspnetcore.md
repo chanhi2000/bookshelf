@@ -49,7 +49,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_044.png
   name="Response Compression In ASP.NET Core"
   desc="Reducing the size of your API responses can noticeably improve the performance of your application. And since network bandwidth is a limited resource, you should at least consider the benefits of response compression."
   url="https://milanjovanovic.tech/blog/response-compression-in-aspnetcore/"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_044.png"/>
 
 Reducing the size of your API responses can noticeably improve the performance of your application.

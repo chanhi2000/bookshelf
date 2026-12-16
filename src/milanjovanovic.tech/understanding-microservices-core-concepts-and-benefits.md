@@ -47,7 +47,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_138.png
   name="Understanding Microservices: Core Concepts and Benefits"
   desc="What are microservices, and why might they be the right architectural choice for your organization? Microservices offer independently deployable, domain-focused components that provide flexibility when applied correctly to solve the right organizational problems."
   url="https://milanjovanovic.tech/blog/understanding-microservices-core-concepts-and-benefits"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_138.png"/>
 
 I've been revisiting Sam Newman's excellent book [<VPIcon icon="fas fa-globe"/>"Monolith to Microservices"](https://oreilly.com/library/view/monolith-to-microservices/9781492047834/) recently, and it's reminded me just how transformative this architectural approach can be **when applied correctly**.
@@ -258,7 +258,7 @@ If you want to dive deeper into building microservices - but starting from a mon
   "title": "Understanding Microservices: Core Concepts and Benefits",
   "desc": "What are microservices, and why might they be the right architectural choice for your organization? Microservices offer independently deployable, domain-focused components that provide flexibility when applied correctly to solve the right organizational problems.",
   "link": "https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/understanding-microservices-core-concepts-and-benefits.html",
-  "logo": "https://milanjovanovic.tech/profile_favicon.png",
+  "logo": "/assets/image/milanjovanovic.tech/favicon.png",
   "background": "rgba(79,70,229,0.2)"
 }
 ```

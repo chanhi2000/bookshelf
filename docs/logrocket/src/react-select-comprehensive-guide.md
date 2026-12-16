@@ -69,7 +69,7 @@ In this tutorial, we’ll walk through how to install, use, and customize React 
 
 If you’re using an older version, you should upgrade using the [<VPIcon icon="fa-brands fa-react"/>upgrade guide](https://react-select.com/upgrade#upgrade-guide). You can also check out [<VPIcon icon="fa-brands fa-youtube"/>our video tutorial on React Select](https://youtu.be/n02t9wvd6hs).
 
-<VidStack src="youtube/n02t9wvd6hs" />
+<YouTubeEmbed src="https://youtu.be/n02t9wvd6hs" />
 
 ::: note Editor’s note
 

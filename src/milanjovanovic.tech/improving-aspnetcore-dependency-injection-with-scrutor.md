@@ -49,7 +49,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_059.png
   name="Improving ASP.NET Core Dependency Injection With Scrutor"
   desc="Dependency injection (DI) is one of the most exciting features of ASP.NET Core. It helps us build more testable and maintainable applications. However, ASP.NET Core's built-in DI system sometimes needs a little help to achieve more advanced scenarios. So I want to introduce you to a powerful library for enhancing your ASP.NET Core DI - Scrutor."
   url="https://milanjovanovic.tech/blog/improving-aspnetcore-dependency-injection-with-scrutor/"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_059.png"/>
 
 Dependency injection (DI) is one of the most exciting features of ASP.NET Core. It helps us build more testable and maintainable applications. However, ASP.NET Core's built-in DI system sometimes needs a little help to achieve more advanced scenarios.

@@ -116,7 +116,7 @@ To get the most out of this tutorial, you should have a foundational understandi
 
 Ready to build your own Instagram clone and significantly boost your web development expertise? Watch the full course on [<VPIcon icon="fa-brands fa-youtube"/>the freeCodeCamp.org YouTube channel](https://youtu.be/VK-2j5CNsvM) (1-hour watch).
 
-<VidStack src="youtube/VK-2j5CNsvM" />
+<YouTubeEmbed src="https://youtu.be/VK-2j5CNsvM" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

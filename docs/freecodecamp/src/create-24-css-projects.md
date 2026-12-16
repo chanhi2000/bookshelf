@@ -83,5 +83,5 @@ Here are some of the key topics covered in the course:
 
 This course is perfect for anyone looking to deepen their CSS knowledge and build practical, real-world skills. Watch the full course on [<VPIcon icon="fa-brands fa-youtube"/>the freeCodeCamp.org YouTube channel](https://youtu.be/TzuWIHGFKCQ) (3-hour watch).
 
-<VidStack src="youtube/TzuWIHGFKCQ" />
+<YouTubeEmbed src="https://youtu.be/TzuWIHGFKCQ" />
 

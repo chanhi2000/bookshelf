@@ -341,7 +341,7 @@ In these situations, it's often more efficient to first [<VPIcon icon="fa-brands
 
 How to Insert Image Inside a Cell in Google Sheets
 
-<VidStack src="youtube/ExkFzuv69Gs" />
+<YouTubeEmbed src="https://youtu.be/ExkFzuv69Gs" />
 
 :::
 

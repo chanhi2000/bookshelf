@@ -354,7 +354,7 @@ export default App
 
 6. Finally, our work should look the same as the video below:
 
-<VidStack src="youtube/Sb1txpdycpA" />
+<YouTubeEmbed src="https://youtu.be/Sb1txpdycpA" />
 
 ---
 

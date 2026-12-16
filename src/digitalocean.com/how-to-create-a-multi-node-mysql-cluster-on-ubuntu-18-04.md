@@ -68,7 +68,7 @@ cover: https://community-cdn-digitalocean-com.global.ssl.fastly.net/st7M6NJRZgh4
   name="How To Create a Multi-Node MySQL Cluster on Ubuntu 18.04"
   desc="The MySQL Cluster distributed database provides high availability and throughput for your MySQL database management system. This tutorial demonstrates how to… "
   url="https://digitalocean.com/community/tutorials/how-to-create-a-multi-node-mysql-cluster-on-ubuntu-18-04"
-  logo="https://digitalocean.com/_next/static/media/favicon.594d6067.ico"
+  logo="https://digitalocean.com/_do-www-marketing/9de6d707/_next/static/media/favicon.91372345.svg"
   preview="https://community-cdn-digitalocean-com.global.ssl.fastly.net/st7M6NJRZgh4AfdzwcjP94uq"/>
 
 ## Introduction
@@ -718,7 +718,7 @@ In this tutorial, we’ve demonstrated how to set up and configure a MySQL Clust
   "title": "How To Create a Multi-Node MySQL Cluster on Ubuntu 18.04",
   "desc": "The MySQL Cluster distributed database provides high availability and throughput for your MySQL database management system. This tutorial demonstrates how to… ",
   "link": "https://chanhi2000.github.io/bookshelf/digitalocean.com/how-to-create-a-multi-node-mysql-cluster-on-ubuntu-18-04.html",
-  "logo": "https://digitalocean.com/_next/static/media/favicon.594d6067.ico",
+  "logo": "https://digitalocean.com/_do-www-marketing/9de6d707/_next/static/media/favicon.91372345.svg",
   "background": "rgba(44,103,246,0.2)"
 }
 ```

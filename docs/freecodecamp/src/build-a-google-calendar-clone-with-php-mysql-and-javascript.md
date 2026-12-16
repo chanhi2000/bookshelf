@@ -101,7 +101,7 @@ The course is around 3 hours long and broken into clearly structured sections, s
 
 You can watch the full tutorial now for free on the [<VPIcon icon="fa-brands fa-youtube"/>freeCodeCamp.org YouTube channel](https://youtu.be/pHMtbdGoP_g) (3-hour watch).
 
-<VidStack src="youtube/pHMtbdGoP_g" />
+<YouTubeEmbed src="https://youtu.be/pHMtbdGoP_g" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

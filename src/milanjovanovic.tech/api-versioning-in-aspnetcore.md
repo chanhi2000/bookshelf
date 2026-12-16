@@ -49,7 +49,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_070.png
   name="API Versioning in ASP.NET Core"
   desc="API versioning allows your API to evolve independently from the clients using it. I'll show you how to implement API versioning in ASP.NET Core."
   url="https://milanjovanovic.tech/blog/api-versioning-in-aspnetcore/"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_070.png"/>
 
 In the past year, I built and maintained a large public API. The API has dozens of integrations, serving mainly mobile applications.

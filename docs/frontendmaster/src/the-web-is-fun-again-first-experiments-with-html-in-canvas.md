@@ -542,7 +542,7 @@ Explaining shaders in depth is a full article on its own, but at a high level, a
 
 If you want a fun visual reference for this idea, there is an old but great Mythbusters demo showing the difference between CPU-style processing (one pixel after another, like we did so far) and GPU-style processing (many pixels in parallel).
 
-<VidStack src="youtube/8_ZTvG1WQxM" />
+<YouTubeEmbed src="https://youtu.be/8_ZTvG1WQxM" />
 
 ---
 

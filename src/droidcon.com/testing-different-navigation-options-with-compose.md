@@ -49,7 +49,7 @@ cover: https://droidcon.com/wp-content/uploads/2024/12/0_1PLUSpvlLu3EWvqG-1024x5
   name="Testing Different Navigation Options with Compose"
   desc="One part of creating accessible Android apps is to provide alternative navigation options. Some examples include touch (or pointer) input, keyboard navigation, switch navigation, and screen reader navigation. But how can you write tests for these different ways of navigation?"
   url="https://droidcon.com/testing-different-navigation-options-with-compose"
-  logo="https://droidcon.com/wp-content/uploads/2021/07/favicon-300x300.png"
+  logo="https://static.wixstatic.com/media/6e1ab2_220825731a7346f4b70896647d64efda%7Emv2.png/v1/fill/w_192%2Ch_192%2Clg_1%2Cusm_0.66_1.00_0.01/6e1ab2_220825731a7346f4b70896647d64efda%7Emv2.png"
   preview="https://droidcon.com/wp-content/uploads/2024/12/0_1PLUSpvlLu3EWvqG-1024x538.webp"/>
 
 ![](https://droidcon.com/wp-content/uploads/2024/12/0_1PLUSpvlLu3EWvqG-1024x538.webp)
@@ -339,7 +339,7 @@ This article is previously published on [<VPIcon icon="fa-brands fa-medium"/>`pr
   "title": "Testing Different Navigation Options with Compose",
   "desc": "One part of creating accessible Android apps is to provide alternative navigation options. Some examples include touch (or pointer) input, keyboard navigation, switch navigation, and screen reader navigation. But how can you write tests for these different ways of navigation?",
   "link": "https://chanhi2000.github.io/bookshelf/droidcon.com/testing-different-navigation-options-with-compose.html",
-  "logo": "https://droidcon.com/wp-content/uploads/2021/07/favicon-300x300.png",
+  "logo": "https://static.wixstatic.com/media/6e1ab2_220825731a7346f4b70896647d64efda%7Emv2.png/v1/fill/w_192%2Ch_192%2Clg_1%2Cusm_0.66_1.00_0.01/6e1ab2_220825731a7346f4b70896647d64efda%7Emv2.png",
   "background": "rgba(4,20,221,0.2)"
 }
 ```

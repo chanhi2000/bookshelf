@@ -51,7 +51,7 @@ cover: https://droidcon.com/wp-content/uploads/2024/11/1_8nScfAbqJD24zynwz7TivQ-
   name="Composable lambda list during recomposition in Android"
   desc="This post is to see how to render a composable list, more at an educational level than a practical one, since in most cases we can use lazy lists."
   url="https://droidcon.com/composable-lambda-list-during-recomposition-in-android"
-  logo="https://droidcon.com/wp-content/uploads/2021/07/favicon-300x300.png"
+  logo="https://static.wixstatic.com/media/6e1ab2_220825731a7346f4b70896647d64efda%7Emv2.png/v1/fill/w_192%2Ch_192%2Clg_1%2Cusm_0.66_1.00_0.01/6e1ab2_220825731a7346f4b70896647d64efda%7Emv2.png"
   preview="https://droidcon.com/wp-content/uploads/2024/11/1_8nScfAbqJD24zynwz7TivQ-1024x585.webp"/>
 
 This post is to see how to render a composable list, more at an educational level than a practical one, since in most cases we can use lazy lists.
@@ -215,7 +215,7 @@ This article is previously published on [<VPIcon icon="fa-brands fa-medium"/>`pr
   "title": "Composable lambda list during recomposition in Android",
   "desc": "This post is to see how to render a composable list, more at an educational level than a practical one, since in most cases we can use lazy lists.",
   "link": "https://chanhi2000.github.io/bookshelf/droidcon.com/composable-lambda-list-during-recomposition-in-android.html",
-  "logo": "https://droidcon.com/wp-content/uploads/2021/07/favicon-300x300.png",
+  "logo": "https://static.wixstatic.com/media/6e1ab2_220825731a7346f4b70896647d64efda%7Emv2.png/v1/fill/w_192%2Ch_192%2Clg_1%2Cusm_0.66_1.00_0.01/6e1ab2_220825731a7346f4b70896647d64efda%7Emv2.png",
   "background": "rgba(4,20,221,0.2)"
 }
 ```

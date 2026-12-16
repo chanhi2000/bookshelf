@@ -912,7 +912,7 @@ The code from this tutorial lives in [<VPIcon icon="iconfont icon-github"/>`Aden
 
 > CDC/ATSDR Social Vulnerability Index
 
-<PDF url="https://www.fema.gov/sites/default/files/documents/fema_national-risk-index_technical-documentation.pdf" />
+<PDFViewer src="https://www.fema.gov/sites/default/files/documents/fema_national-risk-index_technical-documentation.pdf" />
 
 > FEMA National Risk Index Technical Documentation v1.20, December 2025:
 

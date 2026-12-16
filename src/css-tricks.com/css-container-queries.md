@@ -609,7 +609,7 @@ https://css-tricks.com/a-complete-guide-to-custom-properties/
   logo="https://developer.mozilla.org/favicon.svg"
   preview="https://developer.mozilla.org/mdn-social-share.d893525a4fb5fb1f67a2.png"/>
 
-<VidStack src="youtube/3_-Je5XpbqY" />
+<YouTubeEmbed src="https://youtu.be/3_-Je5XpbqY" />
 
 ```component VPCard
 {

@@ -98,9 +98,9 @@ Other JavaScript frameworks such as [<VPIcon icon="fa-brands fa-angularjs"/>Angu
 
 AngularJS provided a more structured approach to building web applications and was heavily focused on [<VPIcon icon="fa-brands fa-youtube"/>data binding](https://youtu.be/OoLI8nb-VH8) and [<VPIcon icon="fa-brands fa-youtube"/>dependency injection](https://youtu.be/yunF2PgJlHU). Backbone.js was a lightweight framework that allowed developers to create simple web applications with minimal overhead.
 
-<VidStack src="youtube/OoLI8nb-VH8" />
+<YouTubeEmbed src="https://youtu.be/OoLI8nb-VH8" />
 
-<VidStack src="youtube/yunF2PgJlHU" />
+<YouTubeEmbed src="https://youtu.be/yunF2PgJlHU" />
 
 But despite their popularity, these JavaScript frameworks had various limitations. For example, they did not provide an efficient way of managing the state of web applications, which could lead to performance issues and slow page load times. They also did not provide an easy way to create reusable components, which could make it challenging to build complex web applications.
 
@@ -128,7 +128,7 @@ Overall, React.js brought several significant improvements over traditional clie
 
 If you want to dig deeper into this transition that happened between previous tools and frameworks like React, I recommend [<VPIcon icon="fa-brands fa-youtube"/>this video by uidotdev](https://youtu.be/Wm_xI7KntDs).
 
-<VidStack src="youtube/Wm_xI7KntDs" />
+<YouTubeEmbed src="https://youtu.be/Wm_xI7KntDs" />
 
 ---
 
@@ -604,9 +604,9 @@ But the problem with create-react-app is it's kind of slow. Especially in large 
 
 For further info on why CRA is not the best building tool available today, I recommend [<VPIcon icon="fa-brands fa-youtube"/>this video](https://youtu.be/kvkAoCbTM3Q) and [<VPIcon icon="fa-brands fa-youtube"/>this video](https://youtu.be/7m14f0ZzMyY).
 
-<VidStack src="youtube/kvkAoCbTM3Q" />
+<YouTubeEmbed src="https://youtu.be/kvkAoCbTM3Q" />
 
-<VidStack src="youtube/7m14f0ZzMyY" />
+<YouTubeEmbed src="https://youtu.be/7m14f0ZzMyY" />
 
 [Vite.js](https://vitejs.dev/) is a build tool and development server that is designed to optimize the development experience for modern web applications. It was created by [Evan You (<VPIcon icon="fa-brands fa-x-twitter"/>`youyuxi`)](https://twitter.com/youyuxi), the creator of the popular JavaScript framework [<VPIcon icon="fa-brands fa-vuejs"/>Vue.js](https://vuejs.org/).
 

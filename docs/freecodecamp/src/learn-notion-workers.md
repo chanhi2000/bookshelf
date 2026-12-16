@@ -82,7 +82,7 @@ And here is the best part: you do not need to know how to code. While they sound
 
 Watch the full course on [<VPIcon icon="fa-brands fa-youtube"/>the freeCodeCamp.org YouTube channel](https://youtu.be/SWGFVNQNLm4) (1-hour watch).
 
-<VidStack src="youtube/SWGFVNQNLm4" />
+<YouTubeEmbed src="https://youtu.be/SWGFVNQNLm4" />
 
 ::: info
 

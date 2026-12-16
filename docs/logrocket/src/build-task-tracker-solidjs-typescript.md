@@ -519,7 +519,7 @@ But Solid is growing fast and lots of people have already started migrating exis
 
 You can find the [repo for our task tracker (<VPIcon icon="iconfont icon-github"/>`ebenezerdon/solid-task-tracker`)](https://github.com/ebenezerdon/solid-task-tracker) on my GitHub. I also have a [Solid crash course](https://youtu.be/WDodWU-B-aY) on my YouTube channel, which I’d love for you to check out. And if you want to keep in touch, consider following me on [LinkedIn (<VPIcon icon="fa-brands fa-linkedin"/>`ebenezerdon`)](https://linkedin.com/in/ebenezerdon). Keep building!
 
-<VidStack src="youtube/WDodWU-B-aY" />
+<YouTubeEmbed src="https://youtu.be/WDodWU-B-aY" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

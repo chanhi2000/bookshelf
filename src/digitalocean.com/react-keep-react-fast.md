@@ -51,7 +51,7 @@ cover: https://digitalocean.com/_next/static/media/intro-to-cloud.d49bc5f7.jpeg
   name="5 Tips to Improve the Performance of Your React Apps"
   desc="Here’s an up-to-date (March 2020) guide on performance optimization for React apps. We’ll cover things such as memo, PureComponent, React.lazy and Suspense."
   url="https://digitalocean.com/community/tutorials/react-keep-react-fast"
-  logo="https://digitalocean.com/_next/static/media/favicon.594d6067.ico"
+  logo="https://digitalocean.com/_do-www-marketing/9de6d707/_next/static/media/favicon.91372345.svg"
   preview="https://digitalocean.com/_next/static/media/intro-to-cloud.d49bc5f7.jpeg"/>
 
 Has your React app been feeling kinda sluggish? Are you afraid of turning on the “paint flash” in Chrome DevTools because of what you might see? Try out these 5 performance tips!
@@ -364,7 +364,7 @@ In order to mitigate this, it’s advisable to avoid completely unmounting compo
   "title": "5 Tips to Improve the Performance of Your React Apps",
   "desc": "Here’s an up-to-date (March 2020) guide on performance optimization for React apps. We’ll cover things such as memo, PureComponent, React.lazy and Suspense. ",
   "link": "https://chanhi2000.github.io/bookshelf/digitalocean.com/react-keep-react-fast.html",
-  "logo": "https://digitalocean.com/_next/static/media/favicon.594d6067.ico",
+  "logo": "https://digitalocean.com/_do-www-marketing/9de6d707/_next/static/media/favicon.91372345.svg",
   "background": "rgba(44,103,246,0.2)"
 }
 ```

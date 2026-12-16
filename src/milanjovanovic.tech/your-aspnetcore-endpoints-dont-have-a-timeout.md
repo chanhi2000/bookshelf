@@ -49,7 +49,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_209.png
   name="Your ASP.NET Core Endpoints Don't Have a Timeout"
   desc="ASP.NET Core doesn't enforce an application timeout on incoming requests by default. The built-in middleware can add one, but it only cancels RequestAborted."
   url="https://milanjovanovic.tech/blog/your-aspnetcore-endpoints-dont-have-a-timeout"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_209.png"/>
 
 ASP.NET Core request timeouts can be configured globally or per endpoint with the built-in middleware in .NET 8 and later. The middleware uses cooperative cancellation, so downstream work must observe `HttpContext.RequestAborted`.
@@ -223,7 +223,7 @@ Streaming, Server-Sent Events, WebSockets, and long polling usually need a separ
   "title": "Your ASP.NET Core Endpoints Don't Have a Timeout",
   "desc": "ASP.NET Core doesn't enforce an application timeout on incoming requests by default. The built-in middleware can add one, but it only cancels RequestAborted.",
   "link": "https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/your-aspnetcore-endpoints-dont-have-a-timeout.html",
-  "logo": "https://milanjovanovic.tech/profile_favicon.png",
+  "logo": "/assets/image/milanjovanovic.tech/favicon.png",
   "background": "rgba(79,70,229,0.2)"
 }
 ```

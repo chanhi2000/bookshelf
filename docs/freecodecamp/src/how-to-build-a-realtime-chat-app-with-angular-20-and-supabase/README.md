@@ -114,7 +114,7 @@ Before we begin, make sure you have the following installed and ready:
 
 You can also watch the video version of this article below, or on my [<VPIcon icon="fa-brands fa-youtube"/>YouTube channel](https://youtu.be/8SRhekaJ5iI):
 
-<VidStack src="youtube/8SRhekaJ5iI" />
+<YouTubeEmbed src="https://youtu.be/8SRhekaJ5iI" />
 
 ---
 

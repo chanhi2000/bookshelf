@@ -49,7 +49,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_082.png
   name="Fast SQL Bulk Inserts With C# and EF Core"
   desc="Explore various methods for fast bulk inserts in SQL with C# and EF Core, highlighting techniques like Dapper, EF Core optimizations, EF Core Bulk Extensions, and SQL Bulk Copy."
   url="https://milanjovanovic.tech/blog/fast-sql-bulk-inserts-with-csharp-and-ef-core/"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_082.png"/>
 
 <!-- TODO: 작성 -->

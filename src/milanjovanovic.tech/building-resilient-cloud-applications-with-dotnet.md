@@ -49,7 +49,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_089.png
   name="Building Resilient Cloud Applications With .NET"
   desc="By designing your applications with resilience in mind, you can create robust and reliable systems, even when the going gets tough. In this newsletter, we'll explore the tools and techniques we have in .NET to build resilient systems."
   url="https://milanjovanovic.tech/blog/building-resilient-cloud-applications-with-dotnet/"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_089.png"/>
 
 From my experience working with microservices systems, things don't always go as planned. Network requests randomly fail, application servers become overloaded, and unexpected errors appear. That's where resilience comes in.

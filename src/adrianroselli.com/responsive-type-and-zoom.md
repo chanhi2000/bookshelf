@@ -204,7 +204,7 @@ This in response to a [**specific request**](/css-tricks.com/linearly-scale-font
 
 I made a video showing that as I zoom to 200%, the text stops scaling at about the 150% point.
 
-<VidStack src="youtube/https://adrianroselli.com/wp-content/uploads/2019/12/responsive-type-example.mp4" />
+<YouTubeEmbed src="https://youtu.be/https://adrianroselli.com/wp-content/uploads/2019/12/responsive-type-example.mp4" />
 
 Here I compare the original text, the page scaled to 200%, and then how the text should look if it was actually made it to 200%.
 

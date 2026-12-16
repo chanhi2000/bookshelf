@@ -2,7 +2,7 @@
 lang: en-US
 title: "Build and Publish a Full-Stack Mobile App with AI"
 description: "Article(s) > Build and Publish a Full-Stack Mobile App with AI"
-icon: fa-brands fa-openai
+icon: iconfont icon-openai
 category:
   - Node.js
   - React.js
@@ -92,7 +92,7 @@ CodexGram is built using Expo (React Native) and TypeScript, styled with NativeW
 
 Watch the full course on the [<VPIcon icon="fa-brands fa-youtube"/>freeCodeCamp.org YouTube channel](https://youtu.be/bGALxRWI10A) (3-hour watch).
 
-<VidStack src="youtube/bGALxRWI10A" />
+<YouTubeEmbed src="https://youtu.be/bGALxRWI10A" />
 
 ::: info
 

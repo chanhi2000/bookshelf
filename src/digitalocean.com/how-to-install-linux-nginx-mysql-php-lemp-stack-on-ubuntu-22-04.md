@@ -92,7 +92,7 @@ cover: https://community-cdn-digitalocean-com.global.ssl.fastly.net/2b3vijNShk4W
   name="How To Install Linux, Nginx, MySQL, PHP (LEMP stack) on Ubuntu"
   desc="A guide to installing and configuring the LEMP stack (Linux, Nginx, MySQL, PHP 8.1) on Ubuntu 22.04/24.04 for modern web hosting. "
   url="https://digitalocean.com/community/tutorials/how-to-install-linux-nginx-mysql-php-lemp-stack-on-ubuntu"
-  logo="https://digitalocean.com/_next/static/media/favicon.594d6067.ico"
+  logo="https://digitalocean.com/_do-www-marketing/9de6d707/_next/static/media/favicon.91372345.svg"
   preview="https://community-cdn-digitalocean-com.global.ssl.fastly.net/2b3vijNShk4WqngPNwgxUmRi"/>
 
 The LEMP software stack serves dynamic web pages and web applications written in [<VPIcon icon="fa-brands fa-digital-ocean"/>PHP](https://digitalocean.com/community/tags/php). This is an acronym that describes a **L**inux operating system, with an Nginx (pronounced like “**E**ngine-X”) web server. The backend data is stored in the **M**ySQL database and the dynamic processing is handled by **P**HP.
@@ -902,7 +902,7 @@ In this guide, you built a flexible foundation for serving PHP websites and appl
   "title": "How To Install Linux, Nginx, MySQL, PHP (LEMP stack) on Ubuntu",
   "desc": "A guide to installing and configuring the LEMP stack (Linux, Nginx, MySQL, PHP 8.1) on Ubuntu 22.04/24.04 for modern web hosting. ",
   "link": "https://chanhi2000.github.io/bookshelf/digitalocean.com/how-to-install-linux-nginx-mysql-php-lemp-stack-on-ubuntu.html",
-  "logo": "https://digitalocean.com/_next/static/media/favicon.594d6067.ico",
+  "logo": "https://digitalocean.com/_do-www-marketing/9de6d707/_next/static/media/favicon.91372345.svg",
   "background": "rgba(44,103,246,0.2)"
 }
 ```

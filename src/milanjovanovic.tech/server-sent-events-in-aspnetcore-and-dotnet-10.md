@@ -49,7 +49,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_173.png
   name="Server-Sent Events in ASP.NET Core and .NET 10"
   desc="ASP.NET Core 10 introduces native Server-Sent Events as a lightweight, HTTP-native alternative to SignalR for simple one-way real-time updates like dashboards and notifications."
   url="https://milanjovanovic.tech/blog/server-sent-events-in-aspnetcore-and-dotnet-10"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_173.png"/>
 
 **Real-time updates** are no longer a "nice-to-have" feature. Most modern UI applications expect live data streams of some kind from the server. For years, the go-to answer in the .NET ecosystem has been [**SignalR**](/milanjovanovic.tech/adding-real-time-functionality-to-dotnet-applications-with-signalr.md). While SignalR is incredibly powerful, it's *nice to have* other **options** for simpler use cases.
@@ -240,7 +240,7 @@ That's all for today. Hope this was helpful.
   "title": "Server-Sent Events in ASP.NET Core and .NET 10",
   "desc": "ASP.NET Core 10 introduces native Server-Sent Events as a lightweight, HTTP-native alternative to SignalR for simple one-way real-time updates like dashboards and notifications.",
   "link": "https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/server-sent-events-in-aspnetcore-and-dotnet-10.html",
-  "logo": "https://milanjovanovic.tech/profile_favicon.png",
+  "logo": "/assets/image/milanjovanovic.tech/favicon.png",
   "background": "rgba(79,70,229,0.2)"
 }
 ```

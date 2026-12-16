@@ -500,9 +500,9 @@ Master these concepts, and you will find yourself equipped to tackle increasingl
 
 ::: info Further Learning Resources
 
-<VidStack src="youtube/f6kdp27TYZs" />
+<YouTubeEmbed src="https://youtu.be/f6kdp27TYZs" />
 
-<VidStack src="youtube/oV9rvDllKEg" />
+<YouTubeEmbed src="https://youtu.be/oV9rvDllKEg" />
 
 <SiteInfo
   name="asyncio — Asynchronous I/O"

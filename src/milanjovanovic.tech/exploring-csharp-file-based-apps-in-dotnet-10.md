@@ -49,7 +49,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_168.png
   name="Exploring C# File-based Apps in .NET 10"
   desc="With .NET 10, Microsoft introduced file-based apps, which give you the ability to write C# code in a single .cs file and run it directly, without any project or solution files. This feature finally makes C# approachable for quick scripts and utilities"
   url="https://milanjovanovic.tech/blog/exploring-csharp-file-based-apps-in-dotnet-10"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_168.png"/>
 
 C# has always been a bit ceremony-heavy, and we all know it. Even the simplest "Hello World" program traditionally needed a solution file, a project file, and enough boilerplate to make you wonder if you should've just used a scripting language instead.
@@ -200,7 +200,7 @@ After all, the best language for a quick script is the one you already know, and
   "title": "Exploring C# File-based Apps in .NET 10",
   "desc": "With .NET 10, Microsoft introduced file-based apps, which give you the ability to write C# code in a single .cs file and run it directly, without any project or solution files. This feature finally makes C# approachable for quick scripts and utilities",
   "link": "https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/exploring-csharp-file-based-apps-in-dotnet-10.html",
-  "logo": "https://milanjovanovic.tech/profile_favicon.png",
+  "logo": "/assets/image/milanjovanovic.tech/favicon.png",
   "background": "rgba(79,70,229,0.2)"
 }
 ```

@@ -49,7 +49,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_029.png
   name="Creating Data-Driven Tests With xUnit"
   desc="Data-driven testing is a testing method where test data is provided through some external source. Hence it's also known as parameterized testing. A popular testing library in .NET that supports parameterized testing is xUnit. It uses attributes to define test methods. The Fact attribute defines a simple test, and the Theory attribute defines a parameterized test."
   url="https://milanjovanovic.tech/blog/creating-data-driven-tests-with-xunit/"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_029.png"/>
 
 **Data-driven testing** is a testing method where test data is provided through some external source. Hence it's also known as **parameterized testing**.

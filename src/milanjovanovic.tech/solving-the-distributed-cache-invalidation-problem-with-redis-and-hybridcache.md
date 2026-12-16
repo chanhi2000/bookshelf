@@ -63,7 +63,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_177.png
   name="Solving the Distributed Cache Invalidation Problem with Redis and HybridCache"
   desc="Learn how to solve the distributed cache invalidation problem in .NET 9 by implementing a Redis Pub/Sub backplane to synchronize HybridCache instances across multiple nodes."
   url="https://milanjovanovic.tech/blog/solving-the-distributed-cache-invalidation-problem-with-redis-and-hybridcache"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_177.png"/>
 
 Distributed systems are great for scalability, but they introduce a whole new class of problems. One of the hardest problems to solve is **cache invalidation**.
@@ -290,7 +290,7 @@ By implementing a simple "bus" for invalidation messages, you get the best of bo
   "title": "Solving the Distributed Cache Invalidation Problem with Redis and HybridCache",
   "desc": "Learn how to solve the distributed cache invalidation problem in .NET 9 by implementing a Redis Pub/Sub backplane to synchronize HybridCache instances across multiple nodes.",
   "link": "https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/solving-the-distributed-cache-invalidation-problem-with-redis-and-hybridcache.html",
-  "logo": "https://milanjovanovic.tech/profile_favicon.png",
+  "logo": "/assets/image/milanjovanovic.tech/favicon.png",
   "background": "rgba(79,70,229,0.2)"
 }
 ```

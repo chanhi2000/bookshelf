@@ -47,7 +47,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_207.png
   name="How Do You Build a Social Media Feed? (System Design)"
   desc="The home feed looks like the easiest feature in a social app: fetch posts from the accounts you follow, sort, return a page."
   url="https://milanjovanovic.tech/blog/how-do-you-build-a-social-media-feed-system-design"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_207.png"/>
 
 Every social app has a home feed, and it looks like the easiest feature in the product.
@@ -213,7 +213,7 @@ The three challenges behind this article (the write path, timeline fan-out, cele
   "title": "How Do You Build a Social Media Feed? (System Design)",
   "desc": "The home feed looks like the easiest feature in a social app: fetch posts from the accounts you follow, sort, return a page.",
   "link": "https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/how-do-you-build-a-social-media-feed-system-design.html",
-  "logo": "https://milanjovanovic.tech/profile_favicon.png",
+  "logo": "/assets/image/milanjovanovic.tech/favicon.png",
   "background": "rgba(79,70,229,0.2)"
 }
 ```

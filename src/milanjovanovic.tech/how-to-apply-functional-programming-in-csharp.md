@@ -49,7 +49,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_027.png
   name="How To Apply Functional Programming In C#"
   desc="Although C# is an object-oriented programming language, it received many new functional features in recent versions. To mention just a few of these features: - Pattern matching - Switch expressions - Records You're probably already doing functional programming without even knowing it. Do you use LINQ? If you do, then you're doing functional programming. Because LINQ is a functional .NET library."
   url="https://milanjovanovic.tech/blog/how-to-apply-functional-programming-in-csharp/"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_027.png"/>
 
 Although **C#** is an **object-oriented programming** language, it received many new functional features in recent versions.
@@ -184,9 +184,9 @@ We only scratched the surface of what functional programming is, and what you ca
 - [<VPIcon icon="fa-brands fa-youtube"/>How Function Composition Can Make Your Code Better](https://youtu.be/zuy2j8vxgYc)
 - [<VPIcon icon="fa-brands fa-youtube"/>Make Your ASP.NET Core API Controllers Incredibly Simple With Functional Programming](https://youtu.be/AVA2mKG4WOc)
 
-<VidStack src="youtube/dDasAmowFts" />
-<VidStack src="youtube/zuy2j8vxgYc" />
-<VidStack src="youtube/AVA2mKG4WOc" />
+<YouTubeEmbed src="https://youtu.be/dDasAmowFts" />
+<YouTubeEmbed src="https://youtu.be/zuy2j8vxgYc" />
+<YouTubeEmbed src="https://youtu.be/AVA2mKG4WOc" />
 
 Thank you for reading, and have a wonderful Saturday.
 

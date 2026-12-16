@@ -52,6 +52,7 @@ const Y2022: SidebarYeargroupTemplate = {
     "how-to-secure-your-site-in-kubernetes-with-cert-manager-traefik-and-let-s-encrypt", // 2022-11-18
     "how-to-use-sqlite-with-node-js-on-ubuntu-22-04", // 2022-10-19
     "gpu-memory-bandwidth", // 2022-06-23
+    "what-is-serverless", // 2022-05-24
     "how-to-install-linux-nginx-mysql-php-lemp-stack-on-ubuntu", // 2022-04-27
     "how-to-secure-apache-with-let-s-encrypt-on-ubuntu", // 2022-04-27
     "how-to-install-and-use-docker-on-ubuntu-22-04", // 2022-04-27
@@ -165,7 +166,7 @@ const Y2012: SidebarYeargroupTemplate = {
 
 export const template: SidebarInfoTemplate = {
   name: 'digitalocean.com',
-  faviconPath: 'https://digitalocean.com/_next/static/media/favicon.594d6067.ico',
+  faviconPath: 'https://digitalocean.com/_do-www-marketing/9de6d707/_next/static/media/favicon.91372345.svg',
   linksMap: new Map([
     [
     "java-kafka", [
@@ -472,6 +473,14 @@ export const template: SidebarInfoTemplate = {
       // END: 2024nginx
       // END: 2025nginx
       // END: nginx
+    ]],[
+    "devops", [
+      "what-is-serverless", // 2022-05-24
+      // END: 2022devops
+      // END: 2023devops
+      // END: 2024devops
+      // END: 2025devops
+      // END: devops
     ]],[
     "data-science", [
       // END: 2010data-science

@@ -49,7 +49,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_185.png
   name="Optimizing Bulk Database Updates in .NET: From Naive to Lightning-Fast"
   desc=".NET • ASP.NET Core • Software Architecture"
   url="https://milanjovanovic.tech/blog/optimizing-bulk-database-updates-in-dotnet"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_185.png"/>
 
 Every outbox processor, job queue, and batch pipeline hits the same problem at some point: mark a set of rows as done in bulk.
@@ -424,7 +424,7 @@ If you want to go deeper on SQL performance more broadly, I recently wrote about
   "title": "Optimizing Bulk Database Updates in .NET: From Naive to Lightning-Fast",
   "desc": ".NET • ASP.NET Core • Software Architecture",
   "link": "https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/optimizing-bulk-database-updates-in-dotnet.html",
-  "logo": "https://milanjovanovic.tech/profile_favicon.png",
+  "logo": "/assets/image/milanjovanovic.tech/favicon.png",
   "background": "rgba(79,70,229,0.2)"
 }
 ```

@@ -2,7 +2,7 @@
 lang: en-US
 title: "AI Paper Review: Chain-of-Thought Prompting Elicits Reasoning in Large Language Models"
 description: "Article(s) > AI Paper Review: Chain-of-Thought Prompting Elicits Reasoning in Large Language Models"
-icon: fa-brands fa-openai
+icon: iconfont icon-openai
 category:
   - AI
   - LLM
@@ -84,8 +84,15 @@ In many ways, this paper marked a shift from asking language models **what the a
 
 Here's the original paper if you'd like to explore it directly:
 
-<PDF url="https://arxiv.org/pdf/2201.11903"/>
-<!-- Chain-of-Thought Prompting Elicits Reasoning in Large Language Models -->
+```component VPCard
+{
+  "title": "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models",
+  "desc": "We explore how generating a chain of thought—a series of intermediate reasoning steps—significantly improves the ability of large language models to perform complex reasoning. In particular, we show how such reasoning abilities emerge naturally in sufficiently large language models via a simple method called chain-of-thought prompting, where a few chain of thought demonstrations are provided as exemplars in prompting.",
+  "link": "https://arxiv.org/html/2201.11903",
+  "logo": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-16x16.png",
+  "background": "rgba(40,38,35,0.2)"
+}
+```
 
 And here's a quick infographic of what we'll cover throughout this review.
 
@@ -438,25 +445,89 @@ The infographic below highlights some of the most influential papers and milesto
   logo="https://github.githubassets.com/favicons/favicon-dark.svg"
   preview="https://opengraph.githubassets.com/43c81b406b753b4f315a0087c378be231ab3a47ed8ac0880edcb427e6b7467ac/MOHAMMEDFAHD/Pytorch-Collections"/>
 
-<PDF url="https://arxiv.org/pdf/1706.03762">
-<PDF url="https://cdn.openai.com/research-covers/language-unsupervised/language_understanding_paper.pdf" />
-<PDF url="https://cdn.openai.com/better-language-models/language_models_are_unsupervised_multitask_learners.pdf" />
-<PDF url="https://arxiv.org/pdf/2005.14165" />
-<PDF url="https://arxiv.org/pdf/2001.08361" />
-<PDF url="https://arxiv.org/pdf/2203.02155" />
-<PDF url="https://arxiv.org/pdf/2109.01652" />
-<PDF url="https://arxiv.org/pdf/2201.08239" />
-<PDF url="https://arxiv.org/pdf/2204.02311" />
-<PDF url="https://arxiv.org/pdf/1705.04146" />
-<PDF url="https://arxiv.org/pdf/2110.14168" />
-<PDF url="https://arxiv.org/pdf/2112.00114" />
-<PDF url="https://arxiv.org/pdf/2203.11171" />
-<PDF url="https://arxiv.org/pdf/2203.14465" />
-<PDF url="https://arxiv.org/pdf/2206.07682" />
-<PDF url="https://arxiv.org/pdf/2303.12712" />
-<PDF url="https://arxiv.org/pdf/2305.20050" />
-<PDF url="https://arxiv.org/pdf/2503.19470" />
-<PDF url="https://arxiv.org/pdf/2303.08774" />
+```component VPCard
+{
+  "title": "Attention Is All You Need",
+  "desc": "The dominant sequence transduction models are based on complex recurrent or convolutional neural networks that include an encoder and a decoder. The best performing models also connect the encoder and decoder through an attention mechanism. We propose a new simple network architecture, the Transformer, based solely on attention mechanisms, dispensing with recurrence and convolutions entirely. Experiments on two machine translation tasks show these models to be superior in quality while being more parallelizable and requiring significantly less time to train. Our model achieves 28.4 BLEU on the WMT 2014 English-to-German translation task, improving over the existing best results, including ensembles, by over 2 BLEU. On the WMT 2014 English-to-French translation task, our model establishes a new single-model state-of-the-art BLEU score of 41.8 after training for 3.5 days on eight GPUs, a small fraction of the training costs of the best models from the literature. We show that the Transformer generalizes well to other tasks by applying it successfully to English constituency parsing both with large and limited training data.",
+  "link": "https://arxiv.org/html/1706.03762",
+  "logo": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-16x16.png",
+  "background": "rgba(40,38,35,0.2)"
+}
+```
+
+<PDFViewer src="https://cdn.openai.com/research-covers/language-unsupervised/language_understanding_paper.pdf" />
+<PDFViewer src="https://cdn.openai.com/better-language-models/language_models_are_unsupervised_multitask_learners.pdf" />
+
+```component VPCard
+{
+  "title": "Language Models are Few-Shot Learners",
+  "desc": "Recent work has demonstrated substantial gains on many NLP tasks and benchmarks by pre-training on a large corpus of text followed by fine-tuning on a specific task. While typically task-agnostic in architecture, this method still requires task-specific fine-tuning datasets of thousands or tens of thousands of examples. By contrast, humans can generally perform a new language task from only a few examples or from simple instructions – something which current NLP systems still largely struggle to do. Here we show that scaling up language models greatly improves task-agnostic, few-shot performance, sometimes even reaching competitiveness with prior state-of-the-art fine-tuning approaches. Specifically, we train GPT-3, an autoregressive language model with 175 billion parameters, 10x more than any previous non-sparse language model, and test its performance in the few-shot setting. For all tasks, GPT-3 is applied without any gradient updates or fine-tuning, with tasks and few-shot demonstrations specified purely via text interaction with the model. GPT-3 achieves strong performance on many NLP datasets, including translation, question-answering, and cloze tasks, as well as several tasks that require on-the-fly reasoning or domain adaptation, such as unscrambling words, using a novel word in a sentence, or performing 3-digit arithmetic. At the same time, we also identify some datasets where GPT-3’s few-shot learning still struggles, as well as some datasets where GPT-3 faces methodological issues related to training on large web corpora. Finally, we find that GPT-3 can generate samples of news articles which human evaluators have difficulty distinguishing from articles written by humans. We discuss broader societal impacts of this finding and of GPT-3 in general.",
+  "link": "https://arxiv.org/html/2005.14165",
+  "logo": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-16x16.png",
+  "background": "rgba(40,38,35,0.2)"
+}
+```
+
+```component VPCard
+{
+  "title": "Scaling Laws for Neural Language Models",
+  "desc": "We study empirical scaling laws for language model performance on the cross-entropy loss. The loss scales as a power-law with model size, dataset size, and the amount of compute used for training, with some trends spanning more than seven orders of magnitude. Other architectural details such as network width or depth have minimal effects within a wide range. Simple equations govern the dependence of overfitting on model/dataset size and the dependence of training speed on model size. These relationships allow us to determine the optimal allocation of a fixed compute budget. Larger models are significantly more sample-efficient, such that optimally compute-efficient training involves training very large models on a relatively modest amount of data and stopping significantly before convergence.",
+  "link": "https://arxiv.org/html/2001.08361",
+  "logo": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-16x16.png",
+  "background": "rgba(40,38,35,0.2)"
+}
+```
+
+```component VPCard
+{
+  "title": "Training language models to follow instructionswith human feedback",
+  "desc": "Making language models bigger does not inherently make them better at following a user’s intent. For example, large language models can generate outputs that are untruthful, toxic, or simply not helpful to the user. In other words, these models are not aligned with their users. In this paper, we show an avenue for aligning language models with user intent on a wide range of tasks by fine-tuning with human feedback. Starting with a set of labeler-written prompts and prompts submitted through the OpenAI API, we collect a dataset of labeler demonstrations of the desired model behavior, which we use to fine-tune GPT-3 using supervised learning. We then collect a dataset of rankings of model outputs, which we use to further fine-tune this supervised model using reinforcement learning from human feedback. We call the resulting models InstructGPT. In human evaluations on our prompt distribution, outputs from the 1.3B parameter InstructGPT model are preferred to outputs from the 175B GPT-3, despite having 100x fewer parameters. Moreover, InstructGPT models show improvements in truthfulness and reductions in toxic output generation while having minimal performance regressions on public NLP datasets. Even though InstructGPT still makes simple mistakes, our results show that fine-tuning with human feedback is a promising direction for aligning language models with human intent.",
+  "link": "https://arxiv.org/html/2203.02155",
+  "logo": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-16x16.png",
+  "background": "rgba(40,38,35,0.2)"
+}
+```
+
+```component VPCard
+{
+  "title": "Finetuned Language Models Are Zero-Shot Learners",
+  "desc": "This paper explores a simple method for improving the zero-shot learning abilities of language models. We show that instruction tuning—finetuning language models on a collection of datasets described via instructions—substantially improves zero-shot performance on unseen tasks. We take a 137B parameter pretrained language model and instruction tune it on over 60 NLP datasets verbalized via natural language instruction templates. We evaluate this instruction-tuned model, which we call FLAN, on unseen task types. FLAN substantially improves the performance of its unmodified counterpart and surpasses zero-shot 175B GPT-3 on 20 of 25 datasets that we evaluate. FLAN even outperforms few-shot GPT-3 by a large margin on ANLI, RTE, BoolQ, AI2-ARC, OpenbookQA, and StoryCloze. Ablation studies reveal that number of finetuning datasets, model scale, and natural language instructions are key to the success of instruction tuning.",
+  "link": "https://arxiv.org/html/2109.01652",
+  "logo": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-16x16.png",
+  "background": "rgba(40,38,35,0.2)"
+}
+```
+
+```component VPCard
+{
+  "title": "LaMDA: Language Models for Dialog Applications",
+  "desc": "We present LaMDA: Language Models for Dialog Applications. LaMDA is a family of Transformer-based neural language models specialized for dialog, which have up to 137B parameters and are pre-trained on 1.56T words of public dialog data and web text. While model scaling alone can improve quality, it shows less improvements on safety and factual grounding. We demonstrate that fine-tuning with annotated data and enabling the model to consult external knowledge sources can lead to significant improvements towards the two key challenges of safety and factual grounding. The first challenge, safety, involves ensuring that the model’s responses are consistent with a set of human values, such as preventing harmful suggestions and unfair bias. We quantify safety using a metric based on an illustrative set of human values, and we find that filtering candidate responses using a LaMDA classifier fine-tuned with a small amount of crowdworker-annotated data offers a promising approach to improving model safety. The second challenge, factual grounding, involves enabling the model to consult external knowledge sources, such as an information retrieval system, a language translator, and a calculator. We quantify factuality using a groundedness metric, and we find that our approach enables the model to generate responses grounded in known sources, rather than responses that merely sound plausible. Finally, we explore the use of LaMDA in the domains of education and content recommendations, and analyze their helpfulness and role consistency.",
+  "link": "https://arxiv.org/html/2201.08239",
+  "logo": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-16x16.png",
+  "background": "rgba(40,38,35,0.2)"
+}
+```
+
+```component VPCard
+{
+  "title": "PaLM: Scaling Language Modeling with Pathways",
+  "desc": "Large language models have been shown to achieve remarkable performance across a variety of natural language tasks using few-shot learning, which drastically reduces the number of task-specific training examples needed to adapt the model to a particular application. To further our understanding of the impact of scale on few-shot learning, we trained a 540-billion parameter, densely activated, Transformer language model, which we call Pathways Language Model (PaLM).We trained PaLM on 6144 TPU v4 chips using Pathways, a new ML system which enables highly efficient training across multiple TPU Pods. We demonstrate continued benefits of scaling by achieving state-of-the-art few-shot learning results on hundreds of language understanding and generation benchmarks. On a number of these tasks, PaLM 540B achieves breakthrough performance, outperforming the finetuned state-of-the-art on a suite of multi-step reasoning tasks, and outperforming average human performance on the recently released BIG-bench benchmark. A significant number of BIG-bench tasks showed discontinuous improvements from model scale, meaning that performance steeply increased as we scaled to our largest model. PaLM also has strong capabilities in multilingual tasks and source code generation, which we demonstrate on a wide array of benchmarks. We additionally provide a comprehensive analysis on bias and toxicity, and study the extent of training data memorization with respect to model scale. Finally, we discuss the ethical considerations related to large language models and discuss potential mitigation strategies.",
+  "link": "https://arxiv.org/html/2204.02311",
+  "logo": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-16x16.png",
+  "background": "rgba(40,38,35,0.2)"
+}
+```
+
+<PDFViewer src="https://arxiv.org/pdf/1705.04146" />
+<PDFViewer src="https://arxiv.org/pdf/2110.14168" />
+<PDFViewer src="https://arxiv.org/pdf/2112.00114" />
+<PDFViewer src="https://arxiv.org/pdf/2203.11171" />
+<PDFViewer src="https://arxiv.org/pdf/2203.14465" />
+<PDFViewer src="https://arxiv.org/pdf/2206.07682" />
+<PDFViewer src="https://arxiv.org/pdf/2303.12712" />
+<PDFViewer src="https://arxiv.org/pdf/2305.20050" />
+<PDFViewer src="https://arxiv.org/pdf/2503.19470" />
+<PDFViewer src="https://arxiv.org/pdf/2303.08774" />
 
 :::
 

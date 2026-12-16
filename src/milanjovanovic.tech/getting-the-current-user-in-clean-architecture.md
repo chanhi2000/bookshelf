@@ -49,7 +49,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_076.png
   name="Getting the Current User in Clean Architecture"
   desc="The applications you build serve your users (customers), to help them solve some problems. It's a common requirement that you will need to know who the current application user is."
   url="https://milanjovanovic.tech/blog/getting-the-current-user-in-clean-architecture/"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_076.png"/>
 
 The applications you build serve your users (customers) to help them solve some problems. It's a common requirement that you will need to know who the current application user is.

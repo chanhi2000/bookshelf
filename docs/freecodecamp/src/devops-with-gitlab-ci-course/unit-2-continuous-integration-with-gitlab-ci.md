@@ -56,7 +56,7 @@ cover: https://freecodecamp.org/news/content/images/size/w2000/2022/03/qomm1soQ.
   logo="https://cdn.freecodecamp.org/universal/favicons/favicon.ico"
   preview="https://freecodecamp.org/news/content/images/size/w2000/2022/03/qomm1soQ.png"/>
 
-<VidStack src="youtube/PGyhBwLyK2U" />
+<YouTubeEmbed src="https://youtu.be/PGyhBwLyK2U" />
 
 ## Unit overview
 
@@ -164,7 +164,7 @@ unit tests:
 - we use Git to keep track of code changes
 - we need to ensure we don't break the main pipeline
 
-<VidStack src="youtube/4lxvVj7wlZw" />
+<YouTubeEmbed src="https://youtu.be/4lxvVj7wlZw" />
 
 > Git for Gitlab
 

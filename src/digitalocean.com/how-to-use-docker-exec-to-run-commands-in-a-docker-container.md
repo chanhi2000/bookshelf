@@ -47,7 +47,7 @@ cover: https://community-cdn-digitalocean-com.global.ssl.fastly.net/yJ67pogiR4Ka
   name="How To Use docker exec to Run Commands in a Docker Container | DigitalOcean"
   desc="When developing or deploying containers you’ll often need to look inside a running container to inspect its current state or debug a problem. Docker provides…"
   url="https://digitalocean.com/community/tutorials/how-to-use-docker-exec-to-run-commands-in-a-docker-container"
-  logo="https://digitalocean.com/_next/static/media/favicon.594d6067.ico"
+  logo="https://digitalocean.com/_do-www-marketing/9de6d707/_next/static/media/favicon.91372345.svg"
   preview="https://community-cdn-digitalocean-com.global.ssl.fastly.net/yJ67pogiR4KaaPcxbDSWkDw1"/>
 
 <!-- TODO: 작성 -->

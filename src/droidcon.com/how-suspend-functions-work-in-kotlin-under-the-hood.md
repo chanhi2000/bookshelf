@@ -48,7 +48,7 @@ cover: https://droidcon.com/wp-content/uploads/2023/05/droidcon_visuals_Flaechen
   name="How Suspend Functions Work in Kotlin: Under the hood"
   desc="The suspension capability is the most essential feature upon which all other Kotlin Coroutines concepts are built. Your main goal in this article will be to gain a solid understanding of how it works internally."
   url="https://droidcon.com/2024/04/25/how-suspend-functions-work-in-kotlin-under-the-hood/"
-  logo="https://droidcon.com/wp-content/uploads/2021/07/favicon-300x300.png"
+  logo="https://static.wixstatic.com/media/6e1ab2_220825731a7346f4b70896647d64efda%7Emv2.png/v1/fill/w_192%2Ch_192%2Clg_1%2Cusm_0.66_1.00_0.01/6e1ab2_220825731a7346f4b70896647d64efda%7Emv2.png"
   preview="https://droidcon.com/wp-content/uploads/2023/05/droidcon_visuals_Flaechen_RGB_droidcon-visual-18-scaled.jpg"/>
 
 <!-- TODO: 작성 -->

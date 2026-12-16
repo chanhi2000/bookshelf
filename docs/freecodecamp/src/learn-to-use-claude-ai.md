@@ -2,7 +2,7 @@
 lang: en-US
 title: "Learn to Use Claude AI to Build Text Summarizers, Image Describers, and More"
 description: "Article(s) > Learn to Use Claude AI to Build Text Summarizers, Image Describers, and More"
-icon: fa-brands fa-claude
+icon: iconfont icon-claude
 category: 
   - AI
   - LLM
@@ -74,7 +74,7 @@ In addition to learning how to work with Claude’s API, you’ll also develop i
 
 Ready to meet Claude and start building? Watch the [<VPIcon icon="fa-brands fa-youtube"/>full course on the freeCodeCamp.org YouTube channel](https://youtu.be/QfJB9d0J3Iw) (1-hour watch).
 
-<VidStack src="youtube/QfJB9d0J3Iw" />
+<YouTubeEmbed src="https://youtu.be/QfJB9d0J3Iw" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

@@ -101,7 +101,7 @@ This course doesn’t just teach you the theory behind building applications. It
 
 Watch the course on [the freeCodeCamp.org YouTube channel](https://youtu.be/TtvytXHLAsc) (4-hour watch).
 
-<VidStack src="youtube/TtvytXHLAsc" />
+<YouTubeEmbed src="https://youtu.be/TtvytXHLAsc" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

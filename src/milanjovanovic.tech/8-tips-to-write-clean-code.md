@@ -49,7 +49,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_046.png
   name="8 Tips To Write Clean Code"
   desc="Clean code is code that's easy to read, maintain, and understand. I consider writing clean code a skill. And it's a skill that you can learn and improve with deliberate practice. My favorite approach to practice clean coding is doing refactoring exercises. So I prepared one for you today, and we're going to improve one step at a time by applying clean code principles."
   url="https://milanjovanovic.tech/blog/8-tips-to-write-clean-code/"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_046.png"/>
 
 **Clean code** is code that's easy to read, maintain, and understand.
@@ -546,7 +546,7 @@ This is where you can set yourself apart.
 
 I also made a video about these **clean code** tips, you can watch it [<VPIcon icon="fa-brands fa-youtube"/>here.](https://youtu.be/McDvyFglkvU)
 
-<VidStack src="youtube/McDvyFglkvU" />
+<YouTubeEmbed src="https://youtu.be/McDvyFglkvU" />
 
 Hope this was helpful.
 

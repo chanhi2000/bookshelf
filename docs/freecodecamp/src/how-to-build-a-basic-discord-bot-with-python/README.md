@@ -18,7 +18,10 @@ tag:
   - data-sceince
   - sql
   - sqlite
-  - 
+  - ai
+  - artificial-intelligence
+  - llm
+  - large-language-models
 head:
   - - meta:
     - property: og:title

@@ -10,7 +10,8 @@ category:
 tag:
   - blog
   - freecodecamp.org
-  - 
+  - devops
+  - jenkins
 head:
   - - meta:
     - property: og:title
@@ -69,7 +70,7 @@ Here are the key sections in this course:
 
 Watch the full course on [<VPIcon icon="fa-brands fa-youtube"/>the freeCodeCamp.org YouTube channel](https://youtu.be/uHNOqKdqQas) (17-hour watch).
 
-<VidStack src="youtube/uHNOqKdqQas" />
+<YouTubeEmbed src="https://youtu.be/uHNOqKdqQas" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

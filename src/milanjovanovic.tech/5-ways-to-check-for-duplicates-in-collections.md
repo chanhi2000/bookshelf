@@ -49,7 +49,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_010.png
   name="5 Ways To Check For Duplicates In Collections, With Benchmarks"
   desc="In this week's newsletter, we will take a look at five different ways to check if a collection contains duplicates. I'm going to explain the idea behind each algorithm, discuss the algorithm complexity (Big O Notation), and at the end, we'll look at some benchmark results."
   url="https://milanjovanovic.tech/blog/5-ways-to-check-for-duplicates-in-collections/"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_010.png"/>
 
 In this week's newsletter, we will take a look at five different ways to check if a collection **contains duplicates**.

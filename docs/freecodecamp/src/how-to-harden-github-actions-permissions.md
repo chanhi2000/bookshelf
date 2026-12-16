@@ -15,7 +15,6 @@ tag:
   - gtihub
   - githubactions
   - github-actions
-  - 
 head:
   - - meta:
     - property: og:title

@@ -137,7 +137,7 @@ In Registry 2.3, we’ve got a bunch of improvements to performance and security
 
 ::: info Watch this video overview on the new features in the Docker 1.10
 
-<VidStack src="youtube/OsOLF3_fotM" />
+<YouTubeEmbed src="https://youtu.be/OsOLF3_fotM" />
 
 :::
 

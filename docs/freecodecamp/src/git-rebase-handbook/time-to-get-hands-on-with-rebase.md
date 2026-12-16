@@ -82,7 +82,7 @@ And observe the history:
 
 :::
 
-<VidStack src="youtube/3VFsitGUB3s" />
+<YouTubeEmbed src="https://youtu.be/3VFsitGUB3s" />
 
 So whereas with `git merge` you added to the history, with `git rebase` you **rewrite history**. You create **new** commit objects. In addition, the result is a linear history graph - rather than a diverging graph.
 

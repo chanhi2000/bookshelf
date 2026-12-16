@@ -49,7 +49,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_183.png
   name="How to Implement Two-Factor Authentication in ASP.NET Core"
   desc="Passwords alone are not enough. Learn how to implement Two-Factor Authentication in .NET using TOTP, QR codes, and the Otp.NET library, with a secure setup flow and encrypted secrets at rest."
   url="https://milanjovanovic.tech/blog/how-to-implement-two-factor-authentication-in-aspnetcore"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_183.png"/>
 
 I got hit with a [<VPIcon icon="fa-brands fa-linkedin"/>security incident](https://linkedin.com/feed/update/urn:li:activity:7432473773032808448/) recently. Someone accessed an account of mine that had a strong, unique password. But no second factor.
@@ -645,7 +645,7 @@ Hope this was useful. See you next week.
   "title": "How to Implement Two-Factor Authentication in ASP.NET Core",
   "desc": "Passwords alone are not enough. Learn how to implement Two-Factor Authentication in .NET using TOTP, QR codes, and the Otp.NET library, with a secure setup flow and encrypted secrets at rest.",
   "link": "https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/how-to-implement-two-factor-authentication-in-aspnetcore.html",
-  "logo": "https://milanjovanovic.tech/profile_favicon.png",
+  "logo": "/assets/image/milanjovanovic.tech/favicon.png",
   "background": "rgba(79,70,229,0.2)"
 }
 ```

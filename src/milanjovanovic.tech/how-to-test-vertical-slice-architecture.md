@@ -49,7 +49,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_202.png
   name="How to Test Vertical Slice Architecture"
   desc="The most common question I get about vertical slice architecture isn't about structure. It's ”where do my tests go?” The layered-architecture testing habits (mock the repository, test the service) don't map onto slices, and that's a feature. Here's the testing approach that fits VSA naturally."
   url="https://milanjovanovic.tech/blog/how-to-test-vertical-slice-architecture"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_202.png"/>
 
 Whenever I write about [**vertical slice architecture**](/milanjovanovic.tech/vertical-slice-architecture.md), the same question shows up in my inbox: **"OK, but how do I test it?"**
@@ -250,7 +250,7 @@ The result is a suite that describes features instead of layers, survives refact
   "title": "How to Test Vertical Slice Architecture",
   "desc": "The most common question I get about vertical slice architecture isn't about structure. It's ”where do my tests go?” The layered-architecture testing habits (mock the repository, test the service) don't map onto slices, and that's a feature. Here's the testing approach that fits VSA naturally.",
   "link": "https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/how-to-test-vertical-slice-architecture.html",
-  "logo": "https://milanjovanovic.tech/profile_favicon.png",
+  "logo": "/assets/image/milanjovanovic.tech/favicon.png",
   "background": "rgba(79,70,229,0.2)"
 }
 ```

@@ -49,7 +49,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_019.png
   name="Adding Validation To The Options Pattern In ASP.NET Core"
   desc="In this week's newsletter I will show you how to easily add validation the strongly-typed configuration objects injected with IOptions. The Options pattern allows us to use classes to provide strongly-typed configuration values in our application at runtime. But you have no guarantee that the configuration values injected with IOptions will be correctly read from the application settings. Let's see how we can introduce validation for our IOptions and make sure the application settings are correct."
   url="https://milanjovanovic.tech/blog/adding-validation-to-the-options-pattern-in-asp-net-core/"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_019.png"/>
 
 In this week's newsletter I will show you how to easily add **validation** to the strongly typed configuration objects injected with `IOptions`.
@@ -203,11 +203,11 @@ The **Options pattern** is very flexible and allows us to use strongly typed set
 
 If you want to see how to implement the [<VPIcon icon="fa-brands fa-youtube"/>**Options pattern**](https://youtu.be/wxYt0motww0), I made a [<VPIcon icon="fa-brands fa-youtube"/>**video about it where I go into the details.**](https://youtu.be/wxYt0motww0) I covered the differences between `IOptions`, `IOptionsSnapshot` and `IOptionsMonitor`.
 
-<VidStack src="youtube/wxYt0motww0" />
+<YouTubeEmbed src="https://youtu.be/wxYt0motww0" />
 
 And now you know how to use the `ValidateOnStart` method, which was introduced in **.NET 6**, to validate your application settings on app start up. This allows you to learn about configuration issues as soon as possible, instead of at runtime.
 
 I also made a video showing how to add [<VPIcon icon="fa-brands fa-youtube"/>validation to the Option pattern](https://youtu.be/qRruEdjNVNE).
 
-<VidStack src="youtube/qRruEdjNVNE" />
+<YouTubeEmbed src="https://youtu.be/qRruEdjNVNE" />
 

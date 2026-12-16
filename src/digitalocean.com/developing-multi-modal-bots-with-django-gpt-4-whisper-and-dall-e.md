@@ -68,14 +68,14 @@ cover: https://digitalocean.com/_next/static/media/intro-to-cloud.d49bc5f7.jpeg
   name="Developing Multi-Modal Bots with Django, GPT-4, Whisper, and DALL-E"
   desc="Technical tutorials, Q&A, events. This is an inclusive place where developers can find or lend support and discover new ways to contribute to the community."
   url="https://digitalocean.com/community/tutorials/developing-multi-modal-bots-with-django-gpt-4-whisper-and-dall-e"
-  logo="https://digitalocean.com/_next/static/media/favicon.594d6067.ico"
+  logo="https://digitalocean.com/_do-www-marketing/9de6d707/_next/static/media/favicon.91372345.svg"
   preview="https://digitalocean.com/_next/static/media/intro-to-cloud.d49bc5f7.jpeg"/>
 
 ## Introduction
 
 Modern web applications can be taken to the next level by integrating Artificial Intelligence. This tutorial focuses on the cutting-edge development of multi-modal bots, which leverage natural language processing, image generation, and speech recognition. These bots offer a unique user experience, engaging users through various modes of interaction.
 
-This tutorial delves into developing a multi-modal bot using [<VPIcon icon="fa-brands fa-openai"/><VPIcon icon="iconfont icon-django"/>Django](https://djangoproject.com/start/) and OpenAI’s [<VPIcon icon="fa-brands fa-openai"/>GPT-4 Large Language Model (LLM)](https://openai.com/research/gpt-4) for conversational AI, [<VPIcon icon="fa-brands fa-openai"/>Whisper](https://openai.com/research/whisper) for accurate speech transcription, and [<VPIcon icon="fa-brands fa-openai"/>DALL-E](https://openai.com/research/dall-e) for image generation. It describes building a web application that generates stories with images accompanying them. Users can specify the theme of the story by voice or text, and the application would respond with a generated story embellished with visual imagery.
+This tutorial delves into developing a multi-modal bot using [<VPIcon icon="iconfont icon-openai"/><VPIcon icon="iconfont icon-django"/>Django](https://djangoproject.com/start/) and OpenAI’s [<VPIcon icon="iconfont icon-openai"/>GPT-4 Large Language Model (LLM)](https://openai.com/research/gpt-4) for conversational AI, [<VPIcon icon="iconfont icon-openai"/>Whisper](https://openai.com/research/whisper) for accurate speech transcription, and [<VPIcon icon="iconfont icon-openai"/>DALL-E](https://openai.com/research/dall-e) for image generation. It describes building a web application that generates stories with images accompanying them. Users can specify the theme of the story by voice or text, and the application would respond with a generated story embellished with visual imagery.
 
 By the end of this tutorial, you will have developed a practical application that can understand and respond to user inputs in various forms, including text, voice, and images. This will significantly enhance the user’s interaction with the application, making it more intuitive and accessible.
 
@@ -434,7 +434,7 @@ The author selected [<VPIcon icon="fas fa-globe"/>Direct Relief Program](https:/
   "title": "Developing Multi-Modal Bots with Django, GPT-4, Whisper, and DALL-E",
   "desc": "Technical tutorials, Q&A, events. This is an inclusive place where developers can find or lend support and discover new ways to contribute to the community.",
   "link": "https://chanhi2000.github.io/bookshelf/digitalocean.com/developing-multi-modal-bots-with-django-gpt-4-whisper-and-dall-e.html",
-  "logo": "https://digitalocean.com/_next/static/media/favicon.594d6067.ico",
+  "logo": "https://digitalocean.com/_do-www-marketing/9de6d707/_next/static/media/favicon.91372345.svg",
   "background": "rgba(44,103,246,0.2)"
 }
 ```

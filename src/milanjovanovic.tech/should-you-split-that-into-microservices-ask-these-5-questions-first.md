@@ -47,7 +47,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_205.png
   name="Should You Split That Into Microservices? Ask These 5 Questions First"
   desc="Nobody regrets microservices on day one. The regret shows up eighteen months later, when the team is drowning in distributed-systems problems they never needed…"
   url="https://milanjovanovic.tech/blog/should-you-split-that-into-microservices-ask-these-5-questions-first"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_205.png"/>
 
 I've helped teams adopt microservices, and I've helped teams dig themselves out of microservices. The second group is bigger.
@@ -144,7 +144,7 @@ The teams that regret microservices almost never got the technology wrong. They 
   "title": "Should You Split That Into Microservices? Ask These 5 Questions First",
   "desc": "Nobody regrets microservices on day one. The regret shows up eighteen months later, when the team is drowning in distributed-systems problems they never needed…",
   "link": "https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/should-you-split-that-into-microservices-ask-these-5-questions-first.html",
-  "logo": "https://milanjovanovic.tech/profile_favicon.png",
+  "logo": "/assets/image/milanjovanovic.tech/favicon.png",
   "background": "rgba(79,70,229,0.2)"
 }
 ```

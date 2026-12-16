@@ -88,5 +88,5 @@ With step-by-step guidance and practical examples, this course will help you bec
 Watch the full course on the [<VPIcon icon="fa-brands fa-youtube"/>freeCodeCamp.org YouTube channel](https://youtu.be/VV8iRJ-DS0A) (1-hour watch).
 
 
-<VidStack src="youtube/VV8iRJ-DS0A" />
+<YouTubeEmbed src="https://youtu.be/VV8iRJ-DS0A" />
 

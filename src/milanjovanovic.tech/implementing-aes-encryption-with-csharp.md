@@ -47,7 +47,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_126.png
   name="Implementing AES Encryption With C#"
   desc="Learn how to implement secure AES encryption in C# to protect sensitive application data like API keys and passwords, with practical code examples covering encryption, decryption, and key management best practices."
   url="https://milanjovanovic.tech/blog/implementing-aes-encryption-with-csharp"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_126.png"/>
 
 A single exposed API key or database password can compromise your entire infrastructure. Yet many developers still store sensitive data with basic encoding or weak encryption.
@@ -264,7 +264,7 @@ And stay awesome!
   "title": "Implementing AES Encryption With C#",
   "desc": "Learn how to implement secure AES encryption in C# to protect sensitive application data like API keys and passwords, with practical code examples covering encryption, decryption, and key management best practices.",
   "link": "https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/implementing-aes-encryption-with-csharp.html",
-  "logo": "https://milanjovanovic.tech/profile_favicon.png",
+  "logo": "/assets/image/milanjovanovic.tech/favicon.png",
   "background": "rgba(79,70,229,0.2)"
 }
 ```

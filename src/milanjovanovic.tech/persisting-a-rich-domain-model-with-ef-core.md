@@ -49,7 +49,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_206.png
   name="Persisting a Rich Domain Model With EF Core"
   desc="Every time I show a rich domain model, someone tells me it can't work with EF Core: ”EF needs public setters and a public constructor, so the anemic model is…"
   url="https://milanjovanovic.tech/blog/persisting-a-rich-domain-model-with-ef-core"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_206.png"/>
 
 Whenever I write about [**refactoring an anemic domain model into a rich one**](/milanjovanovic.tech/from-anemic-models-to-behavior-driven-models-a-practical-ddd-refactor-in-csharp.md), one objection reliably appears in the replies:
@@ -350,7 +350,7 @@ If you want to go deeper into modeling aggregates, value objects, and rich behav
   "title": "Persisting a Rich Domain Model With EF Core",
   "desc": "Every time I show a rich domain model, someone tells me it can't work with EF Core: ”EF needs public setters and a public constructor, so the anemic model is…",
   "link": "https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/persisting-a-rich-domain-model-with-ef-core.html",
-  "logo": "https://milanjovanovic.tech/profile_favicon.png",
+  "logo": "/assets/image/milanjovanovic.tech/favicon.png",
   "background": "rgba(79,70,229,0.2)"
 }
 ```

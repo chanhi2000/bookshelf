@@ -63,7 +63,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_200.png
   name="Getting Started With NATS JetStream in .NET"
   desc="NATS almost never comes up when .NET developers talk about message queues, and that's a shame. It's a tiny, fast, single-binary broker, and JetStream adds durable, at-least-once delivery on top. Here's why it's worth a look and how to wire it into an ASP.NET Core app."
   url="https://milanjovanovic.tech/blog/getting-started-with-nats-jetstream-in-dotnet"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_200.png"/>
 
 When .NET developers need a message queue, they reach for [**RabbitMQ**](/milanjovanovic.tech/event-driven-architecture-in-dotnet-with-rabbitmq.md), [**Azure Service Bus**](/milanjovanovic.tech/messaging-made-easy-with-azure-service-bus.md), or a Postgres table.
@@ -232,7 +232,7 @@ If you haven't tried it, spin up the container and publish a message. That's all
   "title": "Getting Started With NATS JetStream in .NET",
   "desc": "NATS almost never comes up when .NET developers talk about message queues, and that's a shame. It's a tiny, fast, single-binary broker, and JetStream adds durable, at-least-once delivery on top. Here's why it's worth a look and how to wire it into an ASP.NET Core app.",
   "link": "https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/getting-started-with-nats-jetstream-in-dotnet.html",
-  "logo": "https://milanjovanovic.tech/profile_favicon.png",
+  "logo": "/assets/image/milanjovanovic.tech/favicon.png",
   "background": "rgba(79,70,229,0.2)"
 }
 ```

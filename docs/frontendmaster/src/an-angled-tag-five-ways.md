@@ -154,7 +154,7 @@ Here’s an example of using `border-shape`, which has [<VPIcon icon="iconfont i
 In a supporting browser, it means we can render stuff outside of the shape we’re drawing with no problem!
 
 <CodePen
-  link="https://codepen.io/editor/chriscoyier/pen/01a24827-6d66-7257-91cb-2d35139e3f9fs"
+  link="https://codepen.io/editor/chriscoyier/pen/01a24827-6d66-7257-91cb-2d35139e3f9f"
   title="Angled Tag with border-shape"
   :default-tab="['css','result']"
   :theme="dark"/>
@@ -183,7 +183,7 @@ This is the one my brain thought of first. We start with a regular rounded recta
 We skew the “inside” the opposite amount so it doesn’t look skewed. Classic trick.
 
 <CodePen
-  user="https://codepen.io/editor/chriscoyier/pen/01a2475c-175f-7f6d-9152-d2c3e0b0aa34"
+  link="https://codepen.io/editor/chriscoyier/pen/01a2475c-175f-7f6d-9152-d2c3e0b0aa34"
   title="Angled Tag with skewX"
   :default-tab="['css','result']"
   :theme="dark"/>
@@ -195,7 +195,7 @@ This is actually what started it all, because I was trying to replicate this “
 I was honestly just screwing around. I don’t know what those tags mean or even really what they say, I just thought it was a interesting challenge to try to do in multiple ways.
 
 <CodePen
-  user="https://codepen.io/editor/chriscoyier/pen/01a09d95-c400-7e8d-a6f0-98bb6190c727"
+  link="https://codepen.io/editor/chriscoyier/pen/01a09d95-c400-7e8d-a6f0-98bb6190c727"
   title="Angled Tag"
   :default-tab="['css','result']"
   :theme="dark"/>

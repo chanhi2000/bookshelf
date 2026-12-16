@@ -108,18 +108,6 @@ sudo apt install libnss3-tools
 sudo dnf install nss-tools
 ```
 
-<!-- @tab <VPIcon icon="iconfont icon-gentoo"/>
-
-```sh
-sudo emerge -a sys-apps/packagename
-```
-
-@tab <VPIcon icon="iconfont icon-alpine"/>
-
-```sh
-sudo apk add packagename
-``` -->
-
 @tab <VPIcon icon="iconfont icon-archlinux"/>
 
 ```sh
@@ -131,12 +119,6 @@ sudo pacman -S nss
 ```sh
 sudo zypper install mozilla-nss-tools
 ```
-
-<!-- @tab <VPIcon icon="fa-brands fa-freebsd"/>
-
-```sh
-sudo pkg install packagename
-``` -->
 
 :::
 
@@ -157,18 +139,6 @@ sudo apt install mkcert
 ```sh
 sudo dnf install mkcert
 ```
-
-<!-- @tab <VPIcon icon="iconfont icon-gentoo"/>
-
-```sh
-sudo emerge -a sys-apps/mkcert
-```
-
-@tab <VPIcon icon="iconfont icon-alpine"/>
-
-```sh
-sudo apk add mkcert
-``` -->
 
 @tab <VPIcon icon="iconfont icon-archlinux"/>
 

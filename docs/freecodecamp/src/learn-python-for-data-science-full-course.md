@@ -86,7 +86,7 @@ If you're new to data science and want to actually try things instead of just re
 
 Are you ready to learn Data Science with Python? Watch the [<VPIcon icon="fa-brands fa-youtube"/>full course on the freeCodeCamp.org YouTube channel](https://youtu.be/CMEWVn1uZpQ) (17-hour watch):
 
-<VidStack src="youtube/CMEWVn1uZpQ" />
+<YouTubeEmbed src="https://youtu.be/CMEWVn1uZpQ" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

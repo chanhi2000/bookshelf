@@ -2,7 +2,7 @@
 lang: en-US
 title: "Automate Your Sales Pipeline with Claude and Obsidian"
 description: "Article(s) > Automate Your Sales Pipeline with Claude and Obsidian"
-icon: fa-brands fa-claude
+icon: iconfont icon-claude
 category:
   - AI
   - LLM
@@ -92,7 +92,7 @@ Simon explains how he uses AI to power 45 virtual collaborators that handle ever
 
 Watch the video on [<VPIcon icon="fa-brands fa-youtube"/>the freeCodeCamp.org YouTube channel](https://youtu.be/wYx9Q6dcJCw) ( > 1-hour watch).
 
-<VidStack src="youtube/wYx9Q6dcJCw" />
+<YouTubeEmbed src="https://youtu.be/wYx9Q6dcJCw" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

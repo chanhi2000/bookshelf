@@ -63,7 +63,7 @@ The course ends with two small projects: centering an element vertically and hor
 
 If you want to improve your front end development skills, this course is a good way to invest a couple hours of your weekend. [<VPIcon icon="fa-brands fa-youtube"/>2 hour YouTube course](https://youtu.be/nbsz6muQRT4):
 
-<VidStack src="youtube/nbsz6muQRT4" />
+<YouTubeEmbed src="https://youtu.be/nbsz6muQRT4" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

@@ -92,7 +92,7 @@ The course's beginner-friendly approach ensures that even those with no prior AP
 
 Ready to begin your journey into professional API development? Watch the full course on the [<VPIcon icon="fa-brands fa-youtube"/>freeCodeCamp.org YouTube channel](https://youtu.be/38GNKtclDdE) (1-hour watch).
 
-<VidStack src="youtube/38GNKtclDdE" />
+<YouTubeEmbed src="https://youtu.be/38GNKtclDdE" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

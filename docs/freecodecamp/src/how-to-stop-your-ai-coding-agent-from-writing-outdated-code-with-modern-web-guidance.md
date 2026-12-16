@@ -488,7 +488,7 @@ Here are some helpful resources:
 }
 ```
 
-<VidStack src="youtube/bo3i0FzDUYo" />
+<YouTubeEmbed src="https://youtu.be/bo3i0FzDUYo" />
 
 - [Modern Web Guidance open-source (<VPIcon icon="iconfont icon-github"/>`GoogleChrome/modern-web-guidance`)](https://github.com/GoogleChrome/modern-web-guidance) (open to contributions)
 

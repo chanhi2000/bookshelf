@@ -49,7 +49,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_130.png
   name="Building a Better MediatR Publisher With Channels (and why you shouldn't)"
   desc="Discover why MediatR's notification publishers block your application, and explore a Channel-based solution before reaching for a message queue."
   url="https://milanjovanovic.tech/blog/building-a-better-mediatr-publisher-with-channels-and-why-you-shouldnt"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_130.png"/>
 
 I've been meaning to write this article for a while now. This problem has been bugging me, and I finally found the time to address it.
@@ -359,7 +359,7 @@ If your application requires these features, you'll be better off adopting a mat
   "title": "Building a Better MediatR Publisher With Channels (and why you shouldn't)",
   "desc": "Discover why MediatR's notification publishers block your application, and explore a Channel-based solution before reaching for a message queue.",
   "link": "https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/building-a-better-mediatr-publisher-with-channels-and-why-you-shouldnt.html",
-  "logo": "https://milanjovanovic.tech/profile_favicon.png",
+  "logo": "/assets/image/milanjovanovic.tech/favicon.png",
   "background": "rgba(79,70,229,0.2)"
 }
 ```

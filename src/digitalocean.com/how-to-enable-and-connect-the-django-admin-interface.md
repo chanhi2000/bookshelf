@@ -53,7 +53,7 @@ cover: https://community-cdn-digitalocean-com.global.ssl.fastly.net/MxBgdjDbyXdA
   name="How To Enable and Connect the Django Admin Interface"
   desc="In this tutorial, we will connect to and enable the Django admin site so that you can manage your blog website. The Django admin site comes pre-built with a … "
   url="https://digitalocean.com/community/tutorials/how-to-enable-and-connect-the-django-admin-interface"
-  logo="https://digitalocean.com/_next/static/media/favicon.594d6067.ico"
+  logo="https://digitalocean.com/_do-www-marketing/9de6d707/_next/static/media/favicon.91372345.svg"
   preview="https://community-cdn-digitalocean-com.global.ssl.fastly.net/MxBgdjDbyXdAk5cugjyP1a1E"/>
 
 ## Introduction
@@ -351,7 +351,7 @@ Coming up in the series, we will be creating the `views` for the blog applicatio
   "title": "How To Enable and Connect the Django Admin Interface",
   "desc": "In this tutorial, we will connect to and enable the Django admin site so that you can manage your blog website. The Django admin site comes pre-built with a … ",
   "link": "https://chanhi2000.github.io/bookshelf/digitalocean.com/how-to-enable-and-connect-the-django-admin-interface.html",
-  "logo": "https://digitalocean.com/_next/static/media/favicon.594d6067.ico",
+  "logo": "https://digitalocean.com/_do-www-marketing/9de6d707/_next/static/media/favicon.91372345.svg",
   "background": "rgba(44,103,246,0.2)"
 }
 ```

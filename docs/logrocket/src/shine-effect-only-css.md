@@ -378,7 +378,7 @@ Then, I added a `button:hover` effect property, which acts like an event listene
 
 You could also [<VPIcon icon="fa-brands fa-youtube"/>check out the effect on YouTube](https://youtu.be/NpAEQzeSoOE).
 
-<VidStack src="youtube/NpAEQzeSoOE" />
+<YouTubeEmbed src="https://youtu.be/NpAEQzeSoOE" />
 
 ---
 

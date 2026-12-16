@@ -48,7 +48,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_141.png
   name="From Anemic Models to Behavior-Driven Models: A Practical DDD Refactor in C#"
   desc="A practical guide to transforming anemic domain models into behavior-rich aggregates in C# through incremental refactoring, enhancing code maintainability and business rule clarity."
   url="https://milanjovanovic.tech/blog/from-anemic-models-to-behavior-driven-models-a-practical-ddd-refactor-in-csharp"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_141.png"/>
 
 If you've ever worked with a legacy C# codebase, you know the pain of an anemic domain model. You have probably opened an `OrderService` (*all similarities to production code are merely a coincidence*) and thought *"this file does everything."* Pricing logic, discount rules, stock checks, database writes — **all jam-packed into one class**. It works — until it doesn't. New features turn into **regression roulette**, and test coverage plummets because the domain is buried under infrastructure.
@@ -292,7 +292,7 @@ If you enjoyed this breakdown and want a hands-on, real-world guide to untanglin
   "title": "From Anemic Models to Behavior-Driven Models: A Practical DDD Refactor in C#",
   "desc": "A practical guide to transforming anemic domain models into behavior-rich aggregates in C# through incremental refactoring, enhancing code maintainability and business rule clarity.",
   "link": "https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/from-anemic-models-to-behavior-driven-models-a-practical-ddd-refactor-in-csharp.html",
-  "logo": "https://milanjovanovic.tech/profile_favicon.png",
+  "logo": "/assets/image/milanjovanovic.tech/favicon.png",
   "background": "rgba(79,70,229,0.2)"
 }
 ```

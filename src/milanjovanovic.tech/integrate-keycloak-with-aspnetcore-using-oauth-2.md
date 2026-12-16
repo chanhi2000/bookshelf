@@ -88,7 +88,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_180.png
   name="Integrate Keycloak with ASP.NET Core Using OAuth 2.0"
   desc="Learn how to integrate Keycloak with your .NET 10 API using Docker, Swagger UI with OAuth 2.0 Authorization Code flow, and JWT validation."
   url="https://milanjovanovic.tech/blog/integrate-keycloak-with-aspnetcore-using-oauth-2"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_180.png"/>
 
 ::: info
@@ -462,7 +462,7 @@ See you next week.
   "title": "Integrate Keycloak with ASP.NET Core Using OAuth 2.0",
   "desc": "Learn how to integrate Keycloak with your .NET 10 API using Docker, Swagger UI with OAuth 2.0 Authorization Code flow, and JWT validation.",
   "link": "https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/integrate-keycloak-with-aspnetcore-using-oauth-2.html",
-  "logo": "https://milanjovanovic.tech/profile_favicon.png",
+  "logo": "/assets/image/milanjovanovic.tech/favicon.png",
   "background": "rgba(79,70,229,0.2)"
 }
 ```

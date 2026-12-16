@@ -69,7 +69,7 @@ Andrew also evaluates various coding harnesses, like Claude Code and PI Coding A
 
 Watch the full course for free on [<VPIcon icon="fa-brands fa-youtube"/>the freeCodeCamp.org YouTube channel](https://youtu.be/HNVaYYxmwLU).
 
-<VidStack src="youtube/HNVaYYxmwLU" />
+<YouTubeEmbed src="https://youtu.be/HNVaYYxmwLU" />
 
 ::: info
 

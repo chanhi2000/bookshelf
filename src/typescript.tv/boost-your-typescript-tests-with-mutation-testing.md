@@ -237,7 +237,7 @@ For large codebases, Stryker offers an [<VPIcon icon="fas fa-globe"/>incremental
 
 ::: info Video Tutorial
 
-<VidStack src="youtube/LCNvn4L0CWM" />
+<YouTubeEmbed src="https://youtu.be/LCNvn4L0CWM" />
 
 :::
 

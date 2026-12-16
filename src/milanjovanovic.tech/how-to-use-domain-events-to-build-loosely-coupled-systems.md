@@ -49,7 +49,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_047.png
   name="How To Use Domain Events To Build Loosely Coupled Systems"
   desc="In software engineering, coupling means how much different parts of a software system depend on each other. If they are tightly coupled, changes to one part can affect many others. But if they are loosely coupled, changes to one part won't cause big problems in the rest of the system. Domain events are a Domain-Driven Design (DDD) tactical pattern that we can use to build loosely coupled systems. You can raise a domain event from the domain, which represents a fact that has occurred. And other components in the system can subscribe subscribe to this event, and handle it accordingly."
   url="https://milanjovanovic.tech/blog/how-to-use-domain-events-to-build-loosely-coupled-systems/"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_047.png"/>
 
 In software engineering, "coupling" means how much different parts of a software system depend on each other. If they are **tightly coupled**, changes to one part can affect many others. But if they are **loosely coupled**, changes to one part won't cause big problems in the rest of the system.
@@ -318,7 +318,7 @@ See you next week!
 
 Take a look at [<VPIcon icon="fa-brands fa-youtube"/>**this video**](https://youtu.be/AHzWJ_SMqLo), where I explain how to implement domain events to build a decoupled system that scales.
 
-<VidStack src="youtube/AHzWJ_SMqLo" />
+<YouTubeEmbed src="https://youtu.be/AHzWJ_SMqLo" />
 
 :::
 

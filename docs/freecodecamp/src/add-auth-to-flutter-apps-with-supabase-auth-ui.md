@@ -643,5 +643,5 @@ Here are some links that might be useful:
 - [<VPIcon icon="fas fa-globe"/>Supabase docs on native deep linking](https://supabase.com/docs/guides/auth/native-mobile-deep-linking?platform=flutter&queryGroups=platform&queryGroups=os&os=android#setting-up-deep-linking)
 - [<VPIcon icon="fas fa-globe"/>Supabase Flutter auth UI docs](https://supabase.com/docs/guides/auth/auth-helpers/flutter-auth-ui)
 
-<VidStack src="youtube/utMg6fVmX0U " />
+<YouTubeEmbed src="https://youtu.be/utMg6fVmX0U " />
 

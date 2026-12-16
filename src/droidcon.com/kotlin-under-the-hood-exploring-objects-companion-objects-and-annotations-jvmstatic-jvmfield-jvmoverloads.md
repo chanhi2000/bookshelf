@@ -47,7 +47,7 @@ cover: https://droidcon.com/wp-content/uploads/2024/11/1_J39pAuo0okQu2yK40ZxLwA-
   name="Kotlin Under the Hood: Exploring Objects, Companion Objects, and Annotations: @JvmStatic, @JvmField, @JvmOverloads"
   desc="Hello! In this article, we will explore the inner workings of objects and companion objects in Kotlin, along with the annotations @JvmStatic, @JvmField, and @JvmOverloads."
   url="https://droidcon.com/kotlin-under-the-hood-exploring-objects-companion-objects-and-annotations-jvmstatic-jvmfield-jvmoverloads"
-  logo="https://droidcon.com/wp-content/uploads/2021/07/favicon-300x300.png"
+  logo="https://static.wixstatic.com/media/6e1ab2_220825731a7346f4b70896647d64efda%7Emv2.png/v1/fill/w_192%2Ch_192%2Clg_1%2Cusm_0.66_1.00_0.01/6e1ab2_220825731a7346f4b70896647d64efda%7Emv2.png"
   preview="https://droidcon.com/wp-content/uploads/2024/11/1_J39pAuo0okQu2yK40ZxLwA-600x300.webp"/>
 
 Hello! In this article, we will explore the inner workings of objects and companion objects in Kotlin, along with the annotations`@JvmStatic`,`@JvmField`, and`@JvmOverloads`.
@@ -546,7 +546,7 @@ This article is previously published on [<VPIcon icon="fa-brands fa-medium"/>pro
   "title": "Kotlin Under the Hood: Exploring Objects, Companion Objects, and Annotations: @JvmStatic, @JvmField, @JvmOverloads",
   "desc": "Hello! In this article, we will explore the inner workings of objects and companion objects in Kotlin, along with the annotations @JvmStatic, @JvmField, and @JvmOverloads.",
   "link": "https://chanhi2000.github.io/bookshelf/droidcon.com/kotlin-under-the-hood-exploring-objects-companion-objects-and-annotations-jvmstatic-jvmfield-jvmoverloads.html",
-  "logo": "https://droidcon.com/wp-content/uploads/2021/07/favicon-300x300.png",
+  "logo": "https://static.wixstatic.com/media/6e1ab2_220825731a7346f4b70896647d64efda%7Emv2.png/v1/fill/w_192%2Ch_192%2Clg_1%2Cusm_0.66_1.00_0.01/6e1ab2_220825731a7346f4b70896647d64efda%7Emv2.png",
   "background": "rgba(4,20,221,0.2)"
 }
 ```

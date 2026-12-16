@@ -298,7 +298,7 @@ Some Data Management roles work across several capabilities. One is the **Chief 
 
 Another relevant role is the **Data Steward**, who helps maintain data definitions, quality, and proper handling within a domain. At the university, they might verify the completeness and consistency of student location and enrollment data. A **Chief Privacy Officer (CPO)** may also be involved whenever a use of data affects privacy.
 
-<VidStack src="youtube/-FBipS627dY" />
+<YouTubeEmbed src="https://youtu.be/-FBipS627dY" />
 
 ---
 
@@ -378,7 +378,7 @@ At the university, a faculty member may have a legitimate reason to access part 
 
 The **Data Owner** is accountable for proper use within the domain, while security, compliance, and platform teams provide controls such as access logs, audit trails, and lineage where relevant.
 
-<VidStack src="youtube/uPsUjKLHLAg" />
+<YouTubeEmbed src="https://youtu.be/uPsUjKLHLAg" />
 
 ---
 
@@ -434,7 +434,7 @@ For example, when designing the enrollment application form, before including a 
 
 Data Ethics helps the university improve its services without losing sight of the fact that the data represents real people.
 
-<VidStack src="youtube/gLHMhCtxEYE" />
+<YouTubeEmbed src="https://youtu.be/gLHMhCtxEYE" />
 
 ---
 
@@ -555,7 +555,7 @@ SecOps teams may also coordinate vulnerability scanning and remediation for the 
 
 In SecOps, key roles include **SecOps engineers** and **security analysts**, who work with the CISO to define and implement a defense strategy. These professionals rely on SIEM platforms to centralize event information and **SOAR (Security Orchestration, Automation, and Response)** tools to automate responses to common threats.
 
-<VidStack src="youtube/UpkqXK0B2E0" />
+<YouTubeEmbed src="https://youtu.be/UpkqXK0B2E0" />
 
 ---
 
@@ -657,7 +657,7 @@ In this design, the **Enterprise Data Architect** and the **Data Architect** par
 
 **Network Engineers**, **Cloud Engineers**, and Data Engineers also participate in its implementation, while the DPO and Data Owners must review issues like which data can leave the internal infrastructure and for what purpose.
 
-<VidStack src="youtube/SYPrzij9G04" />
+<YouTubeEmbed src="https://youtu.be/SYPrzij9G04" />
 
 ---
 
@@ -740,7 +740,7 @@ For example, the university's model might define a numeric age field while the i
 
 A **Data Governance Council** or **Architecture Review Board** may review significant model changes. Data Owners confirm that the design reflects business rules, while database and engineering teams implement approved changes through a controlled process.
 
-<VidStack src="youtube/LXK58eRNo9Q" />
+<YouTubeEmbed src="https://youtu.be/LXK58eRNo9Q" />
 
 ---
 
@@ -810,7 +810,7 @@ Operational databases are usually optimized for current transactions and applica
 
 A Data Warehouse is an analytical repository that integrates data from multiple sources and organizes it for repeatable analysis, reports, and dashboards. These systems support **[<VPIcon icon="fa-brands fa-aws"/>Online Analytical Processing](https://aws.amazon.com/what-is/olap/) (OLAP)** workloads that scan and aggregate many records, in contrast with the **Online Transactional Processing (OLTP)** workloads common in operational applications.
 
-<VidStack src="youtube/iw-5kFzIdgY" />
+<YouTubeEmbed src="https://youtu.be/iw-5kFzIdgY" />
 
 This difference often affects storage design. Many Data Warehouses use columnar storage because an analytical query may scan a few columns across a large number of rows. To calculate the total cost of taxi rides by date, for example, the engine may only need the cost and date columns.
 
@@ -919,7 +919,7 @@ To measure an organization's performance and availability objectives, [**observa
 
 This analysis and optimization of a storage system is usually performed by the **DBA**, although certain **Software Engineers** and **Data Engineers** may also be involved, optimizing the data pipelines through which various systems exchange information. Regarding availability, **SREs**, Platform Engineers, and Cloud Engineers automate deployments, monitoring, scaling, and implement failover mechanisms.
 
-<VidStack src="youtube/t1HzlKKvJcA" />
+<YouTubeEmbed src="https://youtu.be/t1HzlKKvJcA" />
 
 ---
 
@@ -1124,7 +1124,7 @@ For this, there are **Survivorship Rules**, which, as their name suggests, are r
 
 These criteria are designed by a **Data Owner**, while a **Data Steward** supervises the process and its application, and an **MDM Engineer** implements these rules on a platform.
 
-<VidStack src="youtube/SkZCQ6KZfi0" />
+<YouTubeEmbed src="https://youtu.be/SkZCQ6KZfi0" />
 
 ---
 
@@ -1218,7 +1218,7 @@ Only after this approval process is the metadata officially updated in productio
 
 Although the responsibility usually falls on the **Data Steward** and the **Data Owners**, this assignment isn't universal. At the executive level, the CDO and the Data Governance Council establish the general policies that guide how governance should be conducted in the organization.
 
-<VidStack src="youtube/KkC1Bj3Kt5k" />
+<YouTubeEmbed src="https://youtu.be/KkC1Bj3Kt5k" />
 
 ---
 
@@ -1266,7 +1266,7 @@ For example, the university might load completed trips and payments into a Data 
 
 This type of integration is implemented with technologies like Apache Airflow, Apache Spark, AWS Glue, or Azure Data Factory, primarily used by **Data Engineers**. Additionally, the integration's operation is supervised and monitored by **DataOps or Platform Engineering** professionals.
 
-<VidStack src="youtube/IELMSD2kdmk" />
+<YouTubeEmbed src="https://youtu.be/IELMSD2kdmk" />
 
 ### Streaming Integration
 
@@ -1341,7 +1341,7 @@ Here, we can make a distinction between **backward compatibility** and **forward
 
 Teams can express schemas with JSON Schema, Apache Avro, Protocol Buffers, and similar technologies, then version compatible formats in Confluent Schema Registry or AWS Glue Schema Registry. Data Architects and Data Modelers define the shared approach with the engineers who produce and consume the data.
 
-<VidStack src="youtube/3_12AZ0CEeo" />
+<YouTubeEmbed src="https://youtu.be/3_12AZ0CEeo" />
 
 ---
 
@@ -1444,7 +1444,7 @@ If duplicate payment records appear, a **Data Quality Analyst** may detect and c
 
 In short, quality dimensions define what matters for a use case. Profiling shows the current state, rules formalize expectations, validation tests them, cleansing handles suitable corrections, and monitoring detects changes. Issue Management then coordinates the response when a problem reaches production.
 
-<VidStack src="youtube/5HcDJ8e9NwY" />
+<YouTubeEmbed src="https://youtu.be/5HcDJ8e9NwY" />
 
 ---
 
@@ -1474,7 +1474,7 @@ The [<VPIcon icon="fa-brands fa-youtube"/>Data Engineer](https://youtu.be/_-DzZe
 
 And if the infrastructure is large enough, other professionals like **Data Platform Engineers**, **DevOps Engineers**, and **Site Reliability Engineers (SRE)** may be involved to assist in its operation.
 
-<VidStack src="youtube/0Hd5vYqin7w" />
+<YouTubeEmbed src="https://youtu.be/0Hd5vYqin7w" />
 
 ### Data Pipelines
 
@@ -1549,7 +1549,7 @@ At the university, before deploying a pipeline, datasets with fictional informat
 
 The test technology follows the pipeline. A Python transformation could use **pytest**, while SQL can support reconciliation and schema checks. Data Engineers own most pipeline tests, and Platform or DevOps Engineers help integrate them into automated delivery and runtime environments.
 
-<VidStack src="youtube/cHYq1MRoyI0" />
+<YouTubeEmbed src="https://youtu.be/cHYq1MRoyI0" />
 
 ### Data Versioning
 
@@ -1632,7 +1632,7 @@ Technologically, [<VPIcon icon="fa-brands fa-youtube"/>DataOps](https://youtu.be
 
 Many of these ideas come from DevOps. Nonetheless, DataOps adapts them to data work, incorporating specific aspects like quality, semantics, lineage, and the relationship between producers and consumers.
 
-<VidStack src="youtube/mAFoROnOfHs" />
+<YouTubeEmbed src="https://youtu.be/mAFoROnOfHs" />
 
 ### DevOps
 
@@ -1646,7 +1646,7 @@ Common technologies include GitHub Actions, GitLab CI/CD, or Jenkins for automat
 
 **DevOps Engineers**, **Platform Engineers**, and **SREs** implement and maintain these mechanisms, while Data Engineers use them to deploy their pipelines. The main difference is that DevOps focuses on software and infrastructure delivery and operation, while DataOps also checks data-specific aspects like quality, semantics, lineage, and availability.
 
-<VidStack src="youtube/PHsC_t0j1dU" />
+<YouTubeEmbed src="https://youtu.be/PHsC_t0j1dU" />
 
 ---
 
@@ -1786,7 +1786,7 @@ Finally, it's worth noting that the original dashboard isn't always modified. In
 
 In practice, the viability of this approach is the result of coordinated work by **Analytics Engineers**, **BI Developers**, and **BI Administrators**, primarily. The end users who consume and leverage this capability are **Data Analysts**, **Business Analysts**, and business managers.
 
-<VidStack src="youtube/9fFQA-JOXA0" />
+<YouTubeEmbed src="https://youtu.be/9fFQA-JOXA0" />
 
 ---
 
@@ -1929,7 +1929,7 @@ So besides handling a large volume of information, it's crucial to interpret res
 
 **BI Developers** turn governed metrics and analyses into reports and dashboards. **Machine Learning Engineers** help train, deploy, and operate models. Domain experts, Data Owners, and Data Stewards help teams interpret and use the results responsibly.
 
-<VidStack src="youtube/OrORtZ6rnJo" />
+<YouTubeEmbed src="https://youtu.be/OrORtZ6rnJo" />
 
 ---
 
@@ -2029,7 +2029,7 @@ For example, to predict whether a student will leave a master's program, histori
 
 The team also separates data for training, validation, and final testing as the evaluation design requires. It develops the model without using the held-out **test** data for decisions, then uses that test set for an honest estimate of performance on unseen cases. For time-based predictions, the split should also respect chronology.
 
-<VidStack src="youtube/dSCFk168vmo" />
+<YouTubeEmbed src="https://youtu.be/dSCFk168vmo" />
 
 Finally, model-ready also implies that the data is **representative** of the target concept we want the model to "learn." For example, if we train a model to predict master's program dropout using only data from those who have dropped out, it likely won't learn the patterns indicating when someone doesn't drop out, making the dataset unrepresentative.
 
@@ -2049,9 +2049,9 @@ In the example, a dashboard with attendance analysis would have the rectorate an
 
 The **delivery** is coordinated by the **Data Product Owner** or **Product Manager**, while technical teams with professionals like **Analytics Engineers**, **Software Engineers**, or **BI Developers** are responsible for implementing all the result delivery mechanisms.
 
-<VidStack src="youtube/PSNXoAs2FtQ" />
+<YouTubeEmbed src="https://youtu.be/PSNXoAs2FtQ" />
 
-<VidStack src="youtube/CMEWVn1uZpQ" />
+<YouTubeEmbed src="https://youtu.be/CMEWVn1uZpQ" />
 
 ---
 
@@ -2090,7 +2090,7 @@ The lifecycle includes identifying consumer needs, defining the product and its 
 
 Adoption is one sign of success, but it isn't enough by itself. The product should help consumers achieve a valuable outcome while maintaining quality, availability, security, and sustainable operating cost.
 
-<VidStack src="youtube/7w7_QWPS9L8" />
+<YouTubeEmbed src="https://youtu.be/7w7_QWPS9L8" />
 
 ---
 
@@ -2155,7 +2155,7 @@ At level 3, Data Products could unify access to selected mobility information un
 
 But the goal doesn't have to be reaching level 5 in all capabilities. The university might require high maturity in security and quality capabilities that protect personal data, while a more experimental analysis of classroom usage that doesn't involve personal data might have a lower target.
 
-<VidStack src="youtube/jXQ9TKeVJkE" />
+<YouTubeEmbed src="https://youtu.be/jXQ9TKeVJkE" />
 
 ---
 

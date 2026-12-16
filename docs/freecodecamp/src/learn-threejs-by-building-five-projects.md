@@ -115,5 +115,5 @@ Three.js opens up a world of possibilities for web developers. By learning Three
 
 Watch the full course on [<VPIcon icon="fa-brands fa-youtube"/>the freeCodeCamp.org YouTube channel](https://youtu.be/UMqNHi1GDAE) (1.5-hour watch).
 
-<VidStack src="youtube/UMqNHi1GDAE" />
+<YouTubeEmbed src="https://youtu.be/UMqNHi1GDAE" />
 

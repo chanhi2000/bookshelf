@@ -49,7 +49,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_113.png
   name="Implementing Idempotent REST APIs in ASP.NET Core"
   desc="Learn how to implement idempotency in ASP.NET Core Web APIs to improve reliability and prevent duplicate operations in distributed systems."
   url="https://milanjovanovic.tech/blog/implementing-idempotent-rest-apis-in-aspnetcore"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_113.png"/>
 
 Idempotency is a crucial concept for REST APIs that ensures the reliability and consistency of your system. An idempotent operation can be repeated multiple times without changing the result beyond the initial API request. This property is especially important in distributed systems, where network failures or timeouts can lead to repeated requests.
@@ -368,7 +368,7 @@ See you next week.
   "title": "Implementing Idempotent REST APIs in ASP.NET Core",
   "desc": "Learn how to implement idempotency in ASP.NET Core Web APIs to improve reliability and prevent duplicate operations in distributed systems.",
   "link": "https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/implementing-idempotent-rest-apis-in-aspnetcore.html",
-  "logo": "https://milanjovanovic.tech/profile_favicon.png",
+  "logo": "/assets/image/milanjovanovic.tech/favicon.png",
   "background": "rgba(79,70,229,0.2)"
 }
 ```

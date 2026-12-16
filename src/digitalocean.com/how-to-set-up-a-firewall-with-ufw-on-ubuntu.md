@@ -53,7 +53,7 @@ cover: https://doimages.nyc3.cdn.digitaloceanspaces.com/007BlogBanners2024/linux
   name="How to Set Up a Firewall with UFW on Ubuntu"
   desc="Learn how to set up and manage a firewall on Ubuntu using UFW. This guide covers installation, configuration, and essential rules to secure your server. "
   url="https://digitalocean.com/community/tutorials/how-to-set-up-a-firewall-with-ufw-on-ubuntu"
-  logo="https://digitalocean.com/_next/static/media/favicon.594d6067.ico"
+  logo="https://digitalocean.com/_do-www-marketing/9de6d707/_next/static/media/favicon.91372345.svg"
   preview="https://doimages.nyc3.cdn.digitaloceanspaces.com/007BlogBanners2024/linux-hosting(spraytan).png"/>
 
 ## Introduction
@@ -795,7 +795,7 @@ Remember that firewall management is an ongoing process. As your server’s need
   "title": "How to Set Up a Firewall with UFW on Ubuntu",
   "desc": "Learn how to set up and manage a firewall on Ubuntu using UFW. This guide covers installation, configuration, and essential rules to secure your server. ",
   "link": "https://chanhi2000.github.io/bookshelf/digitalocean.com/how-to-set-up-a-firewall-with-ufw-on-ubuntu.html",
-  "logo": "https://digitalocean.com/_next/static/media/favicon.594d6067.ico",
+  "logo": "https://digitalocean.com/_do-www-marketing/9de6d707/_next/static/media/favicon.91372345.svg",
   "background": "rgba(44,103,246,0.2)"
 }
 ```

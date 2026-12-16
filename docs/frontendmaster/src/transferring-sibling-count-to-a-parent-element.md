@@ -121,7 +121,7 @@ Next, we style that element as follows:
 
 Do you see where I am going with this?
 
-The extra element has its width equal to `children-count() * 1px`, so the value we want to retrieve and transfer is a “width of an element”, and I already did that in my article: “[How to Get the Width/Height of Any Element in Only CSS](https://blog.master.dev/how-to-get-the-width-height-of-any-element-in-only-css/)”!
+The extra element has its width equal to `children-count() * 1px`, so the value we want to retrieve and transfer is a “width of an element”, and I already did that in my article: “[**How to Get the Width/Height of Any Element in Only CSS**](/blog.master.dev/how-to-get-the-width-height-of-any-element-in-only-css.md)”!
 
 We are done; go read the article and apply that method here. Bye!
 
@@ -370,19 +370,306 @@ If, for example, we have 15 children, the square root is 3,87. Rounded to an int
 
 Knowing the number of children can also help you handle out-of-flow content. In a [**previous article**](/blog.master.dev/in-n-out-animation-using-sibling-index.md), I had to place different items using translate to create a nice entry effect. One of the drawbacks was the overflowing content, and to fix it, we can use `children-count()` to adjust the parent height:
 
-<CodePen
+::: normal-demo Untitled
+
+```html
+<header>
+  <button id="add">
+    + Add Random Animal
+  </button>
+</header>
+
+<ul id="list">
+  <li><span>sole</span><button type="button" data-remove-item="" aria-label="Remove sole">Remove</button></li>
+  <li><span>starfish</span><button type="button" data-remove-item="" aria-label="Remove starfish">Remove</button></li>
+  <li><span>limpet</span><button type="button" data-remove-item="" aria-label="Remove limpet">Remove</button></li>
+  <li><span>sailfish</span><button type="button" data-remove-item="" aria-label="Remove sailfish">Remove</button></li>
+  <li><span>snake</span><button type="button" data-remove-item="" aria-label="Remove snake">Remove</button></li>
+  <n></n>
+</ul>
+```
+
+```css
+@property --_n {syntax: "<number>";inherits: true;initial-value: 0;}
+
+ul {
+  --g: .5rem; /* gap between items */
+  display: grid;
+  padding: 0;
+  outline: 2px solid red;
+  outline-offset: 5px;
+  timeline-scope: --n;
+  animation: --n linear both;
+  animation-timeline: --n;
+  animation-range: entry 100% exit; 
+  --n: round(1/(var(--_n))); /* --n: children-count() */
+  grid-template-rows: repeat(var(--n),1fr);
+  gap: var(--g);
+}
+@keyframes --n {0% {--_n: 1}}
+
+ul > n {
+  position: absolute;
+  overflow: auto;
+  width: calc((sibling-count() - 1)*1px);
+}
+ul > n:before {
+  content: "";
+  display: block;
+  width: 1px;
+  view-timeline: --n x;
+}
+
+ul > li {  
+  grid-area: 1/1;
+  translate: 0 calc((sibling-index() - 1)*(100% + var(--g)));
+  transition: .5s;
+  @starting-style {
+    opacity: 0;
+    transform: translatex(-80%);
+  }
+  background: white;
+  padding: .5rem 1rem;
+  text-transform: capitalize;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+ul > li > button {
+  background: #cfd8dc;
+  border: 0;
+  border-radius: 100px;
+  padding: 0.25rem 0.65rem;
+  font-size: 0.85rem;
+  text-transform: none;
+  cursor: pointer;
+}
+
+ul > li > button:hover,
+ul > li > button:focus-visible {
+  background: #b0bec5;
+}
+ul > li > span { color: black; }
+
+header {
+  margin-top: 1em;
+}
+header > button {
+  flex: 1;
+  background: #90a4ae;
+  color: white;
+  border: 0;
+  border-radius: 100px;
+  line-height: unset;
+}
+header > button:hover,
+header > button:focus-visible {
+  background: #b0bec5;
+}
+button {
+  font-family: inherit;
+}
+
+/* body { */
+.code-demo-app {
+  display: grid;
+  justify-items: center;
+  font: 100%/1.4 system-ui, sans-serif;
+  background: #455a64;
+}
+```
+
+```js
+const list = document.querySelector("#list");
+const addButton = document.querySelector("#add");
+const initialItemCount = 5;
+
+const animals = ['Lion', 'Tiger', 'Bear', 'Penguin', 'Elephant', 'Giraffe', 'Kangaroo', 'Dolphin'];
+
+
+addButton.addEventListener("click", () => {
+   addItem();
+});
+
+list.addEventListener("click", (event) => {
+  const removeTarget = event.target.closest("[data-remove-item]");
+  if (!removeTarget) {
+    return;
+  }
+
+  const listItem = removeTarget.closest("li");
+  if (!listItem) {
+    return;
+  }
+
+  listItem.remove();
+
+});
+
+function addItem() {
+  const animalName = "animal";
+  const randomIndex = Math.floor(Math.random() * animals.length);
+  const newListItem = createListItem(animals[randomIndex], true);
+  const numberOfListItems = list.querySelectorAll(`:scope > li`).length;
+  const randomPosition = getRandomInt(0, numberOfListItems);
+  if (randomPosition === 0) {
+    list.insertAdjacentElement("afterBegin", newListItem);
+  } else {
+    const randomListItem = list.querySelector(
+      `:scope > :nth-child(${randomPosition})`,
+    );
+    randomListItem.insertAdjacentElement("afterEnd", newListItem);
+  }
+}
+
+function getRandomInt(min, max) {
+  min = Math.ceil(min);
+  max = Math.floor(max);
+  return Math.floor(Math.random() * (max - min + 1)) + min;
+}
+
+function createListItem(name, isIncoming = false) {
+  const listItem = document.createElement("li");
+  const label = document.createElement("span");
+  label.textContent = name;
+  listItem.append(label);
+
+  const removeItemButton = document.createElement("button");
+  removeItemButton.type = "button";
+  removeItemButton.setAttribute("data-remove-item", "");
+  removeItemButton.setAttribute("aria-label", `Remove ${name}`);
+  removeItemButton.textContent = "Remove";
+  listItem.append(removeItemButton);
+
+  return listItem;
+}
+```
+
+:::
+<!-- <CodePen
   link="https://codepen.io/editor/t_afif/pen/01a0eec9-165f-78a1-89b9-4ce6aa4b9a12/91903bfe4ac3637790ca8b0786389b46"
   title="Untitled"
   :default-tab="['css','result']"
-  :theme="dark"/>
+  :theme="dark"/> -->
 
 Another example with a circular layout
 
-<CodePen
+::: normal-demo Untitled
+
+```html
+<div class="container">
+  <img src="https://i.pravatar.cc/200?img=5">
+  <img src="https://i.pravatar.cc/200?img=2">
+  <img src="https://i.pravatar.cc/200?img=3">
+  <img src="https://i.pravatar.cc/200?img=4">
+  <img src="https://i.pravatar.cc/200?img=8">
+  <img src="https://i.pravatar.cc/200?img=9">
+  <n></n>
+</div>
+<div class="buttons">
+  <button id="add">+</button>
+  <button id="rem">-</button>
+</div>
+```
+
+```css
+@property --_n {syntax: "<number>";inherits: true;initial-value: 0;}
+
+.container {
+  --s: 110px; /* image size */
+  --g: 8px;  /* control the gap */ 
+  
+  display: inline-grid;
+  place-content: center;
+  timeline-scope: --n;
+  animation: --n linear both;
+  animation-timeline: --n;
+  animation-range: entry 100% exit; 
+  --n: round(1/(var(--_n))); /* --n: children-count() */
+  outline: 2px solid red;
+  width: calc(var(--s)*(1 + 1/(sin(.5turn/var(--n)))) + 2*var(--g));
+  aspect-ratio: 1;
+  border-radius: 50%;
+}
+@keyframes --n {0% {--_n: 1}}
+
+.container > n {
+  position: absolute;
+  overflow: auto;
+  width: calc((sibling-count() - 1)*1px);
+}
+.container > n:before {
+  content: "";
+  display: block;
+  width: 1px;
+  view-timeline: --n x;
+}
+
+.container img {
+  width: var(--s);
+  grid-area: 1/1;
+  offset: 
+    circle(calc(var(--s)/(2*sin(.5turn/var(--n))) + var(--g))) 
+    calc(100%*sibling-index()/var(--n)) 0deg;
+  transition: .5s,scale .5s .5s;
+  @starting-style {
+    scale: 0;
+  }
+  border: 1px solid;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  box-sizing: border-box;
+}
+
+
+/* body { */
+.code-demo-app {
+  margin: 0;
+  min-height: 60vh;
+  display: grid;
+  justify-items: center;
+  background: #d3d9b3;
+}
+/* body > * { */
+.code-demo-app > * {
+  grid-area: 1/1;
+}
+.buttons > * {
+  background: #8A9B0F;
+  color: #fff;
+  border: none;
+  font-size: 1.5em;
+  padding: .2em .5em;
+  margin: 5px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+.buttons > * + * {
+  background: #BD1550;
+}
+```
+
+```js
+document.querySelector("#add").addEventListener('click',function() {
+  let n = document.createElement("img");
+  n.setAttribute('src',`https://i.pravatar.cc/150?img=${Math.floor(Math.random() * 20)}`);
+  document.querySelector(".container").insertAdjacentElement('afterbegin', n);
+})
+
+document.querySelector("#rem").addEventListener('click',function() {
+  let n = document.querySelector(".container img:first-child");
+  n.remove();
+})
+```
+
+:::
+<!-- <CodePen
   link="https://codepen.io/editor/t_afif/pen/01a0eee6-0f37-75aa-8d27-84e1ec1fc26b/214fa7f177fc1926a21a7c3c08eb7aeb"
   title="Untitled"
   :default-tab="['css','result']"
-  :theme="dark"/>
+  :theme="dark"/> -->
 
 Do you have more use cases? Go share them in [the proposal (<VPIcon icon="iconfont icon-github"/>`w3c/csswg-drafts`)](https://github.com/w3c/csswg-drafts/issues/11068) so we can push the working group to adopt this feature as soon as possible.
 

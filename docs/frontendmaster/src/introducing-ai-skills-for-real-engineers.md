@@ -2,7 +2,7 @@
 lang: en-US
 title: "Introducing AI Skills for Real Engineers"
 description: "Article(s) > Introducing AI Skills for Real Engineers"
-icon: fa-brands fa-claude
+icon: iconfont icon-claude
 category:
   - AI
   - LLM

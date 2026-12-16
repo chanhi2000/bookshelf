@@ -68,11 +68,11 @@ This tutorial introduces SQLite through practical examples in C/C++, Python, and
 
 Code playbacks are a unique way to learn about programming. They are guided walkthroughs of code, allowing you to see not just the code itself but also the thought process behind it. This approach helps you understand not only what the code does, but why it was written that way. Here is a short video to show how to move through a code playback:
 
-<VidStack src="youtube/uYbHqCNjVDM" />
+<YouTubeEmbed src="https://youtu.be/uYbHqCNjVDM" />
 
 By registering on [<VPIcon icon="fas fa-globe"/>Playback Press](https://playbackpress.com/books), you'll gain access to an AI assistant that can answer your questions about the code. This makes learning even more interactive and personalized. Watch this video to see how to work with it:
 
-<VidStack src="youtube/WAPql5KZFR4" />
+<YouTubeEmbed src="https://youtu.be/WAPql5KZFR4" />
 
 ---
 

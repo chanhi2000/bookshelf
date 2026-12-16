@@ -99,5 +99,5 @@ The course is divided into the following sections:
 
 This course offers a solid foundation in linear algebra, serving as a fantastic warm-up for anyone looking to explore generative AI in our upcoming courses. Watch the full course [<VPIcon icon="fa-brands fa-youtube"/>on the freeCodeCamp.org YouTube channel](https://youtu.be/rSjt1E9WHaQ) (6-hour watch).
 
-<VidStack src="youtube/rSjt1E9WHaQ" />
+<YouTubeEmbed src="https://youtu.be/rSjt1E9WHaQ" />
 

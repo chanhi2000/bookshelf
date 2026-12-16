@@ -71,7 +71,7 @@ This is a complete, step-by-step practical course that covers everything you nee
 
 Watch the full course now and start your journey to becoming a Docker expert (7-hour watch)
 
-<VidStack src="youtube/rjjES5IsPdg" />
+<YouTubeEmbed src="https://youtu.be/rjjES5IsPdg" />
 
 ::: info
 

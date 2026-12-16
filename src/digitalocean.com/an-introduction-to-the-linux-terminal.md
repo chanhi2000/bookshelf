@@ -48,7 +48,7 @@ cover: https://community-cdn-digitalocean-com.global.ssl.fastly.net/oEuFmi4ntgxc
   name="An Introduction to the Linux Terminal"
   desc="This tutorial covers getting started with the terminal, the Linux command line, and executing commands. If you are new to Linux, you will want to familiarize… "
   url="https://digitalocean.com/community/tutorials/an-introduction-to-the-linux-terminal"
-  logo="https://digitalocean.com/_next/static/media/favicon.594d6067.ico"
+  logo="https://digitalocean.com/_do-www-marketing/9de6d707/_next/static/media/favicon.91372345.svg"
   preview="https://community-cdn-digitalocean-com.global.ssl.fastly.net/oEuFmi4ntgxcSdj79jgypZro"/>
 
 This tutorial, which is the first in a series that teaches Linux fundamentals, covers getting started with the terminal, the Linux command line, and executing commands. If you are new to Linux, you will want to familiarize yourself with the terminal, as it is the standard way to interact with a Linux server.
@@ -274,7 +274,7 @@ Now that you have begun to learn about the Linux terminal (and a few commands), 
   "title": "An Introduction to the Linux Terminal",
   "desc": "This tutorial covers getting started with the terminal, the Linux command line, and executing commands. If you are new to Linux, you will want to familiarize… ",
   "link": "https://chanhi2000.github.io/bookshelf/digitalocean.com/an-introduction-to-the-linux-terminal.html",
-  "logo": "https://digitalocean.com/_next/static/media/favicon.594d6067.ico",
+  "logo": "https://digitalocean.com/_do-www-marketing/9de6d707/_next/static/media/favicon.91372345.svg",
   "background": "rgba(44,103,246,0.2)"
 }
 ```

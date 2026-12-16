@@ -90,7 +90,7 @@ Here are the key concepts covered:
 
 Watch the full course on [<VPIcon icon="fa-brands fa-youtube"/>the freeCodeCamp.org YouTube channel](https://youtu.be/P-UIf7V7gV0) (2-hour watch).
 
-<VidStack src="youtube/P-UIf7V7gV0" />
+<YouTubeEmbed src="https://youtu.be/P-UIf7V7gV0" />
 
 ::: info
 

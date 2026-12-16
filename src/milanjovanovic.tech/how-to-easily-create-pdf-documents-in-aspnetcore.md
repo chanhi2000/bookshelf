@@ -49,7 +49,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_063.png
   name="How To Easily Create PDF Documents in ASP.NET Core"
   desc="Reporting is essential for business applications like e-commerce, shipping, fintech, etc. One of the most popular document formats for reporting purposes is PDF. Today I want to show you a few interesting ways to generate PDF files in .NET."
   url="https://milanjovanovic.tech/blog/how-to-easily-create-pdf-documents-in-aspnetcore/"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_063.png"/>
 
 Reporting is essential for business applications like e-commerce, shipping, fintech, etc.

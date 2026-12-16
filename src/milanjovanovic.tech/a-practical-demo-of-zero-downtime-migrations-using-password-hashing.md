@@ -49,7 +49,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_178.png
   name="A Practical Demo of Zero-Downtime Migrations Using Password Hashing"
   desc="A practical demo of the zero-downtime migration pattern: run old + new password hash formats side-by-side, migrate users on login, and remove legacy safely."
   url="https://milanjovanovic.tech/blog/a-practical-demo-of-zero-downtime-migrations-using-password-hashing"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_178.png"/>
 
 [<VPIcon icon="fas fa-globe"/>Push updates live faster with RunPod](https://fandf.co/4aVMokD)  
@@ -249,7 +249,7 @@ By allowing the old and new formats to coexist for a period of time, you achieve
 
 If you want to see a practical demo of this, [<VPIcon icon="fa-brands fa-youtube"/>check out this video I made](https://youtu.be/7YUV4O9eMjQ).
 
-<VidStack src="youtube/7YUV4O9eMjQ" />
+<YouTubeEmbed src="https://youtu.be/7YUV4O9eMjQ" />
 
 :::
 
@@ -261,7 +261,7 @@ If you want to see a practical demo of this, [<VPIcon icon="fa-brands fa-youtube
   "title": "A Practical Demo of Zero-Downtime Migrations Using Password Hashing",
   "desc": "A practical demo of the zero-downtime migration pattern: run old + new password hash formats side-by-side, migrate users on login, and remove legacy safely.",
   "link": "https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/a-practical-demo-of-zero-downtime-migrations-using-password-hashing.html",
-  "logo": "https://milanjovanovic.tech/profile_favicon.png",
+  "logo": "/assets/image/milanjovanovic.tech/favicon.png",
   "background": "rgba(79,70,229,0.2)"
 }
 ```

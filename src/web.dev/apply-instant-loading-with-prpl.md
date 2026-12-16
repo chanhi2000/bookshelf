@@ -117,7 +117,7 @@ There is no single correct solution to reduce the First Paint in your applicatio
   logo="https://gstatic.com/devrel-devsite/prod/v579073a50c63499824df5a68b8922367066583d283ef78fdade1028efdb4ceb5/developers/images/favicon-new.png"
   preview="https://gstatic.com/devrel-devsite/prod/v579073a50c63499824df5a68b8922367066583d283ef78fdade1028efdb4ceb5/developers/images/opengraph/google-blue.png"/>
 
-<VidStack src="youtube/GQzn7XRdzxY" />
+<YouTubeEmbed src="https://youtu.be/GQzn7XRdzxY" />
 
 ![Requests/responses with service worker](https://web.dev/static/articles/apply-instant-loading-with-prpl/image/requestsresponses-servi-9af9ccb5be804.png)
 <!-- TODO: mermaid 화 -->

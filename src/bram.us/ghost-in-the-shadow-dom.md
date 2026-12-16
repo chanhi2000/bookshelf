@@ -54,7 +54,7 @@ cover: https://i.ytimg.com/vi/498Hjjy-uoc/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF
   logo="https://bram.us/favicon.ico"
   preview="https://i.ytimg.com/vi/498Hjjy-uoc/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGGUgSSg-MA8=&rs=AOn4CLAzmknDiuaagZB4MmJ_lfsTnYvCi"/>
 
-<VidStack src="youtube/498Hjjy-uoc" />
+<YouTubeEmbed src="https://youtu.be/498Hjjy-uoc" />
 
 The DOM will finally have real encapsulation with the introduction of the Shadow DOM, a subset of the Web Components spec that will revolutionise web development as we know it.
 

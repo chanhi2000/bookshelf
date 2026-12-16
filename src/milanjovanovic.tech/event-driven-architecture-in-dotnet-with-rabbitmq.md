@@ -65,7 +65,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_140.png
   name="Event-Driven Architecture in .NET with RabbitMQ"
   desc="Learn how to implement flexible and resilient event-driven systems in .NET using RabbitMQ as a message broker with practical code examples for producers and consumers."
   url="https://milanjovanovic.tech/blog/event-driven-architecture-in-dotnet-with-rabbitmq"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_140.png"/>
 
 [<VPIcon icon="fa-brands fa-wikipedia-w"/>Event-driven architecture](https://en.wikipedia.org/wiki/Event-driven_architecture) (EDA) can make applications more flexible and reliable. Instead of one part of the system calling another directly, we let events flow through a message broker. In this quick guide, I'll show you how to set up a simple event-driven system in .NET using [<VPIcon icon="iconfont icon-rabbitmq"/>RabbitMQ](https://rabbitmq.com/).
@@ -297,7 +297,7 @@ Good luck out there, and see you next week.
   "title": "Event-Driven Architecture in .NET with RabbitMQ",
   "desc": "Learn how to implement flexible and resilient event-driven systems in .NET using RabbitMQ as a message broker with practical code examples for producers and consumers.",
   "link": "https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/event-driven-architecture-in-dotnet-with-rabbitmq.html",
-  "logo": "https://milanjovanovic.tech/profile_favicon.png",
+  "logo": "/assets/image/milanjovanovic.tech/favicon.png",
   "background": "rgba(79,70,229,0.2)"
 }
 ```

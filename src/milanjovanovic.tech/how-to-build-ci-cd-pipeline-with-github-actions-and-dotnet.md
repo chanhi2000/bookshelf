@@ -47,7 +47,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_039.png
   name="How To Build a CI/CD Pipeline With GitHub Actions And .NET"
   desc="Do you want to streamline your software development process and accelerate your release cycles? Imagine being able to automatically build, test, and deploy your .NET applications with every code change. With CI/CD, you can significantly reduce manual effort and focus more on creating software, ensuring faster and more reliable releases. And it's never been easier to get started with CI/CD. GitHub Actions are completely free and simple to use."
   url="https://milanjovanovic.tech/blog/how-to-build-ci-cd-pipeline-with-github-actions-and-dotnet/"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_039.png"/>
 
 Do you want to streamline your software development process and accelerate your release cycles?

@@ -45,7 +45,7 @@ cover: https://digitalocean.com/_next/static/media/intro-to-cloud.d49bc5f7.jpeg
   name="CSS Media Queries: Quick Reference & Guide"
   desc="CSS media queries are the most powerful way to create responsive layouts and designs on the web. Get a quick refresher with this post. "
   url="https://digitalocean.com/community/tutorials/css-media-queries"
-  logo="https://digitalocean.com/_next/static/media/favicon.594d6067.ico"
+  logo="https://digitalocean.com/_do-www-marketing/9de6d707/_next/static/media/favicon.91372345.svg"
   preview="https://digitalocean.com/_next/static/media/intro-to-cloud.d49bc5f7.jpeg"/>
 
 [Media queries](https://w3.org/TR/mediaqueries-4/) give us a very powerful way to adjust our styles according to factors like the type of device used, the viewport size, the screen’s pixel density, or even the device orientation. As media queries have been around for quite a while, you may already be familiar with the basic syntax and usage. This post therefore aims to be a good quick reference point, and hopefully you’ll also discover a few tricks you didn’t know were possible.
@@ -210,7 +210,7 @@ Below are a few very useful media query-related resources:
   "title": "CSS Media Queries: Quick Reference & Guide",
   "desc": "CSS media queries are the most powerful way to create responsive layouts and designs on the web. Get a quick refresher with this post. ",
   "link": "https://chanhi2000.github.io/bookshelf/digitalocean.com/css-media-queries.html",
-  "logo": "https://digitalocean.com/_next/static/media/favicon.594d6067.ico",
+  "logo": "https://digitalocean.com/_do-www-marketing/9de6d707/_next/static/media/favicon.91372345.svg",
   "background": "rgba(44,103,246,0.2)"
 }
 ```

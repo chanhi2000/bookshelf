@@ -94,5 +94,5 @@ Shadcn offers a flexible and efficient way to build modern web applications with
 
 Whether you are a beginner looking to get started with React UI components or an experienced developer aiming to enhance your toolkit, this course provides valuable insights and practical knowledge to help you succeed. Watch the [<VPIcon icon="fa-brands fa-youtube"/>course on the freeCodeCamp.org YouTube channel](https://youtu.be/oidnyW71W0A) (3-hour watch).
 
-<VidStack src="youtube/oidnyW71W0A" />
+<YouTubeEmbed src="https://youtu.be/oidnyW71W0A" />
 

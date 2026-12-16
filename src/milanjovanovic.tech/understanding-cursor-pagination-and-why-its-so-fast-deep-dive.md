@@ -62,7 +62,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_129.png
   name="Understanding Cursor Pagination and Why It's So Fast (Deep Dive)"
   desc="While offset pagination is widely used, cursor-based pagination offers significant performance advantages - my tests show a 17x speedup when paginating through a million-record dataset in PostgreSQL. Let's take a deep dive into cursor pagination, compare it with offset pagination, and examine the SQL execution plans."
   url="https://milanjovanovic.tech/blog/understanding-cursor-pagination-and-why-its-so-fast-deep-dive"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_129.png"/>
 
 Pagination is crucial for efficiently handling large datasets. While offset pagination is widely used and gets the job done, cursor-based pagination offers some interesting advantages for certain scenarios.
@@ -495,7 +495,7 @@ Remember to use tuple comparisons and appropriate indexes to get the best perfor
   "title": "Understanding Cursor Pagination and Why It's So Fast (Deep Dive)",
   "desc": "While offset pagination is widely used, cursor-based pagination offers significant performance advantages - my tests show a 17x speedup when paginating through a million-record dataset in PostgreSQL. Let's take a deep dive into cursor pagination, compare it with offset pagination, and examine the SQL execution plans.",
   "link": "https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/understanding-cursor-pagination-and-why-its-so-fast-deep-dive.html",
-  "logo": "https://milanjovanovic.tech/profile_favicon.png",
+  "logo": "/assets/image/milanjovanovic.tech/favicon.png",
   "background": "rgba(79,70,229,0.2)"
 }
 ```

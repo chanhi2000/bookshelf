@@ -89,7 +89,7 @@ Here are the projects you will build in this course:
 
 Watch the full course on the [<FontIcon icon="fa-brands fa-free-code-camp"/>freeCodeCamp.org](http://freeCodeCamp.org) YouTube channel (12-hour watch).
 
-<VidStack src="youtube/BiA08jfr4RU" />
+<YouTubeEmbed src="https://youtu.be/BiA08jfr4RU" />
 
 ::: info
 

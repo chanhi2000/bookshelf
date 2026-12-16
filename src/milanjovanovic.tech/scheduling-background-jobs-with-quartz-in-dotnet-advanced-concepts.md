@@ -49,7 +49,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_121.png
   name="Scheduling Background Jobs With Quartz in .NET (advanced concepts)"
   desc="Quartz.NET is a powerful job scheduling library, but integrating it properly with ASP.NET Core requires careful consideration. Here's what I learned about setting up Quartz.NET with proper observability, persistence, and job scheduling patterns."
   url="https://milanjovanovic.tech/blog/scheduling-background-jobs-with-quartz-in-dotnet-advanced-concepts"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_121.png"/>
 
 Most ASP.NET Core applications need to handle [background processing](/milanjovanovic.tech/running-background-tasks-in-asp-net-core.md) - from sending reminder emails to running cleanup tasks. While there are many ways to implement background jobs, [<VPIcon icon="fas fa-globe"/>Quartz.NET](https://quartz-scheduler.net/) stands out with its robust scheduling capabilities, persistence options, and production-ready features.
@@ -359,7 +359,7 @@ Good luck out there, and I'll see you next week.
   "title": "Scheduling Background Jobs With Quartz in .NET (advanced concepts)",
   "desc": "Quartz.NET is a powerful job scheduling library, but integrating it properly with ASP.NET Core requires careful consideration. Here's what I learned about setting up Quartz.NET with proper observability, persistence, and job scheduling patterns.",
   "link": "https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/scheduling-background-jobs-with-quartz-in-dotnet-advanced-concepts.html",
-  "logo": "https://milanjovanovic.tech/profile_favicon.png",
+  "logo": "/assets/image/milanjovanovic.tech/favicon.png",
   "background": "rgba(79,70,229,0.2)"
 }
 ```

@@ -63,7 +63,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_103.png
   name="Complete Guide to Amazon SQS and Amazon SNS With MassTransit"
   desc="In this article, we'll explore how to use Amazon SQS and SNS for asynchronous messaging in .NET applications. We'll also see how MassTransit simplifies the process, enabling you to build robust message-driven systems."
   url="https://milanjovanovic.tech/blog/complete-guide-to-amazon-sqs-and-amazon-sns-with-masstransit/"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_103.png"/>
 
 <!-- TODO: 작성 -->

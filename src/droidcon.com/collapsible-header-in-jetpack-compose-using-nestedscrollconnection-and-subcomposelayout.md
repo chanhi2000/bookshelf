@@ -49,7 +49,7 @@ cover: https://droidcon.com/wp-content/uploads/2024/12/1_P_Gj7ABxGbbaZdCfHefM4w-
   name="Collapsible header in Jetpack Compose using NestedScrollConnection and SubComposeLayout"
   desc="In Jetpack Compose, building a collapsible header with a custom navigation bar can be straightforward using NestedScrollConnection—provided the header has fixed expanded and collapsed heights. However, when the header height is dynamic and depends on its content (e.g., based on backend responses), things get tricky. Using onGloballyPositioned to measure the header's height alone may not suffice. To address this, I combined NestedScrollConnection with SubComposeLayout, as it handles dynamic header content effectively."
   url="https://droidcon.com/collapsible-header-in-jetpack-compose-using-nestedscrollconnection-and-subcomposelayout"
-  logo="https://droidcon.com/wp-content/uploads/2021/07/favicon-300x300.png"
+  logo="https://static.wixstatic.com/media/6e1ab2_220825731a7346f4b70896647d64efda%7Emv2.png/v1/fill/w_192%2Ch_192%2Clg_1%2Cusm_0.66_1.00_0.01/6e1ab2_220825731a7346f4b70896647d64efda%7Emv2.png"
   preview="https://droidcon.com/wp-content/uploads/2024/12/1_P_Gj7ABxGbbaZdCfHefM4w-1024x821.webp"/>
 
 ![](https://droidcon.com/wp-content/uploads/2024/12/1_P_Gj7ABxGbbaZdCfHefM4w-1024x821.webp)
@@ -558,7 +558,7 @@ This article is previously published on [<VPIcon icon="fa-brands fa-medium"/>`pr
   "title": "Collapsible header in Jetpack Compose using NestedScrollConnection and SubComposeLayout",
   "desc": "In Jetpack Compose, building a collapsible header with a custom navigation bar can be straightforward using NestedScrollConnection—provided the header has fixed expanded and collapsed heights. However, when the header height is dynamic and depends on its content (e.g., based on backend responses), things get tricky. Using onGloballyPositioned to measure the header's height alone may not suffice. To address this, I combined NestedScrollConnection with SubComposeLayout, as it handles dynamic header content effectively.",
   "link": "https://chanhi2000.github.io/bookshelf/droidcon.com/collapsible-header-in-jetpack-compose-using-nestedscrollconnection-and-subcomposelayout.html",
-  "logo": "https://droidcon.com/wp-content/uploads/2021/07/favicon-300x300.png",
+  "logo": "https://static.wixstatic.com/media/6e1ab2_220825731a7346f4b70896647d64efda%7Emv2.png/v1/fill/w_192%2Ch_192%2Clg_1%2Cusm_0.66_1.00_0.01/6e1ab2_220825731a7346f4b70896647d64efda%7Emv2.png",
   "background": "rgba(4,20,221,0.2)"
 }
 ```

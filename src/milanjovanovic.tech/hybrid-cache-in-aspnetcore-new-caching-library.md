@@ -49,7 +49,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_116.png
   name="HybridCache in ASP.NET Core - New Caching Library"
   desc="HybridCache in .NET 9 combines fast in-memory caching with distributed caching, solving common problems like cache stampede while adding features like tag-based invalidation. This guide shows you how to use HybridCache in your applications, from basic setup to real-world usage patterns with Entity Framework Core and minimal APIs."
   url="https://milanjovanovic.tech/blog/hybrid-cache-in-aspnetcore-new-caching-library"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_116.png"/>
 
 [Caching](/milanjovanovic.tech/caching-in-aspnetcore-improving-application-performance.md) is essential for building fast, scalable applications. ASP.NET Core has traditionally offered two caching options: in-memory caching and distributed caching. Each has its trade-offs. In-memory caching using `IMemoryCache` is fast but limited to a single server. Distributed caching with `IDistributedCache` works across multiple servers using a backplane.
@@ -313,7 +313,7 @@ And stay awesome!
   "title": "HybridCache in ASP.NET Core - New Caching Library",
   "desc": "HybridCache in .NET 9 combines fast in-memory caching with distributed caching, solving common problems like cache stampede while adding features like tag-based invalidation. This guide shows you how to use HybridCache in your applications, from basic setup to real-world usage patterns with Entity Framework Core and minimal APIs.",
   "link": "https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/hybrid-cache-in-aspnetcore-new-caching-library.html",
-  "logo": "https://milanjovanovic.tech/profile_favicon.png",
+  "logo": "/assets/image/milanjovanovic.tech/favicon.png",
   "background": "rgba(79,70,229,0.2)"
 }
 ```

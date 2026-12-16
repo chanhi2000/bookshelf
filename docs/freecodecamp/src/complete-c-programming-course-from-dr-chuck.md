@@ -124,5 +124,5 @@ Learning C in 2024 can be incredibly beneficial for several reasons:
 
 Whether you're a beginner looking to grasp the basics of C or an experienced programmer wanting to refresh your knowledge, this course is perfect for you. Watch the full course [<VPIcon icon="fa-brands fa-youtube"/>on the freeCodeCamp.org YouTube channel](https://youtu.be/PaPN51Mm5qQ) (19-hour watch).
 
-<VidStack src="youtube/PaPN51Mm5qQ" />
+<YouTubeEmbed src="https://youtu.be/PaPN51Mm5qQ" />
 

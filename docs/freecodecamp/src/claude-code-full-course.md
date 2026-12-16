@@ -2,7 +2,7 @@
 lang: en-US
 title: "Claude Code Full Course"
 description: "Article(s) > Claude Code Full Course"
-icon: fa-brands fa-claude
+icon: iconfont icon-claude
 category:
   - AI
   - LLM
@@ -102,7 +102,7 @@ In this comprehensive crash course, you will dive deep into the fundamentals of 
 
 You can watch the full course on [<VPIcon icon="fa-brands fa-youtube"/>the freeCodeCamp.org YouTube channel](https://youtu.be/7l6bXLAKyEI) (1.5-hour watch).
 
-<VidStack src="youtube/7l6bXLAKyEI" />
+<YouTubeEmbed src="https://youtu.be/7l6bXLAKyEI" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

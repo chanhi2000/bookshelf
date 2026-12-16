@@ -156,13 +156,13 @@ And, of course, countless pieces of quality journalism at the Guardian and beyon
 
 If this piece has got you to at least consider learning more about spreadsheets and spreadsheet editors, you’re in luck. There are countless free learning resources available on the web. Here are a few excellent beginner videos to help you on your way:
 
-<VidStack src="youtube/TENAbUa-R-w" />
+<YouTubeEmbed src="https://youtu.be/TENAbUa-R-w" />
 
-<VidStack src="youtube/0bojnxjNMTM" />
+<YouTubeEmbed src="https://youtu.be/0bojnxjNMTM" />
 
-<VidStack src="youtube/LgXzzu68j7M" />
+<YouTubeEmbed src="https://youtu.be/LgXzzu68j7M" />
 
-<VidStack src="youtube/m0wI61ahfLc" />
+<YouTubeEmbed src="https://youtu.be/m0wI61ahfLc" />
 
 As for spreadsheet editors, the big three these days are probably [<VPIcon icon="fa-brands fa-google"/>Google Sheets](https://docs.google.com/spreadsheets/create), [<VPIcon icon="iconfont icon-microsoftexcel"/>Microsoft Excel](https://microsoft.com/en-gb/microsoft-365/excel), and [<VPIcon icon="fas fa-globe"/>LibreOffice Calc](https://libreoffice.org/discover/calc/) (for the open source devotees out there). They all work much the same way. And as you get comfortable with their functionality, new avenues will open.
 

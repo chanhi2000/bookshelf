@@ -67,7 +67,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_217.png
   name="How to Revoke a JWT Before It Expires"
   desc="ASP.NET Core validates a JWT by its signature and expiry, so a stolen token keeps working after the user changes their password."
   url="https://milanjovanovic.tech/blog/revoke-jwt-before-it-expires-token-version"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_217.png"/>
 
 ASP.NET Core validates a JWT by its signature and expiry, so a password change doesn't revoke the tokens you already issued. The standard fix pairs a short-lived access token with a refresh token you can revoke, and treats a reused refresh token as stolen. For immediate revocation, you can also compare a `token_version` claim with the user row on every request.
@@ -298,7 +298,7 @@ One lookup per authenticated request. In my k6 test, a Postgres primary-key look
   "title": "How to Revoke a JWT Before It Expires",
   "desc": "ASP.NET Core validates a JWT by its signature and expiry, so a stolen token keeps working after the user changes their password.",
   "link": "https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/revoke-jwt-before-it-expires-token-version.html",
-  "logo": "https://milanjovanovic.tech/profile_favicon.png",
+  "logo": "/assets/image/milanjovanovic.tech/favicon.png",
   "background": "rgba(79,70,229,0.2)"
 }
 ```

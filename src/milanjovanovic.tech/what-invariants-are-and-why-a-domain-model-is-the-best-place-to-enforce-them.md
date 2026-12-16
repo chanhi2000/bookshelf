@@ -49,7 +49,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_192.png
   name="What Invariants Are (and Why a Domain Model Is the Best Place to Enforce Them)"
   desc="Most 'DDD-ish' code I review enforces business rules everywhere except where it should: in the model itself. The same rule ends up duplicated across handlers, validators, and controllers, and each copy drifts a little over time. Here's how I think about invariants, and why an always-valid domain model is the cleanest way to enforce them."
   url="https://milanjovanovic.tech/blog/what-invariants-are-and-why-a-domain-model-is-the-best-place-to-enforce-them"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_192.png"/>
 
 A lot of the "DDD-ish" .NET code I review scatters business rules across handlers, validators, and controllers, and barely puts any on the domain model itself.
@@ -246,7 +246,7 @@ See you next week.
   "title": "What Invariants Are (and Why a Domain Model Is the Best Place to Enforce Them)",
   "desc": "Most 'DDD-ish' code I review enforces business rules everywhere except where it should: in the model itself. The same rule ends up duplicated across handlers, validators, and controllers, and each copy drifts a little over time. Here's how I think about invariants, and why an always-valid domain model is the cleanest way to enforce them.",
   "link": "https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/what-invariants-are-and-why-a-domain-model-is-the-best-place-to-enforce-them.html",
-  "logo": "https://milanjovanovic.tech/profile_favicon.png",
+  "logo": "/assets/image/milanjovanovic.tech/favicon.png",
   "background": "rgba(79,70,229,0.2)"
 }
 ```

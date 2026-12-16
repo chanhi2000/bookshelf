@@ -49,7 +49,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_132.png
   name="Better Request Tracing with User Context in ASP.NET Core"
   desc="Adding user context to request tracing in ASP.NET Core helps track issues and understand user behavior. This article shows how to implement middleware that enriches logs with user IDs for better troubleshooting and performance monitoring."
   url="https://milanjovanovic.tech/blog/better-request-tracing-with-user-context-in-asp-net-core"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_132.png"/>
 
 When building web applications, knowing what's happening behind the scenes is crucial. In ASP.NET Core, we can make our lives easier by adding user context to our request tracing. This helps us track issues, understand user behavior, and improve our applications.
@@ -225,7 +225,7 @@ Understanding logging scopes and the `Activity` class helps you get the most out
   "title": "Better Request Tracing with User Context in ASP.NET Core",
   "desc": "Adding user context to request tracing in ASP.NET Core helps track issues and understand user behavior. This article shows how to implement middleware that enriches logs with user IDs for better troubleshooting and performance monitoring.",
   "link": "https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/better-request-tracing-with-user-context-in-asp-net-core.html",
-  "logo": "https://milanjovanovic.tech/profile_favicon.png",
+  "logo": "/assets/image/milanjovanovic.tech/favicon.png",
   "background": "rgba(79,70,229,0.2)"
 }
 ```

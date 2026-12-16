@@ -308,7 +308,7 @@ To rerun the previous article’s demos locally, clone [the repo (<VPIcon icon="
   "title": "Building an Isolated Preview for AI-Generated HTML",
   "desc": "An iframe with srcdoc feels like a safe place to render HTML a model wrote. It isn't. Three tests show how the preview can read your page, escape the frame, and phone home, and four layers of protection close each hole.",
   "link": "https://chanhi2000.github.io/bookshelf/blog.master.dev/building-an-isolated-preview-for-ai-generated-html.html",
-  "logo": "https://master.dev/favicon.ico",
+  "logo": "https://blog.master.dev/favicon.ico",
   "background": "rgba(188,75,52,0.2)"
 }
 ```

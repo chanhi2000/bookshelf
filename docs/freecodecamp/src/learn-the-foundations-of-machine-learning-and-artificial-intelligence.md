@@ -102,7 +102,7 @@ This course is perfect for beginners as well as those with some experience in pr
 
 Watch the full course on the [<VPIcon icon="fa-brands fa-youtube"/>freeCodeCamp.org YouTube channel](https://youtu.be/0oyDqO8PjIg) (11-hour watch).
 
-<VidStack src="youtube/0oyDqO8PjIg" />
+<YouTubeEmbed src="https://youtu.be/0oyDqO8PjIg" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

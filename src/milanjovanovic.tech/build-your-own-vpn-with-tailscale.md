@@ -92,7 +92,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_201.png
   name="Build Your Own VPN With Tailscale"
   desc="Most of what runs on your servers was never meant to be public: databases, dashboards, admin panels, internal APIs. Tailscale connects your machines into one private, encrypted network so they can talk to each other (and to you) while the public internet sees nothing. Here's what it is and how to wire up applications across multiple VPSs with zero open ports."
   url="https://milanjovanovic.tech/blog/build-your-own-vpn-with-tailscale"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_201.png"/>
 
 Right now, a bot is scanning the internet for your database. Not yours in particular. Every database, on every server with a public IP, around the clock. The moment something on your VPS gets a public port, you're in that game whether you meant to join or not.
@@ -220,7 +220,7 @@ Fifteen minutes of setup, zero open ports, and your infrastructure disappears fr
   "title": "Build Your Own VPN With Tailscale",
   "desc": "Most of what runs on your servers was never meant to be public: databases, dashboards, admin panels, internal APIs. Tailscale connects your machines into one private, encrypted network so they can talk to each other (and to you) while the public internet sees nothing. Here's what it is and how to wire up applications across multiple VPSs with zero open ports.",
   "link": "https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/build-your-own-vpn-with-tailscale.html",
-  "logo": "https://milanjovanovic.tech/profile_favicon.png",
+  "logo": "/assets/image/milanjovanovic.tech/favicon.png",
   "background": "rgba(79,70,229,0.2)"
 }
 ```

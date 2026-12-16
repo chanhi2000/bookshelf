@@ -49,7 +49,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_025.png
   name="Structured Logging In ASP.NET Core With Serilog"
   desc="Structured logging is a practice where you apply the same message format to all of your application logs. The end result is that all your logs will have a similar structure, allowing them to be easily searched and analyzed. Serilog is a popular logging library in .NET, packed with many features. It provides logging to files, logging to the console, and elsewhere. However, why Serilog is unique is because it comes with support for structured logging out of the box."
   url="https://milanjovanovic.tech/blog/structured-logging-in-asp-net-core-with-serilog/"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_025.png"/>
 
 **Structured logging** is a practice where you apply the same message format to all of your application logs. The end result is that all your logs will have a similar structure, allowing them to be easily searched and analyzed.

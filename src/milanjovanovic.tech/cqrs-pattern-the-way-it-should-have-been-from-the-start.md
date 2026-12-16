@@ -49,7 +49,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_142.png
   name="CQRS Pattern the Way It Should've Been From the Start"
   desc="Learn how to implement CQRS in .NET without relying on MediatR. This guide walks you through a lightweight setup using simple interfaces, decorators, and DI — no frameworks required."
   url="https://milanjovanovic.tech/blog/cqrs-pattern-the-way-it-should-have-been-from-the-start"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_142.png"/>
 
 MediatR is going commercial.
@@ -395,7 +395,7 @@ Use it as a reference or as a starting point for your next project.
   "title": "CQRS Pattern the Way It Should've Been From the Start",
   "desc": "Learn how to implement CQRS in .NET without relying on MediatR. This guide walks you through a lightweight setup using simple interfaces, decorators, and DI — no frameworks required.",
   "link": "https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/cqrs-pattern-the-way-it-should-have-been-from-the-start.html",
-  "logo": "https://milanjovanovic.tech/profile_favicon.png",
+  "logo": "/assets/image/milanjovanovic.tech/favicon.png",
   "background": "rgba(79,70,229,0.2)"
 }
 ```

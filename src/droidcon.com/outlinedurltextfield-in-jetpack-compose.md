@@ -49,7 +49,7 @@ cover: https://miro.medium.com/v2/resize:fit:1400/format:webp/1*xBO70tloHjOUiAOw
   name="OutlinedUrlTextField in Jetpack Compose"
   desc="If you’ve worked with Jetpack Compose, chances are you’ve used the common OutlinedTextField at some point in your app."
   url="https://droidcon.com/2025/02/12/outlinedurltextfield-in-jetpack-compose"
-  logo="https://droidcon.com/wp-content/uploads/2021/07/favicon-300x300.png"
+  logo="https://static.wixstatic.com/media/6e1ab2_220825731a7346f4b70896647d64efda%7Emv2.png/v1/fill/w_192%2Ch_192%2Clg_1%2Cusm_0.66_1.00_0.01/6e1ab2_220825731a7346f4b70896647d64efda%7Emv2.png"
   preview="https://miro.medium.com/v2/resize:fit:1400/format:webp/1*xBO70tloHjOUiAOwRMBeCQ.png"/>
 
 ![Create your own OutlinedUrlTextField — AI was used to create this image](https://miro.medium.com/v2/resize:fit:1400/format:webp/1*xBO70tloHjOUiAOwRMBeCQ.png)
@@ -671,7 +671,7 @@ This article is previously published on [proandroiddev.com.](https://proandroidd
   "title": "OutlinedUrlTextField in Jetpack Compose",
   "desc": "If you’ve worked with Jetpack Compose, chances are you’ve used the common OutlinedTextField at some point in your app.",
   "link": "https://chanhi2000.github.io/bookshelf/droidcon.com/outlinedurltextfield-in-jetpack-compose.html",
-  "logo": "https://droidcon.com/wp-content/uploads/2021/07/favicon-300x300.png",
+  "logo": "https://static.wixstatic.com/media/6e1ab2_220825731a7346f4b70896647d64efda%7Emv2.png/v1/fill/w_192%2Ch_192%2Clg_1%2Cusm_0.66_1.00_0.01/6e1ab2_220825731a7346f4b70896647d64efda%7Emv2.png",
   "background": "rgba(4,20,221,0.2)"
 }
 ```

@@ -49,7 +49,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_184.png
   name="5 Architecture Tests You Should Add to Your .NET Projects"
   desc="Learn about five essential architecture tests that can help ensure the quality and maintainability of your .NET projects."
   url="https://milanjovanovic.tech/blog/5-architecture-tests-you-should-add-to-your-dotnet-projects"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_184.png"/>
 
 Every project starts with good intentions. You agree on layer boundaries, naming conventions, dependency direction. The diagram goes on Confluence.
@@ -400,7 +400,7 @@ And stay awesome!
   "title": "5 Architecture Tests You Should Add to Your .NET Projects",
   "desc": "Learn about five essential architecture tests that can help ensure the quality and maintainability of your .NET projects.",
   "link": "https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/5-architecture-tests-you-should-add-to-your-dotnet-projects.html",
-  "logo": "https://milanjovanovic.tech/profile_favicon.png",
+  "logo": "/assets/image/milanjovanovic.tech/favicon.png",
   "background": "rgba(79,70,229,0.2)"
 }
 ```

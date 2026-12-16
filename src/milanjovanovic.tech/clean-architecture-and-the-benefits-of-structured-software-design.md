@@ -49,7 +49,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_017.png
   name="Clean Architecture And The Benefits Of Structured Software Design"
   desc="In the world of software development, there are countless approaches and methodologies to choose from. It's easy to get swayed with the latest trends, and loose sight of architectural principles that really matter. One of the more popular ones is Clean Architecture, a design approach that prioritizes maintainability, scalability, flexibility, and productivity. In this week's newsletter, we will explore the key benefits of using Clean Architecture and how it can help your team build better software."
   url="https://milanjovanovic.tech/blog/clean-architecture-and-the-benefits-of-structured-software-design/"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_017.png"/>
 
 In the world of software development, there are countless approaches and methodologies to choose from. It's easy to get swayed with the latest trends, and loose sight of architectural principles that really matter.

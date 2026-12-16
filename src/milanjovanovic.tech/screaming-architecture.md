@@ -47,7 +47,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_104.png
   name="Screaming Architecture"
   desc="If you were to glance at the folder structure of your system, could you tell what the system is about? Your architecture should communicate what problems it solves. This approach is called sreaming architecture."
   url="https://milanjovanovic.tech/blog/screaming-architecture/"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_104.png"/>
 
 If you were to glance at the folder structure of your system, could you tell what the system is about? And here's a more interesting question. Could a new developer on your team easily understand what the system does based on the folder structure?
@@ -191,7 +191,7 @@ If you want to explore these powerful ideas further, check out [**Pragmatic Clea
   "title": "Screaming Architecture",
   "desc": "If you were to glance at the folder structure of your system, could you tell what the system is about? Your architecture should communicate what problems it solves. This approach is called sreaming architecture.",
   "link": "https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/screaming-architecture.html",
-  "logo": "https://milanjovanovic.tech/profile_favicon.png",
+  "logo": "/assets/image/milanjovanovic.tech/favicon.png",
   "background": "rgba(79,70,229,0.2)"
 }
 ```

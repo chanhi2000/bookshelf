@@ -71,7 +71,7 @@ Finally, you’ll scale up your work, fine-tuning the model to become a conversa
 
 Check it out now on [<VPIcon icon="fa-brands fa-youtube"/>the freeCodeCamp.org YouTube channel](https://youtu.be/9Ge0sMm65jo) and start building your AI assistant today (4-hour watch).
 
-<VidStack src="youtube/9Ge0sMm65jo" />
+<YouTubeEmbed src="https://youtu.be/9Ge0sMm65jo" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

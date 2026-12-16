@@ -89,7 +89,7 @@ By the end of this course, you'll have a clear roadmap for using AI in your lang
 
 If you're serious about improving your language skills, check out the course now on the [<VPIcon icon="fa-brands fa-youtube"/>freeCodeCamp.org YouTube channel](https://youtu.be/wuVVclLcjuA) and start practicing with AI today (1-hour watch).
 
-<VidStack src="youtube/wuVVclLcjuA" />
+<YouTubeEmbed src="https://youtu.be/wuVVclLcjuA" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

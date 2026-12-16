@@ -81,7 +81,7 @@ This course is beginner-friendly but also provides valuable insights for those a
 
 Watch the full course here: [<VPIcon icon="fa-brands fa-youtube"/>PyTorch Course on freeCodeCamp.org](https://youtu.be/E0bwEAWmVEM) (6-hour watch).
 
-<VidStack src="youtube/E0bwEAWmVEM" />
+<YouTubeEmbed src="https://youtu.be/E0bwEAWmVEM" />
 
 <!-- TODO: add ARTICLE CARD -->
 ```component VPCard

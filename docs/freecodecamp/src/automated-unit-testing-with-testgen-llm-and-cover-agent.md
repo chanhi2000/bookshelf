@@ -64,9 +64,17 @@ It's important to write clear and efficient unit tests that actually work during
 
 Effective unit tests not only catch errors but also help you be confident that your code can be maintained and is dependable. But it takes time and resources to manually create an extensive suite of unit tests.
 
-There have been some recent developments in artificial intelligence that promise to help automate the unit test development processes. In February, researchers at Meta released a paper on [<VPIcon icon="iconfont icon-arxiv"/>Automated Unit Test Improvement using Large Language Models](https://arxiv.org/abs/2402.09171). This introduced an innovative method for automating unit testing.
+There have been some recent developments in artificial intelligence that promise to help automate the unit test development processes. In February, researchers at Meta released a paper on [<VPIcon icon="iconfont icon-arxiv"/>Automated Unit Test Improvement using Large Language Models](https://arxiv.org/html/2402.09171). This introduced an innovative method for automating unit testing.
 
-<PDF url="https://arxiv.org/pdf/2402.09171"/>
+```component VPCard
+{
+  "title": "Automated Unit Test Improvement using Large Language Models at Meta",
+  "desc": "This paper describes Meta’s TestGen-LLM tool, which uses LLMs to automatically improve existing human-written tests. TestGen-LLM verifies that its generated test classes successfully clear a set of filters that assure measurable improvement over the original test suite, thereby eliminating problems due to LLM hallucination. We describe the deployment of TestGen-LLM at Meta test-a-thons for the Instagram and Facebook platforms. In an evaluation on Reels and Stories products for Instagram, 75% of TestGen-LLM’s test cases built correctly, 57% passed reliably, and 25% increased coverage. During Meta’s Instagram and Facebook test-a-thons, it improved 11.5% of all classes to which it was applied, with 73% of its recommendations being accepted for production deployment by Meta software engineers. We believe this is the first report on industrial scale deployment of LLM-generated code backed by such assurances of code improvement.",
+  "link": "https://arxiv.org/html/2402.09171/",
+  "logo": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-16x16.png",
+  "background": "rgba(40,38,35,0.2)"
+}
+```
 
 Their research focuses on a new tool called `TestGen-LLM`, which explores the possibilities of using LLMs to analyze already-existing unit tests and improving on them to increase code coverage.
 
@@ -411,7 +419,15 @@ While Meta's research with TestGen-LLM offers valuable insights, the lack of pub
 
 The potential for the TestGen-LLM and Cover-Agent is immense, and further development through contributions by developers will lead to a revolutionary tool that will transform automated test generation forever.
 
-<PDF url="https://arxiv.org/pdf/2402.09171" />
+```component VPCard
+{
+  "title": "Automated Unit Test Improvement using Large Language Models at Meta",
+  "desc": "This paper describes Meta’s TestGen-LLM tool, which uses LLMs to automatically improve existing human-written tests. TestGen-LLM verifies that its generated test classes successfully clear a set of filters that assure measurable improvement over the original test suite, thereby eliminating problems due to LLM hallucination. We describe the deployment of TestGen-LLM at Meta test-a-thons for the Instagram and Facebook platforms. In an evaluation on Reels and Stories products for Instagram, 75% of TestGen-LLM’s test cases built correctly, 57% passed reliably, and 25% increased coverage. During Meta’s Instagram and Facebook test-a-thons, it improved 11.5% of all classes to which it was applied, with 73% of its recommendations being accepted for production deployment by Meta software engineers. We believe this is the first report on industrial scale deployment of LLM-generated code backed by such assurances of code improvement.",
+  "link": "https://arxiv.org/html/2402.09171/",
+  "logo": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-16x16.png",
+  "background": "rgba(40,38,35,0.2)"
+}
+```
 
 <SiteInfo
   name="We created the first open-source implementation of Meta’s TestGen-LLM | CodiumAI"

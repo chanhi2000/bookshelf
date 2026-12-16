@@ -49,7 +49,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_136.png
   name="MediatR and MassTransit Going Commercial: What This Means For You"
   desc="Popular .NET libraries MediatR, AutoMapper, and MassTransit are transitioning to commercial licenses after over a decade of free open-source availability. This article examines the reasons behind these changes, what they mean for your projects, and the practical options available to developers moving forward."
   url="https://milanjovanovic.tech/blog/mediatr-and-masstransit-going-commercial-what-this-means-for-you"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_136.png"/>
 
 Big changes are happening in the .NET ecosystem. Three powerhouse libraries - MediatR, AutoMapper, and MassTransit - are moving to commercial licenses. Not so long ago, Fluent Assertions also announced its plans to move to a commercial license.
@@ -202,7 +202,7 @@ What's your take? Will you stick with the open versions, pay for licenses, or ex
   "title": "MediatR and MassTransit Going Commercial: What This Means For You",
   "desc": "Popular .NET libraries MediatR, AutoMapper, and MassTransit are transitioning to commercial licenses after over a decade of free open-source availability. This article examines the reasons behind these changes, what they mean for your projects, and the practical options available to developers moving forward.",
   "link": "https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/mediatr-and-masstransit-going-commercial-what-this-means-for-you.html",
-  "logo": "https://milanjovanovic.tech/profile_favicon.png",
+  "logo": "/assets/image/milanjovanovic.tech/favicon.png",
   "background": "rgba(79,70,229,0.2)"
 }
 ```

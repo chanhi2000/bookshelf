@@ -49,7 +49,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_075.png
   name="How I Made My EF Core Query 3.42x Faster With Batching"
   desc="EF Core is a fantastic ORM if you're building .NET applications. Today, I'll show you a simple idea I used to get an almost 4x performance improvement."
   url="https://milanjovanovic.tech/blog/how-i-made-my-efcore-query-faster-with-batching/"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_075.png"/>
 
 [<VPIcon icon="fa-brands fa-microsoft"/>EF Core](https://learn.microsoft.com/en-us/ef/core/) is a fantastic ORM if you're building .NET applications.

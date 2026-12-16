@@ -49,7 +49,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_058.png
   name="Getting Started With NServiceBus in .NET"
   desc="NServiceBus is a feature-rich messaging framework supporting many different message transports. It's developed and maintained by Particular Software. And it simplifies the process of building complex distributed systems across various cloud-based queueing technologies. The basic building blocks of NServiceBus are messages and endpoints. A message contains the required information to execute a business operation. Endpoints are logical entities that send and receive messages."
   url="https://milanjovanovic.tech/blog/getting-started-with-nservicebus-in-dotnet/"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_058.png"/>
 
 
@@ -243,7 +243,7 @@ Further reading:
   "title": "Messaging Made Easy With Azure Service Bus",
   "desc": "If you're working in a distributed system, you need to be able to communicate between multiple services. There are a few ways that you can implement this. Depending on your chosen approach, you can either introduce tight coupling between your services or stay loosely coupled. Loose coupling is an important quality in a distributed system. It will allow you to evolve your services independently. So how do you implement loosely coupled communication between services?",
   "link": "/milanjovanovic.tech/messaging-made-easy-with-azure-service-bus.md",
-  "logo": "https://milanjovanovic.tech/profile_favicon.png",
+  "logo": "/assets/image/milanjovanovic.tech/favicon.png",
   "background": "rgba(79,70,229,0,2)"
 }
 ```
@@ -253,7 +253,7 @@ Further reading:
   "title": "Implementing The Saga Pattern With Rebus And RabbitMQ",
   "desc": "Designing long-lived processes in a distributed environment is an interesting engineering challenge. And a well known pattern for solving this problem is a Saga. A Saga is a sequence of local transactions, where each local transaction updates the Saga state and publishes a message triggering the next step in the Saga. Sagas come in two forms: Orchestrated Choreographed With an orchestrated Saga, there's a central component responsible for orchestrating the individual steps. In a choreographed Saga, processes work independently but coordinate with each other using events.",
   "link": "/milanjovanovic.tech/implementing-the-saga-pattern-with-rebus-and-rabbitmq.md",
-  "logo": "https://milanjovanovic.tech/profile_favicon.png",
+  "logo": "/assets/image/milanjovanovic.tech/favicon.png",
   "background": "rgba(79,70,229,0,2)"
 }
 ```
@@ -263,7 +263,7 @@ Further reading:
   "title": "Orchestration vs Choreography",
   "desc": "More than 63%+ of organizations said in a Dzone survey that they are adopting Microservices for some or all of their applications. As more businesses adopt the use of Microservice architectures, we as developers have to become more skilled with Microservices communication. Working with distributed systems is both fun and challenging at the same time. One of those challenges is designing effective communication between services. More centralization or less centralization? More coupling or less coupling? More control or less control? These are only a few questions you need to answer.",
   "link": "/milanjovanovic.tech/orchestration-vs-choreography.md",
-  "logo": "https://milanjovanovic.tech/profile_favicon.png",
+  "logo": "/assets/image/milanjovanovic.tech/favicon.png",
   "background": "rgba(79,70,229,0,2)"
 }
 ```

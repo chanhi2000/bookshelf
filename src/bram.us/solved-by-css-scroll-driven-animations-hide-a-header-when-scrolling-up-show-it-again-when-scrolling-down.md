@@ -99,7 +99,7 @@ In the code of that demo there are few CSS variables that are either `0` or `1` 
 
 If you want to know exactly how it works, go check out episode 9 of the [<VPIcon icon="fa-brands fa-google"/>free video course “Unleash the Power of Scroll-Driven Animations”](https://goo.gle/learn-scroll-driven-animations) I made, which teaches you all there is to know about Scroll-Driven Animations. The episode is also right here:
 
-<VidStack src="youtube/90SKdnVipYQ" />
+<YouTubeEmbed src="https://youtu.be/90SKdnVipYQ" />
 
 :::
 

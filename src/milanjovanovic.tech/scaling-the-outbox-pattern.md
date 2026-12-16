@@ -51,7 +51,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_111.png
   name="Scaling the Outbox Pattern (2B+ messages per day)"
   desc="Learn how to supercharge your Outbox pattern implementation, scaling to 30,500 messages per second. Through strategic optimizations in database queries, message publishing, and parallel processing, I'll show you how to handle over 2.8 billion messages daily while maintaining system reliability."
   url="https://milanjovanovic.tech/blog/scaling-the-outbox-pattern"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_111.png"/>
 
 In last week's newsletter, I talked about [implementing the Outbox pattern](/milanjovanovic.tech/implementing-the-outbox-pattern.md). It's a crucial tool for reliable distributed messaging. But implementing it is just the first step.
@@ -712,7 +712,7 @@ You can find the [source code (<VPIcon icon="iconfont icon-github"/>`m-jovanovic
   "title": "Scaling the Outbox Pattern (2B+ messages per day)",
   "desc": "Learn how to supercharge your Outbox pattern implementation, scaling to 30,500 messages per second. Through strategic optimizations in database queries, message publishing, and parallel processing, I'll show you how to handle over 2.8 billion messages daily while maintaining system reliability.",
   "link": "https://chanhi2000.github.io/bookshelf/milanjovanovic.tech/scaling-the-outbox-pattern.html",
-  "logo": "https://milanjovanovic.tech/profile_favicon.png",
+  "logo": "/assets/image/milanjovanovic.tech/favicon.png",
   "background": "rgba(79,70,229,0.2)"
 }
 ```

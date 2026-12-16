@@ -88,5 +88,5 @@ Here are the core technologies and concepts in this course:
 
 This course is a valuable resource for anyone looking to deepen their understanding of automated web testing using Selenium and Java. Whether you're a beginner or an experienced tester, the structured approach and practical examples will equip you with the skills needed to create robust and efficient test automation frameworks. Watch the full course [<VPIcon icon="fa-brands fa-youtube"/>on the freeCodeCamp.org YouTube channel](https://youtu.be/QQliGCtqD2w) (8-hour watch).
 
-<VidStack src="youtube/QQliGCtqD2w" />
+<YouTubeEmbed src="https://youtu.be/QQliGCtqD2w" />
 

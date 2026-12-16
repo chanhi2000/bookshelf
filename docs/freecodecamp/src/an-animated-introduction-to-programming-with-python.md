@@ -89,7 +89,7 @@ You can access the free 'book' of code playbacks here: [https://playbackpress.co
 
 For more information about code playbacks, you can watch a [<VPIcon icon="fa-brands fa-youtube"/>short demo](https://youtu.be/uYbHqCNjVDM).
 
-<VidStack src="youtube/uYbHqCNjVDM" />
+<YouTubeEmbed src="https://youtu.be/uYbHqCNjVDM" />
 
 :::
 

@@ -49,7 +49,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_023.png
   name="Working With Transactions In EF Core"
   desc="Every software engineer working with SQL databases needs to know about transactions. And since most of the time the SQL database will be abstracted by an ORM like EF Core, it's important to understand how you can work with transactions using the available abstractions."
   url="https://milanjovanovic.tech/blog/working-with-transactions-in-ef-core/"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_023.png"/>
 
 Every software engineer working with **SQL databases** needs to know about **transactions**. And since most of the time the **SQL database** will be abstracted by an ORM like **EF Core**, it's important to understand how you can work with **transactions** using the available abstractions.

@@ -307,7 +307,7 @@ You can find the Figma design template here: [<VPIcon icon="fa-brands fa-figma"/
 
 Here's the response from Figma MCP:
 
-<VidStack src="youtube/fyj0LT4GDVQ" />
+<YouTubeEmbed src="https://youtu.be/fyj0LT4GDVQ" />
 
 This is pretty decent. The overall UI looks good, and the colors and fonts are all accurate. The biggest visual issues are with the hero image and a few icon placements, which are a bit off compared to the original Figma file.
 
@@ -382,7 +382,7 @@ This is still a great head start, though it is not quite at the level where I wo
 
 Here's the response from Kombai:
 
-<VidStack src="youtube/s-ocABi-V0o" />
+<YouTubeEmbed src="https://youtu.be/s-ocABi-V0o" />
 
 Visually, this one is extremely close to the Figma template. Apart from the hero image being slightly off from the Figma design, I see no other differences. It actually feels like the design is exactly copy-pasted.
 
@@ -461,7 +461,7 @@ You can find the Figma design template here
 
 Here's the response from Figma MCP:
 
-<VidStack src="youtube/gyZX9s1S0EA" />
+<YouTubeEmbed src="https://youtu.be/gyZX9s1S0EA" />
 
 This is good, considering the complexity of the design. It’s able to put all the images and assets in place. This is much better than what I expected. But there's a slight inconsistency in the placement of images between the original design and the implementation, as you can see for yourself.
 
@@ -539,7 +539,7 @@ So overall, I would call this result surprisingly good for a single prompt, but 
 
 Here's the response from Kombai:
 
-<VidStack src="youtube/b8C3AVyz7rE" />
+<YouTubeEmbed src="https://youtu.be/b8C3AVyz7rE" />
 
 You will see in the video that I had to fix a small error with an extra prompt, but after that, it produced a fully working dashboard. The visual match is very strong, given how complex the layout is.
 

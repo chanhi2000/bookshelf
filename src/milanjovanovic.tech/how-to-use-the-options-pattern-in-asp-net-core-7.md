@@ -49,7 +49,7 @@ cover: https://milanjovanovic.tech/blog-covers/mnw_012.png
   name="How To Use The Options Pattern In ASP.NET Core 7"
   desc="In this week's newsletter I want to show you how you can use the powerful Options pattern in ASP.NET Core 7. The options pattern uses classes to provide strongly typed settings in your application at runtime. The values for the options instance can come from multiple sources. The typical use case is to provide the settings from application configuration."
   url="https://milanjovanovic.tech/blog/how-to-use-the-options-pattern-in-asp-net-core-7/"
-  logo="https://milanjovanovic.tech/profile_favicon.png"
+  logo="/assets/image/milanjovanovic.tech/favicon.png"
   preview="https://milanjovanovic.tech/blog-covers/mnw_012.png"/>
 
 In this week's newsletter I want to show you how you can use the powerful **options pattern** in **ASP.NET Core 7**.
