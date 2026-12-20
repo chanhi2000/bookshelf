@@ -1,0 +1,1 @@
+export{default}from"./pt-BR-D2Fro3yo.js";

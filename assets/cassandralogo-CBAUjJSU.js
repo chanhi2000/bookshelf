@@ -1,0 +1,1 @@
+var e=`/bookshelf/assets/image/meetup.nhncloud.com/cassandralogo.png`;export{e as t};
